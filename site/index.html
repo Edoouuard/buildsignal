@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A technical index of startup requests, research calls, and engineering bottlenecks.">
+  <title>Buildsignal — The startup signal index</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap top">
+      <a class="wordmark" href="#index" aria-label="Buildsignal home">build<span>signal</span><i>.</i></a>
+      <nav aria-label="Main navigation">
+        <button class="nav-btn" data-view="index" aria-current="page">Signal index</button>
+        <button class="nav-btn" data-view="scenarios">Scenarios</button>
+        <button class="nav-btn" data-view="sources">Sources</button>
+      </nav>
+      <div class="edition mono"><span class="led"></span> FIELD NOTES / 001</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <div class="eyebrow"><span class="rule"></span> THE STARTUP SIGNAL INDEX</div>
+        <h1 id="intro-title">What needs to be<br class="wide"> built next<span>?</span></h1>
+        <p>Explore technical bottlenecks, startup requests, and research calls. Turn what organizations ask for into ideas you can test.</p>
+        <div class="intro-meta mono"><span><b id="total-signals">13</b> signals</span><span><b id="total-sources">5</b> organizations</span><span>23 NOV 2026</span></div>
+      </div>
+      <figure class="blueprint" aria-label="Method: a published signal informs an unvalidated startup hypothesis and a falsifiable first test.">
+        <div class="blue-top mono"><span>FROM SIGNAL TO STARTUP</span><span>FIG. 01</span></div>
+        <div class="pipeline">
+          <div><small>01 / EVIDENCE</small><strong>Published signal</strong></div>
+          <span class="connector" aria-hidden="true"></span>
+          <div><small>02 / INFERENCE</small><strong>Startup hypothesis</strong></div>
+          <span class="connector" aria-hidden="true"></span>
+          <div class="last"><small>03 / VALIDATION</small><strong>Falsifiable test</strong></div>
+        </div>
+        <figcaption class="mono">A funding signal is not proof of customer demand.</figcaption>
+      </figure>
+    </section>
+
+    <section id="index-panel" aria-labelledby="index-title">
+      <div class="section-head">
+        <div><div class="eyebrow">01 / DISCOVERY</div><h2 id="index-title">Signal index</h2></div>
+        <label class="search"><span id="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search signals…" aria-label="Search signals" maxlength="100"><kbd>/</kbd></label>
+      </div>
+      <div class="controls">
+        <div class="sectors" aria-label="Filter by sector" id="sectors"></div>
+        <label class="type-filter"><span class="sr-only">Signal type</span><select id="type"><option value="">All signal types</option></select></label>
+      </div>
+      <div class="results-line mono"><span id="count" role="status"></span><button id="reset" hidden>Clear filters</button><span class="view-label">PRIMARY SOURCES ONLY</span></div>
+      <div id="feed" class="feed"></div>
+    </section>
+
+    <section id="scenarios-panel" aria-labelledby="scenario-title" hidden>
+      <div class="section-head"><div><div class="eyebrow">02 / FORESIGHT</div><h2 id="scenario-title">Scenarios</h2></div></div>
+      <p class="panel-deck">Conditional futures drawn from multiple signals. Each one names the evidence that would make it more plausible.</p>
+      <div id="scenarios" class="scenario-list"></div>
+    </section>
+
+    <section id="sources-panel" aria-labelledby="source-title" hidden>
+      <div class="section-head"><div><div class="eyebrow">03 / PROVENANCE</div><h2 id="source-title">Source registry</h2></div></div>
+      <p class="panel-deck">Primary publications only. An archived call can reveal a useful technical constraint, but it is not an invitation to apply.</p>
+      <div id="sources" class="source-list"></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer"><span class="wordmark">build<span>signal</span><i>.</i></span><span class="mono">CURATED SNAPSHOT · 23 NOV 2026</span></footer>
+
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="dialog-head"><span class="eyebrow">SIGNAL BRIEF</span><button id="close" aria-label="Close brief" title="Close brief" autofocus>×</button></div>
+    <div id="detail-body"></div>
+  </dialog>
+</body>
+</html>
