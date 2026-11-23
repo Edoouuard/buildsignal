@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="data.js" defer></script>
+  <script src="watch.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -18,10 +19,10 @@
       <a class="wordmark" href="#index" aria-label="Buildsignal home">build<span>signal</span><i>.</i></a>
       <nav aria-label="Main navigation">
         <button class="nav-btn" data-view="index" aria-current="page">Signal index</button>
-        <button class="nav-btn" data-view="scenarios">Scenarios</button>
+        <button class="nav-btn" data-view="scenarios">Trends</button>
         <button class="nav-btn" data-view="sources">Sources</button>
       </nav>
-      <div class="edition mono"><span class="led"></span> FIELD NOTES / 001</div>
+      <div class="edition mono"><span class="led"></span> FIELD NOTES / 002</div>
     </div>
   </header>
 
@@ -30,8 +31,8 @@
       <div class="intro-copy">
         <div class="eyebrow"><span class="rule"></span> THE STARTUP SIGNAL INDEX</div>
         <h1 id="intro-title">What needs to be<br class="wide"> built next<span>?</span></h1>
-        <p>Explore technical bottlenecks, startup requests, and research calls. Turn what organizations ask for into ideas you can test.</p>
-        <div class="intro-meta mono"><span><b id="total-signals">13</b> signals</span><span><b id="total-sources">5</b> organizations</span><span>23 NOV 2026</span></div>
+        <p>What shipped, what was filed, and what is funded. See the task behind each signal, the person who does it, and what a first product could actually deliver.</p>
+        <div class="intro-meta mono"><span><b id="total-signals"></b> current signals</span><span><b id="total-sources"></b> trend clusters</span><span>AS OF 23 NOV 2026</span></div>
       </div>
       <figure class="blueprint" aria-label="Method: a published signal informs an unvalidated startup hypothesis and a falsifiable first test.">
         <div class="blue-top mono"><span>FROM SIGNAL TO STARTUP</span><span>FIG. 01</span></div>
@@ -51,6 +52,12 @@
         <div><div class="eyebrow">01 / DISCOVERY</div><h2 id="index-title">Signal index</h2></div>
         <label class="search"><span id="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search signals…" aria-label="Search signals" maxlength="100"><kbd>/</kbd></label>
       </div>
+      <div class="scope-row">
+        <div id="scope" class="segmented" aria-label="Signal edition">
+          <button data-scope="current" aria-pressed="true">Current edition</button><button data-scope="archive" aria-pressed="false">Archive</button>
+        </div>
+        <span id="scope-note" class="mono">November signals + one October context item</span>
+      </div>
       <div class="controls">
         <div class="sectors" aria-label="Filter by sector" id="sectors"></div>
         <label class="type-filter"><span class="sr-only">Signal type</span><select id="type"><option value="">All signal types</option></select></label>
@@ -60,15 +67,23 @@
     </section>
 
     <section id="scenarios-panel" aria-labelledby="scenario-title" hidden>
-      <div class="section-head"><div><div class="eyebrow">02 / FORESIGHT</div><h2 id="scenario-title">Scenarios</h2></div></div>
-      <p class="panel-deck">Conditional futures drawn from multiple signals. Each one names the evidence that would make it more plausible.</p>
+      <div class="section-head"><div><div class="eyebrow">02 / TREND DETECTION</div><h2 id="scenario-title">Trend watch</h2></div></div>
+      <p class="panel-deck">Signals grouped by the workflow they change, not by industry buzzwords. Each cluster shows its evidence, limits, and what to watch next.</p>
+      <div class="trend-toolbar">
+        <div id="trend-filter" class="segmented" aria-label="Filter trends by evidence">
+          <button data-trend="all" aria-pressed="true">All clusters</button><button data-trend="multiple" aria-pressed="false">Multi-source</button><button data-trend="watch" aria-pressed="false">Watchlist</button>
+        </div>
+        <details class="method"><summary>Detection method</summary><p>Review window: November 1–23, 2026. A multi-source cluster needs at least two November events from separate organizations. Shared partners, duplicated announcements and October context do not count as independent November confirmation. The watchlist holds narrower or linked evidence. This is a curated snapshot; counts are not growth rates or proof of demand.</p></details>
+      </div>
       <div id="scenarios" class="scenario-list"></div>
     </section>
 
     <section id="sources-panel" aria-labelledby="source-title" hidden>
       <div class="section-head"><div><div class="eyebrow">03 / PROVENANCE</div><h2 id="source-title">Source registry</h2></div></div>
-      <p class="panel-deck">Primary publications only. An archived call can reveal a useful technical constraint, but it is not an invitation to apply.</p>
+      <p class="panel-deck">Primary publications only, ordered by publication or event date. Linked dates reflect the source itself, not when a search engine indexed it.</p>
+      <h3 class="registry-heading">Current edition</h3>
       <div id="sources" class="source-list"></div>
+      <details class="source-archive"><summary>Archived publications</summary><div id="archive-sources" class="source-list"></div></details>
     </section>
   </main>
 
