@@ -5,24 +5,35 @@ const allSignals = [...currentSignals,...signals];
 const sectors = ["",...new Set(allSignals.map(s=>s.sector))];
 const byId = Object.fromEntries(allSignals.map(s=>[s.id,s]));
 const views = ["index","scenarios","sources"];
-let sector = "", view = "index", scope="current", trendFilter="all", opener;
-const search = $("search"), type = $("type"), detail = $("detail");
-$("total-signals").textContent=currentSignals.length;
-$("total-sources").textContent=trendGroups.length;
+let sector = "", view = "index", scope="all", trendFilter="all", opener;
+const search = $("search"), type = $("type"), issuer=$("issuer"), detail = $("detail");
+$("total-signals").textContent=allSignals.length;
+$("total-sources").textContent=Object.keys(sources).length;
 $("search-icon").innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>';
 $("sectors").innerHTML=sectors.map((c,i)=>`<button class="sector" data-sector="${i}" aria-pressed="${!i}">${esc(c||"All sectors")}</button>`).join("");
 
 const mark = s=>`<span class="monogram ${esc(s.color)}" aria-hidden="true">${esc(s.mark)}</span>`;
 const sourceLink = s=>`<a class="source-link" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.doc)} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>`;
-const edition = ()=>scope==="current"?currentSignals:signals;
+const relatedLink = s=>s.related?`<a class="source-link" href="${esc(s.related.url)}" target="_blank" rel="noopener noreferrer">${esc(s.related.label)} <span aria-hidden="true">↗</span></a>`:"";
+const inNovember = s=>Boolean(s.iso&&s.iso>=windowStart&&s.iso<=editionDate);
+const isNovember = i=>inNovember(sources[i.source]);
+const byDate = (a,b)=>(sources[b.source].iso||"").localeCompare(sources[a.source].iso||"");
+const november = currentSignals.filter(isNovember).sort(byDate);
+const background = currentSignals.filter(i=>!isNovember(i)).sort(byDate);
+const edition = ()=>scope==="current"?november:scope==="archive"?signals:[...november,...background,...signals];
 const context = s=>s.iso&&s.iso<windowStart;
-const sourceStatus = s=>context(s)?"October context":s.status;
+const sourceStatus = s=>s.status;
+const issuerNames = [...new Set(Object.values(sources).map(s=>s.name))].sort((a,b)=>a.localeCompare(b));
+const issuerOptions = [...issuerNames];
+const featured = ["Y Combinator","Anthropic","OpenAI","NLnet","ARPA-E"];
+issuer.innerHTML='<option value="">All organizations</option>'+issuerOptions.map(n=>`<option>${esc(n)}</option>`).join("");
+$("issuer-shortcuts").innerHTML='<span class="mono quick-label">QUICK SOURCES</span>'+featured.map(n=>`<button class="sector" data-issuer="${esc(n)}" aria-pressed="false">${esc(n)}</button>`).join("");
 const trendScore = group=>{
   const entries=group.ids.map(id=>sources[byId[id].source]);
-  const recent=entries.filter(s=>s.iso>=windowStart&&s.iso<=editionDate);
-  const distinct=new Set(recent.map(s=>s.name)).size;
+  const recent=entries.filter(inNovember);
+  const distinct=new Set(recent.map(s=>s.evidenceFamily||s.name)).size;
   const multiple=distinct>=2&&!group.shared;
-  return {multiple,label:multiple?"Multi-source":group.shared?"Linked evidence":entries.length>recent.length?"November + context":"Single signal",recent:recent.length};
+  return {multiple,label:multiple?"Multi-source":group.shared?"Linked evidence":entries.length>recent.length?"November + context":"Single signal",recent:recent.length,distinct:group.shared?Math.min(1,distinct):distinct};
 };
 function updateTypes(){
   type.innerHTML='<option value="">All signal types</option>'+[...new Set(edition().map(i=>sources[i.source].type))].sort().map(t=>`<option>${esc(t)}</option>`).join("");
@@ -32,24 +43,36 @@ function render() {
   const terms=search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const hit=edition().filter(item=>{
     const s=sources[item.source];
-    return (!sector||item.sector===sector)&&(!type.value||s.type===type.value)&&terms.every(t=>[item.title,item.need,item.sector,item.wedge,item.buyer,item.mvp,item.scene,item.example,item.tags.join(" "),s.name,s.type].join(" ").toLowerCase().includes(t));
+    return (!issuer.value||s.name===issuer.value)&&(!sector||item.sector===sector)&&(!type.value||s.type===type.value)&&terms.every(t=>[item.title,item.need,item.sector,item.wedge,item.buyer,item.mvp,item.scene,item.example,item.tags.join(" "),s.name,s.type,s.doc,s.status].join(" ").toLowerCase().includes(t));
   });
   $("count").textContent=`${hit.length} ${hit.length===1?"signal":"signals"}`;
-  $("reset").hidden=!sector&&!type.value&&!terms.length;
-  $("feed").innerHTML=hit.length ? hit.map(item=>{
+  $("reset").hidden=!sector&&!type.value&&!terms.length&&!issuer.value;
+  const card = item=>{
     const s=sources[item.source];
     return `<article class="card"><div class="meta">${mark(s)}<span>${esc(s.name)}</span><span class="kind">${esc(sourceStatus(s))}</span></div>
     <h3><button data-open="${item.id}">${esc(item.title)}</button></h3>${item.scene?`<p class="need"><span class="card-label mono">EXAMPLE</span> ${esc(item.scene)}</p><p class="card-wedge"><span class="card-label mono">BUILD</span> ${esc(item.wedge)}</p>`:`<p class="need">${esc(item.need)}</p>`}
     <div class="tags">${item.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
     <div class="card-bottom"><span class="mono">${esc(s.date)}</span><button class="inline-button" data-open="${item.id}" aria-label="Read brief: ${esc(item.title)}">Read brief <span aria-hidden="true">↗</span></button></div></article>`;
-  }).join("") : '<div class="empty"><h3>No signals match</h3><p>Try a broader term like “inference” or clear your filters to return to the full index.</p></div>';
+  };
+  const section=(name,items)=>items.length?`<section class="result-group"><h3 class="group-title">${esc(name)} <span class="mono">${items.length}</span></h3><div class="feed">${items.map(card).join("")}</div></section>`:"";
+  $("feed").innerHTML=hit.length ? (scope!=="all"?`<div class="feed">${hit.map(card).join("")}</div>`:
+    section("November publications and openings",hit.filter(isNovember))+
+    section("Current Y Combinator requests",hit.filter(i=>i.source==="yc"))+
+    section("October context and undated programmes",hit.filter(i=>sources[i.source].edition&&!isNovember(i)))+
+    section("Founding research and programme references",hit.filter(i=>!sources[i.source].edition&&i.source!=="yc"))) :
+    '<div class="empty"><h3>No signals match</h3><p>Try switching to All signals or clearing your filters.</p></div>';
 }
 function setScope(next){
   scope=next;
   for(const b of $("scope").children)b.setAttribute("aria-pressed",b.dataset.scope===scope);
-  $("scope-note").textContent=scope==="current"?"November signals + one October context item":"Earlier index · excluded from November trend counts";
+  $("scope-note").textContent=scope==="current"?"Dated November 1–23 only":scope==="archive"?"YC, Anthropic, OpenAI, NLnet and ARPA-E references":`${november.length} November signals · founding sources retained`;
   updateTypes();
   setSector("");
+  render();
+}
+function setIssuer(value){
+  issuer.value=value;
+  for(const b of $("issuer-shortcuts").querySelectorAll("button"))b.setAttribute("aria-pressed",b.dataset.issuer===issuer.value);
   render();
 }
 function setSector(value){
@@ -68,7 +91,7 @@ function showBrief(id,trigger){
   $("detail-body").innerHTML=`<div class="meta">${mark(s)} <span>${esc(s.name)} · ${esc(s.type)}</span></div>
     <h2 id="detail-title">${esc(item.title)}</h2><div class="tags">${item.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
     ${item.scene?`<section class="brief-block scene"><div class="eyebrow">ILLUSTRATIVE WORKFLOW · NOT A REPORTED EVENT</div><p>${esc(item.scene)}</p><div class="example mono">${esc(item.example)}</div></section>`:""}
-    <section class="brief-block"><h3>Published signal</h3><p>${esc(item.need)}</p>${sourceLink(s)}<p class="mono">${esc(s.date)} · Primary source reviewed ${esc(item.observedAt)}</p></section>
+    <section class="brief-block"><h3>Published signal</h3><p>${esc(item.need)}</p><div class="links">${sourceLink(s)}${relatedLink(s)}</div><p class="mono">${esc(s.date)} · Primary source reviewed ${esc(item.observedAt)}</p></section>
     <section class="brief-block"><h3>Support and status</h3><p>${esc(s.support)}</p><p class="mono">${esc(s.status)}</p></section>
     <section class="brief-block"><div class="eyebrow">EDITORIAL HYPOTHESIS · NOT VALIDATED</div><h3>${esc(item.wedge)}</h3>
     <dl><div><dt>Potential buyer</dt><dd>${esc(item.buyer)}</dd></div><div><dt>Technical MVP</dt><dd>${esc(item.mvp)}</dd></div><div><dt>What would invalidate it?</dt><dd>${esc(item.test)}</dd></div></dl></section>`;
@@ -77,14 +100,14 @@ function showBrief(id,trigger){
 function renderTrends(){
   for(const b of $("trend-filter").children)b.setAttribute("aria-pressed",b.dataset.trend===trendFilter);
   const clusters=trendGroups.map(group=>({group,...trendScore(group)})).sort((a,b)=>Number(b.multiple)-Number(a.multiple));
-  $("scenarios").innerHTML=clusters.filter(s=>trendFilter==="all"||s.multiple===(trendFilter==="multiple")).map(({group:s,label,recent,multiple})=>`<article class="scenario">
-    <div class="trend-meta"><div class="eyebrow">CLUSTER ${esc(s.num)}</div><span class="kind ${multiple?"supported":""}">${esc(label)} · ${recent} Nov ${recent===1?"signal":"signals"}</span></div>
+  $("scenarios").innerHTML=clusters.filter(s=>trendFilter==="all"||s.multiple===(trendFilter==="multiple")).map(({group:s,label,recent,multiple,distinct})=>`<article class="scenario">
+    <div class="trend-meta"><div class="eyebrow">CLUSTER ${esc(s.num)}</div><span class="kind ${multiple?"supported":""}">${esc(label)} · ${recent} Nov ${recent===1?"signal":"signals"}${multiple?` · ${distinct} independent groups`:""}</span></div>
     <h3>${esc(s.title)}</h3><p>${esc(s.premise)}</p>
-    <div class="evidence-list">${s.ids.map(id=>{const item=byId[id], src=sources[item.source];return `<div class="evidence-row"><span class="mono">${esc(src.date)} · ${esc(src.name)} · ${esc(sourceStatus(src))}</span><button class="inline-button" data-open="${esc(id)}">${esc(item.title)} <span aria-hidden="true">↗</span></button></div>`;}).join("")}</div>
+    <div class="evidence-list">${s.ids.map(id=>{const item=byId[id], src=sources[item.source];return `<div class="evidence-row"><span class="mono">${esc(src.date)} · ${esc(src.name)} · ${esc(context(src)?"October context":sourceStatus(src))}</span><button class="inline-button" data-open="${esc(id)}">${esc(item.title)} <span aria-hidden="true">↗</span></button></div>`;}).join("")}</div>
     <div class="trend-take"><p><strong>What to watch:</strong> ${esc(s.watch)}</p><p><strong>Evidence limit:</strong> ${esc(s.limit)}</p></div></article>`).join("");
 }
-const sourceCards = pairs=>pairs.map(([id,s])=>{const n=allSignals.filter(i=>i.source===id).length;return `<article class="source-card"><div class="meta">${mark(s)} ${esc(s.name)} <span class="kind">${esc(sourceStatus(s))}</span></div><h3>${esc(s.doc)}</h3><p>${esc(s.support)}</p><div class="meta mono">${esc(s.date)} · ${n} indexed ${n===1?"signal":"signals"}</div>${sourceLink(s)}</article>`;}).join("");
-$("sources").innerHTML=sourceCards(Object.entries(sources).filter(([,s])=>s.edition).sort(([,a],[,b])=>b.iso.localeCompare(a.iso)));
+const sourceCards = pairs=>pairs.map(([id,s])=>{const n=allSignals.filter(i=>i.source===id).length;return `<article class="source-card"><div class="meta">${mark(s)} ${esc(s.name)} <span class="kind">${esc(sourceStatus(s))}</span></div><h3>${esc(s.doc)}</h3><p>${esc(s.support)}</p><div class="meta mono">${esc(s.date)} · ${n} indexed ${n===1?"signal":"signals"}</div><div class="links">${sourceLink(s)}${relatedLink(s)}<button class="inline-button" data-browse="${esc(s.name)}">Browse ${esc(s.name)} signals</button></div></article>`;}).join("");
+$("sources").innerHTML=sourceCards(Object.entries(sources).filter(([,s])=>s.edition).sort(([,a],[,b])=>(b.iso||"").localeCompare(a.iso||"")));
 $("archive-sources").innerHTML=sourceCards(Object.entries(sources).filter(([,s])=>!s.edition));
 document.addEventListener("click", e=>{
   const button=e.target.closest("button");
@@ -93,15 +116,18 @@ document.addEventListener("click", e=>{
   if(button.dataset.view)setView(button.dataset.view,button.dataset.view!=="index");
   if(button.dataset.open)showBrief(button.dataset.open,button);
   if(button.dataset.scope)setScope(button.dataset.scope);
+  if(button.dataset.issuer){const next=issuer.value===button.dataset.issuer?"":button.dataset.issuer;search.value="";setScope("all");setIssuer(next);}
+  if(button.dataset.browse){search.value="";setScope("all");setIssuer(button.dataset.browse);setView("index",true);}
   if(button.dataset.trend){trendFilter=button.dataset.trend;renderTrends();}
 });
 document.querySelector(".top .wordmark").addEventListener("click",e=>{e.preventDefault();setView("index");window.scrollTo(0,0);});
 search.addEventListener("input",render);
 type.addEventListener("change",render);
-$("reset").addEventListener("click",()=>{search.value="";type.value="";setSector("");render();search.focus();});
+issuer.addEventListener("change",()=>setIssuer(issuer.value));
+$("reset").addEventListener("click",()=>{search.value="";type.value="";setSector("");setIssuer("");search.focus();});
 $("close").addEventListener("click",()=>detail.close());
 detail.addEventListener("click",e=>{if(e.target===detail){const r=detail.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)detail.close();}});
 detail.addEventListener("close",()=>opener?.focus());
 document.addEventListener("keydown",e=>{if(e.key==="/"&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!detail.open&&!e.target.closest("input,textarea,select,[contenteditable]")){e.preventDefault();setView("index");search.focus();}});
-setScope("current");
+setScope("all");
 renderTrends();
