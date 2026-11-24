@@ -12,7 +12,14 @@ $("macro-count").textContent=macroTheses.length;
 $("search-icon").innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>';
 $("sectors").innerHTML=sectors.map((c,i)=>`<button class="sector" data-sector="${i}" aria-pressed="${!i}">${esc(c||"All sectors")}</button>`).join("");
 
-const mark = s=>`<span class="monogram ${esc(s.color)}" aria-hidden="true">${esc(s.mark)}</span>`;
+const brandFiles = new Map(Object.entries({
+  "Y Combinator":"ycombinator","Anthropic":"anthropic","OpenAI":"openai","Microsoft":"microsoft",
+  "Google":"google","Alphabet":"google","Google Cloud":"googlecloud","Google for Startups":"google",
+  "Amazon":"amazon","AWS":"amazonaws","Meta":"meta","Apple":"apple","NVIDIA":"nvidia","AMD":"amd",
+  "Cloudflare":"cloudflare","PyTorch Foundation":"pytorch","CNCF":"cncf","Mozilla Foundation":"mozilla"
+}));
+const brand = name=>brandFiles.has(name)?`<img class="source-logo" src="assets/brands/${brandFiles.get(name)}.svg" width="20" height="20" alt="" decoding="async">`:"";
+const mark = s=>brand(s.name);
 const sourceLink = s=>`<a class="source-link" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.doc)} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>`;
 const relatedLink = s=>s.related?`<a class="source-link" href="${esc(s.related.url)}" target="_blank" rel="noopener noreferrer">${esc(s.related.label)} <span aria-hidden="true">↗</span></a>`:"";
 const inNovember = s=>Boolean(s.iso&&s.iso>=windowStart&&s.iso<=editionDate);
@@ -27,7 +34,8 @@ const issuerNames = [...new Set(Object.values(sources).map(s=>s.name))].sort((a,
 const issuerOptions = [...issuerNames];
 const featured = ["Y Combinator","Anthropic","OpenAI","NLnet","ARPA-E"];
 issuer.innerHTML='<option value="">All organizations</option>'+issuerOptions.map(n=>`<option>${esc(n)}</option>`).join("");
-$("issuer-shortcuts").innerHTML='<span class="mono quick-label">QUICK SOURCES</span>'+featured.map(n=>`<button class="sector" data-issuer="${esc(n)}" aria-pressed="false">${esc(n)}</button>`).join("");
+$("issuer-shortcuts").innerHTML='<span class="mono quick-label">QUICK SOURCES</span>'+featured.map(n=>`<button class="sector brand-text" data-issuer="${esc(n)}" aria-pressed="false">${brand(n)}${esc(n)}</button>`).join("");
+document.querySelectorAll(".hero-links button").forEach(button=>button.insertAdjacentHTML("afterbegin",brand(button.dataset.browse)));
 const trendScore = group=>{
   const entries=group.ids.map(id=>sources[byId[id].source]);
   const recent=entries.filter(inNovember);
@@ -87,7 +95,7 @@ function setView(next,move=false){
 }
 let activeMacro = macroTheses[0].id;
 const linkOut = (url,label,cls="")=>`<a ${cls?`class="${cls}"`:""} href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>`;
-const evidenceCard = (id,role)=>{const [name,date,type,url,claim]=macroEvidence[id];return `<div class="macro-evidence"><span class="mono evidence-role">${esc(role||type)}</span><span class="mono evidence-date">${esc(date)}</span>${linkOut(url,name,"evidence-source")}<p>${esc(claim)}</p></div>`;};
+const evidenceCard = (id,role)=>{const [name,date,type,url,claim]=macroEvidence[id];return `<div class="macro-evidence"><span class="mono evidence-role">${esc(role||type)}</span><span class="mono evidence-date">${esc(date)}</span><div class="brand-text evidence-brand">${brand(name)}${linkOut(url,name,"evidence-source")}</div><p>${esc(claim)}</p></div>`;};
 $("macro-menu").innerHTML=macroTheses.map((t,i)=>`<a class="radar-choice" href="#radar/${t.id}" data-macro="${t.id}"><span class="radar-num mono">${String(i+1).padStart(2,"0")}</span><span><small class="mono">${esc(t.sector)}</small><strong>${esc(t.label)}</strong></span><span class="radar-arrow" aria-hidden="true">→</span></a>`).join("");
 function renderMacro(id){
   const t=macroTheses.find(s=>s.id===id)||macroTheses[0];
@@ -99,7 +107,7 @@ function renderMacro(id){
     <div class="evidence-limit"><div><span class="mono">WHAT THIS DOES NOT PROVE</span><p>${esc(t.limit)}</p></div>${linkOut(macroEvidence[t.limitSource][3],"Read "+macroEvidence[t.limitSource][0],"inline-button")}</div>
     <div class="macro-watch"><span class="mono">WHAT TO WATCH NEXT</span><p>${esc(macroWatch[t.id])}</p></div></div>`;
 }
-const coverageRow = ([id,topic,official])=>{const [name,date,period,url]=macroEvidence[id];return `<div class="coverage-row"><strong>${esc(name)}</strong><span>${esc(period)}</span><time>${esc(date)}</time><span>${esc(topic)}</span><div>${linkOut(url,"Evidence","inline-button")}${official?linkOut(official,"Issuer IR","inline-button"):""}</div></div>`;};
+const coverageRow = ([id,topic,official])=>{const [name,date,period,url]=macroEvidence[id];return `<div class="coverage-row"><strong class="brand-text">${brand(name)}${esc(name)}</strong><span>${esc(period)}</span><time>${esc(date)}</time><span>${esc(topic)}</span><div>${linkOut(url,"Evidence","inline-button")}${official?linkOut(official,"Issuer IR","inline-button"):""}</div></div>`;};
 $("earnings-ledger").innerHTML=`<details open><summary><span><span class="eyebrow">FALL 2026 / SOURCE LEDGER</span><strong>What management actually reported</strong></span><span class="mono ledger-count">${earningsCoverage.length} companies</span></summary><div class="coverage"><div class="coverage-row coverage-label mono" aria-hidden="true"><span>COMPANY</span><span>PERIOD / RECORD</span><span>CALL / RELEASE DATE</span><span>BOTTLENECK REVIEWED</span><span>PROVENANCE</span></div>${earningsCoverage.map(coverageRow).join("")}</div></details>`;
 $("macro-sources").innerHTML=Object.keys(macroEvidence).map(id=>evidenceCard(id)).join("");
 function showProduct(id,trigger){
@@ -141,7 +149,7 @@ function renderTrends(){
   $("scenarios").innerHTML=clusters.filter(s=>trendFilter==="all"||s.multiple===(trendFilter==="multiple")).map(({group:s,label,recent,multiple,distinct})=>`<article class="scenario">
     <div class="trend-meta"><div class="eyebrow">CLUSTER ${esc(s.num)}</div><span class="kind ${multiple?"supported":""}">${esc(label)} · ${recent} Nov ${recent===1?"signal":"signals"}${multiple?` · ${distinct} independent groups`:""}</span></div>
     <h3>${esc(s.title)}</h3><p>${esc(s.premise)}</p>
-    <div class="evidence-list">${s.ids.map(id=>{const item=byId[id], src=sources[item.source];return `<div class="evidence-row"><span class="mono">${esc(src.date)} · ${esc(src.name)} · ${esc(context(src)?"October context":sourceStatus(src))}</span><button class="inline-button" data-open="${esc(id)}">${esc(item.title)} <span aria-hidden="true">↗</span></button></div>`;}).join("")}</div>
+    <div class="evidence-list">${s.ids.map(id=>{const item=byId[id], src=sources[item.source];return `<div class="evidence-row"><span class="brand-text mono">${brand(src.name)}${esc(src.date)} · ${esc(src.name)} · ${esc(context(src)?"October context":sourceStatus(src))}</span><button class="inline-button" data-open="${esc(id)}">${esc(item.title)} <span aria-hidden="true">↗</span></button></div>`;}).join("")}</div>
     <div class="trend-take"><p><strong>What to watch:</strong> ${esc(s.watch)}</p><p><strong>Evidence limit:</strong> ${esc(s.limit)}</p></div></article>`).join("");
 }
 const sourceCards = pairs=>pairs.map(([id,s])=>{const n=allSignals.filter(i=>i.source===id).length;return `<article class="source-card"><div class="meta">${mark(s)} ${esc(s.name)} <span class="kind">${esc(sourceStatus(s))}</span></div><h3>${esc(s.doc)}</h3><p>${esc(s.support)}</p><div class="meta mono">${esc(s.date)} · ${n} indexed ${n===1?"signal":"signals"}</div><div class="links">${sourceLink(s)}${relatedLink(s)}<button class="inline-button" data-browse="${esc(s.name)}">Browse ${esc(s.name)} signals</button></div></article>`;}).join("");
@@ -176,7 +184,7 @@ $("close").addEventListener("click",()=>detail.close());
 detail.addEventListener("click",e=>{if(e.target===detail){const r=detail.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)detail.close();}});
 detail.addEventListener("close",()=>opener?.focus());
 document.addEventListener("keydown",e=>{if(e.key==="/"&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!detail.open&&!e.target.closest("input,textarea,select,[contenteditable]")){e.preventDefault();navigate("#index");search.focus();}});
-window.addEventListener("hashchange",()=>route());
+window.addEventListener("hashchange",()=>{if(location.hash!=="#content")route();});
 setScope("all");
 renderTrends();
 route();

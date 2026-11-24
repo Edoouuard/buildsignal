@@ -7,9 +7,11 @@
   <title>Buildsignal | Bottlenecks worth building for</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/buildsignal.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="radar.css">
+  <link rel="stylesheet" href="editorial.css">
   <script src="data.js" defer></script>
   <script src="watch.js" defer></script>
   <script src="expansion.js" defer></script>
@@ -17,36 +19,38 @@
   <script src="app.js" defer></script>
 </head>
 <body>
+  <a href="#content" class="skip">Skip to content</a>
   <header class="header">
     <div class="wrap top">
-      <a class="wordmark" href="#radar" aria-label="Buildsignal home">build<span>signal</span><i>.</i></a>
+      <a class="wordmark" href="#radar" aria-label="Buildsignal home"><img src="assets/buildsignal.svg" width="29" height="29" alt="">Buildsignal</a>
       <nav aria-label="Main navigation">
         <button class="nav-btn" data-view="radar" aria-current="page">Macro radar</button>
         <button class="nav-btn" data-view="index">Signal index</button>
         <button class="nav-btn" data-view="scenarios">Trends</button>
         <button class="nav-btn" data-view="sources">Sources</button>
       </nav>
-      <div class="edition mono"><span class="led"></span> FIELD NOTES / 004</div>
+      <div class="edition mono">FIELD NOTES <span>No. 004</span></div>
     </div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap" id="content" tabindex="-1">
     <section id="radar-panel" aria-labelledby="intro-title">
       <div class="radar-hero">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="rule"></span> THE STARTUP BOTTLENECK RADAR</div>
-          <h1 id="intro-title">Bottlenecks worth<br class="wide"> building for<span>.</span></h1>
-          <p>Earnings calls tell you where platforms are constrained. Operators and researchers show where the friction is real. Start there, then test a product one buyer could use.</p>
+          <div class="eyebrow hero-kicker"><b>04</b> FIELD NOTES <span> / </span> NOVEMBER 2026</div>
+          <h1 id="intro-title">Bottlenecks<br class="wide"> worth building for<span>.</span></h1>
+          <p>Read the earnings calls, cross-check the constraints, then find a product one buyer could actually test.</p>
         </div>
+        <figure class="issue-figure"><img src="assets/issue-004.svg" width="500" height="282" alt=""><figcaption class="mono"><span>FIG. 04 / LOAD PATH</span><span>ILLUSTRATIVE SCHEMATIC</span></figcaption></figure>
+      </div>
         <aside class="hero-note" aria-label="Edition and coverage">
-          <div class="mono hero-date"><span class="led"></span> RESEARCH SNAPSHOT <time datetime="2026-11-24">24 NOV 2026</time></div>
+          <div class="mono hero-date"><span>RESEARCH SNAPSHOT</span> <time datetime="2026-11-24">24 NOV 2026</time></div>
           <dl class="hero-stats">
             <div><dt id="macro-count"></dt><dd>macro theses</dd></div>
             <div><dt id="total-signals"></dt><dd>startup briefs</dd></div>
           </dl>
           <div class="hero-links"><button data-browse="Y Combinator">YC Requests <span aria-hidden="true">↗</span></button><button data-browse="Anthropic">Anthropic <span aria-hidden="true">↗</span></button></div>
         </aside>
-      </div>
       <div class="radar-head">
         <div><div class="eyebrow">01 / MACRO RADAR</div><h2>Where the pressure shows up</h2></div>
         <details class="method radar-method"><summary>How to read the radar</summary><p>We separate what management said, what a separate organization observed, and what a founder might build. Separate publishers can still be commercially linked. Proposals, targets, launches and buyer validation are different things. This is a manually reviewed snapshot, not a live feed or a growth-rate ranking.</p></details>
@@ -107,7 +111,7 @@
     </section>
   </main>
 
-  <footer class="wrap footer"><span class="wordmark">build<span>signal</span><i>.</i></span><span class="mono">CURATED SNAPSHOT · 24 NOV 2026</span></footer>
+  <footer class="wrap footer"><span class="wordmark"><img src="assets/buildsignal.svg" width="25" height="25" alt="">Buildsignal</span><span class="mono">CURATED SNAPSHOT · 24 NOV 2026</span></footer>
 
   <dialog id="detail" aria-labelledby="detail-title">
     <div class="dialog-head"><span class="eyebrow" id="detail-label">SIGNAL BRIEF</span><button id="close" aria-label="Close brief" title="Close brief" autofocus>×</button></div>

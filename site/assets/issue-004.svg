@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 282">
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M18 0H0v18" fill="none" stroke="#aab8d9" stroke-width="1" opacity=".46"/>
+    </pattern>
+    <pattern id="hatch" width="5" height="5" patternTransform="rotate(37)" patternUnits="userSpaceOnUse">
+      <path d="M0 0v5" stroke="#2345ad" opacity=".47"/>
+    </pattern>
+  </defs>
+  <path fill="#e4eafa" d="M0 0h500v282H0z"/>
+  <path fill="url(#grid)" d="M0 0h500v282H0z"/>
+  <g fill="none" stroke="#2345ad" stroke-width="1.2">
+    <path d="M16 32V16h16m436 0h16v16M16 250v16h16m436 0h16v-16" opacity=".7"/>
+    <path d="M35 202h431M35 228h431" opacity=".4"/>
+    <path d="M36 160h63m53 0h54m67 0h82" stroke-width="2.3"/>
+    <path d="M152 160h18v-43h35m68 0h62v43m-165 0v45h35m68 0h62v-45" opacity=".8"/>
+    <path d="M36 152h42m-42 16h42" opacity=".6"/>
+    <path d="M96 173 117 91l21 82m-28-55h14m-18 14h22m-25 14h29m-34 15h38m-17-70v83m-24 0h48m-36-26 27 15m-29 0 27-15m-22-15 18 13m-20 0 19-13" />
+    <path d="M355 135h78v53h-78zM359 130l17-14h71l-14 14zm74 5 14-14v53l-14 14z"/>
+    <path fill="url(#hatch)" d="M433 135l14-14v53l-14 14z"/>
+    <path d="M363 145h61m-61 8h61m-61 8h61m-61 8h61m-61 8h61" opacity=".7"/>
+    <path d="M394 145v32m-16-32v32m32-32v32" opacity=".65"/>
+    <path d="M230 153h18m-9-9v18m-8-49h16m-16 88h16"/>
+    <path d="M36 77h117v106H36zM346 77h117v106H346z" stroke-dasharray="3 5" opacity=".37"/>
+    <path d="M217 94h44v44h-44zM217 183h44v44h-44z" opacity=".65"/>
+    <circle cx="239" cy="160" r="34" stroke-width="1.7"/>
+    <circle cx="239" cy="160" r="24" stroke-dasharray="2 4" opacity=".7"/>
+  </g>
+  <g fill="#2345ad">
+    <circle cx="36" cy="160" r="3"/><circle cx="170" cy="160" r="4"/><circle cx="335" cy="160" r="4"/><circle cx="355" cy="160" r="3"/>
+    <path d="M235 151h8v18h-8z"/><path d="M230 156h18v8h-18z"/>
+  </g>
+  <rect x="232" y="152" width="14" height="14" fill="#c85b39"/>
+  <g fill="#2345ad" font-family="monospace" font-size="10" letter-spacing=".8">
+    <text x="35" y="50">01 / SUPPLY</text><text x="205" y="50">02 / CONSTRAINT</text><text x="347" y="50">03 / DEPLOYMENT</text>
+    <text x="36" y="247">SOURCE</text><text x="205" y="247">OPERATING LIMIT</text><text x="347" y="247">WORKLOAD</text>
+  </g>
+</svg>
