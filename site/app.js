@@ -4,11 +4,11 @@ const esc = s => String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"
 const allSignals = [...currentSignals,...signals];
 const sectors = ["",...new Set(allSignals.map(s=>s.sector))];
 const byId = Object.fromEntries(allSignals.map(s=>[s.id,s]));
-const views = ["index","scenarios","sources"];
-let sector = "", view = "index", scope="all", trendFilter="all", opener;
+const views = ["radar","index","scenarios","sources"];
+let sector = "", view = "radar", scope="all", trendFilter="all", opener;
 const search = $("search"), type = $("type"), issuer=$("issuer"), detail = $("detail");
 $("total-signals").textContent=allSignals.length;
-$("total-sources").textContent=Object.keys(sources).length;
+$("macro-count").textContent=macroTheses.length;
 $("search-icon").innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>';
 $("sectors").innerHTML=sectors.map((c,i)=>`<button class="sector" data-sector="${i}" aria-pressed="${!i}">${esc(c||"All sectors")}</button>`).join("");
 
@@ -80,14 +80,50 @@ function setSector(value){
   for(const b of $("sectors").children)b.setAttribute("aria-pressed",sectors[Number(b.dataset.sector)]===sector);
 }
 function setView(next,move=false){
-  view=views.includes(next)?next:"index";
+  view=views.includes(next)?next:"radar";
   for(const v of views)$(v+"-panel").hidden=v!==view;
   document.querySelectorAll("[data-view]").forEach(b=>b.dataset.view===view?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
-  if(move)$(view+"-panel").scrollIntoView({block:"start"});
+  if(move)window.scrollTo(0,0);
+}
+let activeMacro = macroTheses[0].id;
+const linkOut = (url,label,cls="")=>`<a ${cls?`class="${cls}"`:""} href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>`;
+const evidenceCard = (id,role)=>{const [name,date,type,url,claim]=macroEvidence[id];return `<div class="macro-evidence"><span class="mono evidence-role">${esc(role||type)}</span><span class="mono evidence-date">${esc(date)}</span>${linkOut(url,name,"evidence-source")}<p>${esc(claim)}</p></div>`;};
+$("macro-menu").innerHTML=macroTheses.map((t,i)=>`<a class="radar-choice" href="#radar/${t.id}" data-macro="${t.id}"><span class="radar-num mono">${String(i+1).padStart(2,"0")}</span><span><small class="mono">${esc(t.sector)}</small><strong>${esc(t.label)}</strong></span><span class="radar-arrow" aria-hidden="true">→</span></a>`).join("");
+function renderMacro(id){
+  const t=macroTheses.find(s=>s.id===id)||macroTheses[0];
+  activeMacro=t.id;
+  $("macro-menu").querySelectorAll("[data-macro]").forEach(a=>a.dataset.macro===t.id?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"));
+  $("macro-detail").innerHTML=`<div class="thesis-head"><div class="eyebrow">${esc(t.sector)} <span class="thesis-tag">EDITORIAL THESIS</span></div><h3 id="thesis-title">${esc(t.title)}</h3><p>${esc(t.summary)}</p></div>
+    <div class="wedge-banner"><div><div class="mono">FIRST PRODUCT TO TEST</div><h4>${esc(t.product)}</h4></div><button class="primary-action" data-product="${t.id}">Open build brief <span aria-hidden="true">↗</span></button></div>
+    <div class="macro-proof"><h4>Evidence and counterpoints</h4><div class="macro-evidence-grid">${t.evidence.map(([role,key])=>evidenceCard(key,role)).join("")}</div>
+    <div class="evidence-limit"><div><span class="mono">WHAT THIS DOES NOT PROVE</span><p>${esc(t.limit)}</p></div>${linkOut(macroEvidence[t.limitSource][3],"Read "+macroEvidence[t.limitSource][0],"inline-button")}</div>
+    <div class="macro-watch"><span class="mono">WHAT TO WATCH NEXT</span><p>${esc(macroWatch[t.id])}</p></div></div>`;
+}
+const coverageRow = ([id,topic,official])=>{const [name,date,period,url]=macroEvidence[id];return `<div class="coverage-row"><strong>${esc(name)}</strong><span>${esc(period)}</span><time>${esc(date)}</time><span>${esc(topic)}</span><div>${linkOut(url,"Evidence","inline-button")}${official?linkOut(official,"Issuer IR","inline-button"):""}</div></div>`;};
+$("earnings-ledger").innerHTML=`<details open><summary><span><span class="eyebrow">FALL 2026 / SOURCE LEDGER</span><strong>What management actually reported</strong></span><span class="mono ledger-count">${earningsCoverage.length} companies</span></summary><div class="coverage"><div class="coverage-row coverage-label mono" aria-hidden="true"><span>COMPANY</span><span>PERIOD / RECORD</span><span>CALL / RELEASE DATE</span><span>BOTTLENECK REVIEWED</span><span>PROVENANCE</span></div>${earningsCoverage.map(coverageRow).join("")}</div></details>`;
+$("macro-sources").innerHTML=Object.keys(macroEvidence).map(id=>evidenceCard(id)).join("");
+function showProduct(id,trigger){
+  const t=macroTheses.find(s=>s.id===id);if(!t)return;
+  opener=trigger;
+  $("detail-label").textContent="FOUNDER BUILD BRIEF";
+  $("detail-body").innerHTML=`<div class="eyebrow">EDITORIAL HYPOTHESIS · NOT VALIDATED</div><h2 id="detail-title">${esc(t.product)}</h2>
+    <section class="brief-block scene"><h3>First product workflow</h3><dl><div><dt>Potential buyer</dt><dd>${esc(t.buyer)}</dd></div><div><dt>Inputs</dt><dd>${esc(t.input)}</dd></div><div><dt>Output</dt><dd>${esc(t.output)}</dd></div><div><dt>First test and kill criterion</dt><dd>${esc(t.test)}</dd></div></dl></section>
+    <section class="brief-block"><h3>Related signal briefs</h3><div class="evidence-list">${t.briefs.map(id=>`<button class="evidence-row inline-button" data-open="${id}">${esc(byId[id].title)} <span aria-hidden="true">↗</span></button>`).join("")}</div></section>`;
+  detail.showModal();detail.scrollTop=0;
+}
+function route(move=false){
+  const [next,thesis]=location.hash.slice(1).split("/");
+  setView(next,move);
+  if(view==="radar")renderMacro(thesis);
+}
+function navigate(next){
+  if(next!==location.hash)history.pushState(null,"",next);
+  route(true);
 }
 function showBrief(id,trigger){
   const item=byId[id]; if(!item)return;
-  const s=sources[item.source]; opener=trigger;
+  const s=sources[item.source]; if(!detail.open)opener=trigger;
+  $("detail-label").textContent="SIGNAL BRIEF";
   $("detail-body").innerHTML=`<div class="meta">${mark(s)} <span>${esc(s.name)} · ${esc(s.type)}</span></div>
     <h2 id="detail-title">${esc(item.title)}</h2><div class="tags">${item.tags.map(t=>`<span>${esc(t)}</span>`).join("")}</div>
     ${item.scene?`<section class="brief-block scene"><div class="eyebrow">ILLUSTRATIVE WORKFLOW · NOT A REPORTED EVENT</div><p>${esc(item.scene)}</p><div class="example mono">${esc(item.example)}</div></section>`:""}
@@ -95,7 +131,9 @@ function showBrief(id,trigger){
     <section class="brief-block"><h3>Support and status</h3><p>${esc(s.support)}</p><p class="mono">${esc(s.status)}</p></section>
     <section class="brief-block"><div class="eyebrow">EDITORIAL HYPOTHESIS · NOT VALIDATED</div><h3>${esc(item.wedge)}</h3>
     <dl><div><dt>Potential buyer</dt><dd>${esc(item.buyer)}</dd></div><div><dt>Technical MVP</dt><dd>${esc(item.mvp)}</dd></div><div><dt>What would invalidate it?</dt><dd>${esc(item.test)}</dd></div></dl></section>`;
-  detail.showModal(); detail.scrollTop=0;
+  if(!detail.open)detail.showModal();
+  else $("close").focus();
+  detail.scrollTop=0;
 }
 function renderTrends(){
   for(const b of $("trend-filter").children)b.setAttribute("aria-pressed",b.dataset.trend===trendFilter);
@@ -110,17 +148,26 @@ const sourceCards = pairs=>pairs.map(([id,s])=>{const n=allSignals.filter(i=>i.s
 $("sources").innerHTML=sourceCards(Object.entries(sources).filter(([,s])=>s.edition).sort(([,a],[,b])=>(b.iso||"").localeCompare(a.iso||"")));
 $("archive-sources").innerHTML=sourceCards(Object.entries(sources).filter(([,s])=>!s.edition));
 document.addEventListener("click", e=>{
+  const macro=e.target.closest("[data-macro]");
+  if(macro&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
+    e.preventDefault();
+    const target=macro.getAttribute("href");
+    if(location.hash!==target){history.pushState(null,"",target);route();}
+    if(matchMedia("(max-width: 700px)").matches)$("macro-detail").scrollIntoView({block:"start"});
+    return;
+  }
   const button=e.target.closest("button");
   if(!button)return;
   if(button.hasAttribute("data-sector")){setSector(sectors[Number(button.dataset.sector)]);render();}
-  if(button.dataset.view)setView(button.dataset.view,button.dataset.view!=="index");
+  if(button.dataset.view)navigate("#"+button.dataset.view+(button.dataset.view==="radar"?"/"+activeMacro:""));
+  if(button.dataset.product)showProduct(button.dataset.product,button);
   if(button.dataset.open)showBrief(button.dataset.open,button);
   if(button.dataset.scope)setScope(button.dataset.scope);
   if(button.dataset.issuer){const next=issuer.value===button.dataset.issuer?"":button.dataset.issuer;search.value="";setScope("all");setIssuer(next);}
-  if(button.dataset.browse){search.value="";setScope("all");setIssuer(button.dataset.browse);setView("index",true);}
+  if(button.dataset.browse){search.value="";setScope("all");setIssuer(button.dataset.browse);navigate("#index");$("index-title").setAttribute("tabindex","-1");$("index-title").focus();}
   if(button.dataset.trend){trendFilter=button.dataset.trend;renderTrends();}
 });
-document.querySelector(".top .wordmark").addEventListener("click",e=>{e.preventDefault();setView("index");window.scrollTo(0,0);});
+document.querySelector(".top .wordmark").addEventListener("click",e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate("#radar");});
 search.addEventListener("input",render);
 type.addEventListener("change",render);
 issuer.addEventListener("change",()=>setIssuer(issuer.value));
@@ -128,6 +175,8 @@ $("reset").addEventListener("click",()=>{search.value="";type.value="";setSector
 $("close").addEventListener("click",()=>detail.close());
 detail.addEventListener("click",e=>{if(e.target===detail){const r=detail.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)detail.close();}});
 detail.addEventListener("close",()=>opener?.focus());
-document.addEventListener("keydown",e=>{if(e.key==="/"&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!detail.open&&!e.target.closest("input,textarea,select,[contenteditable]")){e.preventDefault();setView("index");search.focus();}});
+document.addEventListener("keydown",e=>{if(e.key==="/"&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!detail.open&&!e.target.closest("input,textarea,select,[contenteditable]")){e.preventDefault();navigate("#index");search.focus();}});
+window.addEventListener("hashchange",()=>route());
 setScope("all");
 renderTrends();
+route();

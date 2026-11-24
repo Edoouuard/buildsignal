@@ -3,54 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A technical index of startup requests, research calls, and engineering bottlenecks.">
-  <title>Buildsignal — The startup signal index</title>
+  <meta name="description" content="A technical startup radar that traces operating bottlenecks from earnings calls and independent evidence to products founders can test.">
+  <title>Buildsignal | Bottlenecks worth building for</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="radar.css">
   <script src="data.js" defer></script>
   <script src="watch.js" defer></script>
   <script src="expansion.js" defer></script>
+  <script src="macro.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <header class="header">
     <div class="wrap top">
-      <a class="wordmark" href="#index" aria-label="Buildsignal home">build<span>signal</span><i>.</i></a>
+      <a class="wordmark" href="#radar" aria-label="Buildsignal home">build<span>signal</span><i>.</i></a>
       <nav aria-label="Main navigation">
-        <button class="nav-btn" data-view="index" aria-current="page">Signal index</button>
+        <button class="nav-btn" data-view="radar" aria-current="page">Macro radar</button>
+        <button class="nav-btn" data-view="index">Signal index</button>
         <button class="nav-btn" data-view="scenarios">Trends</button>
         <button class="nav-btn" data-view="sources">Sources</button>
       </nav>
-      <div class="edition mono"><span class="led"></span> FIELD NOTES / 003</div>
+      <div class="edition mono"><span class="led"></span> FIELD NOTES / 004</div>
     </div>
   </header>
 
   <main class="wrap">
-    <section class="intro" aria-labelledby="intro-title">
-      <div class="intro-copy">
-        <div class="eyebrow"><span class="rule"></span> THE STARTUP SIGNAL INDEX</div>
-        <h1 id="intro-title">What needs to be<br class="wide"> built next<span>?</span></h1>
-        <p>What shipped, what was filed, and what is funded. See the task behind each signal, the person who does it, and what a first product could actually deliver.</p>
-        <div class="intro-meta mono"><span><b id="total-signals"></b> indexed signals</span><span><b id="total-sources"></b> primary publications</span><span>AS OF 23 NOV 2026</span></div>
-      </div>
-      <figure class="blueprint" aria-label="Method: a published signal informs an unvalidated startup hypothesis and a falsifiable first test.">
-        <div class="blue-top mono"><span>FROM SIGNAL TO STARTUP</span><span>FIG. 01</span></div>
-        <div class="pipeline">
-          <div><small>01 / EVIDENCE</small><strong>Published signal</strong></div>
-          <span class="connector" aria-hidden="true"></span>
-          <div><small>02 / INFERENCE</small><strong>Startup hypothesis</strong></div>
-          <span class="connector" aria-hidden="true"></span>
-          <div class="last"><small>03 / VALIDATION</small><strong>Falsifiable test</strong></div>
+    <section id="radar-panel" aria-labelledby="intro-title">
+      <div class="radar-hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="rule"></span> THE STARTUP BOTTLENECK RADAR</div>
+          <h1 id="intro-title">Bottlenecks worth<br class="wide"> building for<span>.</span></h1>
+          <p>Earnings calls tell you where platforms are constrained. Operators and researchers show where the friction is real. Start there, then test a product one buyer could use.</p>
         </div>
-        <figcaption class="mono">A funding signal is not proof of customer demand.</figcaption>
-      </figure>
+        <aside class="hero-note" aria-label="Edition and coverage">
+          <div class="mono hero-date"><span class="led"></span> RESEARCH SNAPSHOT <time datetime="2026-11-24">24 NOV 2026</time></div>
+          <dl class="hero-stats">
+            <div><dt id="macro-count"></dt><dd>macro theses</dd></div>
+            <div><dt id="total-signals"></dt><dd>startup briefs</dd></div>
+          </dl>
+          <div class="hero-links"><button data-browse="Y Combinator">YC Requests <span aria-hidden="true">↗</span></button><button data-browse="Anthropic">Anthropic <span aria-hidden="true">↗</span></button></div>
+        </aside>
+      </div>
+      <div class="radar-head">
+        <div><div class="eyebrow">01 / MACRO RADAR</div><h2>Where the pressure shows up</h2></div>
+        <details class="method radar-method"><summary>How to read the radar</summary><p>We separate what management said, what a separate organization observed, and what a founder might build. Separate publishers can still be commercially linked. Proposals, targets, launches and buyer validation are different things. This is a manually reviewed snapshot, not a live feed or a growth-rate ranking.</p></details>
+      </div>
+      <div class="radar-layout">
+        <nav class="radar-rail" id="macro-menu" aria-label="Select a bottleneck"></nav>
+        <article class="radar-detail" id="macro-detail" aria-label="Selected bottleneck"></article>
+      </div>
+      <div class="ledger" id="earnings-ledger"></div>
     </section>
 
-    <section id="index-panel" aria-labelledby="index-title">
+    <section id="index-panel" aria-labelledby="index-title" hidden>
       <div class="section-head">
-        <div><div class="eyebrow">01 / DISCOVERY</div><h2 id="index-title">Signal index</h2></div>
+        <div><div class="eyebrow">02 / DISCOVERY</div><h2 id="index-title">Signal index</h2></div>
         <label class="search"><span id="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search signals…" aria-label="Search signals" maxlength="100"><kbd>/</kbd></label>
       </div>
       <div class="scope-row">
@@ -74,7 +84,7 @@
     </section>
 
     <section id="scenarios-panel" aria-labelledby="scenario-title" hidden>
-      <div class="section-head"><div><div class="eyebrow">02 / TREND DETECTION</div><h2 id="scenario-title">Trend watch</h2></div></div>
+      <div class="section-head"><div><div class="eyebrow">03 / TREND DETECTION</div><h2 id="scenario-title">Trend watch</h2></div></div>
       <p class="panel-deck">Signals grouped by the workflow they change, not by industry buzzwords. Each cluster shows its evidence, limits, and what to watch next.</p>
       <div class="trend-toolbar">
         <div id="trend-filter" class="segmented" aria-label="Filter trends by evidence">
@@ -86,19 +96,21 @@
     </section>
 
     <section id="sources-panel" aria-labelledby="source-title" hidden>
-      <div class="section-head"><div><div class="eyebrow">03 / PROVENANCE</div><h2 id="source-title">Source registry</h2></div></div>
+      <div class="section-head"><div><div class="eyebrow">04 / PROVENANCE</div><h2 id="source-title">Source registry</h2></div></div>
       <p class="panel-deck">Browse original publications by date and status. An undated cohort is not a November publication, and old calls are not shown as open.</p>
       <h3 class="registry-heading">Founding sources</h3>
       <div id="archive-sources" class="source-list"></div>
       <h3 class="registry-heading registry-later">Newly indexed publications</h3>
       <div id="sources" class="source-list"></div>
+      <h3 class="registry-heading registry-later">Macro radar evidence</h3>
+      <div id="macro-sources" class="source-list"></div>
     </section>
   </main>
 
-  <footer class="wrap footer"><span class="wordmark">build<span>signal</span><i>.</i></span><span class="mono">CURATED SNAPSHOT · 23 NOV 2026</span></footer>
+  <footer class="wrap footer"><span class="wordmark">build<span>signal</span><i>.</i></span><span class="mono">CURATED SNAPSHOT · 24 NOV 2026</span></footer>
 
   <dialog id="detail" aria-labelledby="detail-title">
-    <div class="dialog-head"><span class="eyebrow">SIGNAL BRIEF</span><button id="close" aria-label="Close brief" title="Close brief" autofocus>×</button></div>
+    <div class="dialog-head"><span class="eyebrow" id="detail-label">SIGNAL BRIEF</span><button id="close" aria-label="Close brief" title="Close brief" autofocus>×</button></div>
     <div id="detail-body"></div>
   </dialog>
 </body>
