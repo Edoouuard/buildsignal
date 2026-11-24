@@ -7,3 +7,4 @@
 - Open Sources; verify founding sources are immediately visible and recent sources are in a distinct group. Browse a source’s signals and return to the index via the wordmark or nav.
 - Switch the index to November 2026, then Founding library, then All signals. Use the YC and Anthropic quick filters and verify they are not constrained by the November filter. Verify mobile at 375 px and normal desktop, no overflow or runtime errors.
 - Editorial design: verify the Buildsignal mark and issue illustration, brandmarks in source navigation, earnings evidence, the ledger, catalogue and briefs. Sources without a logo remain identified by their full name. Check asset loads, keyboard focus, and all four layouts at 375 px and desktop.
+- Verify the cobalt lightbulb is readable at favicon size and is shared by the masthead, footer and browser tab.
