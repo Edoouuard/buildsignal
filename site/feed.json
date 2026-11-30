@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:32:58.992Z",
+ "updated": "2026-11-30T18:34:03.715Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -28,8 +28,8 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 74,
-   "added": 49
+   "items": 75,
+   "added": 50
   },
   {
    "name": "NLnet",
@@ -163,16 +163,15 @@
    "kind": "primary",
    "feed": "https://bostondynamics.com/feed/",
    "ok": false,
-   "error": "https://bostondynamics.com/feed/ → no items (application/rss+xml; charset=UTF-8: <?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xm)"
+   "error": "https://bostondynamics.com/feed/ → HTTP 415"
   },
   {
    "name": "PJM",
    "region": "intl",
    "kind": "primary",
    "feed": "https://insidelines.pjm.com/feed/",
-   "ok": true,
-   "items": 10,
-   "added": 0
+   "ok": false,
+   "error": "https://insidelines.pjm.com/feed/ → no items (text/html: <html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=)"
   },
   {
    "name": "RMI",
@@ -261,8 +260,8 @@
    "kind": "primary",
    "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
    "ok": true,
-   "items": 32,
-   "added": 7
+   "items": 2,
+   "added": 1
   },
   {
    "name": "Commission · Digital strategy",
@@ -296,9 +295,8 @@
    "region": "fr",
    "kind": "primary",
    "feed": "https://anr.fr/rss/?aap",
-   "ok": true,
-   "items": 12,
-   "added": 0
+   "ok": false,
+   "error": "https://anr.fr/rss/?aap → HTTP 415"
   },
   {
    "name": "EDF",
@@ -340,10 +338,10 @@
    "name": "Banque de France",
    "region": "fr",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
+   "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 93,
-   "added": 93
+   "items": 1,
+   "added": 0
   },
   {
    "name": "STMicroelectronics",
@@ -395,8 +393,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 7,
-   "added": 0
+   "items": 2,
+   "added": 1
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -736,20 +734,6 @@
    "date": null,
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "HORIZON-HLTH-2027-03-TOOL-08 · Cluster 1 - Health (Single stage - 2027/2) · Deadline 2027-09-16",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-03-01",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Advancing interdisciplinary, data-driven research at the biodiversity- health interface under a One Health approach",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-03-01",
-   "date": null,
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "HORIZON-NATURE-2027-03-01 · Transformative change towards a nature-positive economy and society · Deadline 2027-09-16",
    "topics": [
     "calls"
    ]
@@ -1143,6 +1127,20 @@
    "firstSeen": "2026-11-30T18:28:05.829Z",
    "summary": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action…",
    "topics": []
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "date": "2026-11-30T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "topics": [
+    "agents"
+   ]
   },
   {
    "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1ZNNFNNNlhsNFhIeU9YbkdxRXJPN1BJSTJkbGR6dUpid1MwT2NVVXUwMUZjSTJmdmpobGk3RUFCNzBoRzhqX1doRm8wbVpvNXlVREh3UjNQeS1OLUN2RzZxYWhGVzRlQ0VhWWJ1dWhtcmpOcmZ3MXJnTDBDTk1hRS1QX2JsWnhENFF6Zlk3NVdxWkROcE80d2Iyek1sN2VqR2l3cy1FSzBEdjJMS0xQdGZvM2ZMYnhLT242Q1BMYm0yc3JlNkw4?oc=5",
@@ -1968,7 +1966,7 @@
    "title": "Data + AI Anywhere: AlloyDB Omni integration with local models",
    "url": "https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/",
    "date": "2026-11-23T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Open models like Gemma 4 from Google DeepMind are a great option to keep your data local. But how can a local AI model integrate with on-premises data? AlloyDB Omni , Google’s 100% PostgreSQL-compatible database that runs anywhere, now integrates with locally hosted large language models (LLMs). With AlloyDB Omni, you…",
    "topics": [
     "grid",
@@ -2272,7 +2270,7 @@
    "title": "Introducing ambient networking for GKE",
    "url": "https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/",
    "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Network sidecars have a deserved reputation for excessive resource consumption and increased management overhead, especially in a service mesh environment. Today, we are announcing the general availability of ambient networking for Google Kubernetes Engine (GKE). This milestone marks an important evolution in how your…",
    "topics": [
     "inference",
@@ -2288,7 +2286,7 @@
    "title": "DynaPORT modernization on Google Cloud with AlloyDB for PostgreSQL and GKE",
    "url": "https://cloud.google.com/blog/products/databases/dynaport-modernizes-with-alloydb/",
    "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "In global maritime logistics, Marine Ports and Terminals play a significant role in the movement of container and cargo, within and beyond. Marine ports and terminals world-wide use a Terminal Operating System (TOS) which acts as the central nervous system managing port operations 24 hours a day, 365 days a year. A…",
    "topics": [
     "grid",
@@ -2304,7 +2302,7 @@
    "title": "How Spanner Graph detects ads fraud and abuse at Google at multi-billion node scale",
    "url": "https://cloud.google.com/blog/products/databases/how-spanner-graph-detects-google-ads-fraud-and-abuse/",
    "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Ever wonder how the Google Ads team keeps the massive system stable and online, despite continuous attempts by hackers to take it down? Part of the answer is using Spanner as its core operational and graph database. The Google Ads team uses a central graph-based platform to fight fraud and abuse with batch and…",
    "topics": [
     "bottlenecks",
@@ -2417,12 +2415,12 @@
    "source": "Appels à projets",
    "region": "fr",
    "kind": "search",
-   "publisher": "Le Marin",
+   "publisher": "lemarin.ouest-france",
    "title": "Appel à projets décarbonation du maritime : découvrez les 33 projets sélectionnés par l’Ademe",
    "url": "https://lemarin.ouest-france.fr/shipping/appel-a-projets-decarbonation-du-maritime-decouvrez-les-33-projets-selectionnes-par-lademe-9674778c-e43c-11f1-9a72-32f9104dab1b",
    "date": "2026-11-19T23:16:00.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "Les ministres des Transports, de la Mer et de l’Industrie ont dévoilé les 33 lauréats retenus par l’Ademe dans le cadre du premier appel à projets pour la décarbonation du maritime, vendredi 20 novemb ...",
+   "summary": "Les ministres des Transports, de la Mer et de l’Industrie ont dévoilé les 33 lauréats retenus par l’Ademe dans le cadre du premier appel à projets pour la décarbonation du maritime, vendredi 20 ...",
    "topics": [
     "calls"
    ]
@@ -2435,7 +2433,7 @@
    "title": "The Blueprint: How Kult built a gaming companion that actually knows your game",
    "url": "https://cloud.google.com/blog/products/gaming/kult-built-a-gaming-companion-with-gemini-that-actually-knows-your-game/",
    "date": "2026-11-19T23:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Welcome to The Blueprint , our ongoing series where we highlight how Google Cloud customers are tackling unique and common challenges across industries using the latest AI and cloud technologies. We hope to inspire others looking to innovate in their work. Kult is a London-based startup building a companion experience…",
    "topics": [
     "inference",
@@ -2464,7 +2462,7 @@
    "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
    "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
    "date": "2026-11-19T20:00:15.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial systems and Windows PCs. At Microsoft Ignite, the companies are expanding access to Azure virtual machines powered by…",
    "topics": [
     "capacity"
@@ -2493,7 +2491,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-11-19T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -2641,7 +2639,7 @@
    "title": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
    "url": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/",
    "date": "2026-11-18T14:07:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Starting today, Loblaw is bringing its catalogue to Muse as a partner connector, the first Canadian retailer to do so. Connectors are a big reason Muse can do so much. Canadians can connect their Muse to apps they already use, including Gmail, Google Calendar and Instagram, so it can help them manage email, coordinate…",
    "topics": [
     "agents"
@@ -2670,7 +2668,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -2703,8 +2701,7 @@
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "Alors que la résistance aux antibiotiques serait responsable de la mort de 1.27 millions de personnes en 2019 (Murray et al., 2022) et que la résistance aux fongicides gagne du terrain, il est désormais urgent d’agir sans attendre. Sans actions de prévention efficaces, et sans nouveaux traitements ou protocoles de…",
    "topics": [
-    "grid",
-    "calls"
+    "grid"
    ]
   },
   {
@@ -3307,7 +3304,7 @@
    "title": "Siemens and Enexis accelerate expansion of the electricity grid with 800 standardized substations",
    "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-enexis-accelerate-expansion-electricity-grid-800-standardized-substations",
    "date": "2026-11-13T10:38:34.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Siemens and Enexis accelerate expansion of the electricity grid with 800 standardized substations thomas.kuhnlei… Fri, 11/13/2026 - 10:38 Please use another Browser It looks like you are using a browser that is not fully supported. Please note that there might be constraints on site display and usability. For the best…",
    "topics": [
     "bottlenecks",
@@ -3438,8 +3435,7 @@
    "firstSeen": "2026-11-30T18:15:55.991Z",
    "summary": "PJM has accepted a fourth project in a new, temporary process designed to get large generation resources online quickly to address the urgent growth in demand for electricity. In October, PJM accepted the first three proposals: two battery storage projects and one natural gas generator upgrade with more than 2,100 MW…",
    "topics": [
-    "grid",
-    "capacity"
+    "grid"
    ]
   },
   {
@@ -3467,7 +3463,6 @@
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "Il vise des chercheuses et chercheurs déjà reconnu(e)s dans leurs domaines de spécialité vaccinale respectifs, en poste en France ou à l'étranger, et arrivant à un stade de leur carrière où elles/ils pourront élargir leur spectre d’activité et de responsabilité. Pour les chercheurs/ses basé(e)s en France, la…",
    "topics": [
-    "grid",
     "calls"
    ]
   },
@@ -3885,20 +3880,6 @@
    ]
   },
   {
-   "id": "https://openai.com/index/grid-protectors-program",
-   "source": "OpenAI",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Introducing the Grid Protectors Program",
-   "url": "https://openai.com/index/grid-protectors-program",
-   "date": "2026-11-02T15:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://blog.cloudflare.com/dns-targeted-zone-builds",
    "source": "Cloudflare",
    "region": "intl",
@@ -4141,9 +4122,7 @@
    "date": "2026-10-28T16:46:09.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "L’agriculture européenne est confrontée à des défis croissants, notamment en raison du changement climatique, de la raréfaction des ressources, de la volatilité des marchés et de l’instabilité géopolitique. Elle doit garantir la sécurité alimentaire et préserver l’environnement, tout en restant économiquement viable et…",
-   "topics": [
-    "calls"
-   ]
+   "topics": []
   },
   {
    "id": "https://www.ycombinator.com/blog/how-alex-lee-became-the-first-engineer-at-magic-patterns",
@@ -4296,7 +4275,6 @@
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "Les pays suivants (24) participent à la préparation de l’appel : Allemagne, Autriche, Belgique, Canada, Espagne, Estonie, Finlande, France, Hongrie, Irlande, Israël*, Italie, Lettonie, Lituanie, Luxembourg, Norvège, Pays-Bas, Pologne, Portugal, République Tchèque, République Slovaque, Roumanie, Suède, et Turquie (la…",
    "topics": [
-    "agents",
     "calls"
    ]
   },
@@ -4392,8 +4370,7 @@
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "Les systèmes de santé et de soin européens font face à une pénurie durable de professionnels, aggravée par le vieillissement de la population, l’augmentation des maladies chroniques et la dégradation des conditions de travail. Les difficultés de recrutement et de fidélisation, l’épuisement professionnel et les…",
    "topics": [
-    "bottlenecks",
-    "calls"
+    "bottlenecks"
    ]
   },
   {
@@ -4480,6 +4457,21 @@
    "topics": []
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUW1fYUJqMFZQMkhTb0NkU2d1MnZCckw2bGExMVFtM1QwU0RZWGRnSXdNYVIwSUt3ZnRhREFaTGxfRzFESS02ZXowbjlaVlBjM2xHVmthdTVhTDl1ZFl5M1E4NU5mbGh4blZIV1lIRnd5Q1UzT1RsUlNONlozZ19ZM1FSM0l6SkZRNEE3OF8xSGdoLVB1XzdTMXhIWU9uTlVhMW16WXhTQk5ZUQ?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Zacks Investment Research",
+   "title": "Should You Trade ASML Stock With Caution Despite Q3 Earnings Beat?",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUW1fYUJqMFZQMkhTb0NkU2d1MnZCckw2bGExMVFtM1QwU0RZWGRnSXdNYVIwSUt3ZnRhREFaTGxfRzFESS02ZXowbjlaVlBjM2xHVmthdTVhTDl1ZFl5M1E4NU5mbGh4blZIV1lIRnd5Q1UzT1RsUlNONlozZ19ZM1FSM0l6SkZRNEE3OF8xSGdoLVB1XzdTMXhIWU9uTlVhMW16WXhTQk5ZUQ?oc=5",
+   "date": "2026-10-15T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
+   "summary": "",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
    "id": "https://nlnet.nl/news/2026/20261015-47-new-projects.html",
    "source": "NLnet",
    "region": "intl",
@@ -4503,10 +4495,7 @@
    "date": "2026-10-14T16:55:02.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "Les objectifs généraux du Partenariat FutureFoodS sont de mobiliser la recherche et l’innovation européennes pour accélérer la transition des chaînes alimentaires vers des systèmes alimentaires circulaires, fonctionnant dans les limites des ressources de la planète. Cela comprend les types actuels de production, de…",
-   "topics": [
-    "grid",
-    "calls"
-   ]
+   "topics": []
   },
   {
    "id": "https://mlcommons.org/2026/10/mission-update",
@@ -4528,7 +4517,7 @@
    "title": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&nbsp; &nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/hy24-signe-un-accord-en-vue-de-l-acquisition-d-hynamics-avec-edf-pulse-ventures",
    "date": "2026-10-14T10:06:20.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&amp;nbsp; &amp;nbsp; Anonyme Mer 14/10/2026 - 12:06 2026_CP_Hynamics_vdef.pdf 2026_CP_Hynamics_vdef.pdf (262.43 Ko) Hy24, gestionnaire français d’actifs et le plus grand au monde spécialisé dans l’hydrogène bas-carbone ainsi que ses…",
    "topics": [
     "grid"
@@ -4601,7 +4590,7 @@
    "title": "EDF annonce la signature de prêts bancaires pour un montant de 4 milliards d’euros&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-annonce-la-signature-de-prets-bancaires-pour-un-montant-de-4-milliards-d-euros",
    "date": "2026-10-09T16:51:12.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "EDF annonce la signature de prêts bancaires pour un montant de 4 milliards d’euros&amp;nbsp; Anonyme Ven 09/10/2026 - 18:51 CP-EDF-prets-bancaires-10.2026.pdf CP-EDF-prets-bancaires-10.2026.pdf (255.28 Ko) EDF (BBB+ stable S&amp;P / Baa1 stable Moody’s / BBB+ stable Fitch) annonce la signature de prêts bancaires pour…",
    "topics": [
     "grid"
@@ -4642,7 +4631,7 @@
    "title": "Renault Group et le groupe EDF, partenaires pour rendre la voiture électrique plus accessible et plus économique pour les Français",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/renault-group-et-le-groupe-edf-partenaires-pour-rendre-la-voiture-electrique-plus-accessible-et-plus-economique-pour-les-francais",
    "date": "2026-10-08T07:02:59.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Renault Group et le groupe EDF, partenaires pour rendre la voiture électrique plus accessible et plus économique pour les Français Anonyme Jeu 08/10/2026 - 09:02 CP Renault Group.pdf CP Renault Group.pdf (354.18 Ko) Renault Group et le groupe EDF unissent leurs forces pour proposer une offre globale associant véhicule…",
    "topics": [
     "grid"
@@ -4660,6 +4649,20 @@
    "summary": "Last week, we announced a public preview of Amazon Bedrock Managed Agents powered by OpenAI, built on a customized version of OpenAI’s Agents API engineered to be AWS-native and integrated with AWS resources. You can now build agents optimized for OpenAI models that run entirely inside AWS with the identities…",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d3-31",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Support to the implementation of an EU policy framework for CO2 transport and storage infrastructure",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d3-31",
+   "date": "2026-10-02T14:14:37.852Z",
+   "firstSeen": "2026-11-30T18:34:03.715Z",
+   "summary": "Forthcoming, opens 2027-05-05 · deadline 2027-09-15 · HORIZON-CL5-2027-05-D3-31",
+   "topics": [
+    "calls"
    ]
   },
   {
