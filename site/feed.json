@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:28:05.829Z",
+ "updated": "2026-11-30T18:30:23.599Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -101,7 +101,7 @@
    "feed": "https://www.apple.com/newsroom/rss-feed.rss",
    "ok": true,
    "items": 2,
-   "added": 1
+   "added": 0
   },
   {
    "name": "NVIDIA",
@@ -119,7 +119,7 @@
    "feed": "https://ir.amd.com/news-events/press-releases/rss",
    "ok": true,
    "items": 3,
-   "added": 2
+   "added": 0
   },
   {
    "name": "PyTorch Foundation",
@@ -137,7 +137,7 @@
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
    "items": 3,
-   "added": 1
+   "added": 0
   },
   {
    "name": "MLCommons",
@@ -190,7 +190,7 @@
    "feed": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 5,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Bank of England",
@@ -199,7 +199,7 @@
    "feed": "https://www.bankofengland.co.uk/rss/news",
    "ok": true,
    "items": 3,
-   "added": 3
+   "added": 0
   },
   {
    "name": "TrendForce",
@@ -253,16 +253,24 @@
    "feed": "https://techcrunch.com/category/startups/feed/",
    "ok": true,
    "items": 5,
-   "added": 1
+   "added": 0
+  },
+  {
+   "name": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
+   "ok": true,
+   "items": 31,
+   "added": 31
   },
   {
    "name": "European Commission",
    "region": "eu",
    "kind": "primary",
    "feed": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
-   "ok": true,
-   "items": 0,
-   "added": 0
+   "ok": false,
+   "error": "https://ec.europa.eu/commission/presscorner/api/rss?language=en → timeout; https://ec.europa.eu/commission/presscorner/home/en/rss → no items (text/html: <!doctype html> <html data-beasties-container> <head> <met)"
   },
   {
    "name": "Commission · Digital strategy",
@@ -271,23 +279,7 @@
    "feed": "https://digital-strategy.ec.europa.eu/en/rss.xml",
    "ok": true,
    "items": 10,
-   "added": 10
-  },
-  {
-   "name": "European Innovation Council",
-   "region": "eu",
-   "kind": "primary",
-   "feed": "https://eic.ec.europa.eu/rss.xml",
-   "ok": false,
-   "error": "https://eic.ec.europa.eu/rss.xml → HTTP 404; https://eic.ec.europa.eu/news_en/rss.xml → HTTP 404"
-  },
-  {
-   "name": "CORDIS (Horizon Europe)",
-   "region": "eu",
-   "kind": "primary",
-   "feed": "https://cordis.europa.eu/news/rss/en",
-   "ok": false,
-   "error": "https://cordis.europa.eu/news/rss/en → HTTP 404; https://cordis.europa.eu/rss/news_en.xml → no items (text/html; charset=UTF-8:  <!DOCTYPE html> <html lang=\"en\"> <head> <meta charset)"
+   "added": 0
   },
   {
    "name": "European Central Bank",
@@ -296,31 +288,25 @@
    "feed": "https://www.ecb.europa.eu/rss/press.html",
    "ok": true,
    "items": 1,
-   "added": 1
-  },
-  {
-   "name": "ENTSO-E",
-   "region": "eu",
-   "kind": "primary",
-   "feed": "https://www.entsoe.eu/news/feed/",
-   "ok": false,
-   "error": "https://www.entsoe.eu/news/feed/ → HTTP 404; https://www.entsoe.eu/feed/ → HTTP 404"
+   "added": 0
   },
   {
    "name": "EU calls for proposals",
    "region": "eu",
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en → HTTP 503"
+   "ok": true,
+   "items": 19,
+   "added": 19
   },
   {
-   "name": "Banque de France",
+   "name": "ANR · appels à projets",
    "region": "fr",
    "kind": "primary",
-   "feed": "https://www.banque-france.fr/fr/rss.xml",
-   "ok": false,
-   "error": "https://www.banque-france.fr/fr/rss.xml → HTTP 403; https://www.banque-france.fr/rss.xml → HTTP 403; https://www.banque-france.fr/fr/flux-rss/actualites → HTTP 404"
+   "feed": "https://anr.fr/rss/?aap",
+   "ok": true,
+   "items": 12,
+   "added": 12
   },
   {
    "name": "Bpifrance",
@@ -331,14 +317,6 @@
    "error": "https://www.bpifrance.fr/rss.xml → HTTP 403; https://www.bpifrance.fr/nos-actualites/rss.xml → HTTP 403"
   },
   {
-   "name": "ANR",
-   "region": "fr",
-   "kind": "primary",
-   "feed": "https://anr.fr/fr/rss.xml",
-   "ok": false,
-   "error": "https://anr.fr/fr/rss.xml → HTTP 404; https://anr.fr/rss.xml → HTTP 404"
-  },
-  {
    "name": "ADEME",
    "region": "fr",
    "kind": "primary",
@@ -347,28 +325,13 @@
    "error": "https://presse.ademe.fr/feed → no items (application/rss+xml; charset=UTF-8: <?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xm); https://www.ademe.fr/feed/ → no items (application/rss+xml; charset=UTF-8: <?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xm)"
   },
   {
-   "name": "CRE",
+   "name": "EDF",
    "region": "fr",
    "kind": "primary",
-   "feed": "https://www.cre.fr/rss.xml",
-   "ok": false,
-   "error": "https://www.cre.fr/rss.xml → HTTP 404; https://www.cre.fr/rss → HTTP 404"
-  },
-  {
-   "name": "RTE",
-   "region": "fr",
-   "kind": "primary",
-   "feed": "https://www.rte-france.com/rss.xml",
-   "ok": false,
-   "error": "https://www.rte-france.com/rss.xml → no items (text/html; charset=UTF-8: <!DOCTYPE html> <html lang=\"fr\" dir=\"ltr\" prefix=\"og: https:); https://www.rte-france.com/actualites/rss.xml → no items (text/html; charset=UTF-8: <!DOCTYPE html> <html lang=\"fr\" dir=\"ltr\" prefix=\"og: https:)"
-  },
-  {
-   "name": "Ministère de l'Économie",
-   "region": "fr",
-   "kind": "primary",
-   "feed": "https://www.economie.gouv.fr/rss/toutes-actualites",
-   "ok": false,
-   "error": "https://www.economie.gouv.fr/rss/toutes-actualites → HTTP 404; https://www.economie.gouv.fr/rss.xml → HTTP 404"
+   "feed": "https://www.edf.fr/tous-les-communiques/feed",
+   "ok": true,
+   "items": 8,
+   "added": 8
   },
   {
    "name": "La French Tech",
@@ -377,7 +340,7 @@
    "feed": "https://lafrenchtech.gouv.fr/fr/feed/",
    "ok": true,
    "items": 1,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Les Echos",
@@ -393,7 +356,7 @@
    "kind": "press",
    "feed": "https://www.usinenouvelle.com/rss/",
    "ok": false,
-   "error": "https://www.usinenouvelle.com/rss/ → HTTP 403; https://www.usinenouvelle.com/rss/feed.xml → HTTP 403"
+   "error": "https://www.usinenouvelle.com/rss/ → HTTP 403"
   },
   {
    "name": "Maddyness",
@@ -402,65 +365,33 @@
    "feed": "https://www.maddyness.com/feed/",
    "ok": true,
    "items": 1,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Appels à projets",
    "region": "fr",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Banque%20de%20France%22%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Banque%20de%20France%22%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr → HTTP 503"
-  },
-  {
-   "name": "Schneider Electric",
-   "region": "fr",
-   "kind": "primary",
-   "feed": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/rss.xml",
-   "ok": false,
-   "error": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/rss.xml → HTTP 404"
-  },
-  {
-   "name": "Capgemini",
-   "region": "fr",
-   "kind": "primary",
-   "feed": "https://www.capgemini.com/feed/",
+   "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 0,
-   "added": 0
+   "items": 5,
+   "added": 5
   },
   {
-   "name": "Orange",
+   "name": "Banque de France",
    "region": "fr",
-   "kind": "primary",
-   "feed": "https://newsroom.orange.com/feed/",
-   "ok": false,
-   "error": "https://newsroom.orange.com/feed/ → HTTP 403"
-  },
-  {
-   "name": "Dassault Systèmes",
-   "region": "fr",
-   "kind": "primary",
-   "feed": "https://www.3ds.com/newsroom/press-releases/rss.xml",
-   "ok": false,
-   "error": "https://www.3ds.com/newsroom/press-releases/rss.xml → HTTP 404"
+   "kind": "search",
+   "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
+   "ok": true,
+   "items": 1,
+   "added": 1
   },
   {
    "name": "STMicroelectronics",
    "region": "eu",
    "kind": "primary",
    "feed": "https://newsroom.st.com/rss/",
-   "ok": true,
-   "items": 2,
-   "added": 2
-  },
-  {
-   "name": "ASML",
-   "region": "eu",
-   "kind": "primary",
-   "feed": "https://www.asml.com/en/news/press-releases/rss",
    "ok": false,
-   "error": "https://www.asml.com/en/news/press-releases/rss → no items (text/html; charset=UTF-8: <!DOCTYPE html> <html lang=\"en\" dir=\"ltr\" prefix=\"og: https:); https://www.asml.com/en/rss → HTTP 404"
+   "error": "https://newsroom.st.com/rss/ → timeout"
   },
   {
    "name": "SAP",
@@ -478,31 +409,43 @@
    "feed": "https://press.siemens.com/global/en/rss.xml",
    "ok": true,
    "items": 10,
-   "added": 10
+   "added": 0
+  },
+  {
+   "name": "Capgemini",
+   "region": "fr",
+   "kind": "primary",
+   "feed": "https://www.capgemini.com/feed/",
+   "ok": true,
+   "items": 0,
+   "added": 0
   },
   {
    "name": "Résultats : goulots signalés",
    "region": "fr",
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%28r%C3%A9sultats%20OR%20%22chiffre%20d%27affaires%22%20OR%20trimestre%29%20%28p%C3%A9nurie%20OR%20%22goulot%20d%27%C3%A9tranglement%22%20OR%20%22contraintes%20d%27approvisionnement%22%20OR%20%22capacit%C3%A9s%20de%20production%22%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%28r%C3%A9sultats%20OR%20%22chiffre%20d%27affaires%22%20OR%20trimestre%29%20%28p%C3%A9nurie%20OR%20%22goulot%20d%27%C3%A9tranglement%22%20OR%20%22contraintes%20d%27approvisionnement%22%20OR%20%22capacit%C3%A9s%20de%20production%22%29%20when%3A30d&hl=fr&gl=FR&ceid"
+   "ok": true,
+   "items": 74,
+   "added": 74
   },
   {
    "name": "European earnings: constraints",
    "region": "eu",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20Ericsson%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20Ericsson%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constr"
+   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+   "ok": true,
+   "items": 24,
+   "added": 24
   },
   {
    "name": "Earnings calls: bottlenecks",
    "region": "intl",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": false,
-   "error": "https://news.google.com/rss/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en → HTTP 503"
+   "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
+   "ok": true,
+   "items": 2,
+   "added": 2
   }
  ],
  "items": [
@@ -518,6 +461,381 @@
    "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and synthesize answers…",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-32",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Delivery of industrial CCUS clusters – Societal Readiness pilot",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-32",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-07-D3-32 · ENERGY · Deadline 2027-12-01",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-16",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Industrial processes and equipment for innovative, reliable and scalable tandem technologies (EUPI-PV Partnership)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-16",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-07-D3-16 · ENERGY · Deadline 2027-12-01",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-27",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Integrated Approaches for Retrofitting Infrastructures with Innovative Energy Storage Technologies",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-27",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-07-D3-27 · ENERGY · Deadline 2027-12-01",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-25",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Advanced TSO control rooms to enhance grid observability, stability and resilience",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-25",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-07-D3-25 · ENERGY · Deadline 2027-12-01",
+   "topics": [
+    "calls",
+    "grid"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-28",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Community of practice - Data-Driven Decision-Making in Energy",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-28",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-07-D3-28 · ENERGY · Deadline 2027-12-01",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-26",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Advanced Distribution Management Systems (ADSM) for more efficient and flexible distribution grids",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-26",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-07-D3-26 · ENERGY · Deadline 2027-12-01",
+   "topics": [
+    "calls",
+    "grid"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-17",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "PV based electrification of the economy: Designing & optimising PV systems supporting industrial electrification and promoting participation in electricity markets (EUPI-PV Partnership)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-17",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-07-D3-17 · ENERGY · Deadline 2027-12-01",
+   "topics": [
+    "calls",
+    "grid"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-11",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-11",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-07-D3-11 · ENERGY · Deadline 2027-12-01",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-03-tool-08",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Towards the next generation of frontier Artificial Intelligence models for healthcare",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-03-tool-08",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-HLTH-2027-03-TOOL-08 · Cluster 1 - Health (Single stage - 2027/2) · Deadline 2027-09-16",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-03-01",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Advancing interdisciplinary, data-driven research at the biodiversity- health interface under a One Health approach",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-03-01",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-NATURE-2027-03-01 · Transformative change towards a nature-positive economy and society · Deadline 2027-09-16",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-02",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Reinforcing synergies between experimentation spaces and innovation procurement",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-02",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-EIE-2027-01-CONNECT-02 · Interconnected Innovation Ecosystems (2027.1) · Deadline 2027-09-15",
+   "topics": [
+    "calls",
+    "grid"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-01-cancelled",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Startup Europe - CANCELLED",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-01-cancelled",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-EIE-2027-01-CONNECT-01-CANCELLED · Interconnected Innovation Ecosystems (2027.1) · Deadline 2027-09-15",
+   "topics": [
+    "calls",
+    "grid"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-03",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Enhancing the involvement of philanthropic organisations in innovation ecosystems",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-03",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-EIE-2027-01-CONNECT-03 · Interconnected Innovation Ecosystems (2027.1) · Deadline 2027-09-15",
+   "topics": [
+    "calls",
+    "grid"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-01",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Towards a consolidated culture and creativity driven European innovation ecosystem",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-01",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL2-2027-01-HERITAGE-01 · Culture, Creativity and Inclusive Society - 2027 · Deadline 2027-09-23",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-transfo-05",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "The effective use of artificial intelligence in learning environments in pre-primary and primary education",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-transfo-05",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL2-2027-01-TRANSFO-05 · Culture, Creativity and Inclusive Society - 2027 · Deadline 2027-09-23",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-democracy-04",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Addressing the impact of artificial intelligence, cyberviolence, and deepfakes on equality, democracy and inclusive societies",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-democracy-04",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL2-2027-01-DEMOCRACY-04 · Culture, Creativity and Inclusive Society - 2027 · Deadline 2027-09-23",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-02",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "AI4Creatives Support Platform: embracing a fair AI revolution",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-02",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL2-2027-01-HERITAGE-02 · Culture, Creativity and Inclusive Society - 2027 · Deadline 2027-09-23",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-06",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Thermal energy optimisation and waste heat recovery of high energy demand IT rooms in buildings or small edge data centres",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-06",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-05-D4-06 · BATTERIES and ENERGY · Deadline 2027-09-15",
+   "topics": [
+    "calls",
+    "grid",
+    "memory"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d3-31",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Support to the implementation of an EU policy framework for CO2 transport and storage infrastructure",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d3-31",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-05-D3-31 · BATTERIES and ENERGY · Deadline 2027-09-15",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-09",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-09",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-05-D4-09 · BATTERIES and ENERGY · Deadline 2027-09-15",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-07",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Integrating circularity in LCA-based modelling frameworks for renovation of buildings (Built4People Partnership)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-07",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-05-D4-07 · BATTERIES and ENERGY · Deadline 2027-09-15",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d2-08",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Demonstration for Long-duration Battery Energy Storage Systems (BATT4EU Partnership)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d2-08",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-05-D2-08 · BATTERIES and ENERGY · Deadline 2027-09-15",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-05",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "On-site robotic and automated techniques for building renovation and new construction",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-05",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL5-2027-05-D4-05 · BATTERIES and ENERGY · Deadline 2027-09-15",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-01-ssri-03",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Demand-led innovation in security",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-01-ssri-03",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL3-2027-01-SSRI-03 · Civil Security for Society 2027 · Deadline 2027-11-04",
+   "topics": [
+    "calls",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-01-ssri-01",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Accelerating uptake through open proposals for advanced SME innovation",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-01-ssri-01",
+   "date": null,
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "HORIZON-CL3-2027-01-SSRI-01 · Civil Security for Society 2027 · Deadline 2027-11-04",
+   "topics": [
+    "calls",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlVYRDdfWGNjYkhTS1A4SXFZbk1MWEVqNXhSdl9wRWRpdFM4d1QxUEllaEk3X1g2V0IyaF9vLW5QUjlsTGxrZnptQTFaUGRzODhiazFWUGlKcWFSU2tzLUNWczVOeHhmZTFGbVNwZExlNmIyNGpHeVVGUFEzN1VacjVMdkNIY3JzMjZJQWdBUQ?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Boursenews",
+   "title": "Dari Couspate : le chiffre d’affaires recule de 1,8% à fin septembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlVYRDdfWGNjYkhTS1A4SXFZbk1MWEVqNXhSdl9wRWRpdFM4d1QxUEllaEk3X1g2V0IyaF9vLW5QUjlsTGxrZnptQTFaUGRzODhiazFWUGlKcWFSU2tzLUNWczVOeHhmZTFGbVNwZExlNmIyNGpHeVVGUFEzN1VacjVMdkNIY3JzMjZJQWdBUQ?oc=5",
+   "date": "2026-11-30T18:05:02.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
    ]
   },
   {
@@ -673,6 +991,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUJfM1BvNGtjRFRyTjU1eGRDZ3gtekFScTM2S211bW1GRUpxaHNaUE93TFlIN2dvSDU0TVR5YWhWeE5SUnFndTRRMkw5RktNYXg2azRfbHlka2IxemEtcEtmTkxiWm0zV05kTWxtV041X2JQclA2Rk9PM1NyS0NVZzV2RHJ1UXRSZlVhdmVHelZ1TUZyT3c?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Daily Beirut",
+   "title": "Irak OPEP : suspension envisagée sur la production",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUJfM1BvNGtjRFRyTjU1eGRDZ3gtekFScTM2S211bW1GRUpxaHNaUE93TFlIN2dvSDU0TVR5YWhWeE5SUnFndTRRMkw5RktNYXg2azRfbHlka2IxemEtcEtmTkxiWm0zV05kTWxtV041X2JQclA2Rk9PM1NyS0NVZzV2RHJ1UXRSZlVhdmVHelZ1TUZyT3c?oc=5",
+   "date": "2026-11-30T14:49:54.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/300mw-data-center-and-energy-campus-proposed-outside-newcastle-australia",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -787,6 +1118,23 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTTZRQ05jbDFrZFhtQXRQRXBWdm0zU19OdzczYXhqb0Q5Mm10NE1RU21OSV9UaWhmWE5QV2lpSXZxcHVzQWhpeGluRjRiVDBwTENxOFpyWV94eGlOOGYwNW1XUWlNandNb1lKWkk1QmNsaGo2dVBzTVVqTU1jTHFKUTRTVElBUml2Z0M2OHNRQWkwYlVRZTFSeXBXa1lEci0xNmw2WWoxdXVLZVZtUW5uNHJPZ0VuMnM?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Gabon Media Time",
+   "title": "Fin du premier trimestre : la pénurie d’enseignants s’étend à la majorité des lycées publics",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTTZRQ05jbDFrZFhtQXRQRXBWdm0zU19OdzczYXhqb0Q5Mm10NE1RU21OSV9UaWhmWE5QV2lpSXZxcHVzQWhpeGluRjRiVDBwTENxOFpyWV94eGlOOGYwNW1XUWlNandNb1lKWkk1QmNsaGo2dVBzTVVqTU1jTHFKUTRTVElBUml2Z0M2OHNRQWkwYlVRZTFSeXBXa1lEci0xNmw2WWoxdXVLZVZtUW5uNHJPZ0VuMnM?oc=5",
+   "date": "2026-11-30T12:23:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings"
+   ]
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/south-koreas",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -812,6 +1160,21 @@
    "summary": "Raya Data Centers will purchase two carrier-neutral facilities in Cairo",
    "topics": [
     "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdEVpMlRrdVZXSHdPTFZiX3hTUjFsUERlWFQtZjJNLTFRTnVUWjZjNFUyNVVJWnVHRENHNktSOGxITmZoWC1EVm1KMlk3N01FVWVIRE1QWFZMOTBSOVlPYm4yaFZFd1JTcW5EU3NvY2pXQzA5YXNubk96N3JIWFBPVEswdWpKSjZ2YUJlekNXMzNwYXNWYkNlVnV5TnczUVJ5bkxsYVN1THJTemxDc1o1cnhrUnRqZ0dpQUpGVm9ieURPemRfVWpVMg?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Leconomiste Maghrebin",
+   "title": "OPEP+ : la production pétrolière devrait rester inchangée au premier trimestre 2027",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdEVpMlRrdVZXSHdPTFZiX3hTUjFsUERlWFQtZjJNLTFRTnVUWjZjNFUyNVVJWnVHRENHNktSOGxITmZoWC1EVm1KMlk3N01FVWVIRE1QWFZMOTBSOVlPYm4yaFZFd1JTcW5EU3NvY2pXQzA5YXNubk96N3JIWFBPVEswdWpKSjZ2YUJlekNXMzNwYXNWYkNlVnV5TnczUVJ5bkxsYVN1THJTemxDc1o1cnhrUnRqZ0dpQUpGVm9ieURPemRfVWpVMg?oc=5",
+   "date": "2026-11-30T11:22:21.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
    ]
   },
   {
@@ -871,6 +1234,138 @@
    "topics": []
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGV1STF6dWdCWFVpVVZYSEVxTkhQSnZmRmZ4azFzX1Z4UHAtTnVtaXd4aE1VUzdHblBSVU5jVXhjRk0zWUpfTWtFcURjUURPeU41TE92bE5lY1hYUmFtS1BZVjJQTUJmMTRuT2xzRUNHVVItenVhTC1UWnhJcmRrNlo5Q3E2UEpQZVZpWjJOUQ?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Vietnam.vn",
+   "title": "L'OPEP+ n'est pas encore parvenue à un consensus sur les quotas de production pétrolière pour 2027.",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGV1STF6dWdCWFVpVVZYSEVxTkhQSnZmRmZ4azFzX1Z4UHAtTnVtaXd4aE1VUzdHblBSVU5jVXhjRk0zWUpfTWtFcURjUURPeU41TE92bE5lY1hYUmFtS1BZVjJQTUJmMTRuT2xzRUNHVVItenVhTC1UWnhJcmRrNlo5Q3E2UEpQZVZpWjJOUQ?oc=5",
+   "date": "2026-11-30T04:35:04.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVRsSlYwemhmWThSODdxWkxRX0JjN2FyamRZWVgzcm9ubHpSeWZaOXVGSlF0ZDBKR2ptT0MzTHYzck5Nc0pHblk5Tm1rRm02NkhMQ3NHZWdPdFVIYkR3RzVZV3JFbVYzT2lIQlFIOVloOEtUampiYlI1cVkya0Q0UzRTWUJHRTF1aWlzanc3dnI0eTV6ejRr?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Vietnam.vn",
+   "title": "L'incident de pénurie de manuels scolaires souligne la nécessité d'améliorer le processus de prévision de la demande.",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeVRsSlYwemhmWThSODdxWkxRX0JjN2FyamRZWVgzcm9ubHpSeWZaOXVGSlF0ZDBKR2ptT0MzTHYzck5Nc0pHblk5Tm1rRm02NkhMQ3NHZWdPdFVIYkR3RzVZV3JFbVYzT2lIQlFIOVloOEtUampiYlI1cVkya0Q0UzRTWUJHRTF1aWlzanc3dnI0eTV6ejRr?oc=5",
+   "date": "2026-11-30T02:10:19.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03MjNpVTliTnBxTGNkcVpMZjVoX3h6bndGamZEamtIZ19mb1B0bzBEYURrRXlrV0pZODFKdXNEY0R4bTUwOHZoSldlNzV4NmFITThqalRQSl9yTVFaSUZOa0hQUlEyYnJJX0NBX1BCbkdEU3lsN2xZ?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Vietnam.vn",
+   "title": "Il a mis en garde contre le risque de pénuries d'électricité.",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03MjNpVTliTnBxTGNkcVpMZjVoX3h6bndGamZEamtIZ19mb1B0bzBEYURrRXlrV0pZODFKdXNEY0R4bTUwOHZoSldlNzV4NmFITThqalRQSl9yTVFaSUZOa0hQUlEyYnJJX0NBX1BCbkdEU3lsN2xZ?oc=5",
+   "date": "2026-11-30T00:25:43.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHdmYVBUNlJFY0NWbGt4X0VaX0NIUHpzaUVkNlZLOEN3Wk9pdXNoc1pNQ3NZMmNaMi1Tcmk3dzA3U01jdllrbEp4ZTdBX1lDNVY5RmJ4MF9JczlZRFFzX3phVVU4VWlVNk01NmZXcTlYd081aklRQnNwckh2QlZoYWtrSEVHSHVfRWR3OE0zRTdHeW5KQ0VSVnQxZEpDdDFvYUZPUENFZF9uSlRzZVdDbC15OF8tSm5ScDlaNTFodk5SNG41?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "eunewsletter.eu",
+   "title": "€30 million for Western Balkans in additional funding through the EIC Pre-Accelerator and Accelerator",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHdmYVBUNlJFY0NWbGt4X0VaX0NIUHpzaUVkNlZLOEN3Wk9pdXNoc1pNQ3NZMmNaMi1Tcmk3dzA3U01jdllrbEp4ZTdBX1lDNVY5RmJ4MF9JczlZRFFzX3phVVU4VWlVNk01NmZXcTlYd081aklRQnNwckh2QlZoYWtrSEVHSHVfRWR3OE0zRTdHeW5KQ0VSVnQxZEpDdDFvYUZPUENFZF9uSlRzZVdDbC15OF8tSm5ScDlaNTFodk5SNG41?oc=5",
+   "date": "2026-11-29T23:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDk1NWp5cElHYXlXS3QzS0ZNTmg5bVo1OUNJZk84TmtEd3RxYVlERUZDRjdBekYtTXJON2hWdWVRbDFidGRrSC1MTk5IMVRuRkpCdHF1SU1Sa1AxRGRGVjVaWlZPWktQT0RQcVFUZ3FzRy1kY0hQeTdaYjdSMUJCRDI2SlhMOEQxS3VuTW9lM2t3SnJzRDBrRWUyWjhfRXRCNEZycjhmd0FDUQ?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Watson",
+   "title": "29 novembre: voici les résultats des votations à Genève",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaDk1NWp5cElHYXlXS3QzS0ZNTmg5bVo1OUNJZk84TmtEd3RxYVlERUZDRjdBekYtTXJON2hWdWVRbDFidGRrSC1MTk5IMVRuRkpCdHF1SU1Sa1AxRGRGVjVaWlZPWktQT0RQcVFUZ3FzRy1kY0hQeTdaYjdSMUJCRDI2SlhMOEQxS3VuTW9lM2t3SnJzRDBrRWUyWjhfRXRCNEZycjhmd0FDUQ?oc=5",
+   "date": "2026-11-29T11:36:18.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdW5PcGptUWcxSERHMjdIeEpPN2paSzc4WnpueXQyYWJsX2Fkb0tvSk02cThIWDVGVlA2b281LTUxeWdjUVBSNUxUMGtLbGloTFB2WGVwU1ZHYWwtSGRNX2M3MTh5X0FONnJMbG9CTHdYamJqQmRIaHFjRnR2U3JES21jRDQyTzNHRVE4eXRUdFNOLXppTVlHa25ZeklUUWlQaW01MHNrZGpaY3B5TkJlR05MTdIBuAFBVV95cUxOTGRseXJZSFNMX045RVl6MU9fa2xBbWx5VWdkSVlhaXJWRFZRNnFQOVFabHgxcTNkV0EyYUhLdFFpanlpMGZYM0RqNW05U21lNU5mbndDNU1xdUFVeGFNU2lERUNCQnY3QTJOeVYyVF9nS2xuZ05ULXZBVmRrMXNrcGlXUUttb2JXeUFPdzRJWkYxb3hpTEljVDA0RHdWWFdUb0xWN3ZxVDZmTElEbVN6VF94TTlwWWVz?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Transforming the Health and Care Workforce for Sustainable and Resilient Systems",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdW5PcGptUWcxSERHMjdIeEpPN2paSzc4WnpueXQyYWJsX2Fkb0tvSk02cThIWDVGVlA2b281LTUxeWdjUVBSNUxUMGtLbGloTFB2WGVwU1ZHYWwtSGRNX2M3MTh5X0FONnJMbG9CTHdYamJqQmRIaHFjRnR2U3JES21jRDQyTzNHRVE4eXRUdFNOLXppTVlHa25ZeklUUWlQaW01MHNrZGpaY3B5TkJlR05MTdIBuAFBVV95cUxOTGRseXJZSFNMX045RVl6MU9fa2xBbWx5VWdkSVlhaXJWRFZRNnFQOVFabHgxcTNkV0EyYUhLdFFpanlpMGZYM0RqNW05U21lNU5mbndDNU1xdUFVeGFNU2lERUNCQnY3QTJOeVYyVF9nS2xuZ05ULXZBVmRrMXNrcGlXUUttb2JXeUFPdzRJWkYxb3hpTEljVDA0RHdWWFdUb0xWN3ZxVDZmTElEbVN6VF94TTlwWWVz?oc=5",
+   "date": "2026-11-29T04:28:27.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1pmc2ExajhUd3lJLUQ0Qi1ZUDdMSFRvaXFjamkyTkxUSVc3QjB1WS1PWFBZdGRRTXRsSWZuRThETlhxUG1DZXE2V3E3eV9rRzZwX0V4clJrZDRaNi04eS1LUWNUY0VaaXZNNzFMMU1lQWhxdUdFTFpvcHRCT0VQdjNycHM?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Brief IA",
+   "title": "HPE et Dell revendiquent leur mutation par l’IA",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1pmc2ExajhUd3lJLUQ0Qi1ZUDdMSFRvaXFjamkyTkxUSVc3QjB1WS1PWFBZdGRRTXRsSWZuRThETlhxUG1DZXE2V3E3eV9rRzZwX0V4clJrZDRaNi04eS1LUWNUY0VaaXZNNzFMMU1lQWhxdUdFTFpvcHRCT0VQdjNycHM?oc=5",
+   "date": "2026-11-28T21:05:02.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnhybjh2c1p0dGJPUkg5YWNBYnZleDZMWXVUTmZRYWNiaXpuREF1b1dkMHhRdXhaa2ZuOFQ3a0xaVTJ3YzhpaGpaR3NKTWRYNktNVG1mWTdtM1c0MTdrOWtiTk1PQ2pYb0UxaDdEWnRyVS1sYWtsazZwVzNkNzZ0X0hWbDNVZk13a010LWdR?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Mezha.net",
+   "title": "HPE et Dell affirment que l’IA a transformé leurs activités - mais la pénurie de mémoire contribue aussi à la hausse de leurs revenus issus des serveurs",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnhybjh2c1p0dGJPUkg5YWNBYnZleDZMWXVUTmZRYWNiaXpuREF1b1dkMHhRdXhaa2ZuOFQ3a0xaVTJ3YzhpaGpaR3NKTWRYNktNVG1mWTdtM1c0MTdrOWtiTk1PQ2pYb0UxaDdEWnRyVS1sYWtsazZwVzNkNzZ0X0hWbDNVZk13a010LWdR?oc=5",
+   "date": "2026-11-28T20:59:38.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcldZRU0wbW5UZExVYzU5eXl6NTFGbXZTamFsbGhjNzc0TGthU0lKXzZUN3NEQXZkclgzamo2bFJNQVZrVXRhd3N3TkxjZURTRFZqQ3dRT1NHbGFiS0owMzJlaVNuVEdHSXNTdDY4QS11RGdxeU1CVXlBTkdwclJRcXVoMEc4WkNIU3pYdjQ1SjdkTzI2OU9rVnc3ZlFjOTAtaXBXdS1R?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "NeoTeo",
+   "title": "HPE prévoit des tensions sur la mémoire jusque dans la seconde moitié de 2028",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcldZRU0wbW5UZExVYzU5eXl6NTFGbXZTamFsbGhjNzc0TGthU0lKXzZUN3NEQXZkclgzamo2bFJNQVZrVXRhd3N3TkxjZURTRFZqQ3dRT1NHbGFiS0owMzJlaVNuVEdHSXNTdDY4QS11RGdxeU1CVXlBTkdwclJRcXVoMEc4WkNIU3pYdjQ1SjdkTzI2OU9rVnc3ZlFjOTAtaXBXdS1R?oc=5",
+   "date": "2026-11-28T20:06:09.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
+   ]
+  },
+  {
    "id": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
    "source": "TechCrunch",
    "region": "intl",
@@ -885,6 +1380,83 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenJ5NDFLYTJOenNwQ1RHSFByMVJfNmNWcGkzZ1ljdGtudzl5Wi1OR21uUlJJS296SnVqQnNNalg3dnZ4cnRkRUFhRm81U2FIOE5LSURrdlJqUS10UHB1TDFuTDExQURIdHRfQVlhT0loZl9GbVJJbTBYRGU2RHhWYmJMVVZ2RHN1U1FWOWxKYlFYM2JwLUE?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Business AM",
+   "title": "Les prévisions indiquent une pénurie mondiale de diesel à partir du deuxième trimestre 2027",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQenJ5NDFLYTJOenNwQ1RHSFByMVJfNmNWcGkzZ1ljdGtudzl5Wi1OR21uUlJJS296SnVqQnNNalg3dnZ4cnRkRUFhRm81U2FIOE5LSURrdlJqUS10UHB1TDFuTDExQURIdHRfQVlhT0loZl9GbVJJbTBYRGU2RHhWYmJMVVZ2RHN1U1FWOWxKYlFYM2JwLUE?oc=5",
+   "date": "2026-11-28T11:44:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRnd4VFRNR1Y2WWNtbFl2aUlZMGJBZkRKdlNWTjJoaHpQSGhzckRDSE81SVIzdkloTlNfZWJ2czBoUkRQNU11SlgyemNLeUw2bWd4Y0YyUlZQbV9pS0VHQWx1ZzZ4bmdWdk1fSk5wbkdxX2Joc0tWa0M4VDRWT2FNU2Nja1h5SGVZV1EtSm1DaXRaNXF1RXdhbktB?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Clubic.com",
+   "title": "Pénurie de RAM : ça devrait enfin se calmer... en 2028 !",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRnd4VFRNR1Y2WWNtbFl2aUlZMGJBZkRKdlNWTjJoaHpQSGhzckRDSE81SVIzdkloTlNfZWJ2czBoUkRQNU11SlgyemNLeUw2bWd4Y0YyUlZQbV9pS0VHQWx1ZzZ4bmdWdk1fSk5wbkdxX2Joc0tWa0M4VDRWT2FNU2Nja1h5SGVZV1EtSm1DaXRaNXF1RXdhbktB?oc=5",
+   "date": "2026-11-28T11:08:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFZ5bGZ5UTk5d3BzSlJ2RE1jZXEtVzFDWG1tTF91N2Y2S1BNR2c5bEE4amFMZlJ2Vm4yd0NSQTk3blR1YXVZbWx0VEpyNUMxaVVWSmdQOWE1T1BKdHY5dkVGSHJCcG1aZy1zVHExaHMxTnJyajAxM0JCajBIdEdQX25nZVZPSnBzb3FoWA?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "shattered.io",
+   "title": "Pénurie RAM : 4 stratégies, DDR4 à 8,34 $/Go",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFZ5bGZ5UTk5d3BzSlJ2RE1jZXEtVzFDWG1tTF91N2Y2S1BNR2c5bEE4amFMZlJ2Vm4yd0NSQTk3blR1YXVZbWx0VEpyNUMxaVVWSmdQOWE1T1BKdHY5dkVGSHJCcG1aZy1zVHExaHMxTnJyajAxM0JCajBIdEdQX25nZVZPSnBzb3FoWA?oc=5",
+   "date": "2026-11-28T04:54:07.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOWpsR1hsWWhJcEZZSkNKR0htbWNPOUxjaHNPVm5Xb0l0MkF4S1lCajE2TjREaU5WVDhydEhOWWFWRzF3azhEYkdab3drOU9lVDhvQllFS3M4aGJNWmFzUDdwVWlFWDRmejRMVm9OZ181endHVkpwUnVwVkJtODdGYTRSZVQtZEdscDFrcGozZ2Z3V0swS3pkTEFRREVfa3BrNk1OcmZlR3NsQllFTloweHpVN2U3ckt0MXV4UHJuLTJ2UExxcmtJMW4wTm9UUmJhek9HY0tzaXnSAd4BQVVfeXFMTUYxMXlJU3ZPanRaT1poZVVfNzhJRkVHenFuRExLbkxiQ2tLSnFNa3pVU2M4UFlpSFR1MEtCdzVpNjN6emFnMnNVMmszalg5MmhsSjlNOUk2bVJYTV85eEVDTlpGd3JuQmdFMEVWcW5iSkZxVkFReUF2a1ZKcFRrYzc5ZzBtM2VNWkRlalJNOFBtLTIxemRCRkg5Y2YtR201Ri1BUVQ1SzY0blktV2VUa2diLTJuaTVGYWNjazZqZ1djSEppUng5LUN1LVhzSWtTdVJkUUhBYXdxWnllS2Z3?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Apply now for Demand-Side 3C Pilot Demonstrators on Converged Telco Edge Cloud Infrastructure Call",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOWpsR1hsWWhJcEZZSkNKR0htbWNPOUxjaHNPVm5Xb0l0MkF4S1lCajE2TjREaU5WVDhydEhOWWFWRzF3azhEYkdab3drOU9lVDhvQllFS3M4aGJNWmFzUDdwVWlFWDRmejRMVm9OZ181endHVkpwUnVwVkJtODdGYTRSZVQtZEdscDFrcGozZ2Z3V0swS3pkTEFRREVfa3BrNk1OcmZlR3NsQllFTloweHpVN2U3ckt0MXV4UHJuLTJ2UExxcmtJMW4wTm9UUmJhek9HY0tzaXnSAd4BQVVfeXFMTUYxMXlJU3ZPanRaT1poZVVfNzhJRkVHenFuRExLbkxiQ2tLSnFNa3pVU2M4UFlpSFR1MEtCdzVpNjN6emFnMnNVMmszalg5MmhsSjlNOUk2bVJYTV85eEVDTlpGd3JuQmdFMEVWcW5iSkZxVkFReUF2a1ZKcFRrYzc5ZzBtM2VNWkRlalJNOFBtLTIxemRCRkg5Y2YtR201Ri1BUVQ1SzY0blktV2VUa2diLTJuaTVGYWNjazZqZ1djSEppUng5LUN1LVhzSWtTdVJkUUhBYXdxWnllS2Z3?oc=5",
+   "date": "2026-11-27T18:13:19.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "memory"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzVZSDY1c3pQSzNra1VsbnZYYmd5VjcyRXhYSE91d0RPemkzQnoybEstVl9DVHBCN0NCbldJVGNSNENBblpFaENQLWVsSEp2Nm04NldtLVc3N1ZsLWVhdURGQ1J4X243UWp5MkRKZkU4VXFtSHVzLXBFX09UbU1BcXUxdnhJVnExNUJxTDZUdVd4TW5vLTc3UDY5N2dXTUJaVFhkVFNFLU5KV0Z3dmduWtIBtgFBVV95cUxObGdkalk0ZU1BVG1EWlNtQmZfQTNtSkR2QmFLM0dHV2dvYnEtdzEydzFNRnNTTkZHRE9MMmtvZGp0cE1peWVNVHdOQXg1Q0pHT25kTDZQVF91Qld0OGlVWHVnVFJkeHRiT2pPNlllWTRncXdsbHgzdloyclR4cHY1SDE3SnhZajdDblVKTTlkZ05UdTNndVpsc1JwV1NkVVliZXNWTlJyaHp0enFRQ0ZfVnRnQjhaUQ?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Horizon Europe Grants for Monoclonal Antibody Development Against Emerging Viral Infections",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzVZSDY1c3pQSzNra1VsbnZYYmd5VjcyRXhYSE91d0RPemkzQnoybEstVl9DVHBCN0NCbldJVGNSNENBblpFaENQLWVsSEp2Nm04NldtLVc3N1ZsLWVhdURGQ1J4X243UWp5MkRKZkU4VXFtSHVzLXBFX09UbU1BcXUxdnhJVnExNUJxTDZUdVd4TW5vLTc3UDY5N2dXTUJaVFhkVFNFLU5KV0Z3dmduWtIBtgFBVV95cUxObGdkalk0ZU1BVG1EWlNtQmZfQTNtSkR2QmFLM0dHV2dvYnEtdzEydzFNRnNTTkZHRE9MMmtvZGp0cE1peWVNVHdOQXg1Q0pHT25kTDZQVF91Qld0OGlVWHVnVFJkeHRiT2pPNlllWTRncXdsbHgzdloyclR4cHY1SDE3SnhZajdDblVKTTlkZ05UdTNndVpsc1JwV1NkVVliZXNWTlJyaHp0enFRQ0ZfVnRnQjhaUQ?oc=5",
+   "date": "2026-11-27T11:35:41.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://www.maddyness.com/2026/11/27/agents-ia-tpe-validation-humaine",
    "source": "Maddyness",
    "region": "fr",
@@ -896,6 +1468,21 @@
    "summary": "L’article Agents IA dans les TPE : où placer la validation humaine ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFJVM0h1UDNVRXJ2cE1CaVBfZVN2LWNpREVoLV9VQnl3WFNxQndWMEtwSC12N2VGOHBSU0JYZWJVZVh5cDYtTmRORVFmVkptZG9jbnp4bTQybWRZaUluUGFpOVFsMFdOWjRfYUFMandBVU1lWGRnWXZNN2VjNGxqc2FZczc0RjBjSmRWMQ?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Transitions & Energies",
+   "title": "Transformateurs : une pénurie passée sous silence",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFJVM0h1UDNVRXJ2cE1CaVBfZVN2LWNpREVoLV9VQnl3WFNxQndWMEtwSC12N2VGOHBSU0JYZWJVZVh5cDYtTmRORVFmVkptZG9jbnp4bTQybWRZaUluUGFpOVFsMFdOWjRfYUFMandBVU1lWGRnWXZNN2VjNGxqc2FZczc0RjBjSmRWMQ?oc=5",
+   "date": "2026-11-27T03:53:39.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -939,6 +1526,35 @@
     "capacity",
     "memory"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeWI4UXp6ZGt4UmtfUEdMNmZTY1gzR0t2VFdqT2ZWTGR4Zmc1YV9WWDl6SG9HM1E5RmFZQjZ5UFZNR0FsTG43MjBaVlVZcDh5WGxVWERSS01iRmkwTnNJSFI4Zzh3Rk9FV29KaDhtUE5TRW43VTRxTG1QMTB5dUtGZnJRWVN3ajg2STgxQmV2UHlEMjNuc3BNUHlrWHViSTNlLU9pVWNsV1hNaENYaHA1ejhqNGw4ejFJbVVSdFRZb1Y?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "news.lavx.hu",
+   "title": "HP mise sur les PC IA haut de gamme alors que la pénurie de mémoire réduit le marché des PC",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeWI4UXp6ZGt4UmtfUEdMNmZTY1gzR0t2VFdqT2ZWTGR4Zmc1YV9WWDl6SG9HM1E5RmFZQjZ5UFZNR0FsTG43MjBaVlVZcDh5WGxVWERSS01iRmkwTnNJSFI4Zzh3Rk9FV29KaDhtUE5TRW43VTRxTG1QMTB5dUtGZnJRWVN3ajg2STgxQmV2UHlEMjNuc3BNUHlrWHViSTNlLU9pVWNsV1hNaENYaHA1ejhqNGw4ejFJbVVSdFRZb1Y?oc=5",
+   "date": "2026-11-25T21:25:53.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56M0ZXbEc2YnhhelhmUFN4d3NIQ3NhbkNycElPWGRlZlhYcVJGVFFnZlZkR2dxLXVMTmdGNndxUi12TlFfbmZUM3BUb3dHblU3TGY4SGlRWHdkMnpBdHdLZlBWdzVSeUk?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "TradingView",
+   "title": "Actions Ambarella : Morgan Stanley met en garde contre un pari sur la reprise",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56M0ZXbEc2YnhhelhmUFN4d3NIQ3NhbkNycElPWGRlZlhYcVJGVFFnZlZkR2dxLXVMTmdGNndxUi12TlFfbmZUM3BUb3dHblU3TGY4SGlRWHdkMnpBdHdLZlBWdzVSeUk?oc=5",
+   "date": "2026-11-25T18:23:34.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin",
@@ -994,6 +1610,36 @@
    "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been…",
    "topics": [
     "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOUtYd1RTMmUzdzBhZ296dlhvd0ZmUVAycFhuREVWT0hOQ2N4Sk9ETVZ6Zl9ldEd1QkN6TlI5dmtIOE9vOEJ1anp2ZHVzakZfNFZkeHVPbVBnOFFYWWl5aTYzdVl5ZzZMb1RrLUJic2dveDNSWHRJOHdnZWxZOWVjdVZVaE5icklGZDZmdDFIUFdzaE5TOWNLZG1RYU9QWEs2ekhBWDRrcml1QQ?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Slash Média",
+   "title": "Apple sous pression financière : hausse des coûts mémoire et déploiement de Siri",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOUtYd1RTMmUzdzBhZ296dlhvd0ZmUVAycFhuREVWT0hOQ2N4Sk9ETVZ6Zl9ldEd1QkN6TlI5dmtIOE9vOEJ1anp2ZHVzakZfNFZkeHVPbVBnOFFYWWl5aTYzdVl5ZzZMb1RrLUJic2dveDNSWHRJOHdnZWxZOWVjdVZVaE5icklGZDZmdDFIUFdzaE5TOWNLZG1RYU9QWEs2ekhBWDRrcml1QQ?oc=5",
+   "date": "2026-11-25T15:36:40.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "memory"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zTFdhMjQ3ZzM3WGlWQzNkVGg5NEJlQkxNdVpRdVVwSE1wYkdybjZ4Q1Z2TkYwbDRrdTFGeUVucTFlVHUyQmFlSXFURUtZdDZQYUdMYm1kcDloZ3ZCVktaSDBIRnp5eldweEVSMDVmdV81ZmJ2dE9ISy1UVmLSAYIBQVVfeXFMTU1xMG1WcFAxajVsV2dUcU1ERXNCcmNoaVcxTGtDR3o1LXNlZ1QyY1FGdG1QbHlTbmRqc1RLTl82YWFOMVdjVlkyZGpHTlNzZ2gwU3ZLWmdNN01VUGs0WlVuS1hnRmQtN0VacFVmb19DM0w1SEZIV3ZpY01uU0V1dFJ4QQ?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Génération NT",
+   "title": "ASUS pourrait réduire la RAM à 8 Go sur ses PC portables abordables face à la pénurie",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zTFdhMjQ3ZzM3WGlWQzNkVGg5NEJlQkxNdVpRdVVwSE1wYkdybjZ4Q1Z2TkYwbDRrdTFGeUVucTFlVHUyQmFlSXFURUtZdDZQYUdMYm1kcDloZ3ZCVktaSDBIRnp5eldweEVSMDVmdV81ZmJ2dE9ISy1UVmLSAYIBQVVfeXFMTU1xMG1WcFAxajVsV2dUcU1ERXNCcmNoaVcxTGtDR3o1LXNlZ1QyY1FGdG1QbHlTbmRqc1RLTl82YWFOMVdjVlkyZGpHTlNzZ2gwU3ZLWmdNN01VUGs0WlVuS1hnRmQtN0VacFVmb19DM0w1SEZIV3ZpY01uU0V1dFJ4QQ?oc=5",
+   "date": "2026-11-25T15:20:01.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -1096,6 +1742,21 @@
    "topics": [
     "capacity",
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkthOW9hSlpnVHZqZXBJVWFfeUpfWnRCd0tvaDVvQkJnLTNkNExfWE1yb1ZubXR5UG12OXJMZE1hZ0c1bml3cm9TWFM1UFc2OUFBZGFsZENlZjY0XzItTlc2ZVlhSDhzM05PMFlTR01WSFpKUTJTNFpvNjFjUjN3bWY1ZmJ0YmVWekpJTXRYRVE5R01pYWEzblpnWkQ2T3F5akQwZ2JYRGQwaTRaUzlWQ1NTdF9wVGlqQVdrV2JHYUYyVG5KZzJWOXRsaERiQQ?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Idéal Investisseur",
+   "title": "Pharming suspend la production de Ruconest, une pénurie possible aux États-Unis",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkthOW9hSlpnVHZqZXBJVWFfeUpfWnRCd0tvaDVvQkJnLTNkNExfWE1yb1ZubXR5UG12OXJMZE1hZ0c1bml3cm9TWFM1UFc2OUFBZGFsZENlZjY0XzItTlc2ZVlhSDhzM05PMFlTR01WSFpKUTJTNFpvNjFjUjN3bWY1ZmJ0YmVWekpJTXRYRVE5R01pYWEzblpnWkQ2T3F5akQwZ2JYRGQwaTRaUzlWQ1NTdF9wVGlqQVdrV2JHYUYyVG5KZzJWOXRsaERiQQ?oc=5",
+   "date": "2026-11-25T07:23:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -1255,6 +1916,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWEZWMG5lQkhHX1dTeUVrbm1CWi1Nbjg2YXFuRS1VaV9XanpNVXRmaEdEUi1UTnNSek9ZbmNobTlMcjBrb3J0T1FtTGFtbXlmelVZWWpLbWY2d0RDVjB3MmE1VkltcjlybkpDMkphVmZpQ0tMR1diYlBQV0ZzUUV4bjV0dklYQnlZWVh5ZnB6alBLekdYQ3IyMDQ1SnlLeWtRVVZDZjlpYXcwTmI0VmxkeENnaGotN1VZWTdNYjJIdzFBeU4zNEpHbEFpMk1zazQ4aVZkd29PXy1OUHh2blZab3pwUUtMY3NPUnN4YUtJUVJhWXBBdUlUMnZFcG9IN29uSTR2Si1Rd01aMTZxVEZLT0NQOA?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Investir Les Echos",
+   "title": "ASML Holding va augmenter considérablement ses capacités de production pour soutenir sa croissance à l'ère de l'IA",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWEZWMG5lQkhHX1dTeUVrbm1CWi1Nbjg2YXFuRS1VaV9XanpNVXRmaEdEUi1UTnNSek9ZbmNobTlMcjBrb3J0T1FtTGFtbXlmelVZWWpLbWY2d0RDVjB3MmE1VkltcjlybkpDMkphVmZpQ0tMR1diYlBQV0ZzUUV4bjV0dklYQnlZWVh5ZnB6alBLekdYQ3IyMDQ1SnlLeWtRVVZDZjlpYXcwTmI0VmxkeENnaGotN1VZWTdNYjJIdzFBeU4zNEpHbEFpMk1zazQ4aVZkd29PXy1OUHh2blZab3pwUUtMY3NPUnN4YUtJUVJhWXBBdUlUMnZFcG9IN29uSTR2Si1Rd01aMTZxVEZLT0NQOA?oc=5",
+   "date": "2026-11-24T08:20:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
    "source": "Meta",
    "region": "intl",
@@ -1387,6 +2061,20 @@
    ]
   },
   {
+   "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/elyse-energy-et-edf-signent-un-contrat-de-long-terme-pour-securiser-l-approvisionnement-en-electricite-de-la-premiere-raffinerie-electrique-de-france-em-rhone",
+   "source": "EDF",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Elyse Energy et EDF signent un contrat de long terme pour sécuriser l'approvisionnement en électricité de la première raffinerie électrique de France, eM-Rhône",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/elyse-energy-et-edf-signent-un-contrat-de-long-terme-pour-securiser-l-approvisionnement-en-electricite-de-la-premiere-raffinerie-electrique-de-france-em-rhone",
+   "date": "2026-11-23T15:31:24.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Elyse Energy et EDF signent un contrat de long terme pour sécuriser l'approvisionnement en électricité de la première raffinerie électrique de France, eM-Rhône Anonyme Lun 23/11/2026 - 16:31 2026_CP_CAPN_ELYSE-ENERGY_vdef.pdf 2026_CP_CAPN_ELYSE-ENERGY_vdef.pdf (344.6 Ko) Paris, 23 novembre 2026 – À l’occasion de la…",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
    "id": "https://press.siemens.com/global/en/pressrelease/siemens-advances-its-automation-portfolio-toward-ai-powered-autonomous-production",
    "source": "Siemens",
    "region": "eu",
@@ -1405,6 +2093,33 @@
    ]
   },
   {
+   "id": "https://anr.fr/fr/detail/call/2024?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Appel à projets pour le Label \"Centre d'excellence\" DGRIS 2026",
+   "url": "https://anr.fr/fr/detail/call/2024?no_cache=1",
+   "date": "2026-11-23T11:19:39.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "La recherche stratégique est l’étude des rapports de forces dans les relations internationales et de toutes leurs modalités constitutives. Elle a pour objectif de mieux saisir les différents aspects de la compétition de puissance, dans les phases de préparation, de conduite, comme de résolution des conflits armés, y…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.lemonde.fr/argent/article/2026/11/23/la-banque-de-france-veut-relancer-la-circulation-des-billets-de-5-euros-prises-des-francais-mais-difficiles-a-trouver_6814430_1657007.html",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Monde",
+   "title": "La Banque de France veut relancer la circulation des billets de 5 euros, prisés des Français mais difficiles à trouver",
+   "url": "https://www.lemonde.fr/argent/article/2026/11/23/la-banque-de-france-veut-relancer-la-circulation-des-billets-de-5-euros-prises-des-francais-mais-difficiles-a-trouver_6814430_1657007.html",
+   "date": "2026-11-23T09:05:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
    "source": "OpenAI",
    "region": "intl",
@@ -1416,6 +2131,21 @@
    "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://www.ecologie.gouv.fr/presse/appel-projets-europeen-life-42-projets-laureats-impliquant-acteurs-francais",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "ecologie.gouv",
+   "title": "Appel à projets européen « LIFE » : 42 projets lauréats impliquant des acteurs français",
+   "url": "https://www.ecologie.gouv.fr/presse/appel-projets-europeen-life-42-projets-laureats-impliquant-acteurs-francais",
+   "date": "2026-11-22T16:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -1446,6 +2176,38 @@
    "topics": [
     "earnings",
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZOak8xQ0d1LXp1X3hGbkZhREhNVmJwSFZNNnVSaVJWWGpDb192QzVjd09KaHF6RzgyN2F0WUQ2eDE0cGxReFlXZFpUejdGQ185OHE5Y3E5VGpKMTBpNk1fVkZudFB1cW1rWTh0T0dtaXBYZUJjNlM5bUNzcVNFTVNqREtMcmxxN1V6N0MtcU9KVHZ3YjhWeTVLclBNRzhmMzFWdXJscm5nbV8tOElIcHhPUjR4LWp1OXc?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Laodong.vn",
+   "title": "Thanh Hóa continue de rechercher des solutions pour remédier à la pénurie de matériaux de construction",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeHZOak8xQ0d1LXp1X3hGbkZhREhNVmJwSFZNNnVSaVJWWGpDb192QzVjd09KaHF6RzgyN2F0WUQ2eDE0cGxReFlXZFpUejdGQ185OHE5Y3E5VGpKMTBpNk1fVkZudFB1cW1rWTh0T0dtaXBYZUJjNlM5bUNzcVNFTVNqREtMcmxxN1V6N0MtcU9KVHZ3YjhWeTVLclBNRzhmMzFWdXJscm5nbV8tOElIcHhPUjR4LWp1OXc?oc=5",
+   "date": "2026-11-21T04:50:11.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLTR6NUFnTFpuQVdjeGRtdFpTSXIxTGc1R2hoNkRFRnhqQTkxNFRCM1l6VWVMb3Myd2czVVpnVXRub0kxdENNektTZjJLLWRhV0VqMjBkQ2sySGFJNm90VnBBT0ZtNzc3NGZ1YmE1QldCX1BKaGNyY2F5ZDd1TTN5ZWtZbEozV2lHbGFRYlNZSEhoV3dRWllEbFNXMjRhdE93Mlk0RzEyVFpLMVRUX0tIVDJ1MkJHY2ZHNTJaUHdLN0xXVU1hbnhLbQ?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Vietnam.vn",
+   "title": "Face à une grave pénurie de puces mémoire aux États-Unis, le CSIS met en garde les entreprises qui envisagent de s'approvisionner en Chine.",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLTR6NUFnTFpuQVdjeGRtdFpTSXIxTGc1R2hoNkRFRnhqQTkxNFRCM1l6VWVMb3Myd2czVVpnVXRub0kxdENNektTZjJLLWRhV0VqMjBkQ2sySGFJNm90VnBBT0ZtNzc3NGZ1YmE1QldCX1BKaGNyY2F5ZDd1TTN5ZWtZbEozV2lHbGFRYlNZSEhoV3dRWllEbFNXMjRhdE93Mlk0RzEyVFpLMVRUX0tIVDJ1MkJHY2ZHNTJaUHdLN0xXVU1hbnhLbQ?oc=5",
+   "date": "2026-11-21T04:17:08.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "capacity",
+    "memory"
    ]
   },
   {
@@ -1609,6 +2371,52 @@
    ]
   },
   {
+   "id": "https://www.ecologie.gouv.fr/presse/appel-projets-decarbonation-du-transport-services-maritimes-33-projets-laureats-premiere",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Ministère de la Transition écologique",
+   "title": "Appel à projets pour la décarbonation du transport et des services maritimes : 33 projets lauréats pour la première édition",
+   "url": "https://www.ecologie.gouv.fr/presse/appel-projets-decarbonation-du-transport-services-maritimes-33-projets-laureats-premiere",
+   "date": "2026-11-20T16:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOWk4MzVmU2VKc1dtN1lpVjhTZzB5cWZkeXRvUV82NTU1bEZoRmdmMFJLSVFnSXZrZEJ6dHhWcWRfUWtqeTl4ZDN5MlZYakNjSDEwTEhyRnVnaXJDU3lNZUhsRkpPZTYzUzdyaEFJUy0ydEloal83WkJ5SVRUcjg5ekhNeTEyZVRJWWxxMXEzNnYwNEs3OEFDU29Qck9DdjNFTzAxQ1lpQzJIZGVyVmVjbFJPMnVoS0ZNc1hPaGQxVG8yN3JKNkhOOUJMdFhsdw?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "TIKR.com",
+   "title": "Alibaba Holds Its “$100 Billion in External Cloud Revenue” Goal but Warns Its 20 Gigawatt Target May Shrink",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOWk4MzVmU2VKc1dtN1lpVjhTZzB5cWZkeXRvUV82NTU1bEZoRmdmMFJLSVFnSXZrZEJ6dHhWcWRfUWtqeTl4ZDN5MlZYakNjSDEwTEhyRnVnaXJDU3lNZUhsRkpPZTYzUzdyaEFJUy0ydEloal83WkJ5SVRUcjg5ekhNeTEyZVRJWWxxMXEzNnYwNEs3OEFDU29Qck9DdjNFTzAxQ1lpQzJIZGVyVmVjbFJPMnVoS0ZNc1hPaGQxVG8yN3JKNkhOOUJMdFhsdw?oc=5",
+   "date": "2026-11-20T15:29:03.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZTBDWDdhR3R6T3BnbThCa082U2k0MDJvRG1SMTRhNG1tYThIR09OaWNwaVBjWV9hX1hYOW55b3JBQkp1RXNhT2V2NXBDeDc4NExJaVY4LUZMY21pNGk1U0FRazVrd1E3OTFpVEpSNWJGZGpkNE4zdjJkVFI2ZkJnbEp6TTczMVZBYV9fQllLbUZhcnlVYTRjdXdLN3VfcUJiMC12ZGhGbjBzVVk3M3lSbA?oc=5",
+   "source": "Résultats : goulots signalés",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Foro3D",
+   "title": "SK Hynix alerte d'une pénurie de mémoire jusqu'en 2030 en raison de la demande d'IA",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZTBDWDdhR3R6T3BnbThCa082U2k0MDJvRG1SMTRhNG1tYThIR09OaWNwaVBjWV9hX1hYOW55b3JBQkp1RXNhT2V2NXBDeDc4NExJaVY4LUZMY21pNGk1U0FRazVrd1E3OTFpVEpSNWJGZGpkNE4zdjJkVFI2ZkJnbEp6TTczMVZBYV9fQllLbUZhcnlVYTRjdXdLN3VfcUJiMC12ZGhGbjBzVVk3M3lSbA?oc=5",
+   "date": "2026-11-20T15:18:14.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
+   ]
+  },
+  {
    "id": "https://mlcommons.org/2026/11/mlperf-endpoints-how-to-submit",
    "source": "MLCommons",
    "region": "intl",
@@ -1633,6 +2441,19 @@
    "topics": [
     "earnings"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3JzT3JibjZfV0RadDV5am1ZdGFGNTdTVXlWV0xtZzF1V3dORGJKOFl0X2RKTEx3Z2lPS3VhV3hsWXFYLXV0Z0Rkc3Y0VTJnUWtTVU9TMnUzeVh3WnJici1RMVZjRnZyY2puU2tJVUJlc2NJOEVYaGpxRTdTUjR5dFJNWWNjMzVkYnNsWWx4dlVJN2QxeU9MbkN4akplakhQRmYyZEhwOXFoRmFzdUE?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Opetushallitus",
+   "title": "Erasmus+ European Mobility in Higher Education (KA131) – Application Guidelines 2027",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3JzT3JibjZfV0RadDV5am1ZdGFGNTdTVXlWV0xtZzF1V3dORGJKOFl0X2RKTEx3Z2lPS3VhV3hsWXFYLXV0Z0Rkc3Y0VTJnUWtTVU9TMnUzeVh3WnJici1RMVZjRnZyY2puU2tJVUJlc2NJOEVYaGpxRTdTUjR5dFJNWWNjMzVkYnNsWWx4dlVJN2QxeU9MbkN4akplakhQRmYyZEhwOXFoRmFzdUE?oc=5",
+   "date": "2026-11-20T12:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education",
@@ -1664,6 +2485,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaEhESi1vaUdGa1k0WUJ2UUVoTHRnTzVMcUM2Z3FyUVg2dmZudXdXUWJiXzlqa1J5QVRPcDYyZC03OENiX0RnZ294dnF4dHZkR1I2R0cwc2tWdmNuSkRoMW5WSnQzSGFtemt3anBPUXNtcU5pdElrXzd6N1U0d19HQTNLUWpjcXdjUmhnMkVOWTYwNll0c3JlYmFHeWhqaUJhTUZvUnBMUGFHc2tVZHRzUng2eV8?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Opetushallitus",
+   "title": "Erasmus+ for higher education 2027 application deadlines and guidance webinars compiled",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaEhESi1vaUdGa1k0WUJ2UUVoTHRnTzVMcUM2Z3FyUVg2dmZudXdXUWJiXzlqa1J5QVRPcDYyZC03OENiX0RnZ294dnF4dHZkR1I2R0cwc2tWdmNuSkRoMW5WSnQzSGFtemt3anBPUXNtcU5pdElrXzd6N1U0d19HQTNLUWpjcXdjUmhnMkVOWTYwNll0c3JlYmFHeWhqaUJhTUZvUnBMUGFHc2tVZHRzUng2eV8?oc=5",
+   "date": "2026-11-20T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
    "id": "https://blog.cloudflare.com/nginx2root",
    "source": "Cloudflare",
    "region": "intl",
@@ -1675,6 +2511,21 @@
    "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
    "topics": [
     "memory"
+   ]
+  },
+  {
+   "id": "https://lemarin.ouest-france.fr/shipping/appel-a-projets-decarbonation-du-maritime-decouvrez-les-33-projets-selectionnes-par-lademe-9674778c-e43c-11f1-9a72-32f9104dab1b",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "lemarin.ouest-france",
+   "title": "Appel à projets décarbonation du maritime : découvrez les 33 projets sélectionnés par l’Ademe",
+   "url": "https://lemarin.ouest-france.fr/shipping/appel-a-projets-decarbonation-du-maritime-decouvrez-les-33-projets-selectionnes-par-lademe-9674778c-e43c-11f1-9a72-32f9104dab1b",
+   "date": "2026-11-19T23:16:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -1758,6 +2609,45 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YUWIwWjFUWGQ4ejZNb19NQnBLN0FJeWxvU0tiTFFqNXZpdUxoSEI3a1lnV3p1Mi1ZQm92dGxESFFsVFR2ckRvQVktZW9jeUNQSTFNUGZneEsxanBKcGNWVWhUSEVGSUp6?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "eunewsletter.eu",
+   "title": "Interpreting Europe Conference",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YUWIwWjFUWGQ4ejZNb19NQnBLN0FJeWxvU0tiTFFqNXZpdUxoSEI3a1lnV3p1Mi1ZQm92dGxESFFsVFR2ckRvQVktZW9jeUNQSTFNUGZneEsxanBKcGNWVWhUSEVGSUp6?oc=5",
+   "date": "2026-11-19T16:54:47.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoY0tGeEQ0WVlpZzk3UjBkbHNaRlMxRTJGR0FwU1gwalljVGNvV2RiZjRSRDRmbFB0dHViaUczOFZQNldnQ1NSS1Fla29tb0dMQVhzVEFyMWtPMlRHNFpXOUdNQVo?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "eunewsletter.eu",
+   "title": "Disaster Resilience Days 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoY0tGeEQ0WVlpZzk3UjBkbHNaRlMxRTJGR0FwU1gwalljVGNvV2RiZjRSRDRmbFB0dHViaUczOFZQNldnQ1NSS1Fla29tb0dMQVhzVEFyMWtPMlRHNFpXOUdNQVo?oc=5",
+   "date": "2026-11-19T16:54:45.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMkpobkgybWVrdlZnOFZReXBXdXR3RzByWC1vLUZsZzhMcGVzT1RJRWJTZTFBVEEzSWtucjlaQWJ2aVhWX3VKVFRFZkdJS2NmYjl6aVh5YTFlbTJXZGptZEk3aTZOel9Pd05NNTBCajBVdWtGTG0wZndMT3pyTE1WTE5yR1g5bFJGYk52eGVpVkFsUTVoekx0NUFPNEUxaTJ3S2I1MXI0aEhuUThiUFp6TS1YN1F6UkJGQm9WMGZzbVFzTjIzaGxDdU5jSlFnd9IBwwFBVV95cUxNQ0Q1Yk5xN2hwRlRJRk5sa2ZSVDdubnJFeFRsZnBfOEM4OFQ3WHdEeXFyMEQ4X1RLYmRsQ0FCcVRTY1R2WFVtWGN6dnJ2ZXJDbTg3OHVnVk44YVdPMGluS21Fa1ZnRTVFaGdJV2t3TzRXeTU2TlFHUWdHLS1naWxWd0hnamdrRzFRRjhUdVRGTUZtZGVzNk44TVpTX0UxeVZrNzVKTkFsVkJydFlUUWM5bVU0NTU3TXBqN1NUeHVXeDVQbkE?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "HydroNews",
+   "title": "La Commissione UE annuncia la data di avvio della quarta asta della European Hydrogen Bank",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMkpobkgybWVrdlZnOFZReXBXdXR3RzByWC1vLUZsZzhMcGVzT1RJRWJTZTFBVEEzSWtucjlaQWJ2aVhWX3VKVFRFZkdJS2NmYjl6aVh5YTFlbTJXZGptZEk3aTZOel9Pd05NNTBCajBVdWtGTG0wZndMT3pyTE1WTE5yR1g5bFJGYk52eGVpVkFsUTVoekx0NUFPNEUxaTJ3S2I1MXI0aEhuUThiUFp6TS1YN1F6UkJGQm9WMGZzbVFzTjIzaGxDdU5jSlFnd9IBwwFBVV95cUxNQ0Q1Yk5xN2hwRlRJRk5sa2ZSVDdubnJFeFRsZnBfOEM4OFQ3WHdEeXFyMEQ4X1RLYmRsQ0FCcVRTY1R2WFVtWGN6dnJ2ZXJDbTg3OHVnVk44YVdPMGluS21Fa1ZnRTVFaGdJV2t3TzRXeTU2TlFHUWdHLS1naWxWd0hnamdrRzFRRjhUdVRGTUZtZGVzNk44TVpTX0UxeVZrNzVKTkFsVkJydFlUUWM5bVU0NTU3TXBqN1NUeHVXeDVQbkE?oc=5",
+   "date": "2026-11-19T08:04:47.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
    "source": "Bank of England",
    "region": "intl",
@@ -1769,6 +2659,34 @@
    "summary": "UK’s financial regulators are proposing a new guidance to help financial services firms prepare for and recover from cyber incidents as threats grow.",
    "topics": [
     "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUVhVOUxMa0tmbGxDSHRCUDM2ZE5oZGx2cXlBa2tvdnk3TF9HT3FFbXVZbEpjMjhoYWh1RlBOTHRqVTVwNlRVZ2NvSlRvQVVSak9NQzhCd1dBTWxjUnNJQ3ZHNkhrazNDeUVobl84MnVvaV9obUlxYV9mR09fT2JySFRlcldEQVJncDAtdkloNFRvekhrUWlTMTNzMlpzTjhYaFREZnF2Rk40ZFNIZ294ZDQ3WGswVTBVdXo1Q0VraG1LUGtuUnJMRVFTZjNDSm5UNklUQWZLalZQdUEzSmRZZFhhYzYwMDBKLVQzUHpn?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "The European Sting",
+   "title": "Commission opens Erasmus+ 2027 call with over €5.3 billion for wider opportunities in education, training, youth and sport",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUVhVOUxMa0tmbGxDSHRCUDM2ZE5oZGx2cXlBa2tvdnk3TF9HT3FFbXVZbEpjMjhoYWh1RlBOTHRqVTVwNlRVZ2NvSlRvQVVSak9NQzhCd1dBTWxjUnNJQ3ZHNkhrazNDeUVobl84MnVvaV9obUlxYV9mR09fT2JySFRlcldEQVJncDAtdkloNFRvekhrUWlTMTNzMlpzTjhYaFREZnF2Rk40ZFNIZ294ZDQ3WGswVTBVdXo1Q0VraG1LUGtuUnJMRVFTZjNDSm5UNklUQWZLalZQdUEzSmRZZFhhYzYwMDBKLVQzUHpn?oc=5",
+   "date": "2026-11-19T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOTFvdS1wS2o0Q25XUWFXX3AweUlpdEtBNjJrVUxRbGJVcjZMa3JIV2dYc2NrZElGZFlSQnJUVEdzd3B2TVRjZV9uUFpOckc1alcxZk1fdnRhaTJTSi0xSmZmT0lRQ1RVamRKMm9NZWM5YkU3eExUSU1LbzBHRDBxQW5GMnpxTE9mVno3SFYyZkdkdw?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Yahoo Finance",
+   "title": "Nokia Sees Up to 30% IP and Optical Growth in 2027 as AI Orders Surge, Despite Supply Constraints",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOTFvdS1wS2o0Q25XUWFXX3AweUlpdEtBNjJrVUxRbGJVcjZMa3JIV2dYc2NrZElGZFlSQnJUVEdzd3B2TVRjZV9uUFpOckc1alcxZk1fdnRhaTJTSi0xSmZmT0lRQ1RVamRKMm9NZWM5YkU3eExUSU1LbzBHRDBxQW5GMnpxTE9mVno3SFYyZkdkdw?oc=5",
+   "date": "2026-11-19T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -1813,6 +2731,34 @@
    "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2g4aVNlWHQzYkY5Q21UVnptVmhQY3lUOFNLc0w0QUpUOFF3M0hSTmtoWWZ4Q3dPNXFGTmRadHZ1MGV5NE11YlJSemRmWndJU1ZQRGhQRnluSFQyemp4dGJqQndxQThuRE45YjVHUGlOYWFUbnVyUS16LW5MSV8tZHlQWUR2VlM3NUVLdUxwbFFzcVFtVVpEQ1MwNkhPQkdWaGF3NDNIQ2N2aG1uamNtV3hkOUxHdmM?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Agence Europe",
+   "title": "European Commission announces appointment of three new directors",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2g4aVNlWHQzYkY5Q21UVnptVmhQY3lUOFNLc0w0QUpUOFF3M0hSTmtoWWZ4Q3dPNXFGTmRadHZ1MGV5NE11YlJSemRmWndJU1ZQRGhQRnluSFQyemp4dGJqQndxQThuRE45YjVHUGlOYWFUbnVyUS16LW5MSV8tZHlQWUR2VlM3NUVLdUxwbFFzcVFtVVpEQ1MwNkhPQkdWaGF3NDNIQ2N2aG1uamNtV3hkOUxHdmM?oc=5",
+   "date": "2026-11-18T23:37:42.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObEw0eERtR0gzOVZDZGxaQkVLcXB3aU85aTNsUnZPbkFmLTd1ZjFCdWNWZ3Z0R1lRMWNCYkx5NUJqcmhBVmU0aVFYNXcyalRyTEY5azBJSFF3M3h0Z2xJQzE4SWNtc0g5c1pqeU93NVNNSmx5NHJtNDZ1MTdBdXZzbUVKMWRJLUk3OXRObjhzbGRDdXdWZ2lyTkJwZ0MxMEQtNjkzYU1SRG92eFZQS0I4?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "eunewsletter.eu",
+   "title": "The Centre opens a call for independent stakeholders to join its Stakeholder Platform",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObEw0eERtR0gzOVZDZGxaQkVLcXB3aU85aTNsUnZPbkFmLTd1ZjFCdWNWZ3Z0R1lRMWNCYkx5NUJqcmhBVmU0aVFYNXcyalRyTEY5azBJSFF3M3h0Z2xJQzE4SWNtc0g5c1pqeU93NVNNSmx5NHJtNDZ1MTdBdXZzbUVKMWRJLUk3OXRObjhzbGRDdXdWZ2lyTkJwZ0MxMEQtNjkzYU1SRG92eFZQS0I4?oc=5",
+   "date": "2026-11-18T23:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -1916,6 +2862,21 @@
    ]
   },
   {
+   "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
+   "source": "EDF",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
+   "date": "2026-11-18T13:12:30.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
+   "topics": [
+    "grid",
+    "memory"
+   ]
+  },
+  {
    "id": "https://press.siemens.com/global/en/pressrelease/continuous-access-new-software-siemens-ends-project-upgrades-tia-portal-within-v21",
    "source": "Siemens",
    "region": "eu",
@@ -1932,6 +2893,36 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdxT3ZNajFwZFlsSkgydjRfRDJ1NE9sYy12MHlYNkQ0SHV3a01ROHQwUjJSY1l1eTNOREdiOTRiN1JFTXJPVnMxOUZTYXZVYnhCYTN5YVhXMTBhaVdVSEVOZjBzdFBreTVFRGtCemFyU3gwcldQVHVPRTFRZ2I2N2FJRHVNWWFTRThTUjdBTVZNM2lkMl9VSNIBngFBVV95cUxNNlpROFdfd0RUdk9ydGtWUnJoNkRXNThlR0pkLXNNNWJNMFE0SnQ4WEx5dXZ6MHQzSHZuZE9jMmhwZy1LNDQ5bnZoY25WTDNweE05LXdtSnl5R2RhU2Qyd0tvVUxjQVpHZ3VVbTdTblFwM1NQZkJaX2FaYzNEYzRCQnQ2NmgxcUs4V1dKLWNMMHZtWHRUX2JSbEVQd0NMUQ?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "The Romania Journal",
+   "title": "EC Launches €5.36 Billion Erasmus+ Call for 2027",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdxT3ZNajFwZFlsSkgydjRfRDJ1NE9sYy12MHlYNkQ0SHV3a01ROHQwUjJSY1l1eTNOREdiOTRiN1JFTXJPVnMxOUZTYXZVYnhCYTN5YVhXMTBhaVdVSEVOZjBzdFBreTVFRGtCemFyU3gwcldQVHVPRTFRZ2I2N2FJRHVNWWFTRThTUjdBTVZNM2lkMl9VSNIBngFBVV95cUxNNlpROFdfd0RUdk9ydGtWUnJoNkRXNThlR0pkLXNNNWJNMFE0SnQ4WEx5dXZ6MHQzSHZuZE9jMmhwZy1LNDQ5bnZoY25WTDNweE05LXdtSnl5R2RhU2Qyd0tvVUxjQVpHZ3VVbTdTblFwM1NQZkJaX2FaYzNEYzRCQnQ2NmgxcUs4V1dKLWNMMHZtWHRUX2JSbEVQd0NMUQ?oc=5",
+   "date": "2026-11-18T12:30:52.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/2022?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "EUP OHAMR 2027 : Comprendre, modéliser et arrêter la transmission de la résistance aux antimicrobiens",
+   "url": "https://anr.fr/fr/detail/call/2022?no_cache=1",
+   "date": "2026-11-18T11:05:13.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Alors que la résistance aux antibiotiques serait responsable de la mort de 1.27 millions de personnes en 2019 (Murray et al., 2022) et que la résistance aux fongicides gagne du terrain, il est désormais urgent d’agir sans attendre. Sans actions de prévention efficaces, et sans nouveaux traitements ou protocoles de…",
+   "topics": [
+    "grid",
+    "calls"
+   ]
+  },
+  {
    "id": "https://openai.com/index/research-acceleration-jagged-frontier",
    "source": "OpenAI",
    "region": "intl",
@@ -1944,6 +2935,49 @@
    "topics": [
     "agents"
    ]
+  },
+  {
+   "id": "https://solidarites.gouv.fr/appel-projets-snanc-2026-2027-pour-des-environnements-alimentaires-sains-et-durables",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "solidarites.gouv.fr",
+   "title": "Appel à projets SNANC 2026-2027 : pour des environnements alimentaires sains et durables",
+   "url": "https://solidarites.gouv.fr/appel-projets-snanc-2026-2027-pour-des-environnements-alimentaires-sains-et-durables",
+   "date": "2026-11-18T04:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://uk.finance.yahoo.com/news/live/nvidia-earnings-live-nvidia-posts-q3-beat-board-says-it-will-not-reinstate-jensen-huang-as-ceo-221428433.html",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Yahoo Finance UK",
+   "title": "Nvidia earnings live: Nvidia posts Q3 beat as revenue rose 103% YOY to $115.8B, board says it will not reinstate Jensen Huang as CEO",
+   "url": "https://uk.finance.yahoo.com/news/live/nvidia-earnings-live-nvidia-posts-q3-beat-board-says-it-will-not-reinstate-jensen-huang-as-ceo-221428433.html",
+   "date": "2026-11-18T01:18:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZE43ZmFTU2JhYnljcE1JOElWRWh1eWtFajg2SUpKZGVyT1A4UWUtT3d1UG8xTFpDdjdveFpiN2JuWmgzS0Y5Q3NDOHZ6X0gzWV94WDFUbVhLUUYxWDJxOE9xVFdJTEZMWUx5d2tuMm1JSkxnUlNrb1h4UGZlbG1XYXRGNWJDVWtYRXZ0ZnN3a0ZqWVkyeFZORE1uQmNpOTIyZ2VaeHNR?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Agence Europe",
+   "title": "European Commission launches ‘Civil Society Platform’",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZE43ZmFTU2JhYnljcE1JOElWRWh1eWtFajg2SUpKZGVyT1A4UWUtT3d1UG8xTFpDdjdveFpiN2JuWmgzS0Y5Q3NDOHZ6X0gzWV94WDFUbVhLUUYxWDJxOE9xVFdJTEZMWUx5d2tuMm1JSkxnUlNrb1h4UGZlbG1XYXRGNWJDVWtYRXZ0ZnN3a0ZqWVkyeFZORE1uQmNpOTIyZ2VaeHNR?oc=5",
+   "date": "2026-11-17T23:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
@@ -2344,6 +3378,22 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mcnJHWVIxMWZfYjZXTTRrSmgtdFFlaVdSLTN0dzRZcmM2WWY5ZXJFeU1BZG5SQjFpX2VoV1Y0dGZEMWhTYlVBNFhqRnFfaEQwYzRadUU0a0RxVmQ2UUQ3allKQ282djU3a2xsaDB4NlpOdk1Qc0E?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "BigGo Finance",
+   "title": "Six major analog chipmakers post revenue gains as AI squeezes capacity, lead times stretch to 32 weeks",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mcnJHWVIxMWZfYjZXTTRrSmgtdFFlaVdSLTN0dzRZcmM2WWY5ZXJFeU1BZG5SQjFpX2VoV1Y0dGZEMWhTYlVBNFhqRnFfaEQwYzRadUU0a0RxVmQ2UUQ3allKQ282djU3a2xsaDB4NlpOdk1Qc0E?oc=5",
+   "date": "2026-11-15T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "capacity"
+   ]
+  },
+  {
    "id": "https://blog.cloudflare.com/kitesurf-open-source",
    "source": "Cloudflare",
    "region": "intl",
@@ -2473,6 +3523,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0dDNERtU2hFYUF4REtUT090RV9OWTFfSktwUldhVVIxSWdlYzNQVEtiRWhhNy1oaFQ3amlsV1lqcE9iYTBqTHlYajh3aXBzcEtjS2ZFczNSRlRCWVhLVUFMQkdtWHUwZzFiMTgzT2RzWk8tMGFqcFVYbWJxdGUtZjhEczRxd1o5ZnBMdjQ3N3A4M0tNeTc3aWxBQkRTRXNFc2Yta3BXZjlISmRHTmx0Xzl2cnBVeWFsVTlkUFBpaw?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "European Climate, Infrastructure and Environment Executive Agency",
+   "title": "EMFAF call for proposals for scientific advice for fisheries has just opened",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0dDNERtU2hFYUF4REtUT090RV9OWTFfSktwUldhVVIxSWdlYzNQVEtiRWhhNy1oaFQ3amlsV1lqcE9iYTBqTHlYajh3aXBzcEtjS2ZFczNSRlRCWVhLVUFMQkdtWHUwZzFiMTgzT2RzWk8tMGFqcFVYbWJxdGUtZjhEczRxd1o5ZnBMdjQ3N3A4M0tNeTc3aWxBQkRTRXNFc2Yta3BXZjlISmRHTmx0Xzl2cnBVeWFsVTlkUFBpaw?oc=5",
+   "date": "2026-11-12T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser",
    "source": "PyTorch Foundation",
    "region": "intl",
@@ -2513,6 +3578,66 @@
    "summary": "TL;DR We serve Meta’s Muse Spark Open, an 816B-parameter mixture-of-experts model, on a single TPU v7 host of four chips, with SGLang running on the TorchTPU PyTorch backend. At the... The post Optimizing Muse Spark Open on TPU v7 with SGLang-TorchTPU appeared first on PyTorch .",
    "topics": [
     "capacity"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/2020?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "France 2030 - Appel à candidatures « France Vaccins » - Chaires Séniors en Innovation Vaccinale (CSIV)",
+   "url": "https://anr.fr/fr/detail/call/2020?no_cache=1",
+   "date": "2026-11-10T15:36:25.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Il vise des chercheuses et chercheurs déjà reconnu(e)s dans leurs domaines de spécialité vaccinale respectifs, en poste en France ou à l'étranger, et arrivant à un stade de leur carrière où elles/ils pourront élargir leur spectre d’activité et de responsabilité. Pour les chercheurs/ses basé(e)s en France, la…",
+   "topics": [
+    "grid",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlRmTTQtVm5lWmFJS21sOVpjaER4VEQyb1ZCd2FvNU9nVkJyMGZ2elQ2UDVaR2xHemxTWEtrVDVXRGlVUzNQSXM3aVFadUtMWFR3S0NsMGllaGNBTkxURVhRdk9yMTFaSlVQMlRDR0JoZUVBaVJRTE1fd0VxZ0hVN3p0aHY4Tnh4SWpkeDVVRGZzN3BqNUhPdnRmdVVQNzdDOWhUN3Jyc0J0M2NFOTBua3l0b0VTVEh4cWt2azhWMno4S3Q5Y01jVGNDamczcE9uQlJXMlhrQjdFVjBMUGs0VjRMeXBBNTZzZDJ0UzJFaEs3YmpvZVUw?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Migration and Home Affairs",
+   "title": "Information Session call for proposals Digital Investigations and Standardisation (ISF-2026-TF2-AG-CYBER)",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYlRmTTQtVm5lWmFJS21sOVpjaER4VEQyb1ZCd2FvNU9nVkJyMGZ2elQ2UDVaR2xHemxTWEtrVDVXRGlVUzNQSXM3aVFadUtMWFR3S0NsMGllaGNBTkxURVhRdk9yMTFaSlVQMlRDR0JoZUVBaVJRTE1fd0VxZ0hVN3p0aHY4Tnh4SWpkeDVVRGZzN3BqNUhPdnRmdVVQNzdDOWhUN3Jyc0J0M2NFOTBua3l0b0VTVEh4cWt2azhWMno4S3Q5Y01jVGNDamczcE9uQlJXMlhrQjdFVjBMUGs0VjRMeXBBNTZzZDJ0UzJFaEs3YmpvZVUw?oc=5",
+   "date": "2026-11-10T14:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/2019?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "France 2030 - Laboratoires d’excellence « LabEx 2030 » - Appel à projets – 2026",
+   "url": "https://anr.fr/fr/detail/call/2019?no_cache=1",
+   "date": "2026-11-10T13:56:26.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Objectifs L’ambition de ces laboratoires est d’accroitre l’excellence et la visibilité de la recherche française en produisant des avancées scientifiques de premier plan. Ces laboratoires ont ainsi vocation à s’inscrire dans des réseaux européens d’excellence et à développer des partenariats de recherche structurants…",
+   "topics": [
+    "earnings",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeWlpWkhfekpLVEFDWEdSNWJlNVNtdnR1Yi1ZcC12U2l3VlVhN3diRGt6bElRU0NEVTN0Y3FZaHpLam9oZF9zVWtOVFU3WDZoUlAxSERiWEJsa2FWWHNLSExqNUIyOFNuVXI4clFxa1VaTElJaURIa3pZSXFiVVV4ZGYxVEsxU2JCSlA5RmpUTFZGeE9NMjViVWpLMEtiNF9GQlh0Y0I3Y3dYSGlQSUhPWi0tOWhTOGhi?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "FASI.eu",
+   "title": "Defence Equity Facility 2.0: more investment in defence, security and space",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeWlpWkhfekpLVEFDWEdSNWJlNVNtdnR1Yi1ZcC12U2l3VlVhN3diRGt6bElRU0NEVTN0Y3FZaHpLam9oZF9zVWtOVFU3WDZoUlAxSERiWEJsa2FWWHNLSExqNUIyOFNuVXI4clFxa1VaTElJaURIa3pZSXFiVVV4ZGYxVEsxU2JCSlA5RmpUTFZGeE9NMjViVWpLMEtiNF9GQlh0Y0I3Y3dYSGlQSUhPWi0tOWhTOGhi?oc=5",
+   "date": "2026-11-10T09:44:28.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "agents"
    ]
   },
   {
@@ -2558,6 +3683,21 @@
    ]
   },
   {
+   "id": "https://agriculture.gouv.fr/mots-cles/appel-a-projets",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "agriculture.gouv.fr",
+   "title": "appel à projets",
+   "url": "https://agriculture.gouv.fr/mots-cles/appel-a-projets",
+   "date": "2026-11-09T16:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://openai.com/index/control-room",
    "source": "OpenAI",
    "region": "intl",
@@ -2586,6 +3726,50 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNalEzNENSclZNa18zSkQwdzVGR18ydXNEazRBSnJxNzY0aE9UVVg5ZmNkeDc5RS1IcFdyQ0JNdzZpX2xOM0toT3VvenVIRFEwQi11N3dxbmtVUnJhZ3J0RjN1TVd5Y0ZlSXl4TVpFMFNHbFo5M244bjJ6QVVxTFRSSTQ0dTNCNHBRbV8xY0V5SS1idGlPQXZEa056Q3E0R3pwd2N2NG9Vc1RidnNOaFNUaWw5SUFCcXRxSk5xc2loSGxRZkFGSm95U2hjNVFhcG1MUkN4V2dpODBWNnA3MjV3YjlSZGhsQQ?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Il Sole 24 ORE",
+   "title": "Plan for seven AI Gigafactories gets under way. Digital Europe must not repeat the inequalities of industrial Europe",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNalEzNENSclZNa18zSkQwdzVGR18ydXNEazRBSnJxNzY0aE9UVVg5ZmNkeDc5RS1IcFdyQ0JNdzZpX2xOM0toT3VvenVIRFEwQi11N3dxbmtVUnJhZ3J0RjN1TVd5Y0ZlSXl4TVpFMFNHbFo5M244bjJ6QVVxTFRSSTQ0dTNCNHBRbV8xY0V5SS1idGlPQXZEa056Q3E0R3pwd2N2NG9Vc1RidnNOaFNUaWw5SUFCcXRxSk5xc2loSGxRZkFGSm95U2hjNVFhcG1MUkN4V2dpODBWNnA3MjV3YjlSZGhsQQ?oc=5",
+   "date": "2026-11-08T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "capacity",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04VEdjRjYwc3VqY0MyMTFUOXprVk5FUjZDVHNpVk83ZFRHWDRRSXFwamZsUDh0QnUyLXJyYm9oYTNhRjJiajlkMG9WNEpDRm9vTG80Vm5fQ1lmWjg1Tkl6YWpDbEdJOHVaRlM4eFNfV3R6ZmwtaklsZzhR0gGOAUFVX3lxTFBIQzM3SGI3akh5R2ktWFdMSGN4ZXpmV1MycW5MUDlWeE5HaFBOWm56MmRGMEJTZTdBSks5QkRTREt6ZWNOTUdQNm9ZQTlrS3hBRUVFaUhfaUZEZDZTMk95RlVKSjhYc0dDdC1aSG5YOHpWbDhlVkFwQjVQUUNKTENZWHVwdkF5b1kwR0tYZWc?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Chosunbiz",
+   "title": "ASML shortage spurs Samsung, SK hynix to race for EUV tools in South Korea",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04VEdjRjYwc3VqY0MyMTFUOXprVk5FUjZDVHNpVk83ZFRHWDRRSXFwamZsUDh0QnUyLXJyYm9oYTNhRjJiajlkMG9WNEpDRm9vTG80Vm5fQ1lmWjg1Tkl6YWpDbEdJOHVaRlM4eFNfV3R6ZmwtaklsZzhR0gGOAUFVX3lxTFBIQzM3SGI3akh5R2ktWFdMSGN4ZXpmV1MycW5MUDlWeE5HaFBOWm56MmRGMEJTZTdBSks5QkRTREt6ZWNOTUdQNm9ZQTlrS3hBRUVFaUhfaUZEZDZTMk95RlVKSjhYc0dDdC1aSG5YOHpWbDhlVkFwQjVQUUNKTENZWHVwdkF5b1kwR0tYZWc?oc=5",
+   "date": "2026-11-08T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54WUs4RDQ5WTZvTHUwUm0xT0ttVXY3RXdDRUVBaTQxVzVtRE1jSWxiOEFoV0JuVzNENW0yMzY3WS1GZ3F0R2RZN1dFOVNQZm85VVFpYS1SclFPbHN3M3Q0WUpJMGhweXhNQWFGWFlldW9yWVNTM2c?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "BigGo Finance",
+   "title": "ASML EUV Supply Crunch Sparks approximately $14.7 Billion Pre-Order Race Between Samsung Electronics and SK Hynix",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54WUs4RDQ5WTZvTHUwUm0xT0ttVXY3RXdDRUVBaTQxVzVtRE1jSWxiOEFoV0JuVzNENW0yMzY3WS1GZ3F0R2RZN1dFOVNQZm85VVFpYS1SclFPbHN3M3Q0WUpJMGhweXhNQWFGWFlldW9yWVNTM2c?oc=5",
+   "date": "2026-11-07T21:35:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.energy.gov/articles/energy-secretary-builds-progress-strengthen-puerto-ricos-energy-reliability",
    "source": "U.S. Department of Energy",
    "region": "intl",
@@ -2610,6 +3794,21 @@
    "firstSeen": "2026-11-30T18:28:05.829Z",
    "summary": "Commission preliminarily finds TikTok’s ‘For You’ feed in breach of Digital Services Act for harmful ‘rabbit holes’ effect Anonymous (not verified) Fri, 11/06/2026 - 12:09 The European Commission has preliminarily found TikTok in breach of the Digital Services Act (DSA) for the so-called ‘rabbit hole effect’ of its…",
    "topics": []
+  },
+  {
+   "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-de-julien-garrel-au-poste-de-directeur-du-developpement-nucleaire-international-d-edf",
+   "source": "EDF",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Nomination de Julien Garrel au poste de Directeur du développement nucléaire international d’EDF",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-de-julien-garrel-au-poste-de-directeur-du-developpement-nucleaire-international-d-edf",
+   "date": "2026-11-06T07:45:55.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Nomination de Julien Garrel au poste de Directeur du développement nucléaire international d’EDF Anonyme Ven 06/11/2026 - 08:45 Nomination-de-Julien-Garrel-au-poste-de-Directeur-du-developpement-nucleaire-international-dEDF.pdf…",
+   "topics": [
+    "grid",
+    "agents"
+   ]
   },
   {
    "id": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -2682,6 +3881,21 @@
    "summary": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMmk0NnZGeW5wM0FjTHRWWkpVQVgwMzF5dEYwbzJxMHhoR01fMlJJdUVGUURWeTZfbTc0QlRxNG9jT0ZMZFc1ajhqTkVhejRDRXZnVjBQV3dtcEhhVTJsZWdOYkZHRVF1bUs5UTl0dUY4ajFOcElRblJnSEFZZW5sQlNZTmxRNDBmOE9CSU05aUw5Nmd3TndmM2pIb9IBoAFBVV95cUxNTUpLYlhQMlM5MU05Vl8weTlxZlY2WDVGMkJHTFBDNGkxNFNmNTMtNEZrTTlNaTZDbld6UElDbWVBNWhRUWpuS0FHZ1Myb0l1ZWEyRlNmZzZZTG5ucnYxcXJWWFA2LWUxNlN6T1F1SUhPeHllbk5MY2ZCTzV1THk4UVZEc1FySWtFMDZwRTB0UURYbF9zMDhUNlhOVWI1cHoz?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Call for Missing Persons: Prevention and Investigation",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMmk0NnZGeW5wM0FjTHRWWkpVQVgwMzF5dEYwbzJxMHhoR01fMlJJdUVGUURWeTZfbTc0QlRxNG9jT0ZMZFc1ajhqTkVhejRDRXZnVjBQV3dtcEhhVTJsZWdOYkZHRVF1bUs5UTl0dUY4ajFOcElRblJnSEFZZW5sQlNZTmxRNDBmOE9CSU05aUw5Nmd3TndmM2pIb9IBoAFBVV95cUxNTUpLYlhQMlM5MU05Vl8weTlxZlY2WDVGMkJHTFBDNGkxNFNmNTMtNEZrTTlNaTZDbld6UElDbWVBNWhRUWpuS0FHZ1Myb0l1ZWEyRlNmZzZZTG5ucnYxcXJWWFA2LWUxNlN6T1F1SUhPeHllbk5MY2ZCTzV1THk4UVZEc1FySWtFMDZwRTB0UURYbF9zMDhUNlhOVWI1cHoz?oc=5",
+   "date": "2026-11-05T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -2810,6 +4024,20 @@
    ]
   },
   {
+   "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-annonce-l-exercice-de-l-option-de-remboursement-d-obligations-hybrides",
+   "source": "EDF",
+   "region": "fr",
+   "kind": "primary",
+   "title": "EDF annonce l’exercice de l’option de remboursement d’obligations hybrides&nbsp;",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-annonce-l-exercice-de-l-option-de-remboursement-d-obligations-hybrides",
+   "date": "2026-11-03T07:15:40.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "EDF annonce l’exercice de l’option de remboursement d’obligations hybrides&amp;nbsp; Anonyme Mar 03/11/2026 - 08:15 CP-EDF_Remboursement-dhybrides-11.2026.pdf CP-EDF_Remboursement-dhybrides-11.2026.pdf (277.86 Ko) EDF (BBB+ stable S&amp;P / Baa1 stable Moody’s / BBB+ stable Fitch) annonce son intention d'exercer son…",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
    "id": "https://nlnet.nl/news/2026/20261103-call.html",
    "source": "NLnet",
    "region": "intl",
@@ -2880,6 +4108,22 @@
    "summary": "The agentic launches that stayed with me last week had nothing to do with how capable a model is. They were about reach. AWS Step Functions, which already orchestrates over 220 AWS services, can now be handed to an agent as a tool, so workflows teams already trust became callable without a rewrite. In the […]",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://www.macrumors.com/2026/11/02/apple-q4-2026-earnings-takeaways",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "MacRumors",
+   "title": "Apple's Q4 2026 Earnings Call Takeaways",
+   "url": "https://www.macrumors.com/2026/11/02/apple-q4-2026-earnings-takeaways/",
+   "date": "2026-11-02T16:25:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings",
+    "calls"
    ]
   },
   {
@@ -3089,6 +4333,21 @@
    "topics": []
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd0pDM3Q1eWdZaGZpVEpDdVpnWmdWa1hsdnFWNy0yeTd6SXQ1bS01aHRJVXVDd1V3bV9hY09LYkZTVnpELVNoU2hLWW5HT0J4V0sxUVJncXBYTmdzcUd1Tzg0ZWJheGhwWUlGQ1h5V25EbFJ5TWlfek1hYm1lbEllLTRzcC03azJHVU5sX3FZQ2ZNOE01RU5renFtbnZjR2pNZjByZ2lIbnJmZ1hPYV94eVRxWnhZeFJqdFNBbW1JUzhlc0hta1I1eA?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Investing.com",
+   "title": "Earnings call transcript: Air Liquide Q3 2026 sales momentum lifts outlook",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd0pDM3Q1eWdZaGZpVEpDdVpnWmdWa1hsdnFWNy0yeTd6SXQ1bS01aHRJVXVDd1V3bV9hY09LYkZTVnpELVNoU2hLWW5HT0J4V0sxUVJncXBYTmdzcUd1Tzg0ZWJheGhwWUlGQ1h5V25EbFJ5TWlfek1hYm1lbEllLTRzcC03azJHVU5sX3FZQ2ZNOE01RU5renFtbnZjR2pNZjByZ2lIbnJmZ1hPYV94eVRxWnhZeFJqdFNBbW1JUzhlc0hta1I1eA?oc=5",
+   "date": "2026-10-29T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
    "id": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-reports-q3-2026-financial-results.html",
    "source": "STMicroelectronics",
    "region": "eu",
@@ -3132,6 +4391,20 @@
    ]
   },
   {
+   "id": "https://anr.fr/fr/detail/call/2017?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Pré-annonce AGROECOLOGY4 2027 – \"Accélérer les transitions des systèmes agroécologiques pour des systèmes agricoles et alimentaires résilients et compétitifs\"",
+   "url": "https://anr.fr/fr/detail/call/2017?no_cache=1",
+   "date": "2026-10-28T16:46:09.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "L’agriculture européenne est confrontée à des défis croissants, notamment en raison du changement climatique, de la raréfaction des ressources, de la volatilité des marchés et de l’instabilité géopolitique. Elle doit garantir la sécurité alimentaire et préserver l’environnement, tout en restant économiquement viable et…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://www.ycombinator.com/blog/how-alex-lee-became-the-first-engineer-at-magic-patterns",
    "source": "Y Combinator",
    "region": "intl",
@@ -3172,6 +4445,66 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UTDZiNmR4ZndtYW4tQW8wSDU2dXk4UVJLcDJ1a3RuYy1zYkNOYTVvMENMVVBpUlh6THdfM1N1UEVmWWZQYjFKRHhPYmk2S3Ayd2VJRE1MdEZvNGs4VXVjdFZ0dk1xS0swUlRhZ2g4dVdsdWtrdlFlX2dBYWJYUQ?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Seeking Alpha",
+   "title": "ASML: Creating Its Own Bottleneck (NASDAQ:ASML)",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UTDZiNmR4ZndtYW4tQW8wSDU2dXk4UVJLcDJ1a3RuYy1zYkNOYTVvMENMVVBpUlh6THdfM1N1UEVmWWZQYjFKRHhPYmk2S3Ayd2VJRE1MdEZvNGs4VXVjdFZ0dk1xS0swUlRhZ2g4dVdsdWtrdlFlX2dBYWJYUQ?oc=5",
+   "date": "2026-10-26T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVkxMYmRPOTIzSE9aNzA0THU1OU1VY3R2Tm9Eb2hUWksySVByeU1kYWdJM0dQaEJYX1pWbDN3R1Nkd2J6aERwMFd4c0xLQ0l3ZkZ6M2xfRnVYZnkybmJCMURxR0dNeXdoWEhsVWdyTElTNlZpMl81SERaaTRZLWxaMW41MEdKX0FRbHJid3JBXzFabVV3VDdwWWFFQVRjLVdHNWp0M1Bnb1hBS3l4TTBfcTR2aTY1dDdLVFhxbkFYM1RqZWV4TEFPWGpWckU0X3JvYnl1ZFJyeGVRanJV?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "The Globe and Mail",
+   "title": "Nokia Q3 Earnings Call Highlights AI Growth and 2027 Outlook",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVkxMYmRPOTIzSE9aNzA0THU1OU1VY3R2Tm9Eb2hUWksySVByeU1kYWdJM0dQaEJYX1pWbDN3R1Nkd2J6aERwMFd4c0xLQ0l3ZkZ6M2xfRnVYZnkybmJCMURxR0dNeXdoWEhsVWdyTElTNlZpMl81SERaaTRZLWxaMW41MEdKX0FRbHJid3JBXzFabVV3VDdwWWFFQVRjLVdHNWp0M1Bnb1hBS3l4TTBfcTR2aTY1dDdLVFhxbkFYM1RqZWV4TEFPWGpWckU0X3JvYnl1ZFJyeGVRanJV?oc=5",
+   "date": "2026-10-23T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXhQOGc0SzNFMU5WOXplZHNPMXVDNy1XeGRMSVRKcnAwczNqQ2pDblhtREw3RDZNU3YzSW9rX3NVanlyMm44Qlhqc1RKYzBEcVBSQWJYbHpZWWRwaUpENTRGeUc0Tk9TeS1xeUNud0FrenJGYVNIbENVZlNGUHNnQjNUNlhlY3V4OWlYbWxZVmlKa3lGbDZzb09oY015cC1wWlA4?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Zacks Investment Research",
+   "title": "Nokia Q3 Earnings Call Highlights AI Growth and 2027 Outlook",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXhQOGc0SzNFMU5WOXplZHNPMXVDNy1XeGRMSVRKcnAwczNqQ2pDblhtREw3RDZNU3YzSW9rX3NVanlyMm44Qlhqc1RKYzBEcVBSQWJYbHpZWWRwaUpENTRGeUc0Tk9TeS1xeUNud0FrenJGYVNIbENVZlNGUHNnQjNUNlhlY3V4OWlYbWxZVmlKa3lGbDZzb09oY015cC1wWlA4?oc=5",
+   "date": "2026-10-23T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVpha005SE02c3hlYk0xa3ozSXhDdHNBZXYtVDlLaG05QmlHS2Rnbl9qUm1hcGZCbXFLdkpPVXA5c2xuekJVMTRId2o2Z1lWQTh5T1RLdHJZRlNudzkwZjhGajZ5bFNuTk1abXFHZm1wZlFYWThWdmZUVHFxeExTbGJVczFaMVhWN3gtT3NzOVJENFluM2VMMkZOZlJsQ0o3bnQ0ZkVLZmJEQ1RUeUlsZTdrOEM2cWlYUFBmWWMwdjlpRWE3T01PUlFheWdhODNLYnhWWkdCYTllUQ?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Eastern Progress",
+   "title": "Nokia Q3 Earnings Call Highlights AI Growth and 2027 Outlook",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVpha005SE02c3hlYk0xa3ozSXhDdHNBZXYtVDlLaG05QmlHS2Rnbl9qUm1hcGZCbXFLdkpPVXA5c2xuekJVMTRId2o2Z1lWQTh5T1RLdHJZRlNudzkwZjhGajZ5bFNuTk1abXFHZm1wZlFYWThWdmZUVHFxeExTbGJVczFaMVhWN3gtT3NzOVJENFluM2VMMkZOZlJsQ0o3bnQ0ZkVLZmJEQ1RUeUlsZTdrOEM2cWlYUFBmWWMwdjlpRWE3T01PUlFheWdhODNLYnhWWkdCYTllUQ?oc=5",
+   "date": "2026-10-23T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
    "id": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available",
    "source": "AWS",
    "region": "intl",
@@ -3197,6 +4530,109 @@
    "summary": "PJM joined industry leaders Wednesday to discuss the novel and significant operating and planning challenges associated with the accelerating growth and energy use patterns of data centers. Mounting supply concerns caused by the demand growth from these large load customers, combined with the lag in development of new…",
    "topics": [
     "grid"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/2015?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Pré-annonce ERDERA 2027 : Catalyser la recherche collaborative pour les maladies rares récemment identifiées",
+   "url": "https://anr.fr/fr/detail/call/2015?no_cache=1",
+   "date": "2026-10-22T16:57:26.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "La maladie doit avoir été rapportée pour la première fois dans la littérature évaluée par des pairs à partir du 1er janvier 2010, y compris l'association de la maladie avec un mécanisme causal suspecté (par exemple, l'association gène-maladie). Les candidats doivent fournir la publication principale rapportant cela. La…",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPU05qYmo3UHBMbzdFZzJDVGFudmlEb3BMZDdRV2hhUER0VXk3d3Q5ckU5Ym9FazRkVUVOcnU3NlBIaE1iNk9SSmhmcmExQ2l3aGZEVUxSMWtMT2NYNmk0QVkwd25ka1NmTFExb05LRXE5bWI2a3pNUGhCdWxfVWZhLVdvMi1xVDR0R0dwVlZral9iWkdFOVZ1NzJQdk5XSFhOOHphaUtaOWEwYUZYRXc3YzZnYUJBeWRuN2lPMmMzRmQ2M3VhQmtUQ2hCR090aFZmV2Z0RjVvZWFXSlpXREJ6VUU5WUtNVkRHOUJCTHlSZjdVUXRBQ1Q5NXJqazJMUTRnOVlyajhYUGRBV0R3RW9NaTRHWDNQUQ?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "TradingView",
+   "title": "Nokia CEO Says Supply Squeeze Is ‘A Structural Cost Increase, Not Just A Shortage': NOK Stock Drops To 6-Month Low Despite Q3 Beat",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPU05qYmo3UHBMbzdFZzJDVGFudmlEb3BMZDdRV2hhUER0VXk3d3Q5ckU5Ym9FazRkVUVOcnU3NlBIaE1iNk9SSmhmcmExQ2l3aGZEVUxSMWtMT2NYNmk0QVkwd25ka1NmTFExb05LRXE5bWI2a3pNUGhCdWxfVWZhLVdvMi1xVDR0R0dwVlZral9iWkdFOVZ1NzJQdk5XSFhOOHphaUtaOWEwYUZYRXc3YzZnYUJBeWRuN2lPMmMzRmQ2M3VhQmtUQ2hCR090aFZmV2Z0RjVvZWFXSlpXREJ6VUU5WUtNVkRHOUJCTHlSZjdVUXRBQ1Q5NXJqazJMUTRnOVlyajhYUGRBV0R3RW9NaTRHWDNQUQ?oc=5",
+   "date": "2026-10-22T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNUlnaXBQZHFzOXFpMnFESHQtOExHLURMTk42Y3JPNlhPZ3c0RFJPSXZkN0dTaEdsTEktOGJRY0huUjh2a1pzemRrZVNwalZ5ZmhCeGx5YW1yRUlIUG50V3lpWXRyYlE3R3VNb3JBaUpZQ2VsbVp3WTBoSDlrU1JPWXNtXzlhVjMtTlNSRktzODdHR3hsaVdfaDRxMmRJc3JWdGVEM2JGT3J2aFRVZFFORUFnNGc0ci0takl0WXZvTHhxOC1SMnJBNDZrRVowQ250ZGFiUmloZGE1bUVPSmc?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "24/7 Wall St.",
+   "title": "Lam Research Sinks 9% as Supply Constraints Cap Outlook; Applied Materials Drops 6%, ASML Holding Falls 4%",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNUlnaXBQZHFzOXFpMnFESHQtOExHLURMTk42Y3JPNlhPZ3c0RFJPSXZkN0dTaEdsTEktOGJRY0huUjh2a1pzemRrZVNwalZ5ZmhCeGx5YW1yRUlIUG50V3lpWXRyYlE3R3VNb3JBaUpZQ2VsbVp3WTBoSDlrU1JPWXNtXzlhVjMtTlNSRktzODdHR3hsaVdfaDRxMmRJc3JWdGVEM2JGT3J2aFRVZFFORUFnNGc0ci0takl0WXZvTHhxOC1SMnJBNDZrRVowQ250ZGFiUmloZGE1bUVPSmc?oc=5",
+   "date": "2026-10-22T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWE9wall2WUJVWElhSkNGYlRPSDNHeFhfblJzSFhhNEpQOE9DeGxvd3AzcWZ0VmYtX21JdEFqSmdJbGwzcG1sc2RLNGcxRVVHVXQ2N1ZBdzhwRG5mTC1fX0tmQ2wzbnRkd2QzclZFVWwtbElqYjZqdnZMNmdfODF6V3VJLXRBcFRUalRKcXVDR29vTWFncWhqYTlCODUxNkRwcXNlVjRxTjFraW1EYjM1dUFuNjFCRVNpZW5zc3ZoT0hwVlFDQTFVZ0tWTnZQSXVLOFhhbW1mZEs2dw?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Morningstar",
+   "title": "Nokia Earnings: Optical System Demand Remains Durable Despite Artificial Intelligence Fears",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWE9wall2WUJVWElhSkNGYlRPSDNHeFhfblJzSFhhNEpQOE9DeGxvd3AzcWZ0VmYtX21JdEFqSmdJbGwzcG1sc2RLNGcxRVVHVXQ2N1ZBdzhwRG5mTC1fX0tmQ2wzbnRkd2QzclZFVWwtbElqYjZqdnZMNmdfODF6V3VJLXRBcFRUalRKcXVDR29vTWFncWhqYTlCODUxNkRwcXNlVjRxTjFraW1EYjM1dUFuNjFCRVNpZW5zc3ZoT0hwVlFDQTFVZ0tWTnZQSXVLOFhhbW1mZEs2dw?oc=5",
+   "date": "2026-10-22T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOblp4YWpwcEJkdURsYVY4Ry1mZmt4VVhvS0xUdUN0ajROMkpRMEFrc1JqOHhzajNFcWticUtXTmxsU2h3QWlEUlBsWEZiNE1lTExPUDBEa3BoZTcxd2c5VVNqUzJrbEdRTE9HWGJhVGYxVWpGeXpibXdCXzR2U0ZFYmdqeVJxNjRQbTY0c09nTThfenQtUE5TaW5kSkF6VEpMdFUyQ3BDWkZzdlBjdmlWR3hyUGRHeUg1Q01BTG8zOTNyMUZGY0VZRXM5U1JJZGN0SUJNdzFUaTY?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "ad-hoc-news.de",
+   "title": "ASML's Order Book Runs to 2030, but Its Fab Capacity Has the Final Say",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOblp4YWpwcEJkdURsYVY4Ry1mZmt4VVhvS0xUdUN0ajROMkpRMEFrc1JqOHhzajNFcWticUtXTmxsU2h3QWlEUlBsWEZiNE1lTExPUDBEa3BoZTcxd2c5VVNqUzJrbEdRTE9HWGJhVGYxVWpGeXpibXdCXzR2U0ZFYmdqeVJxNjRQbTY0c09nTThfenQtUE5TaW5kSkF6VEpMdFUyQ3BDWkZzdlBjdmlWR3hyUGRHeUg1Q01BTG8zOTNyMUZGY0VZRXM5U1JJZGN0SUJNdzFUaTY?oc=5",
+   "date": "2026-10-22T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/2012?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "EP PerMed - Appel à projets transnational conjoint 2027 - Thérapie Cellulaire et Génique pour la Médecine Personnalisée (CGT4PM2027)",
+   "url": "https://anr.fr/fr/detail/call/2012?no_cache=1",
+   "date": "2026-10-21T11:25:07.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Les pays suivants (24) participent à la préparation de l’appel : Allemagne, Autriche, Belgique, Canada, Espagne, Estonie, Finlande, France, Hongrie, Irlande, Israël*, Italie, Lettonie, Lituanie, Luxembourg, Norvège, Pays-Bas, Pologne, Portugal, République Tchèque, République Slovaque, Roumanie, Suède, et Turquie (la…",
+   "topics": [
+    "agents",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/2010?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "ERA4Health 2027 - NanoDiagNCD - Nanotechnologies et technologies clés génériques pour le développement d'outils de diagnostic visant à améliorer la détection et la prise en charge clinique des…",
+   "url": "https://anr.fr/fr/detail/call/2010?no_cache=1",
+   "date": "2026-10-21T10:23:52.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "L’Agence nationale de la recherche, en partenariat avec 16 pays, lance un nouvel appel à projets international dans le cadre du partenariat ERA4Health. Le budget total de cette action s’élève à environ 15 millions d’euros. Cet appel permettra une collaboration transnationale de scientifiques multidisciplinaires pour…",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -3253,6 +4689,36 @@
    ]
   },
   {
+   "id": "https://anr.fr/fr/detail/call/2008?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "RCH JTC 2027 : Fondations pour un patrimoine culturel résilient face au climat : Évaluation et analyse de l’impact et des risques, Prévention des dommages et des pertes",
+   "url": "https://anr.fr/fr/detail/call/2008?no_cache=1",
+   "date": "2026-10-19T15:56:59.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Cet appel à projets transnational conjoint du partenariat européen RCH (Resilient Cultural Heritage) vise à soutenir la recherche, l’innovation et la coopération transnationale en vue de contribuer au renforcement de la préservation du patrimoine culturel face au changement climatique et à la mise en œuvre de solutions…",
+   "topics": [
+    "earnings",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/2006?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "THCS – Appel transnational conjoint 2027 : transformer les professionnels de santé et du soin pour des systèmes durables et résilients",
+   "url": "https://anr.fr/fr/detail/call/2006?no_cache=1",
+   "date": "2026-10-19T15:02:40.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Les systèmes de santé et de soin européens font face à une pénurie durable de professionnels, aggravée par le vieillissement de la population, l’augmentation des maladies chroniques et la dégradation des conditions de travail. Les difficultés de recrutement et de fidélisation, l’épuisement professionnel et les…",
+   "topics": [
+    "bottlenecks",
+    "calls"
+   ]
+  },
+  {
    "id": "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider",
    "source": "Microsoft",
    "region": "intl",
@@ -3264,6 +4730,20 @@
    "summary": "In the last few months, concerns have arisen about AI safety as a growing number of incidents were publicly disclosed. These incidents exposed how powerful models have become and how they represent a significant threat if not handled well. And with the global race on innovation, the challenge will compound as models…",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/2004?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Cinquième édition de l’appel à projets transnational dans le cadre du Partenariat européen Driving Urban Transitions (DUT), dans le domaine de la ville du futur",
+   "url": "https://anr.fr/fr/detail/call/2004?no_cache=1",
+   "date": "2026-10-19T11:17:02.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Notre avenir dépend de la capacité à relever dès maintenant de grands défis complexes, dont beaucoup doivent être abordés dans les villes et par les communautés urbaines. Les villes et les zones urbaines sont au cœur des transformations nécessaires pour que l'Union européenne (UE) atteigne les objectifs de l'accord…",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -3296,6 +4776,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSFp0LWxPakJHZVJhNG5nODlTaFJMU25qWWtKRks5bkk4U1VmY3REUDExR196N0Y1LW5jYmN0U3E1TzhlQ29RZG02S2JpckNsaXA5eWYxaHc3cVdsdXM1a1A1ZThZRGpCZUFtUUprZEJFNVI1OUUwOEo0clgweElVTEZvd0xRbHNUM1cxaGE4V3ZMM3J0ekxaY0ZlZ2s4TG9sUmtQc0pUQnJ5enp6Z3VTYk1kZC1GY2RfOV94SGYwVDF3bE9hNDh1TNIBzgFBVV95cUxPZ1dTS2Z1c1c5b1pLUzg5TkNkT05kYnp0T19YS2tYNW40VXhveHJtQkRZSnQ4LWtYSnZ4WjY5ellTLTJfY2gwVlR1ellaaVIyUVdtbDhOdXRXQ3Z6ZzFpVmNOQ1YzQWpqTnNBa3BVNDdkY0J6c0Z4MkZmOGNZa3hkTDR6dmZpd2Z6M1RxZWNJanpJU3dZREdiamN2V0pma0pieWFWSG41dnhzNS1WX3ItZ3dNS000LUNiaWVkYXpGa0VGSXlqUkxEUHF2U1Bhdw?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "ET CIO",
+   "title": "ASML's 'sold out' outlook forces investors to look beyond demand",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSFp0LWxPakJHZVJhNG5nODlTaFJMU25qWWtKRks5bkk4U1VmY3REUDExR196N0Y1LW5jYmN0U3E1TzhlQ29RZG02S2JpckNsaXA5eWYxaHc3cVdsdXM1a1A1ZThZRGpCZUFtUUprZEJFNVI1OUUwOEo0clgweElVTEZvd0xRbHNUM1cxaGE4V3ZMM3J0ekxaY0ZlZ2s4TG9sUmtQc0pUQnJ5enp6Z3VTYk1kZC1GY2RfOV94SGYwVDF3bE9hNDh1TNIBzgFBVV95cUxPZ1dTS2Z1c1c5b1pLUzg5TkNkT05kYnp0T19YS2tYNW40VXhveHJtQkRZSnQ4LWtYSnZ4WjY5ellTLTJfY2gwVlR1ellaaVIyUVdtbDhOdXRXQ3Z6ZzFpVmNOQ1YzQWpqTnNBa3BVNDdkY0J6c0Z4MkZmOGNZa3hkTDR6dmZpd2Z6M1RxZWNJanpJU3dZREdiamN2V0pma0pieWFWSG41dnhzNS1WX3ItZ3dNS000LUNiaWVkYXpGa0VGSXlqUkxEUHF2U1Bhdw?oc=5",
+   "date": "2026-10-16T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
    "id": "https://mlcommons.org/2026/10/nsf-stride-ai-efficiency-challenge",
    "source": "MLCommons",
    "region": "intl",
@@ -3322,6 +4817,19 @@
    "topics": []
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGk5V3JnZWhVN2hhOGQ0eHVJeFAtYWhxMkFFWFJ1ODdhdUJ1Tml3R0JoLTZwZWhlS2d0cU5Oc0ZlYWx5TWtoS21NQ1UxX0JzajdQbUsyYWcxQU5vUzdNRk9FazB1ZG5JbFlZbVpVcFoxNmk4SjZUNU9Ua0IybWNteWZCUFFLLW1JSWdiS2wwTXlDU0taN3ZJNW5rTW1iSGI3Z0lyOFBaRQ?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "The Motley Fool",
+   "title": "ASML Just Delivered Excellent News for Micron Stock Investors",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGk5V3JnZWhVN2hhOGQ0eHVJeFAtYWhxMkFFWFJ1ODdhdUJ1Tml3R0JoLTZwZWhlS2d0cU5Oc0ZlYWx5TWtoS21NQ1UxX0JzajdQbUsyYWcxQU5vUzdNRk9FazB1ZG5JbFlZbVpVcFoxNmk4SjZUNU9Ua0IybWNteWZCUFFLLW1JSWdiS2wwTXlDU0taN3ZJNW5rTW1iSGI3Z0lyOFBaRQ?oc=5",
+   "date": "2026-10-15T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://nlnet.nl/news/2026/20261015-47-new-projects.html",
    "source": "NLnet",
    "region": "intl",
@@ -3332,6 +4840,21 @@
    "firstSeen": "2026-11-30T18:15:55.991Z",
    "summary": "How do I find out which call round I applied to?",
    "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/2002?no_cache=1",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "FutureFoodS Appel 2026 : Rassembler tous les acteurs pour des systèmes alimentaires durables : des consommateurs autonomes, des produits innovants et durables, et des chaînes de valeur alimentaire…",
+   "url": "https://anr.fr/fr/detail/call/2002?no_cache=1",
+   "date": "2026-10-14T16:55:02.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Les objectifs généraux du Partenariat FutureFoodS sont de mobiliser la recherche et l’innovation européennes pour accélérer la transition des chaînes alimentaires vers des systèmes alimentaires circulaires, fonctionnant dans les limites des ressources de la planète. Cela comprend les types actuels de production, de…",
+   "topics": [
+    "grid",
     "calls"
    ]
   },
@@ -3348,6 +4871,64 @@
    "topics": []
   },
   {
+   "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/hy24-signe-un-accord-en-vue-de-l-acquisition-d-hynamics-avec-edf-pulse-ventures",
+   "source": "EDF",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&nbsp; &nbsp;",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/hy24-signe-un-accord-en-vue-de-l-acquisition-d-hynamics-avec-edf-pulse-ventures",
+   "date": "2026-10-14T10:06:20.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&amp;nbsp; &amp;nbsp; Anonyme Mer 14/10/2026 - 12:06 2026_CP_Hynamics_vdef.pdf 2026_CP_Hynamics_vdef.pdf (262.43 Ko) Hy24, gestionnaire français d’actifs et le plus grand au monde spécialisé dans l’hydrogène bas-carbone ainsi que ses…",
+   "topics": [
+    "earnings",
+    "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeEg0YXZkTjJvNU1fcXNHU0RicE5KbUhtVmJxYlQteF8xOVdJQW5yQ29UVXZOcF9UTXdfOTdPZ2RISFNYcnZIRFFHVEpLVlBzQ0RGeGhYMi1tYk5VWGFsQXJybzhEUV9ySlUzcEt2Z2I2c1BRRzVaTVJlV3lLMVh4MWc3cWVaT3huMWQzTmZWeWNQOWJiX3RwYldvNXhUVk5ISHl0a0paNkY?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Seeking Alpha",
+   "title": "ASML: Supply Constraints Through 2028 Still Support My Buy Rating (NASDAQ:ASML)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeEg0YXZkTjJvNU1fcXNHU0RicE5KbUhtVmJxYlQteF8xOVdJQW5yQ29UVXZOcF9UTXdfOTdPZ2RISFNYcnZIRFFHVEpLVlBzQ0RGeGhYMi1tYk5VWGFsQXJybzhEUV9ySlUzcEt2Z2I2c1BRRzVaTVJlV3lLMVh4MWc3cWVaT3huMWQzTmZWeWNQOWJiX3RwYldvNXhUVk5ISHl0a0paNkY?oc=5",
+   "date": "2026-10-14T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekxKM1pMVHk2YjNfNTVEdGxpdkg4UkNnb3FfdWJ5NHF1emYtd1VxV05MLTJ6eXk3M1pLUjFQcnJ0S0FkRXB6MHdZSExJLWI2M21wUUJUMEJST2dyUmliMDBONjlKLWpmTGJsVUs1SDUtTUZ5MzVtLV9BNkNMRjVwSnZtRTc0a1ZibkZydEx5UzUxVmRzdjhyMDc1SEZGRXlseExzTS1qaVZqX25iVEpCNklIQjVBNHB0?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "24/7 Wall St.",
+   "title": "ASML Says Its Customers Want More Machines Than It Can Build Through 2028",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekxKM1pMVHk2YjNfNTVEdGxpdkg4UkNnb3FfdWJ5NHF1emYtd1VxV05MLTJ6eXk3M1pLUjFQcnJ0S0FkRXB6MHdZSExJLWI2M21wUUJUMEJST2dyUmliMDBONjlKLWpmTGJsVUs1SDUtTUZ5MzVtLV9BNkNMRjVwSnZtRTc0a1ZibkZydEx5UzUxVmRzdjhyMDc1SEZGRXlseExzTS1qaVZqX25iVEpCNklIQjVBNHB0?oc=5",
+   "date": "2026-10-14T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd1ZTSGtGMVJYamo3RkQyVGVZa2JrZWVmTUNTNEphZXJYZ3lEX0pCaWt1Wjd2elZrcEkyMmZ3cTRSMzdsZGUybFRadmVaVXpkeDJZd2V1djltYmk4SmJBN0N3dUNnbW1pdmkwLXY3T0xFWTIwamJnVXhaTWtsZi1Fb1E5dVRsVjlBR1hNZDdMNjlLWkJtR0prWkJIakNINURaZFFtUjNYdw?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Coinpaper",
+   "title": "Why Is ASML Stock Falling Despite €11.7B in Earnings and Record AI Chip Demand?",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd1ZTSGtGMVJYamo3RkQyVGVZa2JrZWVmTUNTNEphZXJYZ3lEX0pCaWt1Wjd2elZrcEkyMmZ3cTRSMzdsZGUybFRadmVaVXpkeDJZd2V1djltYmk4SmJBN0N3dUNnbW1pdmkwLXY3T0xFWTIwamJnVXhaTWtsZi1Fb1E5dVRsVjlBR1hNZDdMNjlLWkJtR0prWkJIakNINURaZFFtUjNYdw?oc=5",
+   "date": "2026-10-14T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
    "id": "https://mlcommons.org/2026/10/open-submissions-endpoints-v1-0",
    "source": "MLCommons",
    "region": "intl",
@@ -3360,6 +4941,21 @@
    "topics": [
     "capacity",
     "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNDlja2F0bmRYQkdLWHhUSUp2WmJfNjNKS1ZUQlNrTzV6ZDdkbTdSWjdBeU82bjlqRHdvMHRWRm1oT2tZSkR2MENpbUppWU92Z1ZUbThxbG1LWmhPeG9Vb0FfdUwxOXlkV2JIZjE1VkMtVkk5dDdaLXh4NjdCZm9tYUFWeTB1N01TcmNYV0RjcmcyR1hwMmtGRE81c2RDVm9UQkI0Mg?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "TipRanks",
+   "title": "ASML Lifts Sales Outlook as AI Demand Surges, but Warns of Supply Constraints",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNDlja2F0bmRYQkdLWHhUSUp2WmJfNjNKS1ZUQlNrTzV6ZDdkbTdSWjdBeU82bjlqRHdvMHRWRm1oT2tZSkR2MENpbUppWU92Z1ZUbThxbG1LWmhPeG9Vb0FfdUwxOXlkV2JIZjE1VkMtVkk5dDdaLXh4NjdCZm9tYUFWeTB1N01TcmNYV0RjcmcyR1hwMmtGRE81c2RDVm9UQkI0Mg?oc=5",
+   "date": "2026-10-13T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -3392,6 +4988,48 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3JFWXFoNXpvb18tTTB2TzAwdXQzSGZGOXVoeHM3dlgxb3J6emx0VnVSZDlaVXllZU9KYUdBeFBxNzI0T2ZDWkJRZjJZOEJNSk9EVy1hRkpGTFhPdmZXTXdZejQ1QS1ZaGt3bEU1T0pFckZjRXdUd1J1eUdiR3ZlVWsxMVliWDBjQm9VVFB3?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Yahoo Finance",
+   "title": "ASML CEO Says AI Chip Boom Could Stretch Beyond 2028, but Broadcom Warns of Financing Bottleneck",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3JFWXFoNXpvb18tTTB2TzAwdXQzSGZGOXVoeHM3dlgxb3J6emx0VnVSZDlaVXllZU9KYUdBeFBxNzI0T2ZDWkJRZjJZOEJNSk9EVy1hRkpGTFhPdmZXTXdZejQ1QS1ZaGt3bEU1T0pFckZjRXdUd1J1eUdiR3ZlVWsxMVliWDBjQm9VVFB3?oc=5",
+   "date": "2026-10-12T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGNHem15Y2d0ZldIWElkM0JrMzVKenR2YS1INllqV2tYRUt0cXBRRVM4cTFvc1p2Rm5vQllxQVpfTDlqOU5mM1FsY2ZrZEw5OXlvT0liTFZnQU1IMGI4ZDdJT2gtUExZV3VCMWd3RktQWGRwdVRiZmRRSHRIOTBFMFFCZTM1bnZiYk9QRmZXRnpLdFZZZ1B0QUJuNHE3cnl2aE9vZXo2NXI?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Benzinga",
+   "title": "ASML Sees AI Chip Boom Beyond 2028 as Financing Risk Grows - ASML Holding (NASDAQ:ASML)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGNHem15Y2d0ZldIWElkM0JrMzVKenR2YS1INllqV2tYRUt0cXBRRVM4cTFvc1p2Rm5vQllxQVpfTDlqOU5mM1FsY2ZrZEw5OXlvT0liTFZnQU1IMGI4ZDdJT2gtUExZV3VCMWd3RktQWGRwdVRiZmRRSHRIOTBFMFFCZTM1bnZiYk9QRmZXRnpLdFZZZ1B0QUJuNHE3cnl2aE9vZXo2NXI?oc=5",
+   "date": "2026-10-12T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-annonce-la-signature-de-prets-bancaires-pour-un-montant-de-4-milliards-d-euros",
+   "source": "EDF",
+   "region": "fr",
+   "kind": "primary",
+   "title": "EDF annonce la signature de prêts bancaires pour un montant de 4 milliards d’euros&nbsp;",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-annonce-la-signature-de-prets-bancaires-pour-un-montant-de-4-milliards-d-euros",
+   "date": "2026-10-09T16:51:12.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "EDF annonce la signature de prêts bancaires pour un montant de 4 milliards d’euros&amp;nbsp; Anonyme Ven 09/10/2026 - 18:51 CP-EDF-prets-bancaires-10.2026.pdf CP-EDF-prets-bancaires-10.2026.pdf (255.28 Ko) EDF (BBB+ stable S&amp;P / Baa1 stable Moody’s / BBB+ stable Fitch) annonce la signature de prêts bancaires pour…",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
    "id": "https://nlnet.nl/news/2026/20261009-fediverse.html",
    "source": "NLnet",
    "region": "intl",
@@ -3417,6 +5055,20 @@
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "Teams managing AI risk are stuck between protecting the business and adopting it faster. Independent measurement reconciles the two. The post Assessing & Managing AI Risk for Business and Commercial Deployments: A business owner’s guide to a cost you can measure, price, and manage appeared first on MLCommons .",
    "topics": []
+  },
+  {
+   "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/renault-group-et-le-groupe-edf-partenaires-pour-rendre-la-voiture-electrique-plus-accessible-et-plus-economique-pour-les-francais",
+   "source": "EDF",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Renault Group et le groupe EDF, partenaires pour rendre la voiture électrique plus accessible et plus économique pour les Français",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/renault-group-et-le-groupe-edf-partenaires-pour-rendre-la-voiture-electrique-plus-accessible-et-plus-economique-pour-les-francais",
+   "date": "2026-10-08T07:02:59.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Renault Group et le groupe EDF, partenaires pour rendre la voiture électrique plus accessible et plus économique pour les Français Anonyme Jeu 08/10/2026 - 09:02 CP Renault Group.pdf CP Renault Group.pdf (354.18 Ko) Renault Group et le groupe EDF unissent leurs forces pour proposer une offre globale associant véhicule…",
+   "topics": [
+    "grid"
+   ]
   },
   {
    "id": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
@@ -3473,6 +5125,21 @@
    "topics": []
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlFtX1Bnd3loanRxbzdUb05rbC0xOW9ZWEFFYkpfNEpjSHBwVEdVbEFZZjcxbnk4VkRFLUdxQTJoT0pzWWZTVjdZU3d3NElVc0NtSVBON2QwWVVmRE1xRlhKTDd6OTdYT3pUVGJHaWRTM2tYUU0yeU9fSWk2UmhQQy13anFqMloweGc5MjYwSEllTzA?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Engineering.com",
+   "title": "Breaking the bottleneck: How Siemens moves simulation upfront",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlFtX1Bnd3loanRxbzdUb05rbC0xOW9ZWEFFYkpfNEpjSHBwVEdVbEFZZjcxbnk4VkRFLUdxQTJoT0pzWWZTVjdZU3d3NElVc0NtSVBON2QwWVVmRE1xRlhKTDd6OTdYT3pUVGJHaWRTM2tYUU0yeU9fSWk2UmhQQy13anFqMloweGc5MjYwSEllTzA?oc=5",
+   "date": "2026-10-01T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
    "id": "https://aws.amazon.com/blogs/aws/amazon-s3-vectors-now-supports-metadata-pre-filtering-for-higher-recall-on-filtered-searches",
    "source": "AWS",
    "region": "intl",
@@ -3484,6 +5151,22 @@
    "summary": "Amazon S3 Vectors now supports metadata pre filtering, delivering up to 5x higher recall on filtered searches. Filters evaluate before similarity search so scoped queries return more relevant results. Ideal for RAG, agentic apps, and document search.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcVVkQi1EanNNeDhRVWREUnV4NzNWYmJzMzRzcHZrOG03MVpfUlU4ZlVUS3poZFFPdXRIaVBqdmRuazg1NkRMSFpsSE5pd0JaWUhjb0FyMGswcWZrNTEzLWtvZU1iQ2JSRUQzZWFSMkwxWmdhMExzemhvU1AzRDVHMDZJc1pUWXpGWmp4QmxaYWJHOEY3RDRvTkFjMTA5dWZqQVlKc0lxaTM4TmprV2VFbThzeEdacmpTdktrYk90cVFkOTBCZThoM3lqSQ?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "24/7 Wall St.",
+   "title": "Price Prediction: TSMC Could Reach $600 as Capacity Constraints Drive the AI Boom Forward",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcVVkQi1EanNNeDhRVWREUnV4NzNWYmJzMzRzcHZrOG03MVpfUlU4ZlVUS3poZFFPdXRIaVBqdmRuazg1NkRMSFpsSE5pd0JaWUhjb0FyMGswcWZrNTEzLWtvZU1iQ2JSRUQzZWFSMkwxWmdhMExzemhvU1AzRDVHMDZJc1pUWXpGWmp4QmxaYWJHOEY3RDRvTkFjMTA5dWZqQVlKc0lxaTM4TmprV2VFbThzeEdacmpTdktrYk90cVFkOTBCZThoM3lqSQ?oc=5",
+   "date": "2026-09-27T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "capacity"
    ]
   },
   {
@@ -3513,6 +5196,20 @@
    ]
   },
   {
+   "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-annonce-les-resultats-definitifs-de-l-offre-de-rachat-portant-sur-une-souche-d-obligations-hybrides",
+   "source": "EDF",
+   "region": "fr",
+   "kind": "primary",
+   "title": "EDF annonce les résultats définitifs de l’offre de rachat portant sur&nbsp;une&nbsp;souche d'obligations hybrides",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-annonce-les-resultats-definitifs-de-l-offre-de-rachat-portant-sur-une-souche-d-obligations-hybrides",
+   "date": "2026-09-15T16:28:33.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "EDF annonce les résultats définitifs de l’offre de rachat portant sur&amp;nbsp;une&amp;nbsp;souche d'obligations hybrides Anonyme Mar 15/09/2026 - 18:28 CP-EDF_Resultats-offre-de-rachat-hybride-v09.2026.pdf CP-EDF_Resultats-offre-de-rachat-hybride-v09.2026.pdf (206.61 Ko) EDF annonce les résultats définitifs…",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
    "id": "https://www.nist.gov/news-events/news/2026/09/nist-finalizes-guidelines-protecting-online-identity-and-access-tokens",
    "source": "NIST",
    "region": "intl",
@@ -3539,6 +5236,21 @@
    "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
    "topics": [
     "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ2pDVFRfOXh6RFJnNTdKbFFDX0x3NjRTYVhLcTlocGlXTmFubW8ySGVCc25Ic3VXQm5Zd1lrN0RLMjFQWWVrWklkcjhlbVhVdjMzMG9VNkNHSXhsb25ZWmpyS2JkZEYwZFVtU2cxRWpfRW5sS0NhOHB0aUpkdTVmSkI2RFphZ0Jqa192WVRORWU5bkZKZU5DM1UyUFFlcDJpUlVXNWNYZGpVOWlSa2hrUQ?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "TradingView",
+   "title": "ASML Gains as a 110-Machine Bottleneck Defines 2028",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ2pDVFRfOXh6RFJnNTdKbFFDX0x3NjRTYVhLcTlocGlXTmFubW8ySGVCc25Ic3VXQm5Zd1lrN0RLMjFQWWVrWklkcjhlbVhVdjMzMG9VNkNHSXhsb25ZWmpyS2JkZEYwZFVtU2cxRWpfRW5sS0NhOHB0aUpkdTVmSkI2RFphZ0Jqa192WVRORWU5bkZKZU5DM1UyUFFlcDJpUlVXNWNYZGpVOWlSa2hrUQ?oc=5",
+   "date": "2026-09-15T07:00:00.000Z",
+   "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
