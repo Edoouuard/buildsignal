@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:32:02.174Z",
+ "updated": "2026-11-30T18:32:58.992Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -29,7 +29,7 @@
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
    "items": 74,
-   "added": 50
+   "added": 49
   },
   {
    "name": "NLnet",
@@ -261,8 +261,8 @@
    "kind": "primary",
    "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
    "ok": true,
-   "items": 31,
-   "added": 6
+   "items": 32,
+   "added": 7
   },
   {
    "name": "Commission · Digital strategy",
@@ -288,7 +288,7 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 4,
+   "items": 7,
    "added": 0
   },
   {
@@ -331,19 +331,19 @@
    "name": "Appels à projets",
    "region": "fr",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
+   "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 28,
-   "added": 28
+   "items": 5,
+   "added": 1
   },
   {
    "name": "Banque de France",
    "region": "fr",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
+   "feed": "https://news.google.com/rss/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
    "ok": true,
-   "items": 1,
-   "added": 0
+   "items": 93,
+   "added": 93
   },
   {
    "name": "STMicroelectronics",
@@ -421,6 +421,106 @@
    "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and synthesize answers…",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d2-08",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Demonstration for Long-duration Battery Energy Storage Systems (BATT4EU Partnership)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d2-08",
+   "date": null,
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "HORIZON-CL5-2027-05-D2-08 · BATTERIES and ENERGY · Deadline 2027-09-15",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-07",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Integrating circularity in LCA-based modelling frameworks for renovation of buildings (Built4People Partnership)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-07",
+   "date": null,
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "HORIZON-CL5-2027-05-D4-07 · BATTERIES and ENERGY · Deadline 2027-09-15",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-09",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-09",
+   "date": null,
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "HORIZON-CL5-2027-05-D4-09 · BATTERIES and ENERGY · Deadline 2027-09-15",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-01-ssri-01",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Accelerating uptake through open proposals for advanced SME innovation",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-01-ssri-01",
+   "date": null,
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "HORIZON-CL3-2027-01-SSRI-01 · Civil Security for Society 2027 · Deadline 2027-11-04",
+   "topics": [
+    "calls",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-01-ssri-03",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Demand-led innovation in security",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2027-01-ssri-03",
+   "date": null,
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "HORIZON-CL3-2027-01-SSRI-03 · Civil Security for Society 2027 · Deadline 2027-11-04",
+   "topics": [
+    "calls",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-05",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "On-site robotic and automated techniques for building renovation and new construction",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-05",
+   "date": null,
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "HORIZON-CL5-2027-05-D4-05 · BATTERIES and ENERGY · Deadline 2027-09-15",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-08",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "AI-powered foodome characterization",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-08",
+   "date": null,
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "HORIZON-CL6-2027-02-FARM2FORK-08 · Call 02 - single stage (2027) · Deadline 2027-09-23",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -682,107 +782,6 @@
    "topics": [
     "calls",
     "grid"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-03",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Enhancing the involvement of philanthropic organisations in innovation ecosystems",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-03",
-   "date": null,
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "HORIZON-EIE-2027-01-CONNECT-03 · Interconnected Innovation Ecosystems (2027.1) · Deadline 2027-09-15",
-   "topics": [
-    "calls",
-    "grid"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-01",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Towards a consolidated culture and creativity driven European innovation ecosystem",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-01",
-   "date": null,
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "HORIZON-CL2-2027-01-HERITAGE-01 · Culture, Creativity and Inclusive Society - 2027 · Deadline 2027-09-23",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-transfo-05",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "The effective use of artificial intelligence in learning environments in pre-primary and primary education",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-transfo-05",
-   "date": null,
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "HORIZON-CL2-2027-01-TRANSFO-05 · Culture, Creativity and Inclusive Society - 2027 · Deadline 2027-09-23",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-democracy-04",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Addressing the impact of artificial intelligence, cyberviolence, and deepfakes on equality, democracy and inclusive societies",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-democracy-04",
-   "date": null,
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "HORIZON-CL2-2027-01-DEMOCRACY-04 · Culture, Creativity and Inclusive Society - 2027 · Deadline 2027-09-23",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-02",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "AI4Creatives Support Platform: embracing a fair AI revolution",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-01-heritage-02",
-   "date": null,
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "HORIZON-CL2-2027-01-HERITAGE-02 · Culture, Creativity and Inclusive Society - 2027 · Deadline 2027-09-23",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-06",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Thermal energy optimisation and waste heat recovery of high energy demand IT rooms in buildings or small edge data centres",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-06",
-   "date": null,
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "HORIZON-CL5-2027-05-D4-06 · BATTERIES and ENERGY · Deadline 2027-09-15",
-   "topics": [
-    "calls",
-    "grid",
-    "memory"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d3-31",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Support to the implementation of an EU policy framework for CO2 transport and storage infrastructure",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d3-31",
-   "date": null,
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "HORIZON-CL5-2027-05-D3-31 · BATTERIES and ENERGY · Deadline 2027-09-15",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -1121,6 +1120,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU0diTEpWYjZlZE94amxpMDBtUE5VWlJ2eUxTUXEtaEVUYlhsb0pzcG51cFhra0FvLWJTcjZ3bEtjTEt3c0ZJZ19nZ19rbUcwZXVnZDFRNDJMTTBkUDEtU0lUSF9US3l2VmNfZnVwUjlCSTBxcFJfcjQ1VjBNd3FueXp3QTBmMFppYWNkT0I2ZVhhZ1hHazVVTFYtZVhNUHU4Z2lyTlZzRHB5SmdRbW4tV1lWVVdod3p3R3Q0ZnNNd0tYc0w0dlItcEptbmkzZjVnc1BlTXBMSmxSSnppQ2lRVzlB?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "JDN",
+   "title": "Les défaillances d'entreprises atteignent un record et touchent de plus en plus de PME",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU0diTEpWYjZlZE94amxpMDBtUE5VWlJ2eUxTUXEtaEVUYlhsb0pzcG51cFhra0FvLWJTcjZ3bEtjTEt3c0ZJZ19nZ19rbUcwZXVnZDFRNDJMTTBkUDEtU0lUSF9US3l2VmNfZnVwUjlCSTBxcFJfcjQ1VjBNd3FueXp3QTBmMFppYWNkT0I2ZVhhZ1hHazVVTFYtZVhNUHU4Z2lyTlZzRHB5SmdRbW4tV1lWVVdod3p3R3Q0ZnNNd0tYc0w0dlItcEptbmkzZjVnc1BlTXBMSmxSSnppQ2lRVzlB?oc=5",
+   "date": "2026-11-30T09:03:25.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
    "source": "Commission · Digital strategy",
    "region": "eu",
@@ -1146,6 +1158,32 @@
    "topics": [
     "calls"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWFdzN0N4SVZRZG5oY1pmYkY3b20tNjJ5UGhWRmJ5RklPaGpBa09Ibk5mRHNKMlozSV9jdVEyRk9lV09VZ3JuNXVMbVNkamt2SkZOaHFHVTd6Y3I4cVJubVhNZnAzNGpLUEtuenhPRFdSY1dncnppLXdCQnREMVpkQlpYV0NWTklSS1hQZkhoQXY5dVI3R1FuUjRIc0cyekI4SWp5N3ZfZnZYNF95Mjdzbm95MFVuMkIzLUZlVVR0WFhuY2swS0RmcXhaWDJNSS1RSG9Zd3h1b01QSUd5UFc3SA?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Serie News",
+   "title": "Capital sur M6 : les bons réflexes face à un faux conseiller bancaire, de l’appel à la contestation",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWFdzN0N4SVZRZG5oY1pmYkY3b20tNjJ5UGhWRmJ5RklPaGpBa09Ibk5mRHNKMlozSV9jdVEyRk9lV09VZ3JuNXVMbVNkamt2SkZOaHFHVTd6Y3I4cVJubVhNZnAzNGpLUEtuenhPRFdSY1dncnppLXdCQnREMVpkQlpYV0NWTklSS1hQZkhoQXY5dVI3R1FuUjRIc0cyekI4SWp5N3ZfZnZYNF95Mjdzbm95MFVuMkIzLUZlVVR0WFhuY2swS0RmcXhaWDJNSS1RSG9Zd3h1b01QSUd5UFc3SA?oc=5",
+   "date": "2026-11-29T08:12:11.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOLU1WcFlraW5OY0hwRTBMbXZfeEVnX2Q2d1dvOFBrR01ON253MTJwejdHZ0VGRFZqcmd0Z2dDRE1QeGFrVFdpWkd5Slg3X0t4WW50Tkl3TVFScVhmWHY1NGlrdUplMzJmeFlWM2oxVHJmODQ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Andlil",
+   "title": "« La Bourse ne finance pas l’économie » : vrai ou faux ?",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOLU1WcFlraW5OY0hwRTBMbXZfeEVnX2Q2d1dvOFBrR01ON253MTJwejdHZ0VGRFZqcmd0Z2dDRE1QeGFrVFdpWkd5Slg3X0t4WW50Tkl3TVFScVhmWHY1NGlrdUplMzJmeFlWM2oxVHJmODQ?oc=5",
+   "date": "2026-11-28T21:37:15.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
@@ -1191,6 +1229,32 @@
    "topics": [
     "calls"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kb01KeWltYmoyNlJlbGJxOUdBLUJfWHBxdV9OV3FKVk5OdWRGam83SkxMVmNfY1dGcGk2ZDVoalVDbzFESHZjYjR2YUNlLU1mUFFfTGpSbV95UHc2NlMzdUU4V0p3bktKUnFzdjhPQ09IUnh1QWtQY01tZw?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Juristique",
+   "title": "SMIC, inflation, récession et NVIDIA : l’actualité économique 2026",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kb01KeWltYmoyNlJlbGJxOUdBLUJfWHBxdV9OV3FKVk5OdWRGam83SkxMVmNfY1dGcGk2ZDVoalVDbzFESHZjYjR2YUNlLU1mUFFfTGpSbV95UHc2NlMzdUU4V0p3bktKUnFzdjhPQ09IUnh1QWtQY01tZw?oc=5",
+   "date": "2026-11-27T15:37:39.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0VUQXBVVlZEVlFsT2gzbnVndFlVeVJUeEZnQVNQWnQxWGpoTUk3c1lyWC01RlV2bktBc2dSaTNoaXFTUlBaNzZGT1dyRWhkQ0RfYXctNC03Q0hWdlZIUFNuQ1ZwMjh4aDZ1UnZpM0VhVWZpS1NqMldwTlhOR1FLdlFpUjZTazMtRTVIVnNIU3I2NDJsZ3VIMmo0MkZtbG9JRnRvblFKeFc1N3RSdGhhdElsS2Q4dTVSNHpCUEVRWnRZV0hKb1E?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "www.weblex.fr",
+   "title": "Communication des données financières des entreprises par la Banque de France : du nouveau",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0VUQXBVVlZEVlFsT2gzbnVndFlVeVJUeEZnQVNQWnQxWGpoTUk3c1lyWC01RlV2bktBc2dSaTNoaXFTUlBaNzZGT1dyRWhkQ0RfYXctNC03Q0hWdlZIUFNuQ1ZwMjh4aDZ1UnZpM0VhVWZpS1NqMldwTlhOR1FLdlFpUjZTazMtRTVIVnNIU3I2NDJsZ3VIMmo0MkZtbG9JRnRvblFKeFc1N3RSdGhhdElsS2Q4dTVSNHpCUEVRWnRZV0hKb1E?oc=5",
+   "date": "2026-11-27T11:59:56.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzVZSDY1c3pQSzNra1VsbnZYYmd5VjcyRXhYSE91d0RPemkzQnoybEstVl9DVHBCN0NCbldJVGNSNENBblpFaENQLWVsSEp2Nm04NldtLVc3N1ZsLWVhdURGQ1J4X243UWp5MkRKZkU4VXFtSHVzLXBFX09UbU1BcXUxdnhJVnExNUJxTDZUdVd4TW5vLTc3UDY5N2dXTUJaVFhkVFNFLU5KV0Z3dmduWtIBtgFBVV95cUxObGdkalk0ZU1BVG1EWlNtQmZfQTNtSkR2QmFLM0dHV2dvYnEtdzEydzFNRnNTTkZHRE9MMmtvZGp0cE1peWVNVHdOQXg1Q0pHT25kTDZQVF91Qld0OGlVWHVnVFJkeHRiT2pPNlllWTRncXdsbHgzdloyclR4cHY1SDE3SnhZajdDblVKTTlkZ05UdTNndVpsc1JwV1NkVVliZXNWTlJyaHp0enFRQ0ZfVnRnQjhaUQ?oc=5",
@@ -1310,6 +1374,19 @@
    "topics": [
     "calls"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFFacHhCMUJXRS1xT1lheHVZVzVHV3d6cmZDeFpvSG5xY0N3RTljSkpDZ3lGc0FSMzhFeHlYS21OQTZUQTFhTlhoLVo0dkhHTmpzcmhPVUxiRUgxT0dKZnhUekpMSGhYVXJiOUtNblVKRzF5RFJITnBCSlhUMjZMRFVNVWRfQVl6?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Planete Business",
+   "title": "Climat des affaires : les entreprises françaises abordent la fin d’année avec prudence",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFFacHhCMUJXRS1xT1lheHVZVzVHV3d6cmZDeFpvSG5xY0N3RTljSkpDZ3lGc0FSMzhFeHlYS21OQTZUQTFhTlhoLVo0dkhHTmpzcmhPVUxiRUgxT0dKZnhUekpMSGhYVXJiOUtNblVKRzF5RFJITnBCSlhUMjZMRFVNVWRfQVl6?oc=5",
+   "date": "2026-11-26T15:39:04.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObU1GVWtXTzRtRmVnVklpODJiVFBadTJseWQ0ckFHTlAyd25tODR2MllUWXEwTm55TTl2T1ZwcGZ3QlBCMXlTWk04WFVlUUZRcGlrRG1udUtLNlhCdzFOejk0UlFwVVdLdmtFM2ZWOHpPZ2dPVVlkWjdFRnVQbTdxdEphVTZtaTVHdGhRbXg5d1l2UjhPTFc5blpOTWdJbnZJR21VR3dRVi1DWmlGMWNoREFSTDZUR2RLVzFOSFllN2Y2ZDYzZXRuWGNNanVtTkJIdUJsY2V5aERFRHZ4Rkk3WVVIZ0pjaktOMU1rYnIxRnRLcG9vSGFQSjIyaGRiX2ZQN2RISnEyXzFmRHJ5MUVodWoxMWQ1R1BpMnF4ZEJQSWFteHJZWUdsY2twWXV1UQ?oc=5",
@@ -1602,6 +1679,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjh0akVXdmxPZXF2QUJjWVV2em9iVHdFYXJFanNvZXpoUDJsT2F0dk1ub1p1S1p4eFQwRnZlbUVpZDg1QjZrTV9hdHhOejE5aFVJeENtWnc0NHN6YmhGYW5WRlZ3WmlUT1lURmk4eEM1SktMekw5OUQ0NFU5aFB6MzZRdkszcWF6QUNlZWk4ZGkzUmJUcFgzRE16cFFlZ012WFU2aUQ1NzVyM3c?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Les Petites Affiches Matot Braine",
+   "title": "Le présent tourmenté n’entame pas l’optimisme de l’économie",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjh0akVXdmxPZXF2QUJjWVV2em9iVHdFYXJFanNvZXpoUDJsT2F0dk1ub1p1S1p4eFQwRnZlbUVpZDg1QjZrTV9hdHhOejE5aFVJeENtWnc0NHN6YmhGYW5WRlZ3WmlUT1lURmk4eEM1SktMekw5OUQ0NFU5aFB6MzZRdkszcWF6QUNlZWk4ZGkzUmJUcFgzRE16cFFlZ012WFU2aUQ1NzVyM3c?oc=5",
+   "date": "2026-11-25T07:10:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer",
    "source": "Y Combinator",
    "region": "intl",
@@ -1744,6 +1834,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yQ0JMX2E2MXZuMHFiRVdmUDhlU2JxQkRNN1lUSk1qOEVzRmRFU2NTS21McTdGZ2RkUE1ldzllemdFY1NvSW10aVpVT2JYZl9tcHlaZU5XWGROa2VORTBJNFA1NXRjZXJqQlRFMHdpRy1nZWJRanlPcS1lVQ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Econostrum.info",
+   "title": "Billets de 5 euros : la Banque de France veut changer la donne",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yQ0JMX2E2MXZuMHFiRVdmUDhlU2JxQkRNN1lUSk1qOEVzRmRFU2NTS21McTdGZ2RkUE1ldzllemdFY1NvSW10aVpVT2JYZl9tcHlaZU5XWGROa2VORTBJNFA1NXRjZXJqQlRFMHdpRy1nZWJRanlPcS1lVQ?oc=5",
+   "date": "2026-11-24T14:03:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
    "source": "Meta",
    "region": "intl",
@@ -1830,6 +1933,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObFd6QnFEN05XdjVtRUN2bnM3NktrVnJmT0MzQ3BnbmNpRHdVemZ5QnVTSGNSYmY1dXJxbFh6VkRCWWc2R0JRVmRVZVZsRDh4SjlwUDAwVHp0dTluaFZyQ1NiN2tlbGVtYWY4VTg3bV9pa3hOYmFGRXJZZGloczJYZXk5bmNQM2RqLXVuMFNaUFJKNFpkSjFLVmU5WlRNcjlqOWRIeWdRYVF0RzEzU000MXJFYVpRSWhLOGhUb2pCWWhoTGx1eFU0eks2NmNsUmthUUNPT1RUWi1Lc2FYTlBDTUoyVGNtT0pLeW1JZGlJU21ib1AtNGxmQjQ1bXM?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Actu.fr",
+   "title": "\"Une femme sur 4 n'a pas de compte bancaire\" : comment la Banque de France agit-elle contre les violences économiques ?",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObFd6QnFEN05XdjVtRUN2bnM3NktrVnJmT0MzQ3BnbmNpRHdVemZ5QnVTSGNSYmY1dXJxbFh6VkRCWWc2R0JRVmRVZVZsRDh4SjlwUDAwVHp0dTluaFZyQ1NiN2tlbGVtYWY4VTg3bV9pa3hOYmFGRXJZZGloczJYZXk5bmNQM2RqLXVuMFNaUFJKNFpkSjFLVmU5WlRNcjlqOWRIeWdRYVF0RzEzU000MXJFYVpRSWhLOGhUb2pCWWhoTGx1eFU0eks2NmNsUmthUUNPT1RUWi1Lc2FYTlBDTUoyVGNtT0pLeW1JZGlJU21ib1AtNGxmQjQ1bXM?oc=5",
+   "date": "2026-11-23T18:00:02.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem",
    "source": "Google Cloud",
    "region": "intl",
@@ -1852,7 +1968,7 @@
    "title": "Data + AI Anywhere: AlloyDB Omni integration with local models",
    "url": "https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/",
    "date": "2026-11-23T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "Open models like Gemma 4 from Google DeepMind are a great option to keep your data local. But how can a local AI model integrate with on-premises data? AlloyDB Omni , Google’s 100% PostgreSQL-compatible database that runs anywhere, now integrates with locally hosted large language models (LLMs). With AlloyDB Omni, you…",
    "topics": [
     "grid",
@@ -1860,6 +1976,19 @@
     "memory",
     "agents"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5tTmhEcU5xTVlMczJjaXc2Y2ljTC1mN1lUVFItYi1qd09GajRVajdsWS1KWHRSaXpRWWVydHJDSkdDSXR2SFZaLVlpanQ0NmFCek9CcC1mek9MZkJhQU9EZFM4dXVpZndPZGwyUUoxSTkzSDBrOXBMY0FjcHVZU013bnpLdGNob05IVHN1R3B1akct?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "La finance pour tous",
+   "title": "L’essor de l’IA dans les entreprises en France",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5tTmhEcU5xTVlMczJjaXc2Y2ljTC1mN1lUVFItYi1qd09GajRVajdsWS1KWHRSaXpRWWVydHJDSkdDSXR2SFZaLVlpanQ0NmFCek9CcC1mek9MZkJhQU9EZFM4dXVpZndPZGwyUUoxSTkzSDBrOXBMY0FjcHVZU013bnpLdGNob05IVHN1R3B1akct?oc=5",
+   "date": "2026-11-23T16:27:47.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls",
@@ -1890,6 +2019,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWo1WGVjX2U5eVVBXy1QdmJWOEcwd0oyZ3ctYmtZTVdjSngtdWxIS0piUnpvWUlSQkdjWjZJa2dNb0hkVnBYZnI4MXBnV2xTSk5RdFRyMER0OWJ5NlRxZGlYc1RYaXVuVk9kQTd0ZkZQTndaZEIxa0pUOFNNMm9PakFtY3dMWklLc1VXaTVncWFmclhyamsyTGZNbzJHQWZIQWNB?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Fiscalonline",
+   "title": "Lingots d’or et succession : le prix obtenu aux enchères prime sur le cours publié par la Banque de France",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWo1WGVjX2U5eVVBXy1QdmJWOEcwd0oyZ3ctYmtZTVdjSngtdWxIS0piUnpvWUlSQkdjWjZJa2dNb0hkVnBYZnI4MXBnV2xTSk5RdFRyMER0OWJ5NlRxZGlYc1RYaXVuVk9kQTd0ZkZQTndaZEIxa0pUOFNNMm9PakFtY3dMWklLc1VXaTVncWFmclhyamsyTGZNbzJHQWZIQWNB?oc=5",
+   "date": "2026-11-23T14:00:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://anr.fr/fr/detail/call/2024?no_cache=1",
    "source": "ANR · appels à projets",
    "region": "fr",
@@ -1917,6 +2059,19 @@
    "topics": []
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSHVNV3FzX0E3TjNUaTFUODBESlNTTjNjNF9qWGRUSHhkRVpXaDBKRk5EdzFqRmU0WTFDb1ExOXJzU1NBaXl1c2xzdmN0bVdhSDhNOVdOUHBBN0FjUjJGV2JRT3JQSk5GMm1VaTZfQjFQTnoyOE1OelhmSm9Ua1VYbnZEOTNSSDN2OEwwaTBFd3U5a2MzMnhWUmlpX3VWZVpYblhDUl9wYncwYnpnQV9lempSSXpaOE93Q29Wc01ldmxqVTRzTXZkZDRjdlJQQmYxVWxV?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Les Echos",
+   "title": "Les gérants lorgnent plus que jamais sur la trésorerie des entreprises",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSHVNV3FzX0E3TjNUaTFUODBESlNTTjNjNF9qWGRUSHhkRVpXaDBKRk5EdzFqRmU0WTFDb1ExOXJzU1NBaXl1c2xzdmN0bVdhSDhNOVdOUHBBN0FjUjJGV2JRT3JQSk5GMm1VaTZfQjFQTnoyOE1OelhmSm9Ua1VYbnZEOTNSSDN2OEwwaTBFd3U5a2MzMnhWUmlpX3VWZVpYblhDUl9wYncwYnpnQV9lempSSXpaOE93Q29Wc01ldmxqVTRzTXZkZDRjdlJQQmYxVWxV?oc=5",
+   "date": "2026-11-23T09:00:30.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
    "source": "OpenAI",
    "region": "intl",
@@ -1931,6 +2086,32 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMWNIVmtPWnpqaFN1UTN1MDFpUU5vbVpUVk91VTh3eHJfdHVNckNjUk9kdWllZkRNMnk0aExVRWFxWXVnZ2lhZkhZa3g3ejluMjY5aXdtbnJEcldCaFdia0JXWTN1NjV0Qlc3bnp4SExwcllmVHBsU2d4ekJQY3AyYlNVUnI5SmZtTzlmQVRGZlRnekxhRlpmbkMzVXdxcG1BQXo3YjU4UWdFSUpKLXRtazUyNVVQWFhZVlBsNkFGZ2dtenFWRmI3ZHFTektockpJMVNvSWJ3?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Presse-citron",
+   "title": "Ce n’est pas une arnaque : 8 millions de Français perdront leur argent s’ils ignorent cet appel de leur banquier",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMWNIVmtPWnpqaFN1UTN1MDFpUU5vbVpUVk91VTh3eHJfdHVNckNjUk9kdWllZkRNMnk0aExVRWFxWXVnZ2lhZkhZa3g3ejluMjY5aXdtbnJEcldCaFdia0JXWTN1NjV0Qlc3bnp4SExwcllmVHBsU2d4ekJQY3AyYlNVUnI5SmZtTzlmQVRGZlRnekxhRlpmbkMzVXdxcG1BQXo3YjU4UWdFSUpKLXRtazUyNVVQWFhZVlBsNkFGZ2dtenFWRmI3ZHFTektockpJMVNvSWJ3?oc=5",
+   "date": "2026-11-23T06:52:57.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkhTRktEZU1YSWZGZzA4ZEQ5aHM5TXpWdm9RaDBHUFo3VXJicE5zYmlJNmdhZjhmVkxuRW1YWm1Xck4wMXRHYXFUTlp3OGt2RXZrNVBXcTktSlcta0xocHNhQjFHNmthcDBOWHpRNVRnbjJXampTTDdmakRlYjJZNThwY1JyMG9uWXp2T05oTDdhYzY4YXVnQjZyWEk4MjllZVFySnFyRHZZNzJnbjlUVzhCVTRQWTVKa1Rxc3IxZmQ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Reda KOHEN",
+   "title": "Cotation Banque de France entreprise : connaître et lire sa note (G4, F2, 5+), la faire réviser et contester ses effets",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkhTRktEZU1YSWZGZzA4ZEQ5aHM5TXpWdm9RaDBHUFo3VXJicE5zYmlJNmdhZjhmVkxuRW1YWm1Xck4wMXRHYXFUTlp3OGt2RXZrNVBXcTktSlcta0xocHNhQjFHNmthcDBOWHpRNVRnbjJXampTTDdmakRlYjJZNThwY1JyMG9uWXp2T05oTDdhYzY4YXVnQjZyWEk4MjllZVFySnFyRHZZNzJnbjlUVzhCVTRQWTVKa1Rxc3IxZmQ?oc=5",
+   "date": "2026-11-23T02:31:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.ecologie.gouv.fr/presse/appel-projets-europeen-life-42-projets-laureats-impliquant-acteurs-francais",
    "source": "Appels à projets",
    "region": "fr",
@@ -1940,7 +2121,7 @@
    "url": "https://www.ecologie.gouv.fr/presse/appel-projets-europeen-life-42-projets-laureats-impliquant-acteurs-francais",
    "date": "2026-11-22T16:00:00.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "",
+   "summary": "Partager sur Facebook Partager sur Linkedin Partager sur X Partager l’adresse de la page par courriel Copier dans le presse-papier La Commission européenne a publié le 19 octobre 2026 les principaux ...",
    "topics": [
     "calls"
    ]
@@ -1959,6 +2140,19 @@
    "topics": [
     "calls"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMblA3TUMzYjNycHNEdy1yQ0VBT3QxLUwzNEpsb25kQ010RUFyVDFtQ3JyY2VLZmpOc3EwbV9UNFQ0bVJ1ZVZ5YXlfSGRoUW1BYWdjMC04UE5CYjV5V0lTNzAxZldFTXBrcVBJ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Ecostylia",
+   "title": "Ils y ont lu, joué, exposé, aimé : enquête sur la vente qui menace la Maison de l’Amérique latine à 80 ans",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMblA3TUMzYjNycHNEdy1yQ0VBT3QxLUwzNEpsb25kQ010RUFyVDFtQ3JyY2VLZmpOc3EwbV9UNFQ0bVJ1ZVZ5YXlfSGRoUW1BYWdjMC04UE5CYjV5V0lTNzAxZldFTXBrcVBJ?oc=5",
+   "date": "2026-11-20T23:25:20.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://blog.cloudflare.com/ruby2shell-waf-protection",
@@ -2078,7 +2272,7 @@
    "title": "Introducing ambient networking for GKE",
    "url": "https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/",
    "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "Network sidecars have a deserved reputation for excessive resource consumption and increased management overhead, especially in a service mesh environment. Today, we are announcing the general availability of ambient networking for Google Kubernetes Engine (GKE). This milestone marks an important evolution in how your…",
    "topics": [
     "inference",
@@ -2094,7 +2288,7 @@
    "title": "DynaPORT modernization on Google Cloud with AlloyDB for PostgreSQL and GKE",
    "url": "https://cloud.google.com/blog/products/databases/dynaport-modernizes-with-alloydb/",
    "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "In global maritime logistics, Marine Ports and Terminals play a significant role in the movement of container and cargo, within and beyond. Marine ports and terminals world-wide use a Terminal Operating System (TOS) which acts as the central nervous system managing port operations 24 hours a day, 365 days a year. A…",
    "topics": [
     "grid",
@@ -2110,7 +2304,7 @@
    "title": "How Spanner Graph detects ads fraud and abuse at Google at multi-billion node scale",
    "url": "https://cloud.google.com/blog/products/databases/how-spanner-graph-detects-google-ads-fraud-and-abuse/",
    "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "Ever wonder how the Google Ads team keeps the massive system stable and online, despite continuous attempts by hackers to take it down? Part of the answer is using Spanner as its core operational and graph database. The Google Ads team uses a central graph-based platform to fight fraud and abuse with batch and…",
    "topics": [
     "bottlenecks",
@@ -2130,7 +2324,7 @@
    "url": "https://www.ecologie.gouv.fr/presse/appel-projets-decarbonation-du-transport-services-maritimes-33-projets-laureats-premiere",
    "date": "2026-11-20T16:00:00.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "",
+   "summary": "Philippe Tabarot, ministre des Transports, Catherine Chabaud, ministre déléguée chargée de la Mer et de la Pêche, et Sébastien Martin, ministre délégué chargé de l'Industrie, ont annoncé les lauréats ...",
    "topics": [
     "calls"
    ]
@@ -2145,6 +2339,19 @@
    "date": "2026-11-20T15:00:00.000Z",
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "MLPerf Endpoints v1.0 measures AI systems the way customers actually use them: through live API endpoints under production-like load. This post explains why a full Pareto frontier beats a single peak score, what is in the v1.0 workload suite, and how to submit, step by step. The post Testing AI Exactly How It’s Used…",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmJqUzVaaVU0bEtlQm5NZ2pjUXFMWGk5ZlowQVB3eVFTVkRPelRLQ2RxdTNPZXk1MlhVUEl6Mk1nSXE2Nlc0TmplWGs4amdfaEFsRGhyaDRsVGJ2OGJGRFctM0xiU3h6SWFUX1c2Zng5TzNpZ3dKbUVUeEgwMHpPcjdZSGdHaE5EZ1ZQb3JXanpaSHVfc2pKZ0dGc2VOQQ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Economie Matin",
+   "title": "Endettement privé : la France atteint 135,1 % du PIB, loin des 104 % de la zone euro",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmJqUzVaaVU0bEtlQm5NZ2pjUXFMWGk5ZlowQVB3eVFTVkRPelRLQ2RxdTNPZXk1MlhVUEl6Mk1nSXE2Nlc0TmplWGs4amdfaEFsRGhyaDRsVGJ2OGJGRFctM0xiU3h6SWFUX1c2Zng5TzNpZ3dKbUVUeEgwMHpPcjdZSGdHaE5EZ1ZQb3JXanpaSHVfc2pKZ0dGc2VOQQ?oc=5",
+   "date": "2026-11-20T10:43:24.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
    "topics": []
   },
   {
@@ -2210,12 +2417,12 @@
    "source": "Appels à projets",
    "region": "fr",
    "kind": "search",
-   "publisher": "lemarin.ouest-france",
+   "publisher": "Le Marin",
    "title": "Appel à projets décarbonation du maritime : découvrez les 33 projets sélectionnés par l’Ademe",
    "url": "https://lemarin.ouest-france.fr/shipping/appel-a-projets-decarbonation-du-maritime-decouvrez-les-33-projets-selectionnes-par-lademe-9674778c-e43c-11f1-9a72-32f9104dab1b",
    "date": "2026-11-19T23:16:00.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "",
+   "summary": "Les ministres des Transports, de la Mer et de l’Industrie ont dévoilé les 33 lauréats retenus par l’Ademe dans le cadre du premier appel à projets pour la décarbonation du maritime, vendredi 20 novemb ...",
    "topics": [
     "calls"
    ]
@@ -2228,7 +2435,7 @@
    "title": "The Blueprint: How Kult built a gaming companion that actually knows your game",
    "url": "https://cloud.google.com/blog/products/gaming/kult-built-a-gaming-companion-with-gemini-that-actually-knows-your-game/",
    "date": "2026-11-19T23:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "Welcome to The Blueprint , our ongoing series where we highlight how Google Cloud customers are tackling unique and common challenges across industries using the latest AI and cloud technologies. We hope to inspire others looking to innovate in their work. Kult is a London-based startup building a companion experience…",
    "topics": [
     "inference",
@@ -2257,7 +2464,7 @@
    "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
    "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
    "date": "2026-11-19T20:00:15.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial systems and Windows PCs. At Microsoft Ignite, the companies are expanding access to Azure virtual machines powered by…",
    "topics": [
     "capacity"
@@ -2286,7 +2493,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-11-19T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -2434,7 +2641,7 @@
    "title": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
    "url": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/",
    "date": "2026-11-18T14:07:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "Starting today, Loblaw is bringing its catalogue to Muse as a partner connector, the first Canadian retailer to do so. Connectors are a big reason Muse can do so much. Canadians can connect their Muse to apps they already use, including Gmail, Google Calendar and Instagram, so it can help them manage email, coordinate…",
    "topics": [
     "agents"
@@ -2463,7 +2670,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -2515,6 +2722,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMjIxMXJwMExTbnNxa0NPbVdRRVNFSlVEbTJnc2U1VTJZSVRBUlBxa1BWNlM1UzBKMV9Xa3RGc2dRbFI4ZG81b0lOVXFRMjdnalhHdGp1dDFYN3dmSTJmcUg2T0ljOTJGcnhYR0lFd2VCY1Nna2hIZ1VwSENlNFZRaTN0NWZEd05SeTlDQnQ3MnRRN3RQZnJDRW1kNGNuNkZreWZEUUpsOTdFSzc4UVNDRTdQNmpQLTJhQWUxanFuZzJsalNrZWw5cUR2bFVQMnhxd0lEX1VrWjBsVlFsa0JKdUdsMmRMcHJVVm9HYU8zSEFmZGtyN2lKVVBPM19IQjQ4M21URnU1cUpsZ2hGREwyRTV1SV9aQ3Jo?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "ici.fr",
+   "title": "Pouvoir d'achat : la Banque de France de la Marne enregistre une hausse de \"8 à 9%\" des dossiers de surendettement",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMjIxMXJwMExTbnNxa0NPbVdRRVNFSlVEbTJnc2U1VTJZSVRBUlBxa1BWNlM1UzBKMV9Xa3RGc2dRbFI4ZG81b0lOVXFRMjdnalhHdGp1dDFYN3dmSTJmcUg2T0ljOTJGcnhYR0lFd2VCY1Nna2hIZ1VwSENlNFZRaTN0NWZEd05SeTlDQnQ3MnRRN3RQZnJDRW1kNGNuNkZreWZEUUpsOTdFSzc4UVNDRTdQNmpQLTJhQWUxanFuZzJsalNrZWw5cUR2bFVQMnhxd0lEX1VrWjBsVlFsa0JKdUdsMmRMcHJVVm9HYU8zSEFmZGtyN2lKVVBPM19IQjQ4M21URnU1cUpsZ2hGREwyRTV1SV9aQ3Jo?oc=5",
+   "date": "2026-11-18T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://solidarites.gouv.fr/appel-projets-snanc-2026-2027-pour-des-environnements-alimentaires-sains-et-durables",
    "source": "Appels à projets",
    "region": "fr",
@@ -2524,7 +2744,7 @@
    "url": "https://solidarites.gouv.fr/appel-projets-snanc-2026-2027-pour-des-environnements-alimentaires-sains-et-durables",
    "date": "2026-11-18T04:00:00.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "",
+   "summary": "L’appel à projets 2026-2027 de la Stratégie nationale pour l’alimentation, la nutrition et le climat (SNANC) est ouvert depuis le 9 novembre 2026. Il vise à accompagner les initiatives en faveur d’une ...",
    "topics": [
     "calls"
    ]
@@ -2675,6 +2895,84 @@
    "topics": [
     "calls"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTd5UTVrZXpvN2podzRRSzlUX3hrZy1pUHRsQmgzQ3RWZDVOeHVSV0xQdldwUkp3MzRrNDFyVW94Z3RkbDlybnRkSDFVMlhPbW1JOGZqVkw1TkRwU21DSUpuVk91eG05UXZNVHFST1FDUURBb0l5cnQ0cXBwSVlFQngwYUNFc3dYSm1ScUdWSUpmbjJjRUViRUtSeUVMazdzYWljVnZpVDhkVHdidkxvVzl3Qm5iYVNwb2gtRnEzbUltRVBwRWlYMG55QQ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "mesinfos",
+   "title": "\"Nous débloquons certaines situations entre les commerçants sinistrés et les banques\"",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTd5UTVrZXpvN2podzRRSzlUX3hrZy1pUHRsQmgzQ3RWZDVOeHVSV0xQdldwUkp3MzRrNDFyVW94Z3RkbDlybnRkSDFVMlhPbW1JOGZqVkw1TkRwU21DSUpuVk91eG05UXZNVHFST1FDUURBb0l5cnQ0cXBwSVlFQngwYUNFc3dYSm1ScUdWSUpmbjJjRUViRUtSeUVMazdzYWljVnZpVDhkVHdidkxvVzl3Qm5iYVNwb2gtRnEzbUltRVBwRWlYMG55QQ?oc=5",
+   "date": "2026-11-17T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ka2JRd2ZELUJqYWhoOFF6T2dDNHhPR3JacFBCcHpqeGdPSU5Fc2hVSE50aDdaNjRzbFloUHphbV93dnE3SWRGa3JnSUNtNy1nRGtpczFyXzdzYWo3UGx4d3lHVE9YUEcyOGZfbDJFaUsxamRkM0ZyaTNB?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "The Big Picture | Marc Endeweld",
+   "title": "Défaillances d’entreprises : le grand tabou",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ka2JRd2ZELUJqYWhoOFF6T2dDNHhPR3JacFBCcHpqeGdPSU5Fc2hVSE50aDdaNjRzbFloUHphbV93dnE3SWRGa3JnSUNtNy1nRGtpczFyXzdzYWo3UGx4d3lHVE9YUEcyOGZfbDJFaUsxamRkM0ZyaTNB?oc=5",
+   "date": "2026-11-17T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLVl1cnpUOWNWUnJzcHhCNmkwbm5ueVQ2X0lXMjlnSkhmR2l6UURsaXJocHVqNTBWcTBxbVZmQVQzR3RaeDZXTXlxTnhHWThVZVl3clZHVmJkeHVjOXpxYXJFb3Uya2xtbWRhOGxUVmJyUGVibXdrTThWd0ZUbG1ZLTRyaHV3UDcwMXhySmJVRkl6UUJ2dExPaWNVOUxzSXFIcVpWSEdtMGdzVXlmanN1WklR?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "JeChange",
+   "title": "Flécher son épargne vers l'industrie française : les placements qui financent des entreprises en France",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLVl1cnpUOWNWUnJzcHhCNmkwbm5ueVQ2X0lXMjlnSkhmR2l6UURsaXJocHVqNTBWcTBxbVZmQVQzR3RaeDZXTXlxTnhHWThVZVl3clZHVmJkeHVjOXpxYXJFb3Uya2xtbWRhOGxUVmJyUGVibXdrTThWd0ZUbG1ZLTRyaHV3UDcwMXhySmJVRkl6UUJ2dExPaWNVOUxzSXFIcVpWSEdtMGdzVXlmanN1WklR?oc=5",
+   "date": "2026-11-17T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMERXYUJQMkFDUUllMDJObWotUnpJenNZcEZHeFlFaWkwZi12Z3RaSFpMLWRXLTkwZ0dWQmFHWTJfWElybDBMNnk5R1p6WFVlWGs4WFNwOVZ2ajhUV19aeXVQZEdMZU1lYUNxV0M0YmlrTHVvVWlheGdIRjVSeGlwUG1ON3J4TmlHM2p1RmZGMHRidkRVbzlfMVV1enRQTmpPV28wTDVZVjVOYThRX29CSXAzWk1pY25FT1VQdWpWTVFMYVFCN2ptUnBsZmV4c2dETzQxbG13WGgyd0YtaDVtaFhsaU5nSmJsWHc?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Figaro",
+   "title": "Plutôt que Mastercard et Visa, la Banque de France appelle les banques à permettre à leurs clients de payer «français»",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMERXYUJQMkFDUUllMDJObWotUnpJenNZcEZHeFlFaWkwZi12Z3RaSFpMLWRXLTkwZ0dWQmFHWTJfWElybDBMNnk5R1p6WFVlWGs4WFNwOVZ2ajhUV19aeXVQZEdMZU1lYUNxV0M0YmlrTHVvVWlheGdIRjVSeGlwUG1ON3J4TmlHM2p1RmZGMHRidkRVbzlfMVV1enRQTmpPV28wTDVZVjVOYThRX29CSXAzWk1pY25FT1VQdWpWTVFMYVFCN2ptUnBsZmV4c2dETzQxbG13WGgyd0YtaDVtaFhsaU5nSmJsWHc?oc=5",
+   "date": "2026-11-17T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPakxXYThrSUdIM0ItUmhYUDJ5YVd2eFVOVE50SGM1ZHZEWkFCcTUtNWJWbmk2RkhsdVZaY0tWajhiejhORTY3MHhxcFpTVEhENmJjSDdIMFBOWFhCTDdnZGNKQW9Jalp0bzZnaEotaUR3NUM2ZEd3aUxHMUR6MHdLNFBDanNUQ1E2S0hqeVpzelZUd0RMdzhuSFJ4emYxNTIyY0NSb0Y3LVVNaUlkY2VkUm16d2R0WFFNb1E?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "frenchweb.fr",
+   "title": "Faux conseiller bancaire : du premier appel au virement, qui pouvait arrêter l’arnaque ?",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPakxXYThrSUdIM0ItUmhYUDJ5YVd2eFVOVE50SGM1ZHZEWkFCcTUtNWJWbmk2RkhsdVZaY0tWajhiejhORTY3MHhxcFpTVEhENmJjSDdIMFBOWFhCTDdnZGNKQW9Jalp0bzZnaEotaUR3NUM2ZEd3aUxHMUR6MHdLNFBDanNUQ1E2S0hqeVpzelZUd0RMdzhuSFJ4emYxNTIyY0NSb0Y3LVVNaUlkY2VkUm16d2R0WFFNb1E?oc=5",
+   "date": "2026-11-17T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeHVybGhINnNFanpQSU1FWjB5MURndFVyd1ZDRU5FMGRqbUNKaFJ2eWl4aXFQbng5VmFHaGhMWEZRUTJsOC1OdTBlWW83aFo3T014ZWhYRTlwb1BRNzhMRHpZOGg1RmFEdHRMU3FWa0tjOXIwQXUtVXdYUzgwRDJ6VmNvbmJnUGhld2Qw?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Sud Ouest",
+   "title": "\"Un bâtiment classé\" : au cœur du chantier de l’ancienne Banque de France à Périgueux",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeHVybGhINnNFanpQSU1FWjB5MURndFVyd1ZDRU5FMGRqbUNKaFJ2eWl4aXFQbng5VmFHaGhMWEZRUTJsOC1OdTBlWW83aFo3T014ZWhYRTlwb1BRNzhMRHpZOGg1RmFEdHRMU3FWa0tjOXIwQXUtVXdYUzgwRDJ6VmNvbmJnUGhld2Qw?oc=5",
+   "date": "2026-11-17T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://www.cncf.io/blog/2026/11/16/your-runtime-security-tool-is-not-your-baseline-silos-dressed-as-autonomy-in-cloud-native-teams",
@@ -2872,6 +3170,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1FnQVhWcUNuQ20wRmZJZVh3YUhvWUFOZ01GdmU5NkhEQ3BxZ216aFlxNVNqVk4wMHVqaUNmaEo1eV9zZ1hTYlltX2RMODRTbFZUUUhNYlJ4akxrYVl4Y19RS3Z2dmtuU2IwdlBQWW9vZUI3ZkhfbWZVb1psb29Fb3VJYUJkNjRBcVphRzlWbFZHLW1oYUs4MF9KMF9STnJGamtZWG5QS2xyMDNhbkpuZFBfci1yNnh6VzcweTd3YTNkdw?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "L'Echo du Mardi",
+   "title": "L’économie régionale résiste malgré un contexte peu optimiste selon la Banque de France",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1FnQVhWcUNuQ20wRmZJZVh3YUhvWUFOZ01GdmU5NkhEQ3BxZ216aFlxNVNqVk4wMHVqaUNmaEo1eV9zZ1hTYlltX2RMODRTbFZUUUhNYlJ4akxrYVl4Y19RS3Z2dmtuU2IwdlBQWW9vZUI3ZkhfbWZVb1psb29Fb3VJYUJkNjRBcVphRzlWbFZHLW1oYUs4MF9KMF9STnJGamtZWG5QS2xyMDNhbkpuZFBfci1yNnh6VzcweTd3YTNkdw?oc=5",
+   "date": "2026-11-16T11:09:37.000Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://openai.com/business/customer-stories/revolut",
    "source": "OpenAI",
    "region": "intl",
@@ -2996,7 +3307,7 @@
    "title": "Siemens and Enexis accelerate expansion of the electricity grid with 800 standardized substations",
    "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-enexis-accelerate-expansion-electricity-grid-800-standardized-substations",
    "date": "2026-11-13T10:38:34.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "Siemens and Enexis accelerate expansion of the electricity grid with 800 standardized substations thomas.kuhnlei… Fri, 11/13/2026 - 10:38 Please use another Browser It looks like you are using a browser that is not fully supported. Please note that there might be constraints on site display and usability. For the best…",
    "topics": [
     "bottlenecks",
@@ -4217,7 +4528,7 @@
    "title": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&nbsp; &nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/hy24-signe-un-accord-en-vue-de-l-acquisition-d-hynamics-avec-edf-pulse-ventures",
    "date": "2026-10-14T10:06:20.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&amp;nbsp; &amp;nbsp; Anonyme Mer 14/10/2026 - 12:06 2026_CP_Hynamics_vdef.pdf 2026_CP_Hynamics_vdef.pdf (262.43 Ko) Hy24, gestionnaire français d’actifs et le plus grand au monde spécialisé dans l’hydrogène bas-carbone ainsi que ses…",
    "topics": [
     "grid"
@@ -4290,7 +4601,7 @@
    "title": "EDF annonce la signature de prêts bancaires pour un montant de 4 milliards d’euros&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-annonce-la-signature-de-prets-bancaires-pour-un-montant-de-4-milliards-d-euros",
    "date": "2026-10-09T16:51:12.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "EDF annonce la signature de prêts bancaires pour un montant de 4 milliards d’euros&amp;nbsp; Anonyme Ven 09/10/2026 - 18:51 CP-EDF-prets-bancaires-10.2026.pdf CP-EDF-prets-bancaires-10.2026.pdf (255.28 Ko) EDF (BBB+ stable S&amp;P / Baa1 stable Moody’s / BBB+ stable Fitch) annonce la signature de prêts bancaires pour…",
    "topics": [
     "grid"
@@ -4331,7 +4642,7 @@
    "title": "Renault Group et le groupe EDF, partenaires pour rendre la voiture électrique plus accessible et plus économique pour les Français",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/renault-group-et-le-groupe-edf-partenaires-pour-rendre-la-voiture-electrique-plus-accessible-et-plus-economique-pour-les-francais",
    "date": "2026-10-08T07:02:59.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
+   "firstSeen": "2026-11-30T18:32:58.992Z",
    "summary": "Renault Group et le groupe EDF, partenaires pour rendre la voiture électrique plus accessible et plus économique pour les Français Anonyme Jeu 08/10/2026 - 09:02 CP Renault Group.pdf CP Renault Group.pdf (354.18 Ko) Renault Group et le groupe EDF unissent leurs forces pour proposer une offre globale associant véhicule…",
    "topics": [
     "grid"
