@@ -85,21 +85,23 @@ async function fetchSedia(feed) {
   const data = await res.json();
   if (!(data.results || []).length) throw new Error(`${feed.urls[0]} → no results (${Object.keys(data).join(",")})`);
   const first = v => Array.isArray(v) ? v[0] : v;
-  const sample = data.results[0].metadata || {};
-  console.log("sedia date fields:", JSON.stringify(Object.fromEntries(Object.entries(sample).filter(([k]) => /date|status|identifier/i.test(k)))).slice(0, 600));
   const items = data.results.map(r => {
     const m = r.metadata || {};
     const id = first(m.identifier) || first(m.callIdentifier);
     const title = first(m.title) || r.summary || id;
-    const start = first(m.startDate) || first(m.openingDate), deadline = first(m.deadlineDate);
     // The API returns offsets like +0200; normalise to +02:00 before parsing.
-    const d = start ? new Date(String(start).replace(/([+-]\d{2})(\d{2})$/, "$1:$2")) : null;
+    const when = v => { const x = v ? new Date(String(v).replace(/([+-]\d{2})(\d{2})$/, "$1:$2")) : null; return x && !isNaN(x) ? x : null; };
+    const opens = when(first(m.startDate)), deadline = when(first(m.deadlineDate));
+    // Item date = when the topic first appeared on the portal (opening dates are often months ahead).
+    const d = when(first(m.esDA_FirstIngestDate)) || (opens && opens <= new Date() ? opens : null);
+    const forthcoming = first(m.status) === "31094501";
+    const day = x => x.toISOString().slice(0, 10);
     return {
       title: text(String(title || "")),
-      summary: [id, first(m.callTitle), deadline ? `Deadline ${String(deadline).slice(0, 10)}` : ""].filter(Boolean).map(String).join(" · "),
+      summary: [forthcoming ? `Forthcoming${opens ? ", opens " + day(opens) : ""}` : "Open", deadline ? `deadline ${day(deadline)}` : "", id].filter(Boolean).map(String).join(" · "),
       publisher: "",
       link: id ? `https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/${encodeURIComponent(String(id).toLowerCase())}` : (r.url || ""),
-      date: d && !isNaN(d) ? d.toISOString() : null
+      date: d ? d.toISOString() : null
     };
   }).filter(i => i.title && /^https?:\/\//.test(i.link) && SEDIA_RELEVANT.test(i.title + " " + i.summary));
   return { url: feed.urls[0], items, force: ["calls"] };
