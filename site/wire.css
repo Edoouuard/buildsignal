@@ -26,4 +26,4 @@
 .macro-wire-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-2);margin-bottom:var(--space-2);color:var(--warm);font-size:.72rem}
 .macro-wire .wire-item{padding:var(--space-2) 0}
 .wire-item.compact h3{font-size:var(--text-sm)}
-@media(max-width:540px){.wire-toolbar{flex-direction:column}.wire-selects{width:100%}.wire-selects .type-filter{flex:1}.wire-selects select{width:100%}}
+@media(max-width:540px){.wire-badge{min-width:7px;width:7px;height:7px;padding:0;margin-left:2px;font-size:0;border-radius:50%;vertical-align:top}.wire-toolbar{flex-direction:column}.wire-selects{width:100%}.wire-selects .type-filter{flex:1}.wire-selects select{width:100%}}
