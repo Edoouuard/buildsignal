@@ -72,12 +72,12 @@ export function topicsFor(item) {
 }
 const keep = (feed, itemTopics) => feed.filter === true ? itemTopics.length > 0 : Array.isArray(feed.filter) ? feed.filter.some(t => itemTopics.includes(t)) : true;
 
-// EU Funding & Tenders portal: open and forthcoming grant topics, newest first.
+// EU Funding & Tenders portal: open grant topics, most recently opened first.
 const SEDIA_RELEVANT = /\b(AI|artificial intelligence|GenAI|digital|data|cloud|edge|semiconductor|chips?|quantum|robot\w*|energy|grid|electricity|battery|batteries|hydrogen|storage|cyber\w*|start-?ups?|SMEs?|scale-?ups?|EIC|innovation|manufacturing|compute|computing|HPC)\b/i;
 async function fetchSedia(feed) {
   const form = new FormData();
   const json = o => new Blob([JSON.stringify(o)], { type: "application/json" });
-  form.append("query", json({ bool: { must: [{ terms: { type: ["1", "2", "8"] } }, { terms: { status: ["31094501", "31094502"] } }] } }));
+  form.append("query", json({ bool: { must: [{ terms: { type: ["1", "2", "8"] } }, { terms: { status: ["31094502"] } }] } }));
   form.append("sort", json({ order: "DESC", field: "startDate" }));
   form.append("languages", json(["en"]));
   const res = await fetch(`${feed.urls[0]}?apiKey=SEDIA&text=***&pageSize=100&pageNumber=1`, { method: "POST", body: form, signal: AbortSignal.timeout(TIMEOUT_MS), headers: { "user-agent": "BuildsignalBot/1.0 (+https://github.com/Edoouuard/buildsignal)", accept: "application/json" } });
@@ -92,18 +92,17 @@ async function fetchSedia(feed) {
     // The API returns offsets like +0200; normalise to +02:00 before parsing.
     const when = v => { const x = v ? new Date(String(v).replace(/([+-]\d{2})(\d{2})$/, "$1:$2")) : null; return x && !isNaN(x) ? x : null; };
     const opens = when(first(m.startDate)), deadline = when(first(m.deadlineDate));
-    // Item date = when the topic first appeared on the portal (opening dates are often months ahead).
-    const d = when(first(m.esDA_FirstIngestDate)) || (opens && opens <= new Date() ? opens : null);
-    const forthcoming = first(m.status) === "31094501";
+    // Item date = the day the call opened for submissions.
+    const d = opens && opens <= new Date() ? opens : null;
     const day = x => x.toISOString().slice(0, 10);
     return {
       title: text(String(title || "")),
-      summary: [forthcoming ? `Forthcoming${opens ? ", opens " + day(opens) : ""}` : "Open", deadline ? `deadline ${day(deadline)}` : "", id].filter(Boolean).map(String).join(" · "),
+      summary: ["Open call", deadline ? `deadline ${day(deadline)}` : "", id].filter(Boolean).map(String).join(" · "),
       publisher: "",
       link: id ? `https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/${encodeURIComponent(String(id).toLowerCase())}` : (r.url || ""),
       date: d ? d.toISOString() : null
     };
-  }).filter(i => i.title && /^https?:\/\//.test(i.link) && SEDIA_RELEVANT.test(i.title + " " + i.summary));
+  }).filter(i => i.title && i.date && /^https?:\/\//.test(i.link) && SEDIA_RELEVANT.test(i.title + " " + i.summary));
   return { url: feed.urls[0], items, force: ["calls"] };
 }
 
@@ -139,7 +138,7 @@ async function main() {
   const byUrl = new Map();
   for (const i of previous.items || []) {
     const feed = feedByName.get(i.source);
-    if (!feed) continue;
+    if (!feed || (feed.type === "sedia" && !i.date)) continue;
     const t = [...new Set([...(feed.type === "sedia" ? ["calls"] : []), ...topicsFor(i)])];
     if (!keep(feed, t)) continue;
     byUrl.set(i.id, { ...i, region: feed.region || "intl", topics: t });

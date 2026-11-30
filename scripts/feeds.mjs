@@ -4,7 +4,7 @@
 //   "search" = a Google News query (each item keeps its real publisher).
 // filter: true keeps only items that match at least one topic; an array keeps only items matching one of those topics.
 // urls: tried in order; the first one that returns a parsable feed wins.
-// type: "sedia" = EU Funding & Tenders search API (open and forthcoming calls) instead of RSS.
+// type: "sedia" = EU Funding & Tenders search API (calls currently open, dated by opening day) instead of RSS.
 // Search feeds try Bing News first; Google News rejects requests from GitHub's servers.
 // Not watched because they publish no reachable feed or block automated readers (checked Nov 2026): Anthropic, ARPA-E,
 // FERC, IEA, CRE, RTE, Bpifrance, ADEME, Les Echos, L'Usine Nouvelle, Commission press corner,
