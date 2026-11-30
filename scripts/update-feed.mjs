@@ -33,13 +33,14 @@ const atomLink = block => {
 };
 const clip = (s, n) => s.length > n ? s.slice(0, s.lastIndexOf(" ", n) > n * 0.6 ? s.lastIndexOf(" ", n) : n).replace(/[,;:.\s]+$/, "") + "…" : s;
 
-export function parseFeed(xml) {
+export function parseFeed(xml, base = "") {
   const isAtom = /<feed[\s>]/i.test(xml) && !/<rss[\s>]/i.test(xml);
   const blocks = [...xml.matchAll(isAtom ? /<entry\b[\s\S]*?<\/entry>/gi : /<item\b[\s\S]*?<\/item>/gi)].map(m => m[0]);
   return blocks.map(b => {
     const title = text(tag(b, ["title"]));
     let link = isAtom ? atomLink(b) : text(tag(b, ["link"])) || atomLink(b);
-    if (!link) { const g = text(tag(b, ["guid"])); if (/^https?:\/\//.test(g)) link = g; }
+    if (!link) { const g = text(tag(b, ["guid", "id"])); if (/^https?:\/\//.test(g)) link = g; }
+    if (link && base) { try { link = new URL(link.trim(), base).toString(); } catch {} }
     const rawDate = text(tag(b, ["pubDate", "published", "dc:date", "updated", "date"]));
     const summary = text(tag(b, ["description", "summary", "content:encoded", "content"]));
     const d = rawDate ? new Date(rawDate) : null;
@@ -72,8 +73,10 @@ async function fetchFeed(feed) {
         headers: { "user-agent": "BuildsignalBot/1.0 (+https://github.com/Edoouuard/buildsignal)", accept: "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5" }
       });
       if (!res.ok) { errors.push(`${url} → HTTP ${res.status}`); continue; }
-      const items = parseFeed(await res.text());
-      if (!items.length) { errors.push(`${url} → no items`); continue; }
+      const body = await res.text();
+      const xmlBase = (body.match(/<feed\b[^>]*xml:base=["']([^"']+)["']/i) || [])[1];
+      const items = parseFeed(body, xmlBase ? new URL(xmlBase, url).toString() : url);
+      if (!items.length) { errors.push(`${url} → no items (${res.headers.get("content-type") || "unknown type"}: ${body.slice(0, 60).replace(/\s+/g, " ")})`); continue; }
       return { url, items };
     } catch (e) { errors.push(`${url} → ${e.name === "TimeoutError" ? "timeout" : e.message}`); }
   }

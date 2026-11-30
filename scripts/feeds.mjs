@@ -2,14 +2,13 @@
 // kind: "primary" = the organization's own publication; "press" = trade or news coverage.
 // filter: true keeps only items that match at least one radar topic (for broad, high-volume feeds).
 // urls: tried in order; the first one that returns a parsable feed wins.
+// Not watched because they publish no reachable feed (checked Nov 2026): Anthropic, ARPA-E, FERC, IEA.
 
 export const feeds = [
   // Founding and indexed sources
   { name: "Y Combinator", kind: "primary", urls: ["https://www.ycombinator.com/blog/rss/"] },
-  { name: "Anthropic", kind: "primary", urls: ["https://www.anthropic.com/news/rss.xml", "https://www.anthropic.com/rss.xml"] },
   { name: "OpenAI", kind: "primary", filter: true, urls: ["https://openai.com/news/rss.xml", "https://openai.com/blog/rss.xml"] },
   { name: "NLnet", kind: "primary", urls: ["https://nlnet.nl/feed.atom", "https://nlnet.nl/news/feed.rss"] },
-  { name: "ARPA-E", kind: "primary", urls: ["https://arpa-e.energy.gov/news-and-media/press-releases/rss.xml", "https://arpa-e.energy.gov/rss.xml"] },
   { name: "Google", kind: "primary", filter: true, urls: ["https://blog.google/rss/"] },
   { name: "Google Cloud", kind: "primary", filter: true, urls: ["https://cloudblog.withgoogle.com/rss/"] },
   { name: "Microsoft", kind: "primary", filter: true, urls: ["https://blogs.microsoft.com/feed/"] },
@@ -31,9 +30,7 @@ export const feeds = [
   { name: "TrendForce", kind: "press", filter: true, urls: ["https://www.trendforce.com/news/feed/"] },
 
   // New sources: grid, energy and data-center coverage behind the radar theses
-  { name: "FERC", kind: "primary", urls: ["https://www.ferc.gov/news-events/news/rss.xml", "https://www.ferc.gov/rss.xml"] },
   { name: "U.S. Department of Energy", kind: "primary", filter: true, urls: ["https://www.energy.gov/rss/newsroom.xml", "https://www.energy.gov/rss.xml"] },
-  { name: "IEA", kind: "primary", filter: true, urls: ["https://www.iea.org/api/rss/news", "https://www.iea.org/rss/news.xml"] },
   { name: "Utility Dive", kind: "press", filter: true, urls: ["https://www.utilitydive.com/feeds/news/"] },
   { name: "DatacenterDynamics", kind: "press", filter: true, urls: ["https://www.datacenterdynamics.com/en/rss/"] },
   { name: "SemiAnalysis", kind: "press", urls: ["https://semianalysis.com/feed/", "https://www.semianalysis.com/feed"] },
