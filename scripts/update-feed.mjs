@@ -41,9 +41,11 @@ export function parseFeed(xml, base = "") {
     let link = isAtom ? atomLink(b) : text(tag(b, ["link"])) || atomLink(b);
     if (!link) { const g = text(tag(b, ["guid", "id"])); if (/^https?:\/\//.test(g)) link = g; }
     if (link && base) { try { link = new URL(link.trim(), base).toString(); } catch {} }
+    // Bing News wraps article links in a redirect; keep the publisher's URL.
+    if (/bing\.com\/news\/apiclick/i.test(link)) { try { link = new URL(link).searchParams.get("url") || link; } catch {} }
     const rawDate = text(tag(b, ["pubDate", "published", "dc:date", "updated", "date"]));
     const summary = text(tag(b, ["description", "summary", "content:encoded", "content"]));
-    const publisher = text(tag(b, ["source"]));
+    const publisher = text(tag(b, ["source", "News:Source"]));
     const d = rawDate ? new Date(rawDate) : null;
     let t = title;
     if (publisher && t.endsWith(" - " + publisher)) t = t.slice(0, -(publisher.length + 3));
@@ -70,7 +72,38 @@ export function topicsFor(item) {
 }
 const keep = (feed, itemTopics) => feed.filter === true ? itemTopics.length > 0 : Array.isArray(feed.filter) ? feed.filter.some(t => itemTopics.includes(t)) : true;
 
+// EU Funding & Tenders portal: open and forthcoming grant topics, newest first.
+const SEDIA_RELEVANT = /\b(AI|artificial intelligence|GenAI|digital|data|cloud|edge|semiconductor|chips?|quantum|robot\w*|energy|grid|electricity|battery|batteries|hydrogen|storage|cyber\w*|start-?ups?|SMEs?|scale-?ups?|EIC|innovation|manufacturing|compute|computing|HPC)\b/i;
+async function fetchSedia(feed) {
+  const form = new FormData();
+  const json = o => new Blob([JSON.stringify(o)], { type: "application/json" });
+  form.append("query", json({ bool: { must: [{ terms: { type: ["1", "2", "8"] } }, { terms: { status: ["31094501", "31094502"] } }] } }));
+  form.append("sort", json({ order: "DESC", field: "startDate" }));
+  form.append("languages", json(["en"]));
+  const res = await fetch(`${feed.urls[0]}?apiKey=SEDIA&text=***&pageSize=100&pageNumber=1`, { method: "POST", body: form, signal: AbortSignal.timeout(TIMEOUT_MS), headers: { "user-agent": "BuildsignalBot/1.0 (+https://github.com/Edoouuard/buildsignal)", accept: "application/json" } });
+  if (!res.ok) throw new Error(`${feed.urls[0]} → HTTP ${res.status}`);
+  const data = await res.json();
+  if (!(data.results || []).length) throw new Error(`${feed.urls[0]} → no results (${Object.keys(data).join(",")})`);
+  const first = v => Array.isArray(v) ? v[0] : v;
+  const items = data.results.map(r => {
+    const m = r.metadata || {};
+    const id = first(m.identifier) || first(m.callIdentifier);
+    const title = first(m.title) || r.summary || id;
+    const start = first(m.startDate), deadline = first(m.deadlineDate);
+    const d = start ? new Date(start) : null;
+    return {
+      title: text(String(title || "")),
+      summary: [id, first(m.callTitle), deadline ? `Deadline ${String(deadline).slice(0, 10)}` : ""].filter(Boolean).map(String).join(" · "),
+      publisher: "",
+      link: id ? `https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/${encodeURIComponent(String(id).toLowerCase())}` : (r.url || ""),
+      date: d && !isNaN(d) ? d.toISOString() : null
+    };
+  }).filter(i => i.title && /^https?:\/\//.test(i.link) && SEDIA_RELEVANT.test(i.title + " " + i.summary));
+  return { url: feed.urls[0], items, force: ["calls"] };
+}
+
 async function fetchFeed(feed) {
+  if (feed.type === "sedia") return fetchSedia(feed);
   const errors = [];
   for (const url of feed.urls) {
     try {
@@ -100,7 +133,7 @@ async function main() {
 
   const results = await Promise.all(feeds.map(async feed => {
     try {
-      const { url, items } = await fetchFeed(feed);
+      const { url, items, force = [] } = await fetchFeed(feed);
       let added = 0, kept = 0;
       for (const it of items) {
         const id = canonical(it.link);
@@ -109,7 +142,7 @@ async function main() {
         const firstSeen = known?.firstSeen || now.toISOString();
         const effective = date || firstSeen;
         if (effective < cutoff) continue;
-        const itemTopics = topicsFor(it);
+        const itemTopics = [...new Set([...force, ...topicsFor(it)])];
         if (!keep(feed, itemTopics)) continue;
         kept++;
         if (!known) added++;
