@@ -85,6 +85,8 @@ async function fetchSedia(feed) {
   const data = await res.json();
   if (!(data.results || []).length) throw new Error(`${feed.urls[0]} → no results (${Object.keys(data).join(",")})`);
   const first = v => Array.isArray(v) ? v[0] : v;
+  const sample = data.results[0].metadata || {};
+  console.log("sedia date fields:", JSON.stringify(Object.fromEntries(Object.entries(sample).filter(([k]) => /date|status|identifier/i.test(k)))).slice(0, 600));
   const items = data.results.map(r => {
     const m = r.metadata || {};
     const id = first(m.identifier) || first(m.callIdentifier);
