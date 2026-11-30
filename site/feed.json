@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:13:56.799Z",
+ "updated": "2026-11-30T18:15:55.991Z",
  "keepDays": 90,
  "topics": {
   "grid": "Grid connection",
@@ -16,14 +16,7 @@
    "feed": "https://www.ycombinator.com/blog/rss/",
    "ok": true,
    "items": 14,
-   "added": 14
-  },
-  {
-   "name": "Anthropic",
-   "kind": "primary",
-   "feed": "https://www.anthropic.com/news/rss.xml",
-   "ok": false,
-   "error": "https://www.anthropic.com/news/rss.xml → HTTP 404; https://www.anthropic.com/rss.xml → HTTP 404"
+   "added": 0
   },
   {
    "name": "OpenAI",
@@ -31,21 +24,15 @@
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
    "items": 69,
-   "added": 69
+   "added": 44
   },
   {
    "name": "NLnet",
    "kind": "primary",
    "feed": "https://nlnet.nl/feed.atom",
-   "ok": false,
-   "error": "https://nlnet.nl/feed.atom → no items; https://nlnet.nl/news/feed.rss → HTTP 404"
-  },
-  {
-   "name": "ARPA-E",
-   "kind": "primary",
-   "feed": "https://arpa-e.energy.gov/news-and-media/press-releases/rss.xml",
-   "ok": false,
-   "error": "https://arpa-e.energy.gov/news-and-media/press-releases/rss.xml → HTTP 404; https://arpa-e.energy.gov/rss.xml → HTTP 404"
+   "ok": true,
+   "items": 10,
+   "added": 10
   },
   {
    "name": "Google",
@@ -53,7 +40,7 @@
    "feed": "https://blog.google/rss/",
    "ok": true,
    "items": 2,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Google Cloud",
@@ -61,7 +48,7 @@
    "feed": "https://cloudblog.withgoogle.com/rss/",
    "ok": true,
    "items": 20,
-   "added": 20
+   "added": 0
   },
   {
    "name": "Microsoft",
@@ -69,7 +56,7 @@
    "feed": "https://blogs.microsoft.com/feed/",
    "ok": true,
    "items": 3,
-   "added": 3
+   "added": 0
   },
   {
    "name": "AWS",
@@ -77,7 +64,7 @@
    "feed": "https://aws.amazon.com/blogs/aws/feed/",
    "ok": true,
    "items": 10,
-   "added": 10
+   "added": 0
   },
   {
    "name": "Cloudflare",
@@ -85,7 +72,7 @@
    "feed": "https://blog.cloudflare.com/rss/",
    "ok": true,
    "items": 9,
-   "added": 9
+   "added": 0
   },
   {
    "name": "Meta",
@@ -93,7 +80,7 @@
    "feed": "https://about.fb.com/feed/",
    "ok": true,
    "items": 3,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Apple",
@@ -101,7 +88,7 @@
    "feed": "https://www.apple.com/newsroom/rss-feed.rss",
    "ok": true,
    "items": 1,
-   "added": 1
+   "added": 0
   },
   {
    "name": "NVIDIA",
@@ -109,7 +96,7 @@
    "feed": "https://nvidianews.nvidia.com/releases.xml",
    "ok": true,
    "items": 12,
-   "added": 12
+   "added": 0
   },
   {
    "name": "AMD",
@@ -117,7 +104,7 @@
    "feed": "https://ir.amd.com/news-events/press-releases/rss",
    "ok": true,
    "items": 1,
-   "added": 1
+   "added": 0
   },
   {
    "name": "PyTorch Foundation",
@@ -125,7 +112,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 10
+   "added": 0
   },
   {
    "name": "CNCF",
@@ -133,7 +120,7 @@
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
    "items": 2,
-   "added": 2
+   "added": 0
   },
   {
    "name": "MLCommons",
@@ -141,7 +128,7 @@
    "feed": "https://mlcommons.org/feed/",
    "ok": true,
    "items": 12,
-   "added": 12
+   "added": 0
   },
   {
    "name": "Mozilla Foundation",
@@ -156,14 +143,15 @@
    "kind": "primary",
    "feed": "https://bostondynamics.com/feed/",
    "ok": false,
-   "error": "https://bostondynamics.com/feed/ → no items"
+   "error": "https://bostondynamics.com/feed/ → no items (application/rss+xml; charset=UTF-8: <?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xm)"
   },
   {
    "name": "PJM",
    "kind": "primary",
    "feed": "https://insidelines.pjm.com/feed/",
-   "ok": false,
-   "error": "https://insidelines.pjm.com/feed/ → no items"
+   "ok": true,
+   "items": 10,
+   "added": 10
   },
   {
    "name": "RMI",
@@ -179,7 +167,7 @@
    "feed": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 3,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Bank of England",
@@ -198,26 +186,12 @@
    "added": 0
   },
   {
-   "name": "FERC",
-   "kind": "primary",
-   "feed": "https://www.ferc.gov/news-events/news/rss.xml",
-   "ok": false,
-   "error": "https://www.ferc.gov/news-events/news/rss.xml → HTTP 403; https://www.ferc.gov/rss.xml → HTTP 403"
-  },
-  {
    "name": "U.S. Department of Energy",
    "kind": "primary",
    "feed": "https://www.energy.gov/rss/newsroom.xml",
    "ok": true,
    "items": 5,
-   "added": 5
-  },
-  {
-   "name": "IEA",
-   "kind": "primary",
-   "feed": "https://www.iea.org/api/rss/news",
-   "ok": false,
-   "error": "https://www.iea.org/api/rss/news → HTTP 404; https://www.iea.org/rss/news.xml → HTTP 403"
+   "added": 0
   },
   {
    "name": "Utility Dive",
@@ -225,7 +199,7 @@
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
    "items": 10,
-   "added": 10
+   "added": 0
   },
   {
    "name": "DatacenterDynamics",
@@ -233,7 +207,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 14,
-   "added": 14
+   "added": 0
   },
   {
    "name": "SemiAnalysis",
@@ -249,7 +223,7 @@
    "feed": "https://techcrunch.com/category/startups/feed/",
    "ok": true,
    "items": 4,
-   "added": 4
+   "added": 0
   }
  ],
  "items": [
@@ -602,6 +576,21 @@
    "topics": []
   },
   {
+   "id": "https://nlnet.nl/news/2026/20261126-email.html",
+   "source": "NLnet",
+   "kind": "primary",
+   "title": "Digital Autonomy Series: Taking Back Email",
+   "url": "https://nlnet.nl/news/2026/20261126-email.html",
+   "date": "2026-11-26T00:00:00.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "The fourth installment of our article series on digital autonomy is titled: Taking Email Back: How New Open Source Mail Servers and Clients Make Self-Hosting Practical Again. Author Jeffrey A. McGuire interviewed Stalwart's Mauro De Gennaro, Aerogramme's Quentin Dufour and Armaël Guéneau, and Parula's Ben Bucksch. You…",
+   "topics": [
+    "grid",
+    "capacity",
+    "memory"
+   ]
+  },
+  {
    "id": "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin",
    "source": "PyTorch Foundation",
    "kind": "primary",
@@ -729,6 +718,20 @@
    "summary": "Daniel Zeltser left Duke to join Beacon Health as its first engineer hire, building AI agents that keep patient care from falling through the cracks.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://nlnet.nl/news/2026/20261125-fediversity-projects.html",
+   "source": "NLnet",
+   "kind": "primary",
+   "title": "NGI Fediversity Outcomes of Final Open Call",
+   "url": "https://nlnet.nl/news/2026/20261125-fediversity-projects.html",
+   "date": "2026-11-25T00:00:00.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "SELinux-Nix — Linux kernel security mechanism for supporting access control policies",
+   "topics": [
+    "agents",
+    "calls"
    ]
   },
   {
@@ -867,6 +870,19 @@
    ]
   },
   {
+   "id": "https://nlnet.nl/news/2026/20261124-taler-projects.html",
+   "source": "NLnet",
+   "kind": "primary",
+   "title": "NGI Taler Fund awards final grantee",
+   "url": "https://nlnet.nl/news/2026/20261124-taler-projects.html",
+   "date": "2026-11-24T00:00:00.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "Interledger interoperability inquiry — Investigate synergy between Interledger and GNU Taler",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
    "source": "TechCrunch",
    "kind": "press",
@@ -877,6 +893,19 @@
    "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://insidelines.pjm.com/pjm-announces-governmental-and-member-services-leadership-changes",
+   "source": "PJM",
+   "kind": "primary",
+   "title": "PJM Announces Governmental and Member Services Leadership Changes",
+   "url": "https://insidelines.pjm.com/pjm-announces-governmental-and-member-services-leadership-changes/",
+   "date": "2026-11-23T18:31:53.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "PJM Interconnection and CEO David Mills today announced leadership changes in Governmental and Member Services under Asim Z. Haque, Executive Vice President, Governmental and Member Services. Jason Stanek, previously Executive Director, Governmental Services, has been named vice president, Federal Policy, effective…",
+   "topics": [
+    "grid"
    ]
   },
   {
@@ -1245,6 +1274,19 @@
    ]
   },
   {
+   "id": "https://insidelines.pjm.com/pjm-board-approves-transmission-project-changes-to-support-grid-reliability-2",
+   "source": "PJM",
+   "kind": "primary",
+   "title": "PJM Board Approves Transmission Project Changes to Support Grid Reliability",
+   "url": "https://insidelines.pjm.com/pjm-board-approves-transmission-project-changes-to-support-grid-reliability-2/",
+   "date": "2026-11-18T18:56:18.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "The PJM Board of Managers has authorized changes in scope and cost to some baseline projects in its Regional Transmission Expansion Plan (RTEP) to help provide the most efficient, economical and reliable supply of power for the 67 million people PJM serves across 13 states and the District of Columbia. The most…",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
    "id": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
    "source": "U.S. Department of Energy",
    "kind": "primary",
@@ -1403,6 +1445,45 @@
    "summary": "A deadline creates pressure, and a team decides to solve its part of the problem directly. I once saw this play out in a Kubernetes security initiative. The team had capable engineers, a clear objective and...",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://nlnet.nl/news/2026/20261117-technology-assessor.html",
+   "source": "NLnet",
+   "kind": "primary",
+   "title": "Job opening: NLnet is looking for a Technology Assessor",
+   "url": "https://nlnet.nl/news/2026/20261117-technology-assessor.html",
+   "date": "2026-11-17T00:00:00.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "NLnet is looking for an enthusiastic, knowledgeable and people oriented technology assessor (junior or senior). For you, libre technology is a labour of love. If so, this is a unique opportunity to take things one level up. As assessor, you have a critical role at the cutting edge of free and open source software &…",
+   "topics": [
+    "memory"
+   ]
+  },
+  {
+   "id": "https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half",
+   "source": "PJM",
+   "kind": "primary",
+   "title": "PJM Plan Would Cut Interconnection Process Time in Half",
+   "url": "https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/",
+   "date": "2026-11-16T22:24:16.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "PJM has developed a new process designed to cut in half the time it takes to study new power generation and transmission service for large electricity users, including data centers. The Fast Energization process reduces projected timelines from two years to one and addresses the ongoing shortfall in new generation…",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://insidelines.pjm.com/pjm-proposes-new-rules-to-protect-grid-reliability-as-data-center-demand-grows",
+   "source": "PJM",
+   "kind": "primary",
+   "title": "PJM Proposes New Rules to Protect Grid Reliability as Data Center Demand Grows",
+   "url": "https://insidelines.pjm.com/pjm-proposes-new-rules-to-protect-grid-reliability-as-data-center-demand-grows/",
+   "date": "2026-11-16T21:31:15.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "A PJM proposal to FERC aims to ensure that data centers and other large computational loads remain connected to the grid and do not contribute to significant, unexpected load transfer events during transmission disturbances. The proposal, filed Monday, Nov. 16., arrives on the heels of several such events in the PJM…",
+   "topics": [
+    "grid"
    ]
   },
   {
@@ -1675,6 +1756,20 @@
    ]
   },
   {
+   "id": "https://insidelines.pjm.com/pjm-accepts-first-expedited-interconnection-track-projects",
+   "source": "PJM",
+   "kind": "primary",
+   "title": "PJM Accepts Fourth Expedited Interconnection Track Project",
+   "url": "https://insidelines.pjm.com/pjm-accepts-first-expedited-interconnection-track-projects/",
+   "date": "2026-11-10T18:27:23.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "PJM has accepted a fourth project in a new, temporary process designed to get large generation resources online quickly to address the urgent growth in demand for electricity. In October, PJM accepted the first three proposals: two battery storage projects and one natural gas generator upgrade with more than 2,100 MW…",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
+  {
    "id": "https://pytorch.org/blog/optimizing-muse-spark-open-on-tpu-v7-with-sglang-torchtpu",
    "source": "PyTorch Foundation",
    "kind": "primary",
@@ -1779,6 +1874,20 @@
    ]
   },
   {
+   "id": "https://insidelines.pjm.com/pjm-winter-outlook-power-supplies-available-to-serve-expected-cold-weather-conditions",
+   "source": "PJM",
+   "kind": "primary",
+   "title": "PJM Winter Outlook: Power Supplies Available to Serve Expected Cold Weather Conditions",
+   "url": "https://insidelines.pjm.com/pjm-winter-outlook-power-supplies-available-to-serve-expected-cold-weather-conditions/",
+   "date": "2026-11-05T16:57:04.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "PJM expects to have sufficient resources to reliably meet electricity demand this winter under expected conditions, though reserve margins continue to tighten as demand outpaces new power supplies. PJM, the grid operator for 13 states and the District of Columbia, expects to have 182,426 MW of operational capacity to…",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
+  {
    "id": "https://openai.com/index/introducing-gpt-6-cyber",
    "source": "OpenAI",
    "kind": "primary",
@@ -1828,6 +1937,22 @@
    "summary": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://nlnet.nl/news/2026/20261103-call.html",
+   "source": "NLnet",
+   "kind": "primary",
+   "title": "Apply for funding before January 3rd 2027",
+   "url": "https://nlnet.nl/news/2026/20261103-call.html",
+   "date": "2026-11-03T00:00:00.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "Deadline for submission: January 3 rd 2027, 12.00 (noon) CET. Submit a proposal Do you have a valuable idea in the area of digital commons and networked technology, that will contribute towards achieving a more open information society and serves as a building block for an open internet stack? Could you use financial…",
+   "topics": [
+    "grid",
+    "capacity",
+    "agents",
+    "calls"
    ]
   },
   {
@@ -2014,6 +2139,20 @@
    ]
   },
   {
+   "id": "https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal",
+   "source": "PJM",
+   "kind": "primary",
+   "title": "PJM Files Amended Reliability Backstop Proposal",
+   "url": "https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/",
+   "date": "2026-10-29T21:32:51.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "PJM filed an amended proposal to FERC with the goal of commencing a Reliability Backstop Procurement on March 1, 2027. Central to Thursday’s filing are modifications to three elements of the original filing: the method for determining the cost allocation for Reliability Backstop charges, LSE credit requirements and LSE…",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
+  {
    "id": "https://mlcommons.org/2026/10/introducing-candela",
    "source": "MLCommons",
    "kind": "primary",
@@ -2058,6 +2197,17 @@
    "topics": [
     "agents"
    ]
+  },
+  {
+   "id": "https://nlnet.nl/news/2026/20261029-webinar-LLM-generated-code.html",
+   "source": "NLnet",
+   "kind": "primary",
+   "title": "Watch the Recording of the Webinar Copyrightability of LLM-generated code",
+   "url": "https://nlnet.nl/news/2026/20261029-webinar-LLM-generated-code.html",
+   "date": "2026-10-29T00:00:00.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "Today we had a lively session about copyright and free software licensing in the age of generative AI. Gabriel Ku Wei Bin, Legal Programme Manager at the Free Software Foundation Europe , shared his knowledge about legal questions arising from the use of LLMs in the creation of Free Software. Gabriel explained the…",
+   "topics": []
   },
   {
    "id": "https://blogs.microsoft.com/blog/2026/10/28/introducing-the-microsoft-copilot-harness-unlocking-the-potential-of-truly-multi-model-agentic-work",
@@ -2136,6 +2286,19 @@
    ]
   },
   {
+   "id": "https://insidelines.pjm.com/pjm-ferc-focus-on-large-load-challenges-at-tech-conference",
+   "source": "PJM",
+   "kind": "primary",
+   "title": "PJM, FERC Focus on Large Load Challenges at Tech Conference",
+   "url": "https://insidelines.pjm.com/pjm-ferc-focus-on-large-load-challenges-at-tech-conference/",
+   "date": "2026-10-22T20:01:54.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "PJM joined industry leaders Wednesday to discuss the novel and significant operating and planning challenges associated with the accelerating growth and energy use patterns of data centers. Mounting supply concerns caused by the demand growth from these large load customers, combined with the lag in development of new…",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
    "id": "https://www.ycombinator.com/blog/how-vin-bui-became-engineer-1-at-nowadays-and-started-treating-it-like-his-own-company",
    "source": "Y Combinator",
    "kind": "primary",
@@ -2145,6 +2308,20 @@
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "Vin found Nowadays on Work at a Startup, saw a codebase he could fix, and joined as the first engineer. Now he builds AI voice tools and mentors the team.",
    "topics": []
+  },
+  {
+   "id": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+   "source": "NLnet",
+   "kind": "primary",
+   "title": "NLnet Publishes More Stringent Generative AI Policy",
+   "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+   "date": "2026-10-20T00:00:00.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "NLnet has published a new version of its generative AI policy (version 2.0). The revised policy is more restrictive than prior versions, stemming from the foundation's practical experience with thousands of applications processed since the previous policy was published. Generative AI can no longer be used for writing…",
+   "topics": [
+    "agents",
+    "calls"
+   ]
   },
   {
    "id": "https://www.ycombinator.com/blog/how-ryder-kemper-became-employee-7-at-corgi-insurance-and-never-left-san-francisco",
@@ -2158,6 +2335,19 @@
    "topics": []
   },
   {
+   "id": "https://insidelines.pjm.com/first-gridadvance-summit-explores-applying-ai-to-the-rto",
+   "source": "PJM",
+   "kind": "primary",
+   "title": "First GridAdvance Summit Explores Applying AI to the RTO",
+   "url": "https://insidelines.pjm.com/first-gridadvance-summit-explores-applying-ai-to-the-rto/",
+   "date": "2026-10-19T16:33:44.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "Innovation will play a critical role in building the capabilities, processes and solutions we need to meet the demands of the new industrial revolution driven by artificial intelligence. Last Thursday, industry and engineering experts gathered at PJM’s Valley Forge, Pennsylvania, campus for the first annual GridAdvance…",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
    "id": "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider",
    "source": "Microsoft",
    "kind": "primary",
@@ -2168,6 +2358,20 @@
    "summary": "In the last few months, concerns have arisen about AI safety as a growing number of incidents were publicly disclosed. These incidents exposed how powerful models have become and how they represent a significant threat if not handled well. And with the global race on innovation, the challenge will compound as models…",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://insidelines.pjm.com/operations-update-pjm-issues-capacity-advisory-for-oct-19",
+   "source": "PJM",
+   "kind": "primary",
+   "title": "Operations Update: PJM Issues Capacity Advisory for Oct. 19",
+   "url": "https://insidelines.pjm.com/operations-update-pjm-issues-capacity-advisory-for-oct-19/",
+   "date": "2026-10-16T18:29:16.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "PJM has issued a Capacity Advisory for Monday, Oct. 19, ahead of expected tight system conditions due to equipment outages needed for maintenance and construction. The PJM load forecast is estimated at about 94,573 MW against expected generation outages of about 72,000 MW as well as planned transmission outages. A…",
+   "topics": [
+    "grid",
+    "capacity"
    ]
   },
   {
@@ -2206,6 +2410,19 @@
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "A buyer's guide to MLPerf Endpoints: the full operating frontier, five metrics that map to decisions, and how to read a result. The post What is MLPerf Endpoints, and why it matters to buyers appeared first on MLCommons .",
    "topics": []
+  },
+  {
+   "id": "https://nlnet.nl/news/2026/20261015-47-new-projects.html",
+   "source": "NLnet",
+   "kind": "primary",
+   "title": "47 Open Source Projects Receive NLnet Grants to Boost Digital Autonomy",
+   "url": "https://nlnet.nl/news/2026/20261015-47-new-projects.html",
+   "date": "2026-10-15T00:00:00.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "How do I find out which call round I applied to?",
+   "topics": [
+    "calls"
+   ]
   },
   {
    "id": "https://mlcommons.org/2026/10/mission-update",
@@ -2253,6 +2470,20 @@
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "",
    "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://nlnet.nl/news/2026/20261009-fediverse.html",
+   "source": "NLnet",
+   "kind": "primary",
+   "title": "How the Fediverse Found Parts for Its Platforms",
+   "url": "https://nlnet.nl/news/2026/20261009-fediverse.html",
+   "date": "2026-10-09T00:00:00.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "The third installment of our article series on digital autonomy is about federated social media. Author Jeffrey A. McGuire talks to Christine Lemmer-Webber, co-author of ActivityPub and Executive Director of the Spritely Institute , and Ivan Minutillo & Mayel de Borniol of the community platform Bonfire . Read How the…",
+   "topics": [
+    "capacity",
     "agents"
    ]
   },
@@ -2342,6 +2573,21 @@
    "summary": "New X-ray measurements will allow scientists to more accurately monitor nuclear material at power plants and weapons facilities.",
    "topics": [
     "grid"
+   ]
+  },
+  {
+   "id": "https://nlnet.nl/news/2026/20260903-call.html",
+   "source": "NLnet",
+   "kind": "primary",
+   "title": "Apply for funding before November 3rd 2026",
+   "url": "https://nlnet.nl/news/2026/20260903-call.html",
+   "date": "2026-09-03T00:00:00.000Z",
+   "firstSeen": "2026-11-30T18:15:55.991Z",
+   "summary": "Deadline for submission: November 3 rd 2026, 12.00 (noon) CET. Submit a proposal Do you have a valuable idea in the area of digital commons and networked technology, that will contribute towards achieving a more open information society and serves as a building block for an open internet stack? We are interested in…",
+   "topics": [
+    "capacity",
+    "agents",
+    "calls"
    ]
   }
  ]
