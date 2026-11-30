@@ -4,7 +4,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"
 const allSignals = [...currentSignals,...signals];
 const sectors = ["",...new Set(allSignals.map(s=>s.sector))];
 const byId = Object.fromEntries(allSignals.map(s=>[s.id,s]));
-const views = ["radar","index","scenarios","sources"];
+const views = ["radar","index","scenarios","sources","latest"];
 let sector = "", view = "radar", scope="all", trendFilter="all", opener;
 const search = $("search"), type = $("type"), issuer=$("issuer"), detail = $("detail");
 $("total-signals").textContent=allSignals.length;
@@ -105,7 +105,8 @@ function renderMacro(id){
     <div class="wedge-banner"><div><div class="mono">FIRST PRODUCT TO TEST</div><h4>${esc(t.product)}</h4></div><button class="primary-action" data-product="${t.id}">Open build brief <span aria-hidden="true">↗</span></button></div>
     <div class="macro-proof"><h4>Evidence and counterpoints</h4><div class="macro-evidence-grid">${t.evidence.map(([role,key])=>evidenceCard(key,role)).join("")}</div>
     <div class="evidence-limit"><div><span class="mono">WHAT THIS DOES NOT PROVE</span><p>${esc(t.limit)}</p></div>${linkOut(macroEvidence[t.limitSource][3],"Read "+macroEvidence[t.limitSource][0],"inline-button")}</div>
-    <div class="macro-watch"><span class="mono">WHAT TO WATCH NEXT</span><p>${esc(macroWatch[t.id])}</p></div></div>`;
+    <div class="macro-watch"><span class="mono">WHAT TO WATCH NEXT</span><p>${esc(macroWatch[t.id])}</p></div></div><div id="thesis-wire"></div>`;
+  wireForThesis(t.id);
 }
 const coverageRow = ([id,topic,official])=>{const [name,date,period,url]=macroEvidence[id];return `<div class="coverage-row"><strong class="brand-text">${brand(name)}${esc(name)}</strong><span>${esc(period)}</span><time>${esc(date)}</time><span>${esc(topic)}</span><div>${linkOut(url,"Evidence","inline-button")}${official?linkOut(official,"Issuer IR","inline-button"):""}</div></div>`;};
 $("earnings-ledger").innerHTML=`<details open><summary><span><span class="eyebrow">FALL 2026 / SOURCE LEDGER</span><strong>What management actually reported</strong></span><span class="mono ledger-count">${earningsCoverage.length} companies</span></summary><div class="coverage"><div class="coverage-row coverage-label mono" aria-hidden="true"><span>COMPANY</span><span>PERIOD / RECORD</span><span>CALL / RELEASE DATE</span><span>BOTTLENECK REVIEWED</span><span>PROVENANCE</span></div>${earningsCoverage.map(coverageRow).join("")}</div></details>`;
@@ -164,6 +165,8 @@ document.addEventListener("click", e=>{
     if(matchMedia("(max-width: 700px)").matches)$("macro-detail").scrollIntoView({block:"start"});
     return;
   }
+  const wireLink=e.target.closest("[data-wire-open]");
+  if(wireLink){e.preventDefault();openWireTopic(wireLink.dataset.wireOpen);navigate("#latest");return;}
   const button=e.target.closest("button");
   if(!button)return;
   if(button.hasAttribute("data-sector")){setSector(sectors[Number(button.dataset.sector)]);render();}
@@ -188,3 +191,4 @@ window.addEventListener("hashchange",()=>{if(location.hash!=="#content")route();
 setScope("all");
 renderTrends();
 route();
+wireReady.then(()=>{setupWire();if(view==="radar")wireForThesis(activeMacro);});

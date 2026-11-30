@@ -1,0 +1,33 @@
+name: Update news wire
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/update-feed.mjs
+      - name: Commit feed if it changed
+        run: |
+          if git diff --quiet -- site/feed.json; then echo "Feed unchanged"; exit 0; fi
+          git config user.name "buildsignal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/feed.json
+          git commit -m "Update news wire $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase origin main
+          git push

@@ -1,0 +1,27 @@
+/* News wire (Latest view and per-thesis strip) */
+.wire-badge{display:inline-block;min-width:1.5em;margin-left:4px;padding:0 5px;font-size:.7rem;line-height:1.5;text-align:center;color:var(--paper);background:var(--warm)}
+.wire-toolbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-3);margin-bottom:var(--space-2)}
+.wire-selects{display:flex;flex-wrap:wrap;gap:var(--space-2);align-items:center}
+.wire-day+.wire-day{margin-top:var(--space-6)}
+.wire-items{list-style:none;margin:0;padding:0;display:grid}
+.wire-item{border-top:1px solid var(--line);padding:var(--space-3) 0;display:grid;gap:6px;min-width:0}
+.wire-item h3{font-size:var(--text-base);line-height:1.3;letter-spacing:-.015em;font-weight:600}
+.wire-item h3 a{color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.wire-item h3 a:hover{color:var(--accent);text-decoration:underline}
+.wire-item p{color:var(--soft);font-size:var(--text-sm);max-width:80ch}
+.wire-meta{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+.wire-source{color:var(--ink);font-weight:500}
+.wire-kind{color:var(--accent)}
+.wire-kind.press{color:var(--warm)}
+.wire-topics{display:flex;flex-wrap:wrap;gap:6px}
+.wire-topic{font-size:.72rem;padding:1px 6px;background:var(--accent-wash);color:var(--accent)}
+.wire-feeds{margin-top:var(--space-8);max-width:none}
+.wire-feeds ul{list-style:none;padding:var(--space-3) 0 0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 18px;font-size:var(--text-sm)}
+.wire-feeds li span.mono{color:var(--muted);font-size:.7rem;margin-left:4px}
+.wire-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.wire-dot.ok{background:#2f8a57}.wire-dot.down{background:var(--warm)}
+.macro-wire{margin-top:var(--space-6);padding:var(--space-4);background:var(--panel);border-left:3px solid var(--warm)}
+.macro-wire-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-2);margin-bottom:var(--space-2);color:var(--warm);font-size:.72rem}
+.macro-wire .wire-item{padding:var(--space-2) 0}
+.wire-item.compact h3{font-size:var(--text-sm)}
+@media(max-width:540px){.wire-toolbar{flex-direction:column}.wire-selects{width:100%}.wire-selects .type-filter{flex:1}.wire-selects select{width:100%}}

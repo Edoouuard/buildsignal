@@ -12,10 +12,12 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="radar.css">
   <link rel="stylesheet" href="editorial.css">
+  <link rel="stylesheet" href="wire.css">
   <script src="data.js" defer></script>
   <script src="watch.js" defer></script>
   <script src="expansion.js" defer></script>
   <script src="macro.js" defer></script>
+  <script src="wire.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -28,6 +30,7 @@
         <button class="nav-btn" data-view="index">Signal index</button>
         <button class="nav-btn" data-view="scenarios">Trends</button>
         <button class="nav-btn" data-view="sources">Sources</button>
+        <button class="nav-btn" data-view="latest">Latest <span id="wire-badge" class="wire-badge mono" hidden></span></button>
       </nav>
       <div class="edition mono">FIELD NOTES <span>No. 004</span></div>
     </div>
@@ -97,6 +100,24 @@
         <details class="method"><summary>Detection method</summary><p>Review window: November 1–23, 2026. A multi-source cluster needs at least two November events from separate organizations. Shared partners, common parent organizations, duplicated announcements, undated batches and October context do not count as independent November confirmation. This is a curated snapshot; counts are not growth rates or proof of demand.</p></details>
       </div>
       <div id="scenarios" class="scenario-list"></div>
+    </section>
+
+    <section id="latest-panel" aria-labelledby="latest-title" hidden>
+      <div class="section-head">
+        <div><div class="eyebrow">05 / NEWS WIRE</div><h2 id="latest-title">Latest from the sources</h2></div>
+        <label class="search"><input id="wire-search" type="search" placeholder="Search the wire…" aria-label="Search the news wire" maxlength="100"></label>
+      </div>
+      <p class="panel-deck">New publications from the organizations we track, collected automatically every six hours. Nothing here has been reviewed: a headline is not evidence until it appears in the radar or the signal index.</p>
+      <div class="wire-toolbar">
+        <div id="wire-topics" class="segmented" aria-label="Filter by radar topic"></div>
+        <div class="wire-selects">
+          <div id="wire-kind" class="segmented" aria-label="Filter by source type"><button data-wire-kind="" aria-pressed="true">All</button><button data-wire-kind="primary" aria-pressed="false">Primary</button><button data-wire-kind="press" aria-pressed="false">Coverage</button></div>
+          <label class="type-filter"><select id="wire-source" aria-label="Source"><option value="">All sources</option></select></label>
+        </div>
+      </div>
+      <div class="results-line mono"><span id="wire-status" role="status">Loading…</span><button id="wire-reset" hidden>Clear filters</button></div>
+      <div id="wire-list"></div>
+      <details class="method wire-feeds"><summary>Watched feeds</summary><p>Primary feeds are the organizations' own newsrooms and blogs; coverage feeds are trade press. High-volume feeds only keep items that match a radar topic. Add a feed in <code>scripts/feeds.mjs</code>.</p><ul id="wire-feeds"></ul></details>
     </section>
 
     <section id="sources-panel" aria-labelledby="source-title" hidden>

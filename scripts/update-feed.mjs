@@ -1,0 +1,132 @@
+// Collects recent items from the watched RSS/Atom feeds and merges them into site/feed.json.
+// Usage: node scripts/update-feed.mjs [--dry-run]
+// No dependencies: Node 20+ (global fetch).
+import { readFile, writeFile } from "node:fs/promises";
+import { feeds, topics } from "./feeds.mjs";
+
+const OUT = new URL("../site/feed.json", import.meta.url);
+const KEEP_DAYS = 90;
+const MAX_ITEMS = 400;
+const MAX_PER_SOURCE = 25;
+const TIMEOUT_MS = 20000;
+const dryRun = process.argv.includes("--dry-run");
+
+const entities = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", ndash: "–", mdash: "—", hellip: "…" };
+const decode = s => s.replace(/&(#x[0-9a-f]+|#\d+|\w+);/gi, (m, e) => {
+  if (e[0] === "#") { const n = e[1].toLowerCase() === "x" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10); return Number.isFinite(n) ? String.fromCodePoint(n) : m; }
+  return entities[e.toLowerCase()] ?? m;
+});
+const unwrap = s => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1");
+const text = s => decode(unwrap(s || "").replace(/<!\[CDATA\[|\]\]>/g, "").replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ")).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+const tag = (block, names) => {
+  for (const n of names) {
+    const m = block.match(new RegExp(`<${n}(?:\\s[^>]*)?>([\\s\\S]*?)</${n}>`, "i"));
+    if (m) return m[1];
+  }
+  return "";
+};
+const atomLink = block => {
+  const links = [...block.matchAll(/<link\b([^>]*?)\/?>/gi)].map(m => m[1]);
+  const pick = links.find(a => /rel=["']alternate["']/i.test(a)) || links.find(a => !/rel=/i.test(a)) || links[0];
+  const href = pick && pick.match(/href=["']([^"']+)["']/i);
+  return href ? decode(href[1]) : "";
+};
+const clip = (s, n) => s.length > n ? s.slice(0, s.lastIndexOf(" ", n) > n * 0.6 ? s.lastIndexOf(" ", n) : n).replace(/[,;:.\s]+$/, "") + "…" : s;
+
+export function parseFeed(xml) {
+  const isAtom = /<feed[\s>]/i.test(xml) && !/<rss[\s>]/i.test(xml);
+  const blocks = [...xml.matchAll(isAtom ? /<entry\b[\s\S]*?<\/entry>/gi : /<item\b[\s\S]*?<\/item>/gi)].map(m => m[0]);
+  return blocks.map(b => {
+    const title = text(tag(b, ["title"]));
+    let link = isAtom ? atomLink(b) : text(tag(b, ["link"])) || atomLink(b);
+    if (!link) { const g = text(tag(b, ["guid"])); if (/^https?:\/\//.test(g)) link = g; }
+    const rawDate = text(tag(b, ["pubDate", "published", "dc:date", "updated", "date"]));
+    const summary = text(tag(b, ["description", "summary", "content:encoded", "content"]));
+    const d = rawDate ? new Date(rawDate) : null;
+    return { title, link: link.trim(), date: d && !isNaN(d) ? d.toISOString() : null, summary };
+  }).filter(i => i.title && /^https?:\/\//.test(i.link));
+}
+
+const canonical = url => {
+  try {
+    const u = new URL(url);
+    for (const k of [...u.searchParams.keys()]) if (/^(utm_|ref$|source$|fbclid|gclid)/i.test(k)) u.searchParams.delete(k);
+    u.hash = "";
+    return u.toString().replace(/\/$/, "");
+  } catch { return url; }
+};
+// Each keyword must start at a word boundary ("edge" does not match "knowledge").
+const matchers = Object.entries(topics).map(([id, t]) => [id, new RegExp(`\\b(?:${t.words.map(w => w.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "i")]);
+export function topicsFor(item) {
+  const hay = `${item.title} ${item.summary}`;
+  return matchers.filter(([, re]) => re.test(hay)).map(([id]) => id);
+}
+
+async function fetchFeed(feed) {
+  const errors = [];
+  for (const url of feed.urls) {
+    try {
+      const res = await fetch(url, {
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+        redirect: "follow",
+        headers: { "user-agent": "BuildsignalBot/1.0 (+https://github.com/Edoouuard/buildsignal)", accept: "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5" }
+      });
+      if (!res.ok) { errors.push(`${url} → HTTP ${res.status}`); continue; }
+      const items = parseFeed(await res.text());
+      if (!items.length) { errors.push(`${url} → no items`); continue; }
+      return { url, items };
+    } catch (e) { errors.push(`${url} → ${e.name === "TimeoutError" ? "timeout" : e.message}`); }
+  }
+  throw new Error(errors.join("; "));
+}
+
+async function main() {
+  const now = new Date();
+  const cutoff = new Date(now - KEEP_DAYS * 864e5).toISOString();
+  const future = new Date(+now + 2 * 864e5).toISOString();
+  let previous = { items: [] };
+  try { previous = JSON.parse(await readFile(OUT, "utf8")); } catch {}
+  const byUrl = new Map((previous.items || []).map(i => [i.id, i]));
+
+  const results = await Promise.all(feeds.map(async feed => {
+    try {
+      const { url, items } = await fetchFeed(feed);
+      let added = 0, kept = 0;
+      for (const it of items) {
+        const id = canonical(it.link);
+        const known = byUrl.get(id);
+        const date = it.date && it.date <= future ? it.date : known?.date || null;
+        const firstSeen = known?.firstSeen || now.toISOString();
+        const effective = date || firstSeen;
+        if (effective < cutoff) continue;
+        const itemTopics = topicsFor(it);
+        if (feed.filter && !itemTopics.length) continue;
+        kept++;
+        if (!known) added++;
+        byUrl.set(id, { id, source: feed.name, kind: feed.kind, title: clip(it.title, 200), url: it.link, date, firstSeen, summary: clip(it.summary, 320), topics: itemTopics });
+      }
+      return { name: feed.name, kind: feed.kind, feed: url, ok: true, items: kept, added };
+    } catch (e) {
+      return { name: feed.name, kind: feed.kind, feed: feed.urls[0], ok: false, error: e.message.slice(0, 300) };
+    }
+  }));
+
+  const sortKey = i => i.date || i.firstSeen;
+  const perSource = new Map();
+  const items = [...byUrl.values()]
+    .filter(i => sortKey(i) >= cutoff)
+    .sort((a, b) => sortKey(b).localeCompare(sortKey(a)))
+    .filter(i => { const n = (perSource.get(i.source) || 0) + 1; perSource.set(i.source, n); return n <= MAX_PER_SOURCE; })
+    .slice(0, MAX_ITEMS);
+
+  const out = { updated: now.toISOString(), keepDays: KEEP_DAYS, topics: Object.fromEntries(Object.entries(topics).map(([id, t]) => [id, t.label])), sources: results, items };
+  for (const r of results) console.log(`${r.ok ? "ok  " : "FAIL"} ${r.name.padEnd(28)} ${r.ok ? `${r.items} kept, ${r.added} new` : r.error}`);
+  console.log(`${items.length} items total, ${results.filter(r => r.ok).length}/${results.length} feeds reachable`);
+
+  // Only rewrite when the content changed, so scheduled runs do not create empty commits.
+  const strip = o => JSON.stringify({ ...o, updated: undefined, sources: o.sources?.map(({ added, ...s }) => s) });
+  if (strip(out) === strip(previous)) { console.log("No change."); return; }
+  if (!dryRun) await writeFile(OUT, JSON.stringify(out, null, 1) + "\n");
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) main().catch(e => { console.error(e); process.exit(1); });

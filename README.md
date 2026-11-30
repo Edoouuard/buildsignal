@@ -14,6 +14,12 @@ Import the repository with its root directory unchanged. `vercel.json` selects `
 
 The macro evidence and theses live in `site/macro.js`. The base signal library is in `site/data.js`, the November trend window in `site/watch.js`, and later index additions in `site/expansion.js`. Keep source dates and record types distinct, and include a way to falsify each proposed product.
 
+## Automatic news wire
+
+The **Latest** view and the "Latest on this bottleneck" strip under each radar thesis read `site/feed.json`. A GitHub Action (`.github/workflows/update-feed.yml`) runs `scripts/update-feed.mjs` every six hours: it reads the RSS/Atom feeds listed in `scripts/feeds.mjs`, tags each item with radar topics by keyword, keeps 90 days of items, and commits the file when it changes, which triggers a Vercel redeploy. Run it by hand from the Actions tab ("Update news wire" → Run workflow) or locally with `node scripts/update-feed.mjs`.
+
+To add a source, add an entry to `scripts/feeds.mjs` (`kind: "primary"` for an organization's own publications, `"press"` for coverage; `filter: true` keeps only items that match a radar topic). Wire items are not reviewed: promote anything worth keeping into the curated data files above.
+
 ## Brand assets
 
 The Buildsignal mark and issue schematic are project artwork. Third-party marks in `site/assets/brands/` come from [Simple Icons 11.15.0](https://github.com/simple-icons/simple-icons/tree/11.15.0/icons) and identify the organizations discussed. Marks belong to their respective owners; their use does not imply affiliation or endorsement.
