@@ -13,6 +13,8 @@
 .wire-source{color:var(--ink);font-weight:500}
 .wire-kind{color:var(--accent)}
 .wire-kind.press{color:var(--warm)}
+.wire-region{padding:0 4px;border:1px solid var(--line);color:var(--ink)}
+.hero-links .hero-wire{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:6px 2px;font-size:.83rem;font-weight:700;color:var(--warm);text-decoration:none}.hero-links .hero-wire:hover{text-decoration:underline}
 .wire-topics{display:flex;flex-wrap:wrap;gap:6px}
 .wire-topic{font-size:.72rem;padding:1px 6px;background:var(--accent-wash);color:var(--accent)}
 .wire-feeds{margin-top:var(--space-8);max-width:none}

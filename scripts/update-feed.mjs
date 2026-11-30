@@ -43,8 +43,11 @@ export function parseFeed(xml, base = "") {
     if (link && base) { try { link = new URL(link.trim(), base).toString(); } catch {} }
     const rawDate = text(tag(b, ["pubDate", "published", "dc:date", "updated", "date"]));
     const summary = text(tag(b, ["description", "summary", "content:encoded", "content"]));
+    const publisher = text(tag(b, ["source"]));
     const d = rawDate ? new Date(rawDate) : null;
-    return { title, link: link.trim(), date: d && !isNaN(d) ? d.toISOString() : null, summary };
+    let t = title;
+    if (publisher && t.endsWith(" - " + publisher)) t = t.slice(0, -(publisher.length + 3));
+    return { title: t, link: link.trim(), date: d && !isNaN(d) ? d.toISOString() : null, summary, publisher };
   }).filter(i => i.title && /^https?:\/\//.test(i.link));
 }
 
@@ -56,12 +59,16 @@ const canonical = url => {
     return u.toString().replace(/\/$/, "");
   } catch { return url; }
 };
-// Each keyword must start at a word boundary ("edge" does not match "knowledge").
-const matchers = Object.entries(topics).map(([id, t]) => [id, new RegExp(`\\b(?:${t.words.map(w => w.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "i")]);
+// Each keyword must start at a word boundary ("edge" does not match "knowledge"), accents included.
+const matchers = Object.entries(topics).filter(([, t]) => t.words).map(([id, t]) => [id, new RegExp(`(?<![\\p{L}\\p{N}])(?:${t.words.map(w => w.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/'/g, "['’]")).join("|")})`, "iu")]);
+const derived = Object.entries(topics).filter(([, t]) => t.derived);
 export function topicsFor(item) {
   const hay = `${item.title} ${item.summary}`;
-  return matchers.filter(([, re]) => re.test(hay)).map(([id]) => id);
+  const found = matchers.filter(([, re]) => re.test(hay)).map(([id]) => id);
+  for (const [id, t] of derived) if (t.derived.every(d => found.includes(d))) found.unshift(id);
+  return found;
 }
+const keep = (feed, itemTopics) => feed.filter === true ? itemTopics.length > 0 : Array.isArray(feed.filter) ? feed.filter.some(t => itemTopics.includes(t)) : true;
 
 async function fetchFeed(feed) {
   const errors = [];
@@ -103,14 +110,14 @@ async function main() {
         const effective = date || firstSeen;
         if (effective < cutoff) continue;
         const itemTopics = topicsFor(it);
-        if (feed.filter && !itemTopics.length) continue;
+        if (!keep(feed, itemTopics)) continue;
         kept++;
         if (!known) added++;
-        byUrl.set(id, { id, source: feed.name, kind: feed.kind, title: clip(it.title, 200), url: it.link, date, firstSeen, summary: clip(it.summary, 320), topics: itemTopics });
+        byUrl.set(id, { id, source: feed.name, region: feed.region || "intl", kind: feed.kind, ...(it.publisher && feed.kind === "search" ? { publisher: it.publisher } : {}), title: clip(it.title, 200), url: it.link, date, firstSeen, summary: feed.kind === "search" ? "" : clip(it.summary, 320), topics: itemTopics });
       }
-      return { name: feed.name, kind: feed.kind, feed: url, ok: true, items: kept, added };
+      return { name: feed.name, region: feed.region || "intl", kind: feed.kind, feed: url, ok: true, items: kept, added };
     } catch (e) {
-      return { name: feed.name, kind: feed.kind, feed: feed.urls[0], ok: false, error: e.message.slice(0, 300) };
+      return { name: feed.name, region: feed.region || "intl", kind: feed.kind, feed: feed.urls[0], ok: false, error: e.message.slice(0, 300) };
     }
   }));
 

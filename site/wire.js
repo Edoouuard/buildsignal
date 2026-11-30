@@ -1,7 +1,9 @@
 "use strict";
 // Automatic news wire: reads feed.json (refreshed by .github/workflows/update-feed.yml).
 // Items are collected by script and are not editorially reviewed; the UI says so.
-const wire = { data: null, error: null, topic: "", source: "", kind: "", query: "" };
+const wire = { data: null, error: null, topic: "", source: "", kind: "", region: "", query: "" };
+const wireRegions = { fr: "France", eu: "Europe", intl: "International" };
+const wireKind = k => k === "primary" ? "primary" : "press";
 const wireEsc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const wireDay = iso => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).format(new Date(iso));
 const wireStamp = iso => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC" }).format(new Date(iso)) + " UTC";
@@ -17,7 +19,7 @@ function wireItem(i, compact = false) {
   const topics = (i.topics || []).map(t => `<span class="wire-topic">${wireEsc(wire.data.topics[t] || t)}</span>`).join("");
   const when = i.date ? `<time datetime="${wireEsc(i.date)}">${wireDay(i.date)}</time>` : `<span title="The feed gave no publication date">Seen ${wireDay(i.firstSeen)}</span>`;
   return `<li class="wire-item${compact ? " compact" : ""}">
-    <div class="wire-meta mono">${when}<span class="wire-source">${wireEsc(i.source)}</span><span class="wire-kind ${i.kind === "press" ? "press" : ""}">${i.kind === "press" ? "Coverage" : "Primary"}</span></div>
+    <div class="wire-meta mono">${when}<span class="wire-source">${wireEsc(i.publisher || i.source)}</span>${i.region && i.region !== "intl" ? `<span class="wire-region">${i.region.toUpperCase()}</span>` : ""}<span class="wire-kind ${wireKind(i.kind)}">${i.kind === "primary" ? "Primary" : "Coverage"}</span>${i.kind === "search" ? `<span title="Found by a news search">via ${wireEsc(i.source)}</span>` : ""}</div>
     <h3><a href="${wireEsc(wireSafeUrl(i.url))}" target="_blank" rel="noopener noreferrer">${wireEsc(i.title)} <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></h3>
     ${!compact && i.summary ? `<p>${wireEsc(i.summary)}</p>` : ""}
     ${!compact && topics ? `<div class="wire-topics">${topics}</div>` : ""}
@@ -35,11 +37,12 @@ function renderWire() {
   const items = d.items.filter(i =>
     (!wire.topic || (i.topics || []).includes(wire.topic)) &&
     (!wire.source || i.source === wire.source) &&
-    (!wire.kind || i.kind === wire.kind) &&
-    (!q || (i.title + " " + i.summary + " " + i.source).toLowerCase().includes(q)));
+    (!wire.kind || wireKind(i.kind) === wire.kind) &&
+    (!wire.region || (i.region || "intl") === wire.region) &&
+    (!q || (i.title + " " + i.summary + " " + i.source + " " + (i.publisher || "")).toLowerCase().includes(q)));
   const ok = d.sources.filter(s => s.ok).length;
   status.textContent = `${items.length} of ${d.items.length} items · ${ok}/${d.sources.length} feeds reachable · updated ${wireStamp(d.updated)}`;
-  document.getElementById("wire-reset").hidden = !(wire.topic || wire.source || wire.kind || q);
+  document.getElementById("wire-reset").hidden = !(wire.topic || wire.source || wire.kind || wire.region || q);
   if (!items.length) { list.innerHTML = `<p class="empty">No items match these filters.</p>`; return; }
   const groups = new Map();
   for (const i of items) { const k = wireDay(wireWhen(i)); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(i); }
@@ -54,7 +57,7 @@ function setupWire() {
     const names = [...new Set(d.items.map(i => i.source))].sort((a, b) => a.localeCompare(b));
     document.getElementById("wire-source").innerHTML = `<option value="">All sources</option>` + names.map(n => `<option>${wireEsc(n)}</option>`).join("");
     document.getElementById("wire-feeds").innerHTML = d.sources.slice().sort((a, b) => a.name.localeCompare(b.name)).map(s =>
-      `<li><span class="wire-dot ${s.ok ? "ok" : "down"}" aria-hidden="true"></span>${wireEsc(s.name)} <span class="mono">${s.ok ? (s.kind === "press" ? "coverage" : "primary") : "unreachable"}</span></li>`).join("");
+      `<li><span class="wire-dot ${s.ok ? "ok" : "down"}" aria-hidden="true"></span>${wireEsc(s.name)} <span class="mono">${wireEsc(wireRegions[s.region] || "")} · ${s.ok ? (s.kind === "primary" ? "primary" : s.kind === "search" ? "news search" : "coverage") : "unreachable"}</span></li>`).join("");
     const week = Date.now() - 7 * 864e5;
     const fresh = d.items.filter(i => new Date(wireWhen(i)) >= week).length;
     const badge = document.getElementById("wire-badge");
@@ -75,12 +78,19 @@ function setupWire() {
     for (const x of document.querySelectorAll("[data-wire-kind]")) x.setAttribute("aria-pressed", x.dataset.wireKind === wire.kind);
     renderWire();
   });
+  document.getElementById("wire-region").addEventListener("click", e => {
+    const b = e.target.closest("[data-wire-region]");
+    if (!b) return;
+    wire.region = b.dataset.wireRegion;
+    for (const x of document.querySelectorAll("[data-wire-region]")) x.setAttribute("aria-pressed", x.dataset.wireRegion === wire.region);
+    renderWire();
+  });
   document.getElementById("wire-source").addEventListener("change", e => { wire.source = e.target.value; renderWire(); });
   document.getElementById("wire-search").addEventListener("input", e => { wire.query = e.target.value; renderWire(); });
   document.getElementById("wire-reset").addEventListener("click", () => {
-    wire.topic = wire.source = wire.kind = wire.query = "";
+    wire.topic = wire.source = wire.kind = wire.region = wire.query = "";
     document.getElementById("wire-search").value = ""; document.getElementById("wire-source").value = "";
-    for (const x of document.querySelectorAll("[data-wire-topic],[data-wire-kind]")) x.setAttribute("aria-pressed", (x.dataset.wireTopic ?? x.dataset.wireKind) === "");
+    for (const x of document.querySelectorAll("[data-wire-topic],[data-wire-kind],[data-wire-region]")) x.setAttribute("aria-pressed", (x.dataset.wireTopic ?? x.dataset.wireKind ?? x.dataset.wireRegion) === "");
     renderWire();
   });
   renderWire();
@@ -94,7 +104,10 @@ function wireForThesis(id) {
   box.innerHTML = items.length ? `<div class="macro-wire"><div class="macro-wire-head"><span class="mono">LATEST ON THIS BOTTLENECK · AUTOMATIC, NOT REVIEWED</span><a class="inline-button" href="#latest" data-wire-open="${wireEsc(id)}">See all →</a></div><ul class="wire-items">${items.map(i => wireItem(i, true)).join("")}</ul></div>` : "";
 }
 function openWireTopic(id) {
-  wire.topic = id; wire.source = wire.kind = wire.query = "";
+  wire.topic = id; wire.source = wire.kind = wire.region = wire.query = "";
   for (const x of document.querySelectorAll("[data-wire-topic]")) x.setAttribute("aria-pressed", x.dataset.wireTopic === id);
+  for (const x of document.querySelectorAll("[data-wire-kind],[data-wire-region]")) x.setAttribute("aria-pressed", (x.dataset.wireKind ?? x.dataset.wireRegion) === "");
+  const search = document.getElementById("wire-search"), source = document.getElementById("wire-source");
+  if (search) search.value = ""; if (source) source.value = "";
   renderWire();
 }

@@ -52,7 +52,7 @@
             <div><dt id="macro-count"></dt><dd>macro theses</dd></div>
             <div><dt id="total-signals"></dt><dd>startup briefs</dd></div>
           </dl>
-          <div class="hero-links"><button data-browse="Y Combinator">YC Requests <span aria-hidden="true">↗</span></button><button data-browse="Anthropic">Anthropic <span aria-hidden="true">↗</span></button></div>
+          <div class="hero-links"><button data-browse="Y Combinator">YC Requests <span aria-hidden="true">↗</span></button><button data-browse="Anthropic">Anthropic <span aria-hidden="true">↗</span></button><a class="hero-wire" href="#latest" data-wire-open="earnings-bottleneck">Bottlenecks in earnings <span aria-hidden="true">→</span></a><a class="hero-wire" href="#latest" data-wire-open="calls">Open calls <span aria-hidden="true">→</span></a></div>
         </aside>
       <div class="radar-head">
         <div><div class="eyebrow">01 / MACRO RADAR</div><h2>Where the pressure shows up</h2></div>
@@ -107,17 +107,18 @@
         <div><div class="eyebrow">05 / NEWS WIRE</div><h2 id="latest-title">Latest from the sources</h2></div>
         <label class="search"><input id="wire-search" type="search" placeholder="Search the wire…" aria-label="Search the news wire" maxlength="100"></label>
       </div>
-      <p class="panel-deck">New publications from the organizations we track, collected automatically every six hours. Nothing here has been reviewed: a headline is not evidence until it appears in the radar or the signal index.</p>
+      <p class="panel-deck">New publications from the organizations we track (including French and European funders, regulators and earnings releases), collected automatically every six hours. Nothing here has been reviewed: a headline is not evidence until it appears in the radar or the signal index.</p>
       <div class="wire-toolbar">
         <div id="wire-topics" class="segmented" aria-label="Filter by radar topic"></div>
         <div class="wire-selects">
+          <div id="wire-region" class="segmented" aria-label="Filter by region"><button data-wire-region="" aria-pressed="true">Everywhere</button><button data-wire-region="fr" aria-pressed="false">France</button><button data-wire-region="eu" aria-pressed="false">Europe</button><button data-wire-region="intl" aria-pressed="false">International</button></div>
           <div id="wire-kind" class="segmented" aria-label="Filter by source type"><button data-wire-kind="" aria-pressed="true">All</button><button data-wire-kind="primary" aria-pressed="false">Primary</button><button data-wire-kind="press" aria-pressed="false">Coverage</button></div>
           <label class="type-filter"><select id="wire-source" aria-label="Source"><option value="">All sources</option></select></label>
         </div>
       </div>
       <div class="results-line mono"><span id="wire-status" role="status">Loading…</span><button id="wire-reset" hidden>Clear filters</button></div>
       <div id="wire-list"></div>
-      <details class="method wire-feeds"><summary>Watched feeds</summary><p>Primary feeds are the organizations' own newsrooms and blogs; coverage feeds are trade press. High-volume feeds only keep items that match a radar topic. Add a feed in <code>scripts/feeds.mjs</code>.</p><ul id="wire-feeds"></ul></details>
+      <details class="method wire-feeds"><summary>Watched feeds</summary><p>Primary feeds are the organizations' own newsrooms, blogs and investor releases; coverage feeds are business and trade press, plus news searches for calls for projects and for supply constraints mentioned in earnings. High-volume feeds only keep items that match a radar topic. Add a feed in <code>scripts/feeds.mjs</code>.</p><ul id="wire-feeds"></ul></details>
     </section>
 
     <section id="sources-panel" aria-labelledby="source-title" hidden>

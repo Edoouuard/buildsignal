@@ -18,7 +18,7 @@ The macro evidence and theses live in `site/macro.js`. The base signal library i
 
 The **Latest** view and the "Latest on this bottleneck" strip under each radar thesis read `site/feed.json`. A GitHub Action (`.github/workflows/update-feed.yml`) runs `scripts/update-feed.mjs` every six hours: it reads the RSS/Atom feeds listed in `scripts/feeds.mjs`, tags each item with radar topics by keyword, keeps 90 days of items, and commits the file when it changes, which triggers a Vercel redeploy. Run it by hand from the Actions tab ("Update news wire" → Run workflow) or locally with `node scripts/update-feed.mjs`.
 
-To add a source, add an entry to `scripts/feeds.mjs` (`kind: "primary"` for an organization's own publications, `"press"` for coverage; `filter: true` keeps only items that match a radar topic). Wire items are not reviewed: promote anything worth keeping into the curated data files above.
+To add a source, add an entry to `scripts/feeds.mjs` with a `region` (`fr`, `eu` or `intl`) and a `kind`: `"primary"` for an organization's own publications, `"press"` for coverage, `"search"` for a Google News query (items keep their real publisher). `filter: true` keeps only items that match a topic; an array such as `["earnings", "bottlenecks"]` keeps only those topics (used for company newsrooms). Topics are matched by English and French keywords; "Bottlenecks in earnings" is added when an item is both an earnings item and mentions a shortage or constraint. Wire items are not reviewed: promote anything worth keeping into the curated data files above.
 
 ## Brand assets
 
