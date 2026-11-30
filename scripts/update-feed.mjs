@@ -62,11 +62,11 @@ const canonical = url => {
   } catch { return url; }
 };
 // Each keyword must start at a word boundary ("edge" does not match "knowledge"), accents included.
-const matchers = Object.entries(topics).filter(([, t]) => t.words).map(([id, t]) => [id, new RegExp(`(?<![\\p{L}\\p{N}])(?:${t.words.map(w => w.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/'/g, "['’]")).join("|")})`, "iu")]);
+const matchers = Object.entries(topics).filter(([, t]) => t.words).map(([id, t]) => [id, t.titleOnly, new RegExp(`(?<![\\p{L}\\p{N}])(?:${t.words.map(w => w.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/'/g, "['’]")).join("|")})`, "iu")]);
 const derived = Object.entries(topics).filter(([, t]) => t.derived);
 export function topicsFor(item) {
   const hay = `${item.title} ${item.summary}`;
-  const found = matchers.filter(([, re]) => re.test(hay)).map(([id]) => id);
+  const found = matchers.filter(([, titleOnly, re]) => re.test(titleOnly ? item.title : hay)).map(([id]) => id);
   for (const [id, t] of derived) if (t.derived.every(d => found.includes(d))) found.unshift(id);
   return found;
 }
@@ -89,8 +89,9 @@ async function fetchSedia(feed) {
     const m = r.metadata || {};
     const id = first(m.identifier) || first(m.callIdentifier);
     const title = first(m.title) || r.summary || id;
-    const start = first(m.startDate), deadline = first(m.deadlineDate);
-    const d = start ? new Date(start) : null;
+    const start = first(m.startDate) || first(m.openingDate), deadline = first(m.deadlineDate);
+    // The API returns offsets like +0200; normalise to +02:00 before parsing.
+    const d = start ? new Date(String(start).replace(/([+-]\d{2})(\d{2})$/, "$1:$2")) : null;
     return {
       title: text(String(title || "")),
       summary: [id, first(m.callTitle), deadline ? `Deadline ${String(deadline).slice(0, 10)}` : ""].filter(Boolean).map(String).join(" · "),
@@ -129,7 +130,16 @@ async function main() {
   const future = new Date(+now + 2 * 864e5).toISOString();
   let previous = { items: [] };
   try { previous = JSON.parse(await readFile(OUT, "utf8")); } catch {}
-  const byUrl = new Map((previous.items || []).map(i => [i.id, i]));
+  // Re-check stored items against the current config, so removed sources and tightened filters apply to history too.
+  const feedByName = new Map(feeds.map(f => [f.name, f]));
+  const byUrl = new Map();
+  for (const i of previous.items || []) {
+    const feed = feedByName.get(i.source);
+    if (!feed) continue;
+    const t = [...new Set([...(feed.type === "sedia" ? ["calls"] : []), ...topicsFor(i)])];
+    if (!keep(feed, t)) continue;
+    byUrl.set(i.id, { ...i, region: feed.region || "intl", topics: t });
+  }
 
   const results = await Promise.all(feeds.map(async feed => {
     try {
@@ -146,7 +156,7 @@ async function main() {
         if (!keep(feed, itemTopics)) continue;
         kept++;
         if (!known) added++;
-        byUrl.set(id, { id, source: feed.name, region: feed.region || "intl", kind: feed.kind, ...(it.publisher && feed.kind === "search" ? { publisher: it.publisher } : {}), title: clip(it.title, 200), url: it.link, date, firstSeen, summary: feed.kind === "search" ? "" : clip(it.summary, 320), topics: itemTopics });
+        byUrl.set(id, { id, source: feed.name, region: feed.region || "intl", kind: feed.kind, ...(it.publisher && feed.kind === "search" ? { publisher: it.publisher } : {}), title: clip(it.title, 200), url: it.link, date, firstSeen, summary: /news\.google\.com/.test(url) ? "" : clip(it.summary, 320), topics: itemTopics });
       }
       return { name: feed.name, region: feed.region || "intl", kind: feed.kind, feed: url, ok: true, items: kept, added };
     } catch (e) {
