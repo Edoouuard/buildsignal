@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:35:22.777Z",
+ "updated": "2026-12-01T08:33:28.443Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -46,8 +46,8 @@
    "kind": "primary",
    "feed": "https://blog.google/rss/",
    "ok": true,
-   "items": 2,
-   "added": 0
+   "items": 3,
+   "added": 1
   },
   {
    "name": "Google Cloud",
@@ -74,7 +74,7 @@
    "feed": "https://aws.amazon.com/blogs/aws/feed/",
    "ok": true,
    "items": 10,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Cloudflare",
@@ -136,8 +136,8 @@
    "kind": "primary",
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
-   "items": 3,
-   "added": 0
+   "items": 4,
+   "added": 1
   },
   {
    "name": "MLCommons",
@@ -217,7 +217,7 @@
    "feed": "https://www.energy.gov/rss/newsroom.xml",
    "ok": true,
    "items": 5,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Utility Dive",
@@ -235,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 14,
-   "added": 0
+   "added": 1
   },
   {
    "name": "SemiAnalysis",
@@ -252,7 +252,7 @@
    "kind": "press",
    "feed": "https://techcrunch.com/category/startups/feed/",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "added": 0
   },
   {
@@ -261,8 +261,8 @@
    "kind": "primary",
    "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
    "ok": true,
-   "items": 41,
-   "added": 35
+   "items": 42,
+   "added": 12
   },
   {
    "name": "Commission · Digital strategy",
@@ -288,7 +288,7 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 7,
+   "items": 4,
    "added": 0
   },
   {
@@ -325,7 +325,7 @@
    "feed": "https://www.maddyness.com/feed/",
    "ok": true,
    "items": 1,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Appels à projets",
@@ -342,8 +342,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 4,
-   "added": 3
+   "items": 1,
+   "added": 0
   },
   {
    "name": "STMicroelectronics",
@@ -395,20 +395,34 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 2,
+   "items": 6,
    "added": 0
   },
   {
    "name": "Earnings calls: bottlenecks",
    "region": "intl",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
+   "feed": "https://news.google.com/rss/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 2,
-   "added": 0
+   "items": 31,
+   "added": 31
   }
  ],
  "items": [
+  {
+   "id": "https://www.datacenterdynamics.com/en/marketwatch/the-business-case-for-batteries",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sponsored: The business case for batteries",
+   "url": "https://www.datacenterdynamics.com/en/marketwatch/the-business-case-for-batteries/",
+   "date": "2026-12-01T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "Treat electricity as a strategic decision, not a utility bill, says AFRY’s Carlos Pérez Linkenheil",
+   "topics": [
+    "grid"
+   ]
+  },
   {
    "id": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents",
    "source": "Google Cloud",
@@ -419,6 +433,90 @@
    "date": "2026-12-01T03:44:00.000Z",
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and synthesize answers…",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
+   "source": "AWS",
+   "region": "intl",
+   "kind": "primary",
+   "title": "AWS builds new paths from idea to app for developers",
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+   "date": "2026-12-01T03:30:48.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
+   "source": "U.S. Department of Energy",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Energy Secretary Prevents Shutdown of Coal-Fired Power Generation in Florida",
+   "url": "https://www.energy.gov/articles/energy-secretary-prevents-shutdown-coal-fired-power-generation-florida",
+   "date": "2026-12-01T01:21:52.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "Emergency order addresses grid reliability concerns and reduces the risk and costs of blackouts.",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-05-01",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Skills for innovative SMEs",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-05-01",
+   "date": "2026-12-01T00:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "Open call · deadline 2027-03-03 · HORIZON-BRIDGING-2027-05-01",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-1-ria",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Design Ecosystem and Enabling Quantum Design Tools Innovation",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-1-ria",
+   "date": "2026-12-01T00:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "Open call · deadline 2027-03-31 · HORIZON-JU-CHIPS-2026-QUANTUM-1-RIA",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno",
+   "source": "CNCF",
+   "region": "intl",
+   "kind": "primary",
+   "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+   "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
+   "date": "2026-11-30T21:25:45.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "Kubernetes has become the standard platform for running business applications, from ecommerce services to cloud-native network functions. Workloads are created, scaled and replaced every few minutes, and every container is a potential entry point for an...",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.maddyness.com/2026/11/30/ia-photoroom-accelere-dans-la-video-en-pleine-revolution-du-commerce-agentique",
+   "source": "Maddyness",
+   "region": "fr",
+   "kind": "press",
+   "title": "IA : Photoroom accélère dans la vidéo en pleine révolution du commerce agentique",
+   "url": "https://www.maddyness.com/2026/11/30/ia-photoroom-accelere-dans-la-video-en-pleine-revolution-du-commerce-agentique/",
+   "date": "2026-11-30T19:00:31.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "L’article IA : Photoroom accélère dans la vidéo en pleine révolution du commerce agentique est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "topics": [
     "agents"
    ]
@@ -514,18 +612,17 @@
    ]
   },
   {
-   "id": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces",
-   "source": "Google Cloud",
+   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+   "source": "Google",
    "region": "intl",
    "kind": "primary",
-   "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
-   "url": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
+   "title": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
    "date": "2026-11-30T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "When a distributed Ray job fails, the first question is rarely \"what happened?\" It's \"which layer did it happen in?\" A RayActorError in your training script might be a bug in your code, a worker Pod that Kubernetes evicted, or a failing GPU on the node underneath. Answering that question has traditionally meant…",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
    "topics": [
-    "capacity",
-    "memory"
+    "agents"
    ]
   },
   {
@@ -784,6 +881,21 @@
    "topics": []
   },
   {
+   "id": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
+   "url": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
+   "date": "2026-11-30T08:00:00.000Z",
+   "firstSeen": "2026-11-30T18:13:56.799Z",
+   "summary": "When a distributed Ray job fails, the first question is rarely \"what happened?\" It's \"which layer did it happen in?\" A RayActorError in your training script might be a bug in your code, a worker Pod that Kubernetes evicted, or a failing GPU on the node underneath. Answering that question has traditionally meant…",
+   "topics": [
+    "capacity",
+    "memory"
+   ]
+  },
+  {
    "id": "https://openai.com/business/customer-stories/netomi-2026",
    "source": "OpenAI",
    "region": "intl",
@@ -852,6 +964,22 @@
    "topics": []
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaHhsZ1RTT3lJMkQ2T2tKVEJaX0xKYlVzVnhOR0JsdXBsc3UycXh4ZVpvYXNRckl0RlZRTVRxdVcwRTV5eGNUQmxiRnkzZGt6MkkxRkNybDQtc3dORVBGeG5qaW1rNTJ0dFhGdmJJY0s5eUl0WkRMMjRFaFU4b1BWZFplU1pKbDZ6VGc?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "NeoTeo",
+   "title": "HPE memory shortage 2028: what the forecast covers",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaHhsZ1RTT3lJMkQ2T2tKVEJaX0xKYlVzVnhOR0JsdXBsc3UycXh4ZVpvYXNRckl0RlZRTVRxdVcwRTV5eGNUQmxiRnkzZGt6MkkxRkNybDQtc3dORVBGeG5qaW1rNTJ0dFhGdmJJY0s5eUl0WkRMMjRFaFU4b1BWZFplU1pKbDZ6VGc?oc=5",
+   "date": "2026-11-28T20:06:09.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
+   ]
+  },
+  {
    "id": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
    "source": "TechCrunch",
    "region": "intl",
@@ -894,6 +1022,21 @@
    "summary": "",
    "topics": [
     "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE42NlZwMU1Cb3d6OE9kN1lpWURsUzBucnFWa3ZUVVRZZm1sZXNNd0wzY1d1VzlpYkFhQUJtY1dCR1hkOW5wXzFERDFLclJlZC1iVjVoR2ppanFrZG5Wemlvd0VUOWtVVGZRbWtvejNqVFZzQQ?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Drive Tesla Canada",
+   "title": "Tesla AI5 supply constraints could explain decision to stick with AI4: Report",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE42NlZwMU1Cb3d6OE9kN1lpWURsUzBucnFWa3ZUVVRZZm1sZXNNd0wzY1d1VzlpYkFhQUJtY1dCR1hkOW5wXzFERDFLclJlZC1iVjVoR2ppanFrZG5Wemlvd0VUOWtVVGZRbWtvejNqVFZzQQ?oc=5",
+   "date": "2026-11-27T19:14:17.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -965,6 +1108,26 @@
    ]
   },
   {
+   "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "What’s new with Google Cloud",
+   "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+   "date": "2026-11-27T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
+   "topics": [
+    "bottlenecks",
+    "grid",
+    "capacity",
+    "inference",
+    "memory",
+    "agents",
+    "calls"
+   ]
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZXI0eE9JQUYtWFZqeWEzU0xIY2lTcGg5SHNnM2dTRGt6Q3VXaGxvMFdRZUNNc01nc1JOeWFDMTYtajhjdGlJdDlYcXNKcm1yTXZRRUoyOEFXN2tCeG9pZnVuakgtUDBWT2hUWTM4cmVNTElMZVA2Q3AtY2RrS0w4aEQ4TjJhWDNUWmFHTWU0dmI5RTh6LXdBVzM2V19WQUpTVC00YXE0ZWplYVhPdk1SQXBqcFRCYXBIR2tmdG51ZXU?oc=5",
    "source": "Appels à projets",
    "region": "fr",
@@ -1022,6 +1185,21 @@
    "summary": "",
    "topics": [
     "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWpPZGZOeXdNZGdNY2lsOUFibzJSb2VRa3VROTRiTDl0MzZ4ZlZNRFRjY0VzaUVFd0pvczU1ZmxmbWtvdGoyTjczWWt4dnN1b1I0UmZpZEoxcWZRMXpFMEJzQm5CZWM1LVBqSFNtemhmYWZYV2tXSGNMeHVyN3lhcWt6TGRCTjBST0E?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Wisevoter",
+   "title": "Indium Phosphide Shortage Squeezes AI Optical Supply",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWpPZGZOeXdNZGdNY2lsOUFibzJSb2VRa3VROTRiTDl0MzZ4ZlZNRFRjY0VzaUVFd0pvczU1ZmxmbWtvdGoyTjczWWt4dnN1b1I0UmZpZEoxcWZRMXpFMEJzQm5CZWM1LVBqSFNtemhmYWZYV2tXSGNMeHVyN3lhcWt6TGRCTjBST0E?oc=5",
+   "date": "2026-11-26T16:53:09.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -1110,6 +1288,22 @@
    "summary": "",
    "topics": [
     "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5SmU0dE5zbGlyRGRMV2hvMmNvRDl0Z0Q3bGwxY2NDMDByeTNUbzhaTThUdXRVeXlPc1VQR0dHYXp4NVpHRmNYZUpJZWVXbE1sRzNjdWJQaVJVSnFRNzdRazlmRWI3Y0QzY2VQUXhYSGZuMGdOSnpUcQ?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Crypto Briefing",
+   "title": "Micron stock drops as HPE warns of memory supply constraints into 2028",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5SmU0dE5zbGlyRGRMV2hvMmNvRDl0Z0Q3bGwxY2NDMDByeTNUbzhaTThUdXRVeXlPc1VQR0dHYXp4NVpHRmNYZUpJZWVXbE1sRzNjdWJQaVJVSnFRNzdRazlmRWI3Y0QzY2VQUXhYSGZuMGdOSnpUcQ?oc=5",
+   "date": "2026-11-26T13:23:47.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
    ]
   },
   {
@@ -1314,6 +1508,22 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOC1oRFU1bHpGXzVhT0R0eXZZNm5yYmxrdmVXeTZZSTN3SVE0c1NRaHRMZXpLVi1GbnpWODQtN0tvT0RZeXFySFp6SHVrQkFPTk84VTlXbTJGQkIxZk9KNlBjNnd1dDA0MWZLbEJOUVNLUEgzTGgtNDB4bDFZeE1GSWR1R1V4eVFIMG9taFlxMXRKbl9IcUE?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "news.lavx.hu",
+   "title": "HP bets on premium AI PCs as memory shortage shrinks PC market",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOC1oRFU1bHpGXzVhT0R0eXZZNm5yYmxrdmVXeTZZSTN3SVE0c1NRaHRMZXpLVi1GbnpWODQtN0tvT0RZeXFySFp6SHVrQkFPTk84VTlXbTJGQkIxZk9KNlBjNnd1dDA0MWZLbEJOUVNLUEgzTGgtNDB4bDFZeE1GSWR1R1V4eVFIMG9taFlxMXRKbl9IcUE?oc=5",
+   "date": "2026-11-25T21:25:53.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
+   ]
+  },
+  {
    "id": "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin",
    "source": "PyTorch Foundation",
    "region": "intl",
@@ -1353,6 +1563,22 @@
    "summary": "Costs remain high and tech solutions are incomplete, but experts say careful utility program design and a new generation of vehicle charging solutions will bring value to both consumers and the grid.",
    "topics": [
     "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0J0WmlUOENDSjNOOFpLZmFGemRETXBfRktzY1ZPeV9qdE9VdVVyVk9wQ2JoT2VENjdjd2gyUmtxS1VUVnByRzktVXlyWWRab1JMREJoSlRTNjN5NHhyNDRwcUtNNjRQdGdsMDViU1pNTlR1cXVtMGVqM01yRUhXX0c2OVdNNWFzRHM3dmIyTWZ4aW5oOGduM0REXzJJN2tldjBNZHpKRlJ5Qmc?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "24/7 Wall St.",
+   "title": "The Memory Shortage Has a New Victim: Ambarella Stock Crashes 37%",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0J0WmlUOENDSjNOOFpLZmFGemRETXBfRktzY1ZPeV9qdE9VdVVyVk9wQ2JoT2VENjdjd2gyUmtxS1VUVnByRzktVXlyWWRab1JMREJoSlRTNjN5NHhyNDRwcUtNNjRQdGdsMDViU1pNTlR1cXVtMGVqM01yRUhXX0c2OVdNNWFzRHM3dmIyTWZ4aW5oOGduM0REXzJJN2tldjBNZHpKRlJ5Qmc?oc=5",
+   "date": "2026-11-25T16:07:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
    ]
   },
   {
@@ -1524,6 +1750,22 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONmFkdDdOVGpaQ3RtMlp2YlB4ME1Lcm1lSW80cFg3dWNEc0hQR3FWVGREeU9fM2VKWEdTOTJ5TVJVVF9ub0NGVzBib0w1T0J4YnZrOU9vWmZCTXFrQ1pxZVBJZGVFU3ZUSHdrMkVXWFVEd0FJM1NGTDh0X2ZnVWlVTkVzeVJFNk80cDZxd05XUWt4aEIwV3F5cGZCaHlJS3pwaFNQdnNibGcxRDA1Q1hQNFpzN2duaS15a3Foekd4dGxaQmhhWlNGb0hvUkxEbFBrSnFqR0dwUU1OUFVTN3ZZ?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "The Motley Fool",
+   "title": "This AI Chip Stock Just Crashed 38% on a Memory Shortage Warning. Its Filings Flagged the Risk Months Ago",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONmFkdDdOVGpaQ3RtMlp2YlB4ME1Lcm1lSW80cFg3dWNEc0hQR3FWVGREeU9fM2VKWEdTOTJ5TVJVVF9ub0NGVzBib0w1T0J4YnZrOU9vWmZCTXFrQ1pxZVBJZGVFU3ZUSHdrMkVXWFVEd0FJM1NGTDh0X2ZnVWlVTkVzeVJFNk80cDZxd05XUWt4aEIwV3F5cGZCaHlJS3pwaFNQdnNibGcxRDA1Q1hQNFpzN2duaS15a3Foekd4dGxaQmhhWlNGb0hvUkxEbFBrSnFqR0dwUU1OUFVTN3ZZ?oc=5",
+   "date": "2026-11-24T23:27:08.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
+   ]
+  },
+  {
    "id": "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed",
    "source": "PyTorch Foundation",
    "region": "intl",
@@ -1638,6 +1880,23 @@
    "topics": []
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOHFLMGNNSkhSbkZQNXNoSXBBeWZBckU0MEdxMVRfM2p5bjFMblkwNVhHTXpRSFVwNWNSdUczX1VaRkF6bnY5b1IyYWwzSHZKdVVDbEdLTS1DMzRWamVUUExvckdQejVCWFNDVVV3SmZ6QjR0YnAtakV4SEVvbWQxc2xHMzJDb2k0YnBtdjh4ZmprbFg4TzB1NmFmN3E4SVN4TmNhd3BCMVhhOWJJWEFaZ1VXZTJOZzNwMzdsMTZDbDVpYkdzLVdMOGNQNm83N1AzOGNCOHRXMWMwMVU1SWhwSW13?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Benzinga",
+   "title": "HPE Tumbles Despite Earnings Beat — CEO Warns of 'Significantly Supply-Constrained Environment'",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOHFLMGNNSkhSbkZQNXNoSXBBeWZBckU0MEdxMVRfM2p5bjFMblkwNVhHTXpRSFVwNWNSdUczX1VaRkF6bnY5b1IyYWwzSHZKdVVDbEdLTS1DMzRWamVUUExvckdQejVCWFNDVVV3SmZ6QjR0YnAtakV4SEVvbWQxc2xHMzJDb2k0YnBtdjh4ZmprbFg4TzB1NmFmN3E4SVN4TmNhd3BCMVhhOWJJWEFaZ1VXZTJOZzNwMzdsMTZDbDVpYkdzLVdMOGNQNm83N1AzOGNCOHRXMWMwMVU1SWhwSW13?oc=5",
+   "date": "2026-11-24T13:52:55.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings"
+   ]
+  },
+  {
    "id": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
    "source": "Meta",
    "region": "intl",
@@ -1693,6 +1952,24 @@
    "summary": "Interledger interoperability inquiry — Investigate synergy between Interledger and GNU Taler",
    "topics": [
     "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10QmUyZWFDdjFPZW1EUTlCZExkclljM0h6cmlaMl80Wi05VVhKYnFEU3pKOFZ4c2U3RWVhV0s4VjNsNU04dzdRV09NT0xINkctQjJ4Zk55bG9wUnJSVExZUA?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "finance.biggo.com",
+   "title": "[Kawai Musical Instruments FY2026 Q2 Earnings Call] Full-Year Operating Profit Forecast Cut 61% from ¥1.8 Billion to ¥700 Million; European Protests, Semiconductor Shortage, and Sluggish Domestic…",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10QmUyZWFDdjFPZW1EUTlCZExkclljM0h6cmlaMl80Wi05VVhKYnFEU3pKOFZ4c2U3RWVhV0s4VjNsNU04dzdRV09NT0xINkctQjJ4Zk55bG9wUnJSVExZUA?oc=5",
+   "date": "2026-11-23T23:54:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings",
+    "capacity"
    ]
   },
   {
@@ -1759,7 +2036,7 @@
    "title": "Data + AI Anywhere: AlloyDB Omni integration with local models",
    "url": "https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/",
    "date": "2026-11-23T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "Open models like Gemma 4 from Google DeepMind are a great option to keep your data local. But how can a local AI model integrate with on-premises data? AlloyDB Omni , Google’s 100% PostgreSQL-compatible database that runs anywhere, now integrates with locally hosted large language models (LLMs). With AlloyDB Omni, you…",
    "topics": [
     "grid",
@@ -2091,7 +2368,7 @@
    "title": "Introducing ambient networking for GKE",
    "url": "https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/",
    "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "Network sidecars have a deserved reputation for excessive resource consumption and increased management overhead, especially in a service mesh environment. Today, we are announcing the general availability of ambient networking for Google Kubernetes Engine (GKE). This milestone marks an important evolution in how your…",
    "topics": [
     "inference",
@@ -2107,7 +2384,7 @@
    "title": "DynaPORT modernization on Google Cloud with AlloyDB for PostgreSQL and GKE",
    "url": "https://cloud.google.com/blog/products/databases/dynaport-modernizes-with-alloydb/",
    "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "In global maritime logistics, Marine Ports and Terminals play a significant role in the movement of container and cargo, within and beyond. Marine ports and terminals world-wide use a Terminal Operating System (TOS) which acts as the central nervous system managing port operations 24 hours a day, 365 days a year. A…",
    "topics": [
     "grid",
@@ -2123,7 +2400,7 @@
    "title": "How Spanner Graph detects ads fraud and abuse at Google at multi-billion node scale",
    "url": "https://cloud.google.com/blog/products/databases/how-spanner-graph-detects-google-ads-fraud-and-abuse/",
    "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "Ever wonder how the Google Ads team keeps the massive system stable and online, despite continuous attempts by hackers to take it down? Part of the answer is using Spanner as its core operational and graph database. The Google Ads team uses a central graph-based platform to fight fraud and abuse with batch and…",
    "topics": [
     "bottlenecks",
@@ -2254,7 +2531,7 @@
    "title": "The Blueprint: How Kult built a gaming companion that actually knows your game",
    "url": "https://cloud.google.com/blog/products/gaming/kult-built-a-gaming-companion-with-gemini-that-actually-knows-your-game/",
    "date": "2026-11-19T23:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "Welcome to The Blueprint , our ongoing series where we highlight how Google Cloud customers are tackling unique and common challenges across industries using the latest AI and cloud technologies. We hope to inspire others looking to innovate in their work. Kult is a London-based startup building a companion experience…",
    "topics": [
     "inference",
@@ -2283,7 +2560,7 @@
    "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
    "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
    "date": "2026-11-19T20:00:15.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial systems and Windows PCs. At Microsoft Ignite, the companies are expanding access to Azure virtual machines powered by…",
    "topics": [
     "capacity"
@@ -2302,26 +2579,6 @@
    "topics": [
     "inference",
     "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "What’s new with Google Cloud",
-   "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-   "date": "2026-11-19T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
-   "topics": [
-    "bottlenecks",
-    "grid",
-    "capacity",
-    "inference",
-    "memory",
-    "agents",
-    "calls"
    ]
   },
   {
@@ -2460,7 +2717,7 @@
    "title": "Meta Welcomes Loblaw as First Canadian Retail Partner to Muse",
    "url": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/",
    "date": "2026-11-18T14:07:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "Starting today, Loblaw is bringing its catalogue to Muse as a partner connector, the first Canadian retailer to do so. Connectors are a big reason Muse can do so much. Canadians can connect their Muse to apps they already use, including Gmail, Google Calendar and Instagram, so it can help them manage email, coordinate…",
    "topics": [
     "agents"
@@ -2489,7 +2746,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -2994,20 +3251,6 @@
    ]
   },
   {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-04",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Apply AI: Challenge-Driven AI Innovation Booster in Apply AI prioritised sectors (RIA) (Partnership in AI, Data and Robotics)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-04",
-   "date": "2026-11-17T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "Open call · deadline 2027-03-18 · HORIZON-CL4-2027-04-DIGITAL-EMERGING-04",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half",
    "source": "PJM",
    "region": "intl",
@@ -3204,6 +3447,22 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPY1liNlBNNG9zMnV3QjRCa2dLODM3ajBEYVo1alBkUzhGOHkxV1N2RzlKN1NtTklfdGZEUTVLVkpRN3BmMUNWWUwweENZc2VPclVDSEZRT2dDYVV0RVk3MGYtTV92c1lTWHcteFh6XzZIWGNsTk16cDVpZEIwZ1VnM19nRHROaWJkMWRlMlFTQm9UZlpRZVZnU2RfakFDaWZVVDJELVkzSnpjZXlNOGhFR0hoMXB6OGZSTENyalpnRkhycE1uQ1g5UjFmRGVjUGlVV2Y1dHdZbEttcjN4M0Z6WWtmMjR3U29pbFY5TW16TnlUdmtodndNWTBrUdIBgAJBVV95cUxQZldNZmNrZFBpY2JoWVlPQi14T2RmeU9rb3UyN1g4WFZyRjU1eE5xS0RFY0xJWm1rZU5uNDdySFA2MVZGYkw5dzB4RS1vUVRkVlpldnplaXdBcExwQzRtTDFQZVRNQUd6M0V2S0hkYktoZXZuZEVXdGVhQnUyOVBCZFdlRlRLQkkwS196cl9tUWVPeV9FMXcxem5wMFQzeExkX2IxWGpSLXViV3dpeWVXbHNlZzZEY0NCZmlEVGF2TlhWZ3VqNDhlSkswQ2tZS0VGS3E2VzZPdFBkaFl4NDJaeG1vZGtTREpKOGRHM0NERFFBcFlqWThjT3IyOVdncEZ6?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "ET Datacenters",
+   "title": "AI data centre demand drives chip shortage, raises costs for Indian automakers",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPY1liNlBNNG9zMnV3QjRCa2dLODM3ajBEYVo1alBkUzhGOHkxV1N2RzlKN1NtTklfdGZEUTVLVkpRN3BmMUNWWUwweENZc2VPclVDSEZRT2dDYVV0RVk3MGYtTV92c1lTWHcteFh6XzZIWGNsTk16cDVpZEIwZ1VnM19nRHROaWJkMWRlMlFTQm9UZlpRZVZnU2RfakFDaWZVVDJELVkzSnpjZXlNOGhFR0hoMXB6OGZSTENyalpnRkhycE1uQ1g5UjFmRGVjUGlVV2Y1dHdZbEttcjN4M0Z6WWtmMjR3U29pbFY5TW16TnlUdmtodndNWTBrUdIBgAJBVV95cUxQZldNZmNrZFBpY2JoWVlPQi14T2RmeU9rb3UyN1g4WFZyRjU1eE5xS0RFY0xJWm1rZU5uNDdySFA2MVZGYkw5dzB4RS1vUVRkVlpldnplaXdBcExwQzRtTDFQZVRNQUd6M0V2S0hkYktoZXZuZEVXdGVhQnUyOVBCZFdlRlRLQkkwS196cl9tUWVPeV9FMXcxem5wMFQzeExkX2IxWGpSLXViV3dpeWVXbHNlZzZEY0NCZmlEVGF2TlhWZ3VqNDhlSkswQ2tZS0VGS3E2VzZPdFBkaFl4NDJaeG1vZGtTREpKOGRHM0NERFFBcFlqWThjT3IyOVdncEZ6?oc=5",
+   "date": "2026-11-16T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "grid"
+   ]
+  },
+  {
    "id": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
    "source": "OpenAI",
    "region": "intl",
@@ -3247,6 +3506,21 @@
     "bottlenecks",
     "earnings",
     "capacity"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbVQwaXlEdWFoLXZYZlg1QkdyVG9Gb2JjM2JPQ0JpTjRUbHFBS09NTk4xZTIyX0gxV1pBZU1wMGZwUDNTc1ktZmd4cHRZbkpwZDVEVHlIRnpWV2xaWXgwdGdpblhnVGE4SjU2RGtTeDBCMDVzam53ZzRMdzh2X3RjTXlqWU9RWkJHaXl4U09zSVBfUklmdmpDSHdobWYxTnBGa0RoNk5vc3FIZjhocGZzTGpFMU5ldlJMVUhNRXZBUEJsdnpTTHYtN3hUb0treVJp0gHWAUFVX3lxTFBMTVVpaS01eWI5XzhkV1Jmc2RQNzlseEFrTllBMGN6NDZTVlFROW5RT2Y3QTFVbmFXcVRKdXF2Yy14RnNuNFU0Q0k1UUNEWlBhZUtCa2xvYlRhYnFZNWtxSlpQc3oxaFNzdC1mMGFlRjJ5RlV3Sm4zOWVPdjUwQVJCOFl0UVVOVVE4c1BzcmFFOXV6MkwtbHBWLWdCZU0wU0d0cllnU1hJSGZ4V0RlN3F4ZEpISUo2UktybnJITVB6VDhlODVmaU5aNTBZcUQ1ejBDTDkwNHc?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Business Standard",
+   "title": "Indian auto companies face cost pressures amid AI-led chip shortage",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbVQwaXlEdWFoLXZYZlg1QkdyVG9Gb2JjM2JPQ0JpTjRUbHFBS09NTk4xZTIyX0gxV1pBZU1wMGZwUDNTc1ktZmd4cHRZbkpwZDVEVHlIRnpWV2xaWXgwdGdpblhnVGE4SjU2RGtTeDBCMDVzam53ZzRMdzh2X3RjTXlqWU9RWkJHaXl4U09zSVBfUklmdmpDSHdobWYxTnBGa0RoNk5vc3FIZjhocGZzTGpFMU5ldlJMVUhNRXZBUEJsdnpTTHYtN3hUb0treVJp0gHWAUFVX3lxTFBMTVVpaS01eWI5XzhkV1Jmc2RQNzlseEFrTllBMGN6NDZTVlFROW5RT2Y3QTFVbmFXcVRKdXF2Yy14RnNuNFU0Q0k1UUNEWlBhZUtCa2xvYlRhYnFZNWtxSlpQc3oxaFNzdC1mMGFlRjJ5RlV3Sm4zOWVPdjUwQVJCOFl0UVVOVVE4c1BzcmFFOXV6MkwtbHBWLWdCZU0wU0d0cllnU1hJSGZ4V0RlN3F4ZEpISUo2UktybnJITVB6VDhlODVmaU5aNTBZcUQ1ejBDTDkwNHc?oc=5",
+   "date": "2026-11-15T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -3299,7 +3573,7 @@
    "title": "Siemens and Enexis accelerate expansion of the electricity grid with 800 standardized substations",
    "url": "https://press.siemens.com/global/en/pressrelease/siemens-and-enexis-accelerate-expansion-electricity-grid-800-standardized-substations",
    "date": "2026-11-13T10:38:34.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "Siemens and Enexis accelerate expansion of the electricity grid with 800 standardized substations thomas.kuhnlei… Fri, 11/13/2026 - 10:38 Please use another Browser It looks like you are using a browser that is not fully supported. Please note that there might be constraints on site display and usability. For the best…",
    "topics": [
     "bottlenecks",
@@ -3319,6 +3593,37 @@
    "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOWNhZUptYlFyU2dSRHpQNnhXU29FVHc0a19sTGZqTGYzZWYzeU1EZVh1emxBU2lUb1BkMTBJbGpWOUlUV0dFVnQ3REJTenNuN3MzQm93Q1dVMjBWb19BNV8zdURPVzZVUjdDeWtaUExra0IxbUtvb1dkbWtkMFhPajIyalE2aDMyX2NQaUNLWklhU0xSM3NsbkF3aEFaOXdxeWhaSy1DN3h5ZDQ2UVpCYkFZV3BYLVBuemFyUVhnb19VTkg1LUJqaEFOR2o?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Automotive Logistics",
+   "title": "Fiat production in Italy disrupted amid Stellantis chip shortage",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOWNhZUptYlFyU2dSRHpQNnhXU29FVHc0a19sTGZqTGYzZWYzeU1EZVh1emxBU2lUb1BkMTBJbGpWOUlUV0dFVnQ3REJTenNuN3MzQm93Q1dVMjBWb19BNV8zdURPVzZVUjdDeWtaUExra0IxbUtvb1dkbWtkMFhPajIyalE2aDMyX2NQaUNLWklhU0xSM3NsbkF3aEFaOXdxeWhaSy1DN3h5ZDQ2UVpCYkFZV3BYLVBuemFyUVhnb19VTkg1LUJqaEFOR2o?oc=5",
+   "date": "2026-11-13T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2xPZldxaXViTXloeU9ueHpEcm9xVE9PUzZtNHNjcHJwSWdaX25SRWltSkhHQzhZNFlLTy0yWWtSOHNXcmdkNy1Vc3JzanVFQ0lfa2xCLVF6bEJhRmhHcFRlb1Y1VTJkSkk0VllXbC1Vb1NMUENwWEQ3WW8tT3VreTQ1S0tmQ2JMdC1Db2RiTzdiN1JTd1Nyb1hVdlZxSXJERk80RWdEQ1E5WGRub1p2OVphRGNLaWlDenlBSGFMaw?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "富途牛牛",
+   "title": "Cerebras Conference Call: Secures Major Microsoft Contract; HBM Shortage Presents Opportunity; WSE-5 Chip to Enter Mass Production Next Summer",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2xPZldxaXViTXloeU9ueHpEcm9xVE9PUzZtNHNjcHJwSWdaX25SRWltSkhHQzhZNFlLTy0yWWtSOHNXcmdkNy1Vc3JzanVFQ0lfa2xCLVF6bEJhRmhHcFRlb1Y1VTJkSkk0VllXbC1Vb1NMUENwWEQ3WW8tT3VreTQ1S0tmQ2JMdC1Db2RiTzdiN1JTd1Nyb1hVdlZxSXJERk80RWdEQ1E5WGRub1p2OVphRGNLaWlDenlBSGFMaw?oc=5",
+   "date": "2026-11-13T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
    ]
   },
   {
@@ -3401,20 +3706,6 @@
    "date": "2026-11-12T08:00:00.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2024-data-01-03",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Piloting emerging Smart IoT Platforms and decentralized intelligence (IA)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2024-data-01-03",
-   "date": "2026-11-12T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "Open call · deadline 2027-01-14 · HORIZON-CL4-2024-DATA-01-03",
    "topics": [
     "calls"
    ]
@@ -3521,6 +3812,37 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTzVsZ1VLMVI5aVJvcTkxUlBpaW5JdXNMcE8zelpxQ1REWW1pbWhfckJCeTFlYy1LTW9DRHFDdVd2VU9kR1NsM3RmLUNuSU9ocDdNNHNaeTZ4S2l5TkdpbnF1OEFHWl9yMzlVb3NEaWNSUG1OOUV4Y0dDZ0VJV3l4aEQzak1hZmlfczhqd19vQ3J0VlJLTkVTS3NVY01OX1k?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Fortune",
+   "title": "Memory chip CEO warns 2027 shortage will be so bad that ‘even money can’t buy goods’",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTzVsZ1VLMVI5aVJvcTkxUlBpaW5JdXNMcE8zelpxQ1REWW1pbWhfckJCeTFlYy1LTW9DRHFDdVd2VU9kR1NsM3RmLUNuSU9ocDdNNHNaeTZ4S2l5TkdpbnF1OEFHWl9yMzlVb3NEaWNSUG1OOUV4Y0dDZ0VJV3l4aEQzak1hZmlfczhqd19vQ3J0VlJLTkVTS3NVY01OX1k?oc=5",
+   "date": "2026-11-10T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzNwVnd1UTdrZVRUVWFxNHNFUDdwcDl4dGFDdWNvQkJ2SHB1bUlTYVpCRHE3YmROODNFb1IxRGRfQ3R5Ti1ZanNYUEZRRU5WclRweU10U2UzQ2tacFdwb2pJR2lmdk1QTDhtUXBCNjBUbXllU0U2SF9BZTJobkhnOGpqYWUzdHNfWTVUVlVuWTQ?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Yahoo Finance",
+   "title": "CLMT Q3 2026 deep dive: margin compression and supply constraints shape outlook",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzNwVnd1UTdrZVRUVWFxNHNFUDdwcDl4dGFDdWNvQkJ2SHB1bUlTYVpCRHE3YmROODNFb1IxRGRfQ3R5Ti1ZanNYUEZRRU5WclRweU10U2UzQ2tacFdwb2pJR2lmdk1QTDhtUXBCNjBUbXllU0U2SF9BZTJobkhnOGpqYWUzdHNfWTVUVlVuWTQ?oc=5",
+   "date": "2026-11-10T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
    "id": "https://openai.com/index/cogent-security",
    "source": "OpenAI",
    "region": "intl",
@@ -3593,6 +3915,38 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWo3S3c2Rzh6Y2JZVk1XcmNKa1NIYTIySGdGdHp0VFMzMGh0dHdhMVpiVlpiM0N6bXN6ZkJCbmswMzc2ck1scl82dDhza21rX1lvbXZyTlRybzg0VUl1c1had0pNYXFqUV8wYWJfdDc3ME8zczZEU1BvbDlmaDZSX2ZJM1BMSTBhM293cXJZVQ?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Yahoo Finance",
+   "title": "CMI Q3 2026 deep dive: data center demand and supply constraints shape outlook",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWo3S3c2Rzh6Y2JZVk1XcmNKa1NIYTIySGdGdHp0VFMzMGh0dHdhMVpiVlpiM0N6bXN6ZkJCbmswMzc2ck1scl82dDhza21rX1lvbXZyTlRybzg0VUl1c1had0pNYXFqUV8wYWJfdDc3ME8zczZEU1BvbDlmaDZSX2ZJM1BMSTBhM293cXJZVQ?oc=5",
+   "date": "2026-11-08T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTThxMkk5U1RjcEhBZ1lNeU1RS2VtaFhrOWVNODRoM1lUWWVFa2NxekZNOUwxVzVSREJCbUZyRWtuSFRZcTAxdEJQQXRvbkxBa3JzLW1NSTVSS3lvZnp3M0hxUUIxZ3F4UGtkaVFHQWRXdm9nU3pJUXExeUVOYzd3R3NGQUtzbHp2SlNWd0w5TjY3aTA?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Yahoo Finance",
+   "title": "MCHP Q3 CY2026 deep dive: data center design wins offset by cautious outlook and supply constraints",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTThxMkk5U1RjcEhBZ1lNeU1RS2VtaFhrOWVNODRoM1lUWWVFa2NxekZNOUwxVzVSREJCbUZyRWtuSFRZcTAxdEJQQXRvbkxBa3JzLW1NSTVSS3lvZnp3M0hxUUIxZ3F4UGtkaVFHQWRXdm9nU3pJUXExeUVOYzd3R3NGQUtzbHp2SlNWd0w5TjY3aTA?oc=5",
+   "date": "2026-11-08T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "grid"
+   ]
+  },
+  {
    "id": "https://www.energy.gov/articles/energy-secretary-builds-progress-strengthen-puerto-ricos-energy-reliability",
    "source": "U.S. Department of Energy",
    "region": "intl",
@@ -3607,6 +3961,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3M1d2FhNnZNbnl3UTJjcGhGektIdFdhWGpTZkU0cVpySi1qVnptMG9fSnAyTHdVNG5SS2VVTEFEdzJES1R3djZ1YWdJMjdwcEszSkZ4ZkJ3V0gwZkRIYW9HWFBlNlhqM2dpOElYeG9LbHJhTjVuN1NMLUlFU04tWmRXZGUzTTZjYlBUUzYtYXljRS12WFZfblpkSHYxdw?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Yahoo Finance",
+   "title": "The Chip Shortage Is Back, and Microchip Says AI Customers Are Crowding Everyone Out",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3M1d2FhNnZNbnl3UTJjcGhGektIdFdhWGpTZkU0cVpySi1qVnptMG9fSnAyTHdVNG5SS2VVTEFEdzJES1R3djZ1YWdJMjdwcEszSkZ4ZkJ3V0gwZkRIYW9HWFBlNlhqM2dpOElYeG9LbHJhTjVuN1NMLUlFU04tWmRXZGUzTTZjYlBUUzYtYXljRS12WFZfblpkSHYxdw?oc=5",
+   "date": "2026-11-07T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
    "id": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-you-feed-breach-digital-services-act-harmful-rabbit-holes",
    "source": "Commission · Digital strategy",
    "region": "eu",
@@ -3617,6 +3986,23 @@
    "firstSeen": "2026-11-30T18:28:05.829Z",
    "summary": "Commission preliminarily finds TikTok’s ‘For You’ feed in breach of Digital Services Act for harmful ‘rabbit holes’ effect Anonymous (not verified) Fri, 11/06/2026 - 12:09 The European Commission has preliminarily found TikTok in breach of the Digital Services Act (DSA) for the so-called ‘rabbit hole effect’ of its…",
    "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSWFrd2RVRVMxWE1mY042RGRoN2pFMms1djktTDlhc1RINFd4azNXTFpveDA3ZUhpUWc5Yjk0VzRIRjg4QmFQYnRHeHlyY0xpVmtXdEhFZ19ERmhFYzhlYUFUN09qbDduc2w2N256M0h3ZFFnQTRqUVA4RmM2YmI0VTNlRFRQY3hod0NJS3JNaE9mYTRiNGo2QXdCSVduak1SbGs0YVA2NVFJTzRQYVI4ZzMxUXJBc0lYVFpiSVpRS2YydlNRZkcyVUxSaDlSVTBzVnY5OC1GLTVFeUVKZ0ljVHRNaw?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "The Globe and Mail",
+   "title": "MCHP Q2 Earnings Call Highlights Supply Constraints and Growth",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSWFrd2RVRVMxWE1mY042RGRoN2pFMms1djktTDlhc1RINFd4azNXTFpveDA3ZUhpUWc5Yjk0VzRIRjg4QmFQYnRHeHlyY0xpVmtXdEhFZ19ERmhFYzhlYUFUN09qbDduc2w2N256M0h3ZFFnQTRqUVA4RmM2YmI0VTNlRFRQY3hod0NJS3JNaE9mYTRiNGo2QXdCSVduak1SbGs0YVA2NVFJTzRQYVI4ZzMxUXJBc0lYVFpiSVpRS2YydlNRZkcyVUxSaDlSVTBzVnY5OC1GLTVFeUVKZ0ljVHRNaw?oc=5",
+   "date": "2026-11-06T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings"
+   ]
   },
   {
    "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-de-julien-garrel-au-poste-de-directeur-du-developpement-nucleaire-international-d-edf",
@@ -3706,6 +4092,57 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2NCVnJmZmJpQkxMSldKZ2pSQnJmZjV5Mm4xRVJUZGVUQ0UtT2d2MmV6N1lnSWpMejc2ajJhaWowODFnRkk0MkZwNFhqSzV2UlpZZ05FRkxBVFVaM2RoeXpiZlAycFc0WG83UlJza2otZV9jRHp0SXRLSWRKd0dXY3h4UXVYbjNwY1llelFCMlhIZFB4ai1rYWZDRE0?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Yahoo Finance",
+   "title": "SITM Q3 Earnings Call Highlights AI Demand and Supply Constraints",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2NCVnJmZmJpQkxMSldKZ2pSQnJmZjV5Mm4xRVJUZGVUQ0UtT2d2MmV6N1lnSWpMejc2ajJhaWowODFnRkk0MkZwNFhqSzV2UlpZZ05FRkxBVFVaM2RoeXpiZlAycFc0WG83UlJza2otZV9jRHp0SXRLSWRKd0dXY3h4UXVYbjNwY1llelFCMlhIZFB4ai1rYWZDRE0?oc=5",
+   "date": "2026-11-05T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HZG1xMXNPWnoweENXMHN2YUxLdXhCRjJsUXdqd05Bc0xUaEphX2VlTkxWMFRPcG5sVlUxWjNJR05oMzV1U2RxNnpmeVdrTTN6NTJVQUNsNmtERk9GOWc?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "BigGo Finance",
+   "title": "[Applied Optoelectronics Q3 2026 Earnings Call] AAOI Posts Record $269.9M Revenue, Signs $1B-$1.5B 1.6T LTA, but Q4 Data Center Outlook Cut by DSP Shortage",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HZG1xMXNPWnoweENXMHN2YUxLdXhCRjJsUXdqd05Bc0xUaEphX2VlTkxWMFRPcG5sVlUxWjNJR05oMzV1U2RxNnpmeVdrTTN6NTJVQUNsNmtERk9GOWc?oc=5",
+   "date": "2026-11-05T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings",
+    "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdnpxMk9ueU8yMTBTaDJjaGdRSXVrOUt4dHNCTmZqekE3Uld4c3VQNHY4RGtjc0Nxd3kycDBfd0prT1NIYTM4Tjczbm1OU2NGYzRNMXpvRzRSZGpfLU9PYlRHUnpNV29BSUNKNGV0V3NEc1dIRTRlRmszRjJScnpreWI4RGZQOWlOTThKQkU0UTJoN2x1UnJCdlJYYmxGaVdqcGtqTEc5bw?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Yahoo Finance",
+   "title": "Apple Flagged Supply Constraints and Rising Memory Costs Ahead of Its December Quarter. Here’s What to Know.",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdnpxMk9ueU8yMTBTaDJjaGdRSXVrOUt4dHNCTmZqekE3Uld4c3VQNHY4RGtjc0Nxd3kycDBfd0prT1NIYTM4Tjczbm1OU2NGYzRNMXpvRzRSZGpfLU9PYlRHUnpNV29BSUNKNGV0V3NEc1dIRTRlRmszRjJScnpreWI4RGZQOWlOTThKQkU0UTJoN2x1UnJCdlJYYmxGaVdqcGtqTEc5bw?oc=5",
+   "date": "2026-11-05T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks",
+    "memory"
+   ]
+  },
+  {
    "id": "https://openai.com/ads/customers/flipsnack",
    "source": "OpenAI",
    "region": "intl",
@@ -3759,6 +4196,38 @@
    "summary": "Call for evidence on advertising repositories Anonymous (not verified) Wed, 11/04/2026 - 11:10 &nbsp; Opening: 04 November 2026 &nbsp; Closing: 09 December 2026 The Commission is seeking feedback on upcoming technical guidelines concerning advertising repositories under the Digital Services Act (DSA). The feedback is…",
    "topics": [
     "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9teHNnclFXYnFwSU1fUTBLS1R4X1pKSVJGVXR0VkpGVGZLc0NTOHFTQTRjbXBjemxNUUo3elZXeUVOdk1ZRTVOdXBoZWJZYi1yLUViLWJwN1AyMHdOMFE?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "BigGo Finance",
+   "title": "[Uber Technologies Q3 2026 Earnings Call] Uber's EPS Jumps 35% to Record $10.4B Free Cash Flow, but Mobility Growth Stumbles on Driver Shortage in Brazil and India",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9teHNnclFXYnFwSU1fUTBLS1R4X1pKSVJGVXR0VkpGVGZLc0NTOHFTQTRjbXBjemxNUUo3elZXeUVOdk1ZRTVOdXBoZWJZYi1yLUViLWJwN1AyMHdOMFE?oc=5",
+   "date": "2026-11-04T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHloU0pGdElocTlTLWhIVkpLWVlQOXdnX3pUaGgxZVMzWW1jOXVzU2dCSG5WVTBHT0Rldno4dXlOTTd1V3BJUFJtTy05Um1nTTFQQWxybFdGcXVDc2hfV3FQbHVmZl9MUjBvNXlnWWlEQ2gyY1lTTnZjNlEtaXVCbkxUeWFqeEJXazRmVnBWanlkR1oyT1hrb3RDOGl1SkZ5?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "PYMNTS.com",
+   "title": "Uber Battles Driver Shortage as Gross Bookings Jump 20%",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHloU0pGdElocTlTLWhIVkpLWVlQOXdnX3pUaGgxZVMzWW1jOXVzU2dCSG5WVTBHT0Rldno4dXlOTTd1V3BJUFJtTy05Um1nTTFQQWxybFdGcXVDc2hfV3FQbHVmZl9MUjBvNXlnWWlEQ2gyY1lTTnZjNlEtaXVCbkxUeWFqeEJXazRmVnBWanlkR1oyT1hrb3RDOGl1SkZ5?oc=5",
+   "date": "2026-11-04T08:00:00.000Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -3872,22 +4341,6 @@
    "summary": "The agentic launches that stayed with me last week had nothing to do with how capable a model is. They were about reach. AWS Step Functions, which already orchestrates over 220 AWS services, can now be handed to an agent as a tool, so workflows teams already trust became callable without a rewrite. In the […]",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.macrumors.com/2026/11/02/apple-q4-2026-earnings-takeaways",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "MacRumors",
-   "title": "Apple's Q4 2026 Earnings Call Takeaways",
-   "url": "https://www.macrumors.com/2026/11/02/apple-q4-2026-earnings-takeaways/",
-   "date": "2026-11-02T16:25:00.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "Apple held its earnings call for the fourth fiscal quarter of 2026 today, and it was Apple CEO John Ternus' first earnings call in his new role. He had Apple CFO Kevan Parekh on hand, and he brought ...",
-   "topics": [
-    "earnings",
-    "calls"
    ]
   },
   {
@@ -4535,7 +4988,7 @@
    "title": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&nbsp; &nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/hy24-signe-un-accord-en-vue-de-l-acquisition-d-hynamics-avec-edf-pulse-ventures",
    "date": "2026-10-14T10:06:20.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&amp;nbsp; &amp;nbsp; Anonyme Mer 14/10/2026 - 12:06 2026_CP_Hynamics_vdef.pdf 2026_CP_Hynamics_vdef.pdf (262.43 Ko) Hy24, gestionnaire français d’actifs et le plus grand au monde spécialisé dans l’hydrogène bas-carbone ainsi que ses…",
    "topics": [
     "grid"
@@ -4608,7 +5061,7 @@
    "title": "EDF annonce la signature de prêts bancaires pour un montant de 4 milliards d’euros&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-annonce-la-signature-de-prets-bancaires-pour-un-montant-de-4-milliards-d-euros",
    "date": "2026-10-09T16:51:12.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "EDF annonce la signature de prêts bancaires pour un montant de 4 milliards d’euros&amp;nbsp; Anonyme Ven 09/10/2026 - 18:51 CP-EDF-prets-bancaires-10.2026.pdf CP-EDF-prets-bancaires-10.2026.pdf (255.28 Ko) EDF (BBB+ stable S&amp;P / Baa1 stable Moody’s / BBB+ stable Fitch) annonce la signature de prêts bancaires pour…",
    "topics": [
     "grid"
@@ -4649,7 +5102,7 @@
    "title": "Renault Group et le groupe EDF, partenaires pour rendre la voiture électrique plus accessible et plus économique pour les Français",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/renault-group-et-le-groupe-edf-partenaires-pour-rendre-la-voiture-electrique-plus-accessible-et-plus-economique-pour-les-francais",
    "date": "2026-10-08T07:02:59.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
+   "firstSeen": "2026-12-01T08:33:28.443Z",
    "summary": "Renault Group et le groupe EDF, partenaires pour rendre la voiture électrique plus accessible et plus économique pour les Français Anonyme Jeu 08/10/2026 - 09:02 CP Renault Group.pdf CP Renault Group.pdf (354.18 Ko) Renault Group et le groupe EDF unissent leurs forces pour proposer une offre globale associant véhicule…",
    "topics": [
     "grid"
