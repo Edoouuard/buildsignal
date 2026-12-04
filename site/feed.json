@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:03:23.196Z",
+ "updated": "2026-12-04T09:40:15.235Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -28,8 +28,8 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 76,
-   "added": 51
+   "items": 77,
+   "added": 52
   },
   {
    "name": "NLnet",
@@ -74,7 +74,7 @@
    "feed": "https://aws.amazon.com/blogs/aws/feed/",
    "ok": true,
    "items": 11,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Cloudflare",
@@ -83,7 +83,7 @@
    "feed": "https://blog.cloudflare.com/rss/",
    "ok": true,
    "items": 9,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Meta",
@@ -109,8 +109,8 @@
    "kind": "primary",
    "feed": "https://nvidianews.nvidia.com/releases.xml",
    "ok": true,
-   "items": 10,
-   "added": 1
+   "items": 11,
+   "added": 3
   },
   {
    "name": "AMD",
@@ -128,7 +128,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 1
+   "added": 2
   },
   {
    "name": "CNCF",
@@ -146,7 +146,7 @@
    "feed": "https://mlcommons.org/feed/",
    "ok": true,
    "items": 12,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Mozilla Foundation",
@@ -172,7 +172,7 @@
    "feed": "https://insidelines.pjm.com/feed/",
    "ok": true,
    "items": 10,
-   "added": 1
+   "added": 0
   },
   {
    "name": "RMI",
@@ -190,7 +190,7 @@
    "feed": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 6,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Bank of England",
@@ -225,8 +225,8 @@
    "kind": "press",
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
-   "items": 9,
-   "added": 2
+   "items": 8,
+   "added": 4
   },
   {
    "name": "DatacenterDynamics",
@@ -234,8 +234,8 @@
    "kind": "press",
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
-   "items": 10,
-   "added": 10
+   "items": 12,
+   "added": 8
   },
   {
    "name": "SemiAnalysis",
@@ -252,7 +252,7 @@
    "kind": "press",
    "feed": "https://techcrunch.com/category/startups/feed/",
    "ok": true,
-   "items": 3,
+   "items": 4,
    "added": 2
   },
   {
@@ -260,8 +260,9 @@
    "region": "eu",
    "kind": "primary",
    "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 37,
+   "added": 12
   },
   {
    "name": "Commission · Digital strategy",
@@ -287,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 7,
-   "added": 2
+   "items": 5,
+   "added": 0
   },
   {
    "name": "ANR · appels à projets",
@@ -297,7 +298,7 @@
    "feed": "https://anr.fr/rss/?aap",
    "ok": true,
    "items": 13,
-   "added": 1
+   "added": 0
   },
   {
    "name": "EDF",
@@ -323,8 +324,8 @@
    "kind": "press",
    "feed": "https://www.maddyness.com/feed/",
    "ok": true,
-   "items": 0,
-   "added": 0
+   "items": 1,
+   "added": 1
   },
   {
    "name": "Appels à projets",
@@ -332,7 +333,7 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 4,
+   "items": 6,
    "added": 1
   },
   {
@@ -341,7 +342,7 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 4,
+   "items": 5,
    "added": 3
   },
   {
@@ -409,6 +410,308 @@
  ],
  "items": [
   {
+   "id": "https://www.datacenterdynamics.com/en/opinions/ai-agents-are-talking-heres-how-to-listen-in-the-right-way",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sponsored: AI agents are talking: Here’s how to listen in the right way",
+   "url": "https://www.datacenterdynamics.com/en/opinions/ai-agents-are-talking-heres-how-to-listen-in-the-right-way/",
+   "date": "2026-12-04T09:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "How AI is transforming network traffic and why greater network observability is needed as businesses scale up",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
+   "source": "Commission · Digital strategy",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Call for evidence on the Digital Services Act evaluation",
+   "url": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
+   "date": "2026-12-04T08:13:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Call for evidence on the Digital Services Act evaluation Anonymous (not verified) Fri, 12/04/2026 - 09:13 &nbsp; Opening: 04 December 2026 &nbsp; Closing: 22 January 2027 The Commission is seeking input for the evaluation of the Digital Services Act (DSA). This will help assess the extent to which the DSA has met its…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.lerevenu.com/diversifier-placements/livrets-epargne-logement/livret-a-pourquoi-la-banque-de-france-s-oppose-a-la-hausse-du-plafond-en-2027",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Revenu",
+   "title": "Livret A : pourquoi la Banque de France s’oppose à la hausse du plafond en 2027",
+   "url": "https://www.lerevenu.com/diversifier-placements/livrets-epargne-logement/livret-a-pourquoi-la-banque-de-france-s-oppose-a-la-hausse-du-plafond-en-2027/",
+   "date": "2026-12-04T00:12:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "La Banque de France s’oppose au relèvement du plafond du Livret A en février 2027, craignant un détournement de l’épargne des entreprises.",
+   "topics": []
+  },
+  {
+   "id": "https://www.franceinfo.fr/replay-radio/le-brief-eco/la-banque-de-france-n-est-pas-d-accord-avec-le-relevement-du-plafond-du-livret-a_8290886.html",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "France Info",
+   "title": "La Banque de France n'est pas d'accord avec le relèvement du plafond du Livret A",
+   "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/la-banque-de-france-n-est-pas-d-accord-avec-le-relevement-du-plafond-du-livret-a_8290886.html",
+   "date": "2026-12-03T23:59:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Les changements appliqués au Livret A à partir du 1er février créent un tiraillement entre la Banque de France et le gouvernement. La Banque centrale estime que ces modifications avantageuses n'incite ...",
+   "topics": []
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+   "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+   "date": "2026-12-03T23:55:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses…",
+   "topics": [
+    "bottlenecks",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+   "source": "NVIDIA",
+   "region": "intl",
+   "kind": "primary",
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "date": "2026-12-03T23:53:06.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
+   "topics": [
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+   "source": "TechCrunch",
+   "region": "intl",
+   "kind": "press",
+   "title": "Inference startup Baseten raises $3B at $30B valuation",
+   "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+   "date": "2026-12-03T23:49:46.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+   "topics": [
+    "inference"
+   ]
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/grid-data-centers",
+   "source": "NVIDIA",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "date": "2026-12-03T23:41:53.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more…",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon",
+   "source": "PyTorch Foundation",
+   "region": "intl",
+   "kind": "primary",
+   "title": "From Models to Moments: What Developers Built During ExecuTorch Hackathon",
+   "url": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/",
+   "date": "2026-12-03T19:00:02.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "TL;DR What happens when you put open source AI, powerful edge hardware, and a room full of highly motivated developers together for 48 hours? At the ExecuTorch Hackathon at Founder’s... The post From Models to Moments: What Developers Built During ExecuTorch Hackathon appeared first on PyTorch .",
+   "topics": [
+    "memory"
+   ]
+  },
+  {
+   "id": "https://www.maddyness.com/2026/12/03/cybersecurite-leurope-na-plus-le-temps-dattendre",
+   "source": "Maddyness",
+   "region": "fr",
+   "kind": "press",
+   "title": "Cybersécurité : l'Europe n'a plus le temps d'attendre",
+   "url": "https://www.maddyness.com/2026/12/03/cybersecurite-leurope-na-plus-le-temps-dattendre/",
+   "date": "2026-12-03T17:48:44.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "L’article Cybersécurité : l'Europe n'a plus le temps d'attendre est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026",
+   "source": "PyTorch Foundation",
+   "region": "intl",
+   "kind": "primary",
+   "title": "PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026",
+   "url": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026/",
+   "date": "2026-12-03T17:00:20.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "TL;DR At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, PyTorch Foundation projects showed up on the keynote stage again and again: PyTorch and DeepSpeed in Kubeflow’s graduation,... The post PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026…",
+   "topics": []
+  },
+  {
+   "id": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "How state health agencies can tackle complex workflows with Gemini",
+   "url": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
+   "date": "2026-12-03T17:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Walk into any state capital today, and you will hear buzz about what’s possible in the agentic era. Leaders are hearing about new tools, many of which are narrow, single-purpose tools like point solutions for clinical utilization reviews, bespoke contract redlining tools, and specific software for analyzing grants and…",
+   "topics": [
+    "inference",
+    "agents",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework",
+   "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
+   "date": "2026-12-03T17:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and…",
+   "topics": [
+    "grid",
+    "capacity",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+   "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
+   "date": "2026-12-03T17:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support…",
+   "topics": [
+    "bottlenecks",
+    "capacity",
+    "inference",
+    "memory"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
+   "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
+   "date": "2026-12-03T17:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) search over large-scale…",
+   "topics": [
+    "bottlenecks",
+    "capacity",
+    "inference",
+    "memory"
+   ]
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+   "source": "TechCrunch",
+   "region": "intl",
+   "kind": "press",
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "date": "2026-12-03T16:27:49.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+   "url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
+   "date": "2026-12-03T16:20:21.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "State plans to tighten data center approval process",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Munters acquires chiller optimization software provider Exergenics",
+   "url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
+   "date": "2026-12-03T16:17:59.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Aussie firm develops optimization software for chiller plants in data centers",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+   "source": "NVIDIA",
+   "region": "intl",
+   "kind": "primary",
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "date": "2026-12-03T16:00:33.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and…",
+   "topics": [
+    "bottlenecks",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/opinions/cooling-strategies-for-next-generation-data-centers-lessons-from-pulp-fiction-not-just-a-mcguffin-anymore-by-jerrod-sieverding-president-data-power-technology-group",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sponsored: Cooling strategies for next-generation data centers",
+   "url": "https://www.datacenterdynamics.com/en/opinions/cooling-strategies-for-next-generation-data-centers-lessons-from-pulp-fiction-not-just-a-mcguffin-anymore-by-jerrod-sieverding-president-data-power-technology-group/",
+   "date": "2026-12-03T16:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Lessons from Pulp Fiction: Not just a McGuffin anymore",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Mitsubishi Chemical invests in data center cooling firm ZutaCore",
+   "url": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore/",
+   "date": "2026-12-03T15:50:32.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Undisclosed funding part of vendor's Series C round",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
    "id": "https://anr.fr/fr/detail/call/2026?no_cache=1",
    "source": "ANR · appels à projets",
    "region": "fr",
@@ -420,6 +723,93 @@
    "summary": "L’appel à projets s’articule autour de quatre défis scientifiques : Les facteurs humains et sociaux de la performance ; Les interactions entre le sportif et son environnement ; Les interactions entre le sportif, les technologies, les équipements et le matériel ; L’individualisation, la prédiction, l’analyse des données…",
    "topics": [
     "calls"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Liteon and MaiaEdge offer micro data center and connectivity solution for inferencing",
+   "url": "https://www.datacenterdynamics.com/en/news/liteon-and-maiaedge-offer-micro-data-center-and-connectivity-solution-for-inferencing/",
+   "date": "2026-12-03T15:12:54.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Companies to deploy GPU capacity for connectivity provider HDCO in Plano, Texas",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/sewai-partners-with-nvidia-to-develop-agentic-ai-for-energy-and-water-utilities",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "SEW.AI partners with Nvidia to develop agentic AI for energy and water utilities",
+   "url": "https://www.datacenterdynamics.com/en/news/sewai-partners-with-nvidia-to-develop-agentic-ai-for-energy-and-water-utilities/",
+   "date": "2026-12-03T15:09:30.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Will support utilities in managing rising data center demand",
+   "topics": [
+    "grid",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/whitepapers/data-center-integrity-physical-security-for-safeguarding-the-core",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Data center integrity: Physical security for safeguarding the core",
+   "url": "https://www.datacenterdynamics.com/en/whitepapers/data-center-integrity-physical-security-for-safeguarding-the-core/",
+   "date": "2026-12-03T14:59:42.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "A layered approach to safeguarding data center uptime, compliance, and critical assets, from the perimeter to the rack",
+   "topics": [
+    "grid",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "ISO-NE aims at market reforms that enable power plant investment",
+   "url": "https://www.utilitydive.com/news/iso-ne-capacity-market-reforms-power-plants/876254/",
+   "date": "2026-12-03T14:16:51.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "New England is &ldquo;a really tough place&rdquo; to invest, but it&rsquo;s&nbsp;unlikely the region will build new gas-fired power plants, so the value of the existing generating fleet will eventually rise, said Energy Capital Partners&rsquo; Andrew Gilbert.",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "Not every planned data center is a reliable infrastructure investment: NextEra business manager",
+   "url": "https://www.utilitydive.com/news/not-every-planned-data-center-reliable-infrastructure-investment-nextera/875467/",
+   "date": "2026-12-03T13:50:29.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "With capital increasingly deployed to accommodate concentrated loads, utilities must become more sophisticated in evaluating the commercial durability of demand, writes NextEra&rsquo;s&nbsp;Oladolapo Bello.",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement",
+   "source": "Google",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
+   "date": "2026-12-03T12:54:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "We've long said that the sooner organizations switch to post-quantum cryptography, the safer they’ll be. We’ve been championing this transition since 2015 — and we accel…",
+   "topics": [
+    "earnings"
    ]
   },
   {
@@ -493,6 +883,20 @@
    ]
   },
   {
+   "id": "https://openai.com/index/how-we-measure-alignment",
+   "source": "OpenAI",
+   "region": "intl",
+   "kind": "primary",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "date": "2026-12-03T12:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/prime-dc-breaks-ground-on-20mw-data-center-outside-frankfurt",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -519,6 +923,19 @@
    "topics": [
     "grid"
    ]
+  },
+  {
+   "id": "https://www.moneyvox.fr/livret-a/actualites/111542/la-hausse-du-plafond-au-1er-fevrier-2027-critique-par-la-banque-de-france",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "MoneyVox",
+   "title": "Livret A : la hausse du plafond au 1er février 2027 critiqué par la Banque de France",
+   "url": "https://www.moneyvox.fr/livret-a/actualites/111542/la-hausse-du-plafond-au-1er-fevrier-2027-critique-par-la-banque-de-france",
+   "date": "2026-12-03T06:59:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Le gouverneur de la Banque de France n'a pas fait jeudi la promotion du Livret A, bien au contraire : Emmanuel Moulin a critiqué le projet de relèvement de son plafond souhaité par le Premier ministre ...",
+   "topics": []
   },
   {
    "id": "https://www.datacenterdynamics.com/en/news/exoscale-opens-cloud-region-in-spain-with-1-ms-latency-in-partnership-with-adam",
@@ -561,6 +978,91 @@
    "topics": []
   },
   {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-09",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Innovative technologies and solutions to improve wave and tidal energy systems",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-09",
+   "date": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Open call · deadline 2027-03-31 · HORIZON-CL5-2027-02-D3-09",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-08",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-08",
+   "date": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Open call · deadline 2027-03-31 · HORIZON-CL5-2027-02-D3-08",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-10",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-10",
+   "date": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Open call · deadline 2027-03-31 · HORIZON-CL5-2027-02-D3-10",
+   "topics": [
+    "calls",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24",
+   "date": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Open call · deadline 2027-03-31 · HORIZON-CL5-2027-02-D3-24",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-06",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-06",
+   "date": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Open call · deadline 2027-03-31 · HORIZON-CL5-2027-02-D2-06",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-33",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Support to the SET Plan stakeholders’ groups in geothermal energy",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-33",
+   "date": "2026-12-03T00:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Open call · deadline 2027-03-31 · HORIZON-CL5-2027-02-D3-33",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
    "source": "TechCrunch",
    "region": "intl",
@@ -599,21 +1101,6 @@
    "firstSeen": "2026-12-03T15:03:23.196Z",
    "summary": "TorchCodec 1.0 is here! TorchCodec started out as a video decoding library with a simple goal: efficiently turning encoded videos into RGB video frame tensors. Since then, it has grown... The post TorchCodec 1.0: The Media Layer of PyTorch appeared first on PyTorch .",
    "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdW5PcGptUWcxSERHMjdIeEpPN2paSzc4WnpueXQyYWJsX2Fkb0tvSk02cThIWDVGVlA2b281LTUxeWdjUVBSNUxUMGtLbGloTFB2WGVwU1ZHYWwtSGRNX2M3MTh5X0FONnJMbG9CTHdYamJqQmRIaHFjRnR2U3JES21jRDQyTzNHRVE4eXRUdFNOLXppTVlHa25ZeklUUWlQaW01MHNrZGpaY3B5TkJlR05MTdIBuAFBVV95cUxOTGRseXJZSFNMX045RVl6MU9fa2xBbWx5VWdkSVlhaXJWRFZRNnFQOVFabHgxcTNkV0EyYUhLdFFpanlpMGZYM0RqNW05U21lNU5mbndDNU1xdUFVeGFNU2lERUNCQnY3QTJOeVYyVF9nS2xuZ05ULXZBVmRrMXNrcGlXUUttb2JXeUFPdzRJWkYxb3hpTEljVDA0RHdWWFdUb0xWN3ZxVDZmTElEbVN6VF94TTlwWWVz?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
-   "title": "Transforming the Health and Care Workforce for Sustainable and Resilient Systems",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdW5PcGptUWcxSERHMjdIeEpPN2paSzc4WnpueXQyYWJsX2Fkb0tvSk02cThIWDVGVlA2b281LTUxeWdjUVBSNUxUMGtLbGloTFB2WGVwU1ZHYWwtSGRNX2M3MTh5X0FONnJMbG9CTHdYamJqQmRIaHFjRnR2U3JES21jRDQyTzNHRVE4eXRUdFNOLXppTVlHa25ZeklUUWlQaW01MHNrZGpaY3B5TkJlR05MTdIBuAFBVV95cUxOTGRseXJZSFNMX045RVl6MU9fa2xBbWx5VWdkSVlhaXJWRFZRNnFQOVFabHgxcTNkV0EyYUhLdFFpanlpMGZYM0RqNW05U21lNU5mbndDNU1xdUFVeGFNU2lERUNCQnY3QTJOeVYyVF9nS2xuZ05ULXZBVmRrMXNrcGlXUUttb2JXeUFPdzRJWkYxb3hpTEljVDA0RHdWWFdUb0xWN3ZxVDZmTElEbVN6VF94TTlwWWVz?oc=5",
-   "date": "2026-12-02T18:58:23.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
   },
   {
    "id": "https://www.datacenterdynamics.com/en/news/aws-and-anthropic-team-up-to-bring-claude-to-aws-on-prem-ai-offering",
@@ -672,24 +1159,6 @@
    ]
   },
   {
-   "id": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
-   "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
-   "date": "2026-12-02T17:00:00.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
-   "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can…",
-   "topics": [
-    "bottlenecks",
-    "grid",
-    "capacity",
-    "inference",
-    "memory"
-   ]
-  },
-  {
    "id": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster",
    "source": "Google Cloud",
    "region": "intl",
@@ -739,6 +1208,24 @@
    ]
   },
   {
+   "id": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+   "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+   "date": "2026-12-02T17:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can…",
+   "topics": [
+    "bottlenecks",
+    "grid",
+    "capacity",
+    "inference",
+    "memory"
+   ]
+  },
+  {
    "id": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes",
    "source": "Google Cloud",
    "region": "intl",
@@ -746,7 +1233,7 @@
    "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
    "url": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
    "date": "2026-12-02T17:00:00.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
    "summary": "Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source demo generator for Gemini helps our partners deliver this, automating custom Google Cloud demo builds end to…",
    "topics": [
     "capacity",
@@ -777,6 +1264,34 @@
    "date": "2026-12-02T16:00:00.000Z",
    "firstSeen": "2026-12-03T15:03:23.196Z",
    "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "Permitting bill heads to Trump’s desk as Democrats eye additional reforms",
+   "url": "https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/",
+   "date": "2026-12-02T15:46:32.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "&ldquo;The administration is going to pay a very high price if they try to do what they&#39;ve done over the last couple years and have a political vendetta against solar and wind projects,&rdquo;&nbsp;Rep. Josh Harder, D-Calif., told Utility Dive.",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "IPPs see power supply hedging, load management as keys to affordability",
+   "url": "https://www.utilitydive.com/news/constellation-nrg-vistra-hedging-load-management-affordability/876131/",
+   "date": "2026-12-02T15:13:51.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Independent power producers can offer utilities electricity at &ldquo;a small fraction of new-build costs&rdquo;&nbsp;but are not seeing great interest&nbsp;because utilities &ldquo;don&#39;t earn a return on securing a good contract,&rdquo; the CEO of Constellation said.",
    "topics": [
     "grid"
    ]
@@ -917,7 +1432,7 @@
    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
    "date": "2026-12-02T08:58:00.000Z",
    "firstSeen": "2026-12-03T15:03:23.196Z",
-   "summary": "EU ban on AI ‘nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material. Such AI…",
+   "summary": "EU ban on AI ‘nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material…",
    "topics": [
     "agents"
    ]
@@ -1210,62 +1725,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/spaindc-calls-for-the-repeal-of-the-data-center-decree-following-november-29",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "SpainDC calls for the repeal of Spain's Data Center Decree in wake of general election",
-   "url": "https://www.datacenterdynamics.com/en/news/spaindc-calls-for-the-repeal-of-the-data-center-decree-following-november-29/",
-   "date": "2026-12-01T17:50:26.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "Spanish data center association in favor of Popular Party's pledge to scrap requirements",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers",
-   "url": "https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers/",
-   "date": "2026-12-01T17:30:31.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "Will integrate electrical, thermal, automation, and compute layers in a modular solution",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/solo-developer-creates-data-center-simulator-game-datacenter-tycoon",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Solo developer creates data center simulator game, DataCenter Tycoon",
-   "url": "https://www.datacenterdynamics.com/en/news/solo-developer-creates-data-center-simulator-game-datacenter-tycoon/",
-   "date": "2026-12-01T17:20:35.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "One of a growing number of data center and network simulators",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/european-energy-firm-orr%C3%B6n-energy-secures-21gw-of-grid-connection-offers-for-data-center-projects-in-germany",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "European energy firm Orrön Energy secures 2.1GW of grid connection offers for data center projects in Germany",
-   "url": "https://www.datacenterdynamics.com/en/news/european-energy-firm-orr%C3%B6n-energy-secures-21gw-of-grid-connection-offers-for-data-center-projects-in-germany/",
-   "date": "2026-12-01T17:17:05.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "In addition to 1.8GW of battery energy projects",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context",
    "source": "Google Cloud",
    "region": "intl",
@@ -1320,7 +1779,7 @@
    "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
    "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
    "date": "2026-12-01T17:00:00.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
    "summary": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector maintenance in autonomous embedding tables, and natural-language retrieval, you can…",
    "topics": [
     "bottlenecks",
@@ -1336,40 +1795,11 @@
    "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
    "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
    "date": "2026-12-01T17:00:00.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
    "summary": "Since we first introduced AI.AGG() in Preview , data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to investigating application logs. The AI.AGG() function in BigQuery recently reached general availability (GA). Alongside the…",
    "topics": [
     "inference",
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/california-public-utilities-commission-sues-fcc-over-agencys-plans-to-allow-att-to-retire-copper-services",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "California Public Utilities Commission sues FCC over agency's plans to allow AT&T to retire copper services",
-   "url": "https://www.datacenterdynamics.com/en/news/california-public-utilities-commission-sues-fcc-over-agencys-plans-to-allow-att-to-retire-copper-services/",
-   "date": "2026-12-01T16:54:30.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "Wants the FCC's order thrown out",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
-   "url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
-   "date": "2026-12-01T16:48:00.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "Agreements will see more than 200,000 Nvidia GPUs will come online by 2030",
-   "topics": [
-    "grid",
-    "capacity"
    ]
   },
   {
@@ -1384,20 +1814,6 @@
    "summary": "TL;DR TorchTLX brings architecture-specific TLX kernels and richer fusion capabilities into TorchInductor across NVIDIA (Hopper/Blackwell) and AMD (Instinct MI300X/MI350X/MI450X) GPUs. Integration: TorchTLX extends TorchInductor’s kernel selection and fusion capabilities, providing... The post TorchTLX appeared first…",
    "topics": [
     "capacity"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Nvidia and SpaceX collaborate on orbital data center compute platform dubbed Space Computing",
-   "url": "https://www.datacenterdynamics.com/en/news/nvidia-and-spacex-collaborate-on-orbital-data-center-compute-platform-dubbed-space-computing/",
-   "date": "2026-12-01T16:45:06.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "Features Nvidia Kyber Galaxy AI infrastructure",
-   "topics": [
-    "grid"
    ]
   },
   {
@@ -1631,20 +2047,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/marketwatch/the-business-case-for-batteries",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Sponsored: The business case for batteries",
-   "url": "https://www.datacenterdynamics.com/en/marketwatch/the-business-case-for-batteries/",
-   "date": "2026-12-01T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "Treat electricity as a strategic decision, not a utility bill, says AFRY’s Carlos Pérez Linkenheil",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://cryptoast.fr/amf-feu-vert-transfert-titres-blockchain-projet-reunit-banque-france-edf-totalenergies",
    "source": "Banque de France",
    "region": "fr",
@@ -1855,9 +2257,7 @@
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "Welcome to the second Cloud CISO Perspectives for November 2026. Today, Sandra Joyce highlights CISO guidance from our Security Summit earlier this month. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this on the website and you’d like to…",
    "topics": [
-    "capacity",
-    "agents",
-    "calls"
+    "agents"
    ]
   },
   {
@@ -1984,8 +2384,7 @@
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "When a distributed Ray job fails, the first question is rarely \"what happened?\" It's \"which layer did it happen in?\" A RayActorError in your training script might be a bug in your code, a worker Pod that Kubernetes evicted, or a failing GPU on the node underneath. Answering that question has traditionally meant…",
    "topics": [
-    "capacity",
-    "memory"
+    "capacity"
    ]
   },
   {
@@ -2211,26 +2610,6 @@
    "summary": "L’article Agents IA dans les TPE : où placer la validation humaine ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "What’s new with Google Cloud",
-   "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-   "date": "2026-11-27T08:00:00.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
-   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
-   "topics": [
-    "bottlenecks",
-    "grid",
-    "capacity",
-    "inference",
-    "memory",
-    "agents",
-    "calls"
    ]
   },
   {
@@ -2908,9 +3287,7 @@
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "For over 20 years, we have protected 4 billion users and 13 million organizations in Workspace, and critical enterprise and government systems on Google Cloud. From personal and financial records to board materials, regulated workloads, applications, and AI models, those safeguards protect what matters most. Blocking…",
    "topics": [
-    "memory",
-    "agents",
-    "calls"
+    "agents"
    ]
   },
   {
@@ -2967,9 +3344,7 @@
    "summary": "Editor’s note: Founded in 1988 in Kota, Rajasthan, ALLEN is one of India’s leading coaching institutions, serving over 400,000 students across 350+ classroom campuses in 78 cities. Here, the IT and Cybersecurity Leadership Team shares how they standardized on Chrome Enterprise Premium to secure sensitive data and…",
    "topics": [
     "inference",
-    "memory",
-    "agents",
-    "calls"
+    "agents"
    ]
   },
   {
@@ -3255,19 +3630,6 @@
    "topics": []
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkhTRktEZU1YSWZGZzA4ZEQ5aHM5TXpWdm9RaDBHUFo3VXJicE5zYmlJNmdhZjhmVkxuRW1YWm1Xck4wMXRHYXFUTlp3OGt2RXZrNVBXcTktSlcta0xocHNhQjFHNmthcDBOWHpRNVRnbjJXampTTDdmakRlYjJZNThwY1JyMG9uWXp2T05oTDdhYzY4YXVnQjZyWEk4MjllZVFySnFyRHZZNzJnbjlUVzhCVTRQWTVKa1Rxc3IxZmQ?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Reda KOHEN",
-   "title": "Cotation Banque de France entreprise : connaître et lire sa note (G4, F2, 5+), la faire réviser et contester ses effets",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkhTRktEZU1YSWZGZzA4ZEQ5aHM5TXpWdm9RaDBHUFo3VXJicE5zYmlJNmdhZjhmVkxuRW1YWm1Xck4wMXRHYXFUTlp3OGt2RXZrNVBXcTktSlcta0xocHNhQjFHNmthcDBOWHpRNVRnbjJXampTTDdmakRlYjJZNThwY1JyMG9uWXp2T05oTDdhYzY4YXVnQjZyWEk4MjllZVFySnFyRHZZNzJnbjlUVzhCVTRQWTVKa1Rxc3IxZmQ?oc=5",
-   "date": "2026-11-23T02:31:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
-  },
-  {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-2024-cloud-data-ai-07-digitaltwin",
    "source": "EU Funding & Tenders",
    "region": "eu",
@@ -3291,6 +3653,20 @@
    "date": "2026-11-23T00:00:00.000Z",
    "firstSeen": "2026-11-30T18:35:22.777Z",
    "summary": "Open call · deadline 2027-01-18 · HORIZON-EIT-2025-KIC-IBA-INBC",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2024-data-01-03",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Piloting emerging Smart IoT Platforms and decentralized intelligence (IA)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2024-data-01-03",
+   "date": "2026-11-23T00:00:00.000Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
+   "summary": "Open call · deadline 2027-01-24 · HORIZON-CL4-2024-DATA-01-03",
    "topics": [
     "calls"
    ]
@@ -3326,19 +3702,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMblA3TUMzYjNycHNEdy1yQ0VBT3QxLUwzNEpsb25kQ010RUFyVDFtQ3JyY2VLZmpOc3EwbV9UNFQ0bVJ1ZVZ5YXlfSGRoUW1BYWdjMC04UE5CYjV5V0lTNzAxZldFTXBrcVBJ?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Ecostylia",
-   "title": "Ils y ont lu, joué, exposé, aimé : enquête sur la vente qui menace la Maison de l’Amérique latine à 80 ans",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMblA3TUMzYjNycHNEdy1yQ0VBT3QxLUwzNEpsb25kQ010RUFyVDFtQ3JyY2VLZmpOc3EwbV9UNFQ0bVJ1ZVZ5YXlfSGRoUW1BYWdjMC04UE5CYjV5V0lTNzAxZldFTXBrcVBJ?oc=5",
-   "date": "2026-11-20T23:25:20.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
-  },
-  {
    "id": "https://blog.cloudflare.com/ruby2shell-waf-protection",
    "source": "Cloudflare",
    "region": "intl",
@@ -3350,62 +3713,6 @@
    "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
    "topics": [
     "memory"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/data-analytics/vodafone-cuts-data-pipeline-costs-30-via-data-engineeringagent",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How Vodafone is using the Data Engineering Agent to improve their data pipelines",
-   "url": "https://cloud.google.com/blog/products/data-analytics/vodafone-cuts-data-pipeline-costs-30-via-data-engineeringagent/",
-   "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "For large organizations, building and maintaining data pipelines is one of the most complex tasks that data engineering teams are tasked with. In BigQuery environments, the Data Engineering Agent can help, leveraging Gemini to to automate these workflows. In this blog post, Vodafone Czech Republic describes how it has…",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/data-analytics/a-data-simulator-to-test-agents",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Frontier and Center: Why your data agents need a “wind tunnel”",
-   "url": "https://cloud.google.com/blog/products/data-analytics/a-data-simulator-to-test-agents/",
-   "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Imagine you're building a data agent to answer questions about an enterprise data warehouse. Ideally, you'd develop and test it against production data, but access restrictions and data sensitivity make that difficult – especially when the engineers building the agent sit outside the team that owns the data. Even with…",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Drowning in clicks: Scaling Black Friday pipelines with Managed Airflow agents",
-   "url": "https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/",
-   "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "When an Airflow pipeline fails in production, the hard part is rarely the fix. It's finding out what to fix. A task dies without a traceback. Is it the code, the data, or the environment? Hard to say, as clues are scattered across task logs, scheduler logs, and worker metrics. And once you know what the problem is, the…",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "What’s new in Managed Service for Apache Spark 4.0",
-   "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/",
-   "date": "2026-11-20T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "As organizations move from reactive analytics to proactive systems of action powered by autonomous AI agents, data platforms face a new set of demands. Moving from human scale to agent scale changes both how data pipelines run and how they are built: Teams and AI agents now use Model Context Protocol (MCP) tools and…",
-   "topics": [
-    "agents"
    ]
   },
   {
@@ -3433,19 +3740,6 @@
    "date": "2026-11-20T15:00:00.000Z",
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "MLPerf Endpoints v1.0 measures AI systems the way customers actually use them: through live API endpoints under production-like load. This post explains why a full Pareto frontier beats a single peak score, what is in the v1.0 workload suite, and how to submit, step by step. The post Testing AI Exactly How It’s Used…",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmJqUzVaaVU0bEtlQm5NZ2pjUXFMWGk5ZlowQVB3eVFTVkRPelRLQ2RxdTNPZXk1MlhVUEl6Mk1nSXE2Nlc0TmplWGs4amdfaEFsRGhyaDRsVGJ2OGJGRFctM0xiU3h6SWFUX1c2Zng5TzNpZ3dKbUVUeEgwMHpPcjdZSGdHaE5EZ1ZQb3JXanpaSHVfc2pKZ0dGc2VOQQ?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Economie Matin",
-   "title": "Endettement privé : la France atteint 135,1 % du PIB, loin des 104 % de la zone euro",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmJqUzVaaVU0bEtlQm5NZ2pjUXFMWGk5ZlowQVB3eVFTVkRPelRLQ2RxdTNPZXk1MlhVUEl6Mk1nSXE2Nlc0TmplWGs4amdfaEFsRGhyaDRsVGJ2OGJGRFctM0xiU3h6SWFUX1c2Zng5TzNpZ3dKbUVUeEgwMHpPcjdZSGdHaE5EZ1ZQb3JXanpaSHVfc2pKZ0dGc2VOQQ?oc=5",
-   "date": "2026-11-20T10:43:24.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
    "topics": []
   },
   {
@@ -3701,7 +3995,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -3809,20 +4103,6 @@
    "topics": [
     "calls",
     "agents"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-step",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "EIC STEP Scale Up",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-step",
-   "date": "2026-11-18T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "Open call · deadline 2027-11-24 · HORIZON-EIC-2027-STEP",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -4001,91 +4281,6 @@
    ]
   },
   {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-05-digital-emerging-03",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Advanced integrated photonic devices for extended features and ultra-low power consumption (RIA) (Photonics Partnership)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-05-digital-emerging-03",
-   "date": "2026-11-17T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "Open call · deadline 2027-03-18 · HORIZON-CL4-2027-05-DIGITAL-EMERGING-03",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2024-resilience-01-41",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "'Innovate to transform' support for SME's sustainability transition (CSA)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2024-resilience-01-41",
-   "date": "2026-11-17T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "Open call · deadline 2027-01-19 · HORIZON-CL4-2024-RESILIENCE-01-41",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-05",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption (IA) (Partnership in AI, Data and Robotics)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-05",
-   "date": "2026-11-17T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "Open call · deadline 2027-03-18 · HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-08",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-08",
-   "date": "2026-11-17T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "Open call · deadline 2027-03-18 · HORIZON-CL4-2027-04-DATA-08",
-   "topics": [
-    "calls",
-    "memory"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-07",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Facilitate the engagement of European stakeholders in international digital standardisation (CSA)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-07",
-   "date": "2026-11-17T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "Open call · deadline 2027-03-18 · HORIZON-CL4-2027-04-HUMAN-07",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-03",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "New approaches for decentralized, federated and sustainable AI data processing (RIA)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-03",
-   "date": "2026-11-17T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "Open call · deadline 2027-03-18 · HORIZON-CL4-2027-04-DATA-03",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half",
    "source": "PJM",
    "region": "intl",
@@ -4207,20 +4402,6 @@
    "summary": "With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology. The speedups are helping scientists analyze larger datasets and model more complex systems. The new…",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://blogs.nvidia.com/blog/20-years-cuda",
-   "source": "NVIDIA",
-   "region": "intl",
-   "kind": "primary",
-   "title": "CUDA at 20: How the Platform Transformed Scientific Computing",
-   "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
-   "date": "2026-11-16T16:00:11.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI. CUDA’s 20th anniversary presents an occasion to reflect across computing eras, from the people who wrote the very first CUDA programs to…",
-   "topics": [
-    "capacity"
    ]
   },
   {
@@ -5035,20 +5216,6 @@
    ]
   },
   {
-   "id": "https://openai.com/index/daybreak-red-aws-govcloud",
-   "source": "OpenAI",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-   "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-   "date": "2026-11-04T07:00:00.000Z",
-   "firstSeen": "2026-11-30T18:28:05.829Z",
-   "summary": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
    "id": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
    "source": "Commission · Digital strategy",
    "region": "eu",
@@ -5750,7 +5917,7 @@
    "title": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&nbsp; &nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/hy24-signe-un-accord-en-vue-de-l-acquisition-d-hynamics-avec-edf-pulse-ventures",
    "date": "2026-10-14T10:06:20.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
    "summary": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&amp;nbsp; &amp;nbsp; Anonyme Mer 14/10/2026 - 12:06 2026_CP_Hynamics_vdef.pdf 2026_CP_Hynamics_vdef.pdf (262.43 Ko) Hy24, gestionnaire français d’actifs et le plus grand au monde spécialisé dans l’hydrogène bas-carbone ainsi que ses…",
    "topics": [
     "grid"
@@ -5823,7 +5990,7 @@
    "title": "EDF annonce la signature de prêts bancaires pour un montant de 4 milliards d’euros&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-annonce-la-signature-de-prets-bancaires-pour-un-montant-de-4-milliards-d-euros",
    "date": "2026-10-09T16:51:12.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
    "summary": "EDF annonce la signature de prêts bancaires pour un montant de 4 milliards d’euros&amp;nbsp; Anonyme Ven 09/10/2026 - 18:51 CP-EDF-prets-bancaires-10.2026.pdf CP-EDF-prets-bancaires-10.2026.pdf (255.28 Ko) EDF (BBB+ stable S&amp;P / Baa1 stable Moody’s / BBB+ stable Fitch) annonce la signature de prêts bancaires pour…",
    "topics": [
     "grid"
@@ -5864,7 +6031,7 @@
    "title": "Renault Group et le groupe EDF, partenaires pour rendre la voiture électrique plus accessible et plus économique pour les Français",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/renault-group-et-le-groupe-edf-partenaires-pour-rendre-la-voiture-electrique-plus-accessible-et-plus-economique-pour-les-francais",
    "date": "2026-10-08T07:02:59.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
+   "firstSeen": "2026-12-04T09:40:15.235Z",
    "summary": "Renault Group et le groupe EDF, partenaires pour rendre la voiture électrique plus accessible et plus économique pour les Français Anonyme Jeu 08/10/2026 - 09:02 CP Renault Group.pdf CP Renault Group.pdf (354.18 Ko) Renault Group et le groupe EDF unissent leurs forces pour proposer une offre globale associant véhicule…",
    "topics": [
     "grid"
@@ -5948,35 +6115,6 @@
    "summary": "Projects will address local cybersecurity workforce needs and will offer practical learning opportunities including internships, apprenticeships and hands-on projects.",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.nist.gov/news-events/news/2026/09/nist-finalizes-guidelines-protecting-online-identity-and-access-tokens",
-   "source": "NIST",
-   "region": "intl",
-   "kind": "primary",
-   "title": "NIST Finalizes Guidelines on Protecting Online Identity and Access Tokens From Misuse",
-   "url": "https://www.nist.gov/news-events/news/2026/09/nist-finalizes-guidelines-protecting-online-identity-and-access-tokens",
-   "date": "2026-09-15T12:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "The finalized publication is designed to help organizations take effective steps to avoid exposing tokens to attackers.",
-   "topics": [
-    "inference",
-    "agents"
-   ]
-  },
-  {
-   "id": "https://www.nist.gov/news-events/news/2026/09/nist-developed-quantum-sensors-improve-nuclear-monitoring",
-   "source": "NIST",
-   "region": "intl",
-   "kind": "primary",
-   "title": "NIST-Developed Quantum Sensors Improve Nuclear Monitoring",
-   "url": "https://www.nist.gov/news-events/news/2026/09/nist-developed-quantum-sensors-improve-nuclear-monitoring",
-   "date": "2026-09-10T12:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "New X-ray measurements will allow scientists to more accurately monitor nuclear material at power plants and weapons facilities.",
-   "topics": [
-    "grid"
    ]
   }
  ]
