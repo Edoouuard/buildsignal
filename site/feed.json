@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:49:10.071Z",
+ "updated": "2026-12-05T07:43:34.402Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -20,7 +20,7 @@
    "feed": "https://www.ycombinator.com/blog/rss/",
    "ok": true,
    "items": 14,
-   "added": 0
+   "added": 1
   },
   {
    "name": "OpenAI",
@@ -38,7 +38,7 @@
    "feed": "https://nlnet.nl/feed.atom",
    "ok": true,
    "items": 9,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google",
@@ -56,7 +56,7 @@
    "feed": "https://cloudblog.withgoogle.com/rss/",
    "ok": true,
    "items": 20,
-   "added": 10
+   "added": 6
   },
   {
    "name": "Microsoft",
@@ -119,7 +119,7 @@
    "feed": "https://ir.amd.com/news-events/press-releases/rss",
    "ok": true,
    "items": 1,
-   "added": 0
+   "added": 1
   },
   {
    "name": "PyTorch Foundation",
@@ -128,7 +128,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 1
+   "added": 0
   },
   {
    "name": "CNCF",
@@ -190,7 +190,7 @@
    "feed": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 6,
-   "added": 2
+   "added": 3
   },
   {
    "name": "Bank of England",
@@ -226,7 +226,7 @@
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
    "items": 8,
-   "added": 1
+   "added": 0
   },
   {
    "name": "DatacenterDynamics",
@@ -235,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 13,
-   "added": 13
+   "added": 1
   },
   {
    "name": "SemiAnalysis",
@@ -280,7 +280,7 @@
    "feed": "https://www.ecb.europa.eu/rss/press.html",
    "ok": true,
    "items": 1,
-   "added": 1
+   "added": 0
   },
   {
    "name": "EU calls for proposals",
@@ -288,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 13,
-   "added": 7
+   "items": 12,
+   "added": 2
   },
   {
    "name": "ANR · appels à projets",
@@ -316,7 +316,7 @@
    "feed": "https://lafrenchtech.gouv.fr/fr/feed/",
    "ok": true,
    "items": 1,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Maddyness",
@@ -334,16 +334,16 @@
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
    "items": 4,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Banque de France",
    "region": "fr",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
+   "feed": "https://news.google.com/rss/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
    "ok": true,
-   "items": 9,
-   "added": 3
+   "items": 100,
+   "added": 94
   },
   {
    "name": "STMicroelectronics",
@@ -395,20 +395,51 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 1,
+   "items": 6,
    "added": 0
   },
   {
    "name": "Earnings calls: bottlenecks",
    "region": "intl",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
+   "feed": "https://news.google.com/rss/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 1,
-   "added": 0
+   "items": 31,
+   "added": 24
   }
  ],
  "items": [
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
+   "url": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
+   "date": "2026-12-05T06:00:38.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "Funding will be used to expand inference platform and compute footprint",
+   "topics": [
+    "inference"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jQUJ2UTVJNU5sQy1QNUxtVy1YVWdKMS10Qno1Q3B4YnA0X2U4M3hQRUY2RzItTTgyVWd5VXRwblFOUnJHaWRoNjlZOEh1dnRCelhfeVhGb0RhMHFnUmNkSw?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "finance.biggo.com",
+   "title": "[Shirai Electronics FY2026 Q2 Earnings Call] Revenue up 10% but operating profit down 5.3%, net profit plunges 56.2% — AI resource concentration drives raw material supply constraints and surging…",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jQUJ2UTVJNU5sQy1QNUxtVy1YVWdKMS10Qno1Q3B4YnA0X2U4M3hQRUY2RzItTTgyVWd5VXRwblFOUnJHaWRoNjlZOEh1dnRCelhfeVhGb0RhMHFnUmNkSw?oc=5",
+   "date": "2026-12-04T22:04:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings"
+   ]
+  },
   {
    "id": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report",
    "source": "DatacenterDynamics",
@@ -593,7 +624,7 @@
    "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
    "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
    "date": "2026-12-04T17:00:00.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a…",
    "topics": [
     "inference",
@@ -608,7 +639,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-04T17:00:00.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -676,6 +707,177 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43MDk1WGsySGdyTGxkSkVUVm9lMzFDRVJpUVNVT3BXc2c5LTFNbGxoQjBfOGptRnpUWlM5aEUyTjdHME9OVlhvYmNRTjVMS010U3EzWHBaQy1pU201TUdjMXJjY0ltSV9FT1VSSzE0RHNveVl4?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Devizu.news",
+   "title": "Défaillances d'entreprises : 9.092 nouveaux défauts sur douze mois dans le soutien aux entreprises à fin octobre 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43MDk1WGsySGdyTGxkSkVUVm9lMzFDRVJpUVNVT3BXc2c5LTFNbGxoQjBfOGptRnpUWlM5aEUyTjdHME9OVlhvYmNRTjVMS010U3EzWHBaQy1pU201TUdjMXJjY0ltSV9FT1VSSzE0RHNveVl4?oc=5",
+   "date": "2026-12-04T15:30:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfaGJZSkRnd0pZV1l3U1FtNHNKU1FPbHgteEV5SUZVdjNzajNwcFU1UTVnZy1LMEhMaUk5OVJzOWw2U1Eyb1E1UmlMSVVobWVpWk5TN09nbnpmbFNKeTRHQlVuc1d4UnEwVUE?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Devizu.news",
+   "title": "Défaillances d'entreprises : 2.666 nouveaux défauts sur douze mois dans les activités immobilières à fin octobre 2026",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfaGJZSkRnd0pZV1l3U1FtNHNKU1FPbHgteEV5SUZVdjNzajNwcFU1UTVnZy1LMEhMaUk5OVJzOWw2U1Eyb1E1UmlMSVVobWVpWk5TN09nbnpmbFNKeTRHQlVuc1d4UnEwVUE?oc=5",
+   "date": "2026-12-04T15:30:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wTXVZWFBuNm9GNjhSSFRTX0NpUFE2emtvNUZMS29Td3MxQmJBd21wT1NONWdpanlhdVlRWUVKbHZQNE9wWEVyenhfNmxqWTByU2w2R2gycWtBWGVkeWtHa1lyNmdQNWJjeVY0?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Devizu.news",
+   "title": "Défaillances d'entreprises : 2.172 nouveaux défauts sur douze mois dans l'information et la communication à fin octobre 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wTXVZWFBuNm9GNjhSSFRTX0NpUFE2emtvNUZMS29Td3MxQmJBd21wT1NONWdpanlhdVlRWUVKbHZQNE9wWEVyenhfNmxqWTByU2w2R2gycWtBWGVkeWtHa1lyNmdQNWJjeVY0?oc=5",
+   "date": "2026-12-04T15:30:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DejhsNXZjaF9DZk1xeWt4cUFCa3hvY0EwdFBrSkgwMmt0ZXRDTGRYQlgyYWpJcEN0a0tuLVdsZTc3T0lxN3FkVmlzMmpxSzMtdVhha2F2TzN6U2FEWW80WjJJU25uOHBadkRxV2Joay1ldjVn?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Devizu.news",
+   "title": "Défaillances d'entreprises : 7.318 nouveaux défauts sur douze mois dans l'enseignement et la santé à fin octobre 2026",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DejhsNXZjaF9DZk1xeWt4cUFCa3hvY0EwdFBrSkgwMmt0ZXRDTGRYQlgyYWpJcEN0a0tuLVdsZTc3T0lxN3FkVmlzMmpxSzMtdVhha2F2TzN6U2FEWW80WjJJU25uOHBadkRxV2Joay1ldjVn?oc=5",
+   "date": "2026-12-04T15:30:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oQnExUnNoT1M2WjhfVEVZSXBRQVdlc0F6WWtwRGNscThlVTJ3eTlTXzU0LWVkUUM2bVZ6azh6RkY1ZEpjaUtVemZ6RVZKQ3EzUlFQNW41MHBNTzlveUY2VjNtX2E0ekZPWGZzcg?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Devizu.news",
+   "title": "Défaillances d'entreprises : 14.261 nouveaux défauts sur douze mois dans la construction à fin octobre 2026",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oQnExUnNoT1M2WjhfVEVZSXBRQVdlc0F6WWtwRGNscThlVTJ3eTlTXzU0LWVkUUM2bVZ6azh6RkY1ZEpjaUtVemZ6RVZKQ3EzUlFQNW41MHBNTzlveUY2VjNtX2E0ekZPWGZzcg?oc=5",
+   "date": "2026-12-04T15:29:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tOGV1LW5lTVJOVGVLblZ2d05jVXJLVjhxWVZyLXJOeVpiSUZvNDFQTXk5VGtWNGt5WHliVHV3VzgzNERrMXVDaFR4VlBsRzZDaWZhTElFeHJFRlp0RlRibk56bG9oN2o5?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Devizu.news",
+   "title": "Défaillances d'entreprises : 4.388 nouveaux défauts sur douze mois dans l'industrie à fin octobre 2026",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tOGV1LW5lTVJOVGVLblZ2d05jVXJLVjhxWVZyLXJOeVpiSUZvNDFQTXk5VGtWNGt5WHliVHV3VzgzNERrMXVDaFR4VlBsRzZDaWZhTElFeHJFRlp0RlRibk56bG9oN2o5?oc=5",
+   "date": "2026-12-04T15:29:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UdzlOX3dPMHJVRmVDaWotb05mWlUwa3RlR0NyWmF4U0cyb2NBcEN4Rzkwbm0ycS0tQkE3RDRWcF9CUk5vMDBzM3ZhQzJMd21vTWprb0VXdGlFNE1ZVG1iczBuTkZrbTFBUHd5NE44bkd1MndFRFZNOFZrR1Y?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Devizu.news",
+   "title": "Défaillances d'entreprises : 9.995 nouveaux défauts sur douze mois dans l'hébergement et la restauration à fin octobre 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UdzlOX3dPMHJVRmVDaWotb05mWlUwa3RlR0NyWmF4U0cyb2NBcEN4Rzkwbm0ycS0tQkE3RDRWcF9CUk5vMDBzM3ZhQzJMd21vTWprb0VXdGlFNE1ZVG1iczBuTkZrbTFBUHd5NE44bkd1MndFRFZNOFZrR1Y?oc=5",
+   "date": "2026-12-04T15:29:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1maW5NQnp0N0xKRmFqNndiSmVYcEhpMTZKeEJjcTRmaC1SSVpiWVJPOURRNjMyZDJZaVR5SnNHWG4zb1Fnc1RrQTJXZy04QndoeXdGd2VTR2djT0M0SnBTNDM5enY0RHh5Tmc?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Devizu.news",
+   "title": "Défaillances d'entreprises : 3.218 nouveaux défauts sur douze mois dans les transports à fin octobre 2026",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1maW5NQnp0N0xKRmFqNndiSmVYcEhpMTZKeEJjcTRmaC1SSVpiWVJPOURRNjMyZDJZaVR5SnNHWG4zb1Fnc1RrQTJXZy04QndoeXdGd2VTR2djT0M0SnBTNDM5enY0RHh5Tmc?oc=5",
+   "date": "2026-12-04T15:29:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41Vjdmd0gxNWxVZFpTUmxiX1RLS1J0ZFdLOUJPYldrSjN2MFYwQXR6dzFJT1ZJbW41UzZjdXQ0eWFNTXYtSVJwUXdJU1pQa0JURGJfR25zTkhmNkF0RTlXSDZMOWVRWFBiVW13?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Devizu.news",
+   "title": "Défaillances d'entreprises : 1.812 nouveaux défauts sur douze mois dans l'agriculture à fin octobre 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41Vjdmd0gxNWxVZFpTUmxiX1RLS1J0ZFdLOUJPYldrSjN2MFYwQXR6dzFJT1ZJbW41UzZjdXQ0eWFNTXYtSVJwUXdJU1pQa0JURGJfR25zTkhmNkF0RTlXSDZMOWVRWFBiVW13?oc=5",
+   "date": "2026-12-04T15:29:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTjJqSko5Nm4wYnVOVy1WenJZWVpUV2NJYWZzTGppNm5YZUM5YXQ3YVV6Vko5SGZETGV6M2Y2U2RhdU92Qy1GLWg3eEI0WWZUUDVVX09Qb195aTkyQ3VlWjI5aldvTFJGVXBXRExyM3h0NnFGVDZnSlNKdkk2OGlpUmNkOEFVb1VUbTNFeC1qSHRUVTdQVGF3SVRUMEZ3X3NIOEdNUUloNUhOOU1KU0Y4WjlwTzhkSHhFUDRQZm9CemVZcm5JOGFIQ1lHdVN0em1kZVliNjktWFN4MFNlS1phbnMzbkRsZnZUNlpoSXVrejctSFhyMUJ0T3NvdUxDZXFVUzQ2dl9ZY2R0Wldpc0RiY09hT2F3UkhiV1FNS9IBogJBVV95cUxNN1VkOFVXc0JCSS1tOW5fRy01U193RWdTUXVsdkRYYmplVXMyRy00NFhEdE5UYUNCZkEybGdOVlE5YnFwM2xEaktmLU5IaTA1WkJEUDBadkVJX2YwT29wLXdMRTdOUjdXN1BHdHJyYk50NGxKdHhkU1NrM1FZSU9raHZ3aUdOV1Iwa1hBeGNJamZlWlM2X1lrdWN4MlFCVkpXbTdUd2NpV1lQZGl2Mm5vR0phMW9ETUhPMXpnZ1NfM3BURlNaMi1SVGp2VEJ0dmo5dG5UY0ZyMEVuVGtrUm8tUkVYS3puSmx5Q3RGU1ozYTNqR2JjbXpUaW4zd1RlRmpvcFFaaWxrRWt0RzlURkp0Nnh4T3ZyS0xmb3hGdno4VkYwZw?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Boursorama",
+   "title": "France : le nombre de défaillances d'entreprises est resté stable en octobre, selon la Banque de France",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNTjJqSko5Nm4wYnVOVy1WenJZWVpUV2NJYWZzTGppNm5YZUM5YXQ3YVV6Vko5SGZETGV6M2Y2U2RhdU92Qy1GLWg3eEI0WWZUUDVVX09Qb195aTkyQ3VlWjI5aldvTFJGVXBXRExyM3h0NnFGVDZnSlNKdkk2OGlpUmNkOEFVb1VUbTNFeC1qSHRUVTdQVGF3SVRUMEZ3X3NIOEdNUUloNUhOOU1KU0Y4WjlwTzhkSHhFUDRQZm9CemVZcm5JOGFIQ1lHdVN0em1kZVliNjktWFN4MFNlS1phbnMzbkRsZnZUNlpoSXVrejctSFhyMUJ0T3NvdUxDZXFVUzQ2dl9ZY2R0Wldpc0RiY09hT2F3UkhiV1FNS9IBogJBVV95cUxNN1VkOFVXc0JCSS1tOW5fRy01U193RWdTUXVsdkRYYmplVXMyRy00NFhEdE5UYUNCZkEybGdOVlE5YnFwM2xEaktmLU5IaTA1WkJEUDBadkVJX2YwT29wLXdMRTdOUjdXN1BHdHJyYk50NGxKdHhkU1NrM1FZSU9raHZ3aUdOV1Iwa1hBeGNJamZlWlM2X1lrdWN4MlFCVkpXbTdUd2NpV1lQZGl2Mm5vR0phMW9ETUhPMXpnZ1NfM3BURlNaMi1SVGp2VEJ0dmo5dG5UY0ZyMEVuVGtrUm8tUkVYS3puSmx5Q3RGU1ozYTNqR2JjbXpUaW4zd1RlRmpvcFFaaWxrRWt0RzlURkp0Nnh4T3ZyS0xmb3hGdno4VkYwZw?oc=5",
+   "date": "2026-12-04T15:11:55.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MM2NkR1BkWjd6QTlqS3BEMFU2TjVnY3VZamRNT0Fpb3NCdHF1N1V2a0J5ZTA1VFpFTTQtWGlXLVBuZ2R3ZHc4XzNuNE9aeTJZQUxGQUwxcmQzQTlDSERXY3VaNA?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "TradingView",
+   "title": "France : le nombre de défaillances d'entreprises est resté stable en octobre, selon la Banque de France",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MM2NkR1BkWjd6QTlqS3BEMFU2TjVnY3VZamRNT0Fpb3NCdHF1N1V2a0J5ZTA1VFpFTTQtWGlXLVBuZ2R3ZHc4XzNuNE9aeTJZQUxGQUwxcmQzQTlDSERXY3VaNA?oc=5",
+   "date": "2026-12-04T15:05:04.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZm1BZ1UySlhvaUR0OU9GUlN3ekh1QTFIZWJEX3QtTV8wWXY2bEVZOXZJX0wxTzc3UkxwTUU3ZWpjR184emlpeDRlQmQ3aERrcGYwdy1mZDAtd2xZNm50dHpqZlRXTElSTi1BdGZPS0xaY3FFNWgzcjk5TFp2TDUxRVR4VDZiVlBmZjJNZVN3ZUZEM2tyOUstNk1YV3VWbzdkTThZWFBYV3lYMmNMSHExSXRCR0ktYjZGR1FoWFNBU3c2aGRvVUJwSmNFVk9TcDNlM2hKZDk4dTNZYldvaFE?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "The Palm Beach Post",
+   "title": "Social media reactions to Uncrustables shortage as demand exceeds supply",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZm1BZ1UySlhvaUR0OU9GUlN3ekh1QTFIZWJEX3QtTV8wWXY2bEVZOXZJX0wxTzc3UkxwTUU3ZWpjR184emlpeDRlQmQ3aERrcGYwdy1mZDAtd2xZNm50dHpqZlRXTElSTi1BdGZPS0xaY3FFNWgzcjk5TFp2TDUxRVR4VDZiVlBmZjJNZVN3ZUZEM2tyOUstNk1YV3VWbzdkTThZWFBYV3lYMmNMSHExSXRCR0ktYjZGR1FoWFNBU3c2aGRvVUJwSmNFVk9TcDNlM2hKZDk4dTNZYldvaFE?oc=5",
+   "date": "2026-12-04T14:34:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTEVnYTAzNTVvckYyc0JvZUpJamw1TnpVczIyQ01UendWSktlTUswbWxnVGJ6VjhZcXFtV2VoNmxOaFpCblg5THFMMjliOUN4WXVsdGduZXdERDByampycW8yRkJlc2Z0dHhKc2k4MjZDYW5jLVpmM2QyYmwyNTIwSTJXbHRkazlEQlZvc2tKdnhOUEhYdGg3NVl0UVlNZGVWeHQyOFg5RnhjTW9TTnhxS0tvSTdhN0RJZUMxelRMa0xJYUg5NWoycjBJSnlQREk0SkJGSXRVVjFLT0JTSk5xZC1SZ03SAeQBQVVfeXFMTUxFZ2EwMzU1b3JGMnNCb2VKSWpsNU56VXMyMkNNVHp3VkpLZU1LMG1sZ1RielY4WXFxbVdlaDZsTmhaQm5YOUxxTDI5YjlDeFl1bHRnbmV3REQwcmpqcnFvMkZCZXNmdHR4SnNpODI2Q2FuYy1aZjNkMmJsMjUyMEkyV2x0ZGs5REJWb3NrSnZ4TlBIWHRoNzVZdFFZTWRlVnh0MjhYOUZ4Y01vU054cUtLb0k3YTdESWVDMXpUTGtMSWFIOTVqMnIwSUp5UERJNEpCRkl0VVYxS09CU0pOcWQtUmdN?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Fortuneo",
+   "title": "France : le nombre de défaillances d'entreprises est resté stable en octobre, selon la Banque de Fra...",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTEVnYTAzNTVvckYyc0JvZUpJamw1TnpVczIyQ01UendWSktlTUswbWxnVGJ6VjhZcXFtV2VoNmxOaFpCblg5THFMMjliOUN4WXVsdGduZXdERDByampycW8yRkJlc2Z0dHhKc2k4MjZDYW5jLVpmM2QyYmwyNTIwSTJXbHRkazlEQlZvc2tKdnhOUEhYdGg3NVl0UVlNZGVWeHQyOFg5RnhjTW9TTnhxS0tvSTdhN0RJZUMxelRMa0xJYUg5NWoycjBJSnlQREk0SkJGSXRVVjFLT0JTSk5xZC1SZ03SAeQBQVVfeXFMTUxFZ2EwMzU1b3JGMnNCb2VKSWpsNU56VXMyMkNNVHp3VkpLZU1LMG1sZ1RielY4WXFxbVdlaDZsTmhaQm5YOUxxTDI5YjlDeFl1bHRnbmV3REQwcmpqcnFvMkZCZXNmdHR4SnNpODI2Q2FuYy1aZjNkMmJsMjUyMEkyV2x0ZGs5REJWb3NrSnZ4TlBIWHRoNzVZdFFZTWRlVnh0MjhYOUZ4Y01vU054cUtLb0k3YTdESWVDMXpUTGtMSWFIOTVqMnIwSUp5UERJNEpCRkl0VVYxS09CU0pOcWQtUmdN?oc=5",
+   "date": "2026-12-04T14:05:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401",
    "source": "Utility Dive",
    "region": "intl",
@@ -703,6 +905,19 @@
    "topics": [
     "calls"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTmFqOUFJUVpQWVZERVdLLXgyOXJXNFdlRThhSzhUekd5aTlET3A2Z09oeHNNSFplZGhOZncxS19pbzR5NFlUZWRvSDJ6cjBEanVZUFlUSV9SLTZIZEpscktvRl9iTlRrVi1IM0d4aVAtcEVIZnhlQWlsR3U1dHhnTVp6am4zQU1hZnpFOEg1cTlVLXAyQXNxRFo1M2lxQnpPcmt4VVBFU2laWjJIUERFcm85ZUotanFvZVdBUHJicXpoQ2tCUlYwNU9JMWZHNldsWXE1V0ZyaGd2RDBoNUE?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "JeuxVideo.com",
+   "title": "Épargne : Pourquoi la Banque de France n’approuve pas le relèvement du taux du Livret A",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTmFqOUFJUVpQWVZERVdLLXgyOXJXNFdlRThhSzhUekd5aTlET3A2Z09oeHNNSFplZGhOZncxS19pbzR5NFlUZWRvSDJ6cjBEanVZUFlUSV9SLTZIZEpscktvRl9iTlRrVi1IM0d4aVAtcEVIZnhlQWlsR3U1dHhnTVp6am4zQU1hZnpFOEg1cTlVLXAyQXNxRFo1M2lxQnpPcmt4VVBFU2laWjJIUERFcm85ZUotanFvZVdBUHJicXpoQ2tCUlYwNU9JMWZHNldsWXE1V0ZyaGd2RDBoNUE?oc=5",
+   "date": "2026-12-04T13:14:01.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://www.datacenterdynamics.com/en/news/erock-to-supply-natural-gas-generators-for-486mw-bridge-to-grid-project-planned-at-texas-data-center",
@@ -733,6 +948,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKX082MGpnakpHRkY2QnJ5ZEFLanZKYkRIY09yOFQxSFFOcHAzQ2JVRHhKdWhfMDAzRkdUT2Nma1AtNldjZTVuMlhGNm5JWTZxX09DT0Q3QzRsWU9HM3BnZVQ1WTJvY0s4R2JUZF9tcDRwbm1mV09sMFJ3?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Econostrum.info",
+   "title": "Livret A : le gouverneur de la Banque de France s'oppose à la hausse du plafond et met en garde les épargnants",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKX082MGpnakpHRkY2QnJ5ZEFLanZKYkRIY09yOFQxSFFOcHAzQ2JVRHhKdWhfMDAzRkdUT2Nma1AtNldjZTVuMlhGNm5JWTZxX09DT0Q3QzRsWU9HM3BnZVQ1WTJvY0s4R2JUZF9tcDRwbm1mV09sMFJ3?oc=5",
+   "date": "2026-12-04T12:16:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2tBYlM4MGtyUm1iUWxMRlBlTWV4NTItNDQ4VUJtWVlOZkhKalV2dllRR21uWjM1ZzhGV0ljWUttUVp3U3JYMVlJdjBGR0h5Z1lYUXNMTXZneWk1VmxrZTFfcWhDNnFiVG55TDd6NVJ3dVFhZHFoREs4YXljU0FaOXNTOURZZ1VZLXA0eEMxTnpmQ3NUUFFqbUs4V0VjZU5jWkY5MGJzVGNHalJ4UGxEbkVVTdIBswFBVV95cUxOb2tBYlM4MGtyUm1iUWxMRlBlTWV4NTItNDQ4VUJtWVlOZkhKalV2dllRR21uWjM1ZzhGV0ljWUttUVp3U3JYMVlJdjBGR0h5Z1lYUXNMTXZneWk1VmxrZTFfcWhDNnFiVG55TDd6NVJ3dVFhZHFoREs4YXljU0FaOXNTOURZZ1VZLXA0eEMxTnpmQ3NUUFFqbUs4V0VjZU5jWkY5MGJzVGNHalJ4UGxEbkVVTQ?oc=5",
    "source": "EU calls for proposals",
    "region": "eu",
@@ -748,6 +976,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUW1mOVk4WExJa21UdUhwcGtmTlFkVGRWVmtYNDZ6UjIwX0c3UzN3Nk5uaEJxRDFYR043cXlJckIxWlRKa1BhUHJCQzAtSXBjSExoaHFjQUNWZUgwUk9HbmdSdFV6cE91QjJrbGJyT3o3cDZTRHlYOFp2VHQxM1hFbElQd0MtZ2RLUGc?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "FranceTransactions.com",
+   "title": "Relever le plafond de versement du Livret A ? Une mauvaise idée selon la Banque de France",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUW1mOVk4WExJa21UdUhwcGtmTlFkVGRWVmtYNDZ6UjIwX0c3UzN3Nk5uaEJxRDFYR043cXlJckIxWlRKa1BhUHJCQzAtSXBjSExoaHFjQUNWZUgwUk9HbmdSdFV6cE91QjJrbGJyT3o3cDZTRHlYOFp2VHQxM1hFbElQd0MtZ2RLUGc?oc=5",
+   "date": "2026-12-04T10:15:34.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe",
    "source": "Meta",
    "region": "intl",
@@ -755,7 +996,7 @@
    "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
    "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
    "date": "2026-12-04T10:00:25.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA). Last year we rolled out…",
    "topics": [
     "agents"
@@ -770,7 +1011,7 @@
    "title": "CFAs: Artificial Intelligence for Smart European Health Data Space Compliance Support – DG SANTE",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUN0ZnotOC1DSjBZd2JhRGhScHU3cVJsQWFFcDhEblk2UGdVOGpnS0hHNnZaWTBPRFVRTi0zQzVsekFMTDRLQ1FPSDhlN3Bkd210LWxSTExIMGRFZ0ZHUDNyWExkMkNnd01TdFJabTczX0NvSTdBbkJIVW9YMGNfdzdFM0R6Q3ZYVzBDS010UC1GU0ZNMmZnQ2lLMnhWVkdOVE1oRTZXcjAtcUJWaHR6ckQ0U2t4Y2h3dkdsblBUYVR4V3I5bFZLOTJWM1hPNEtnMEN3Nzhfd9IB1wFBVV95cUxOOUN0ZnotOC1DSjBZd2JhRGhScHU3cVJsQWFFcDhEblk2UGdVOGpnS0hHNnZaWTBPRFVRTi0zQzVsekFMTDRLQ1FPSDhlN3Bkd210LWxSTExIMGRFZ0ZHUDNyWExkMkNnd01TdFJabTczX0NvSTdBbkJIVW9YMGNfdzdFM0R6Q3ZYVzBDS010UC1GU0ZNMmZnQ2lLMnhWVkdOVE1oRTZXcjAtcUJWaHR6ckQ0U2t4Y2h3dkdsblBUYVR4V3I5bFZLOTJWM1hPNEtnMEN3Nzhfdw?oc=5",
    "date": "2026-12-04T09:19:27.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "",
    "topics": [
     "calls"
@@ -789,6 +1030,19 @@
    "topics": [
     "agents"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV29Oa1ZjWTVkOGRkZVd4WGtQOXd0UjJfQjNnaVpPWmp5WmVTOTVpR1hfdlQ3M3ZKYTJDblU0N0hIMkx1MTFBeE5zdWtDel9iQWZfM0w0OWxCMk45QkNjOUxydHBzck9LdU9aV3BWTmpOUFFSZVBjNDI3THlNejE5aVRmTS1ackNERDZUR3RsdzlRYXpTdkpyODdHNVNZaUo5RW5SclpfWkZDdlZhSWVDUkFR?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "ABC Bourse",
+   "title": "Livret A à 30 000 euros en 2027, pourquoi la Banque de France s'y oppose",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV29Oa1ZjWTVkOGRkZVd4WGtQOXd0UjJfQjNnaVpPWmp5WmVTOTVpR1hfdlQ3M3ZKYTJDblU0N0hIMkx1MTFBeE5zdWtDel9iQWZfM0w0OWxCMk45QkNjOUxydHBzck9LdU9aV3BWTmpOUFFSZVBjNDI3THlNejE5aVRmTS1ackNERDZUR3RsdzlRYXpTdkpyODdHNVNZaUo5RW5SclpfWkZDdlZhSWVDUkFR?oc=5",
+   "date": "2026-12-04T08:56:10.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTDNNSkd3d2l3aE8zdE5Eck9lMjJCcURlT3hQUy00cjFQcGpHc0s4M2lER3pQakFpcVQzTFdac2J2Qklrb0RmclFDbWpGYXE4WnVFcWtyNm9YekdaWjhPejBDLW5XRXB6cldFWXh1anlGSWllZl9YdG5XV0VPMGwzTlMxV0RaQllJSExXTi02OS1QZWlieE53UTVSR09yRzhvNEF4SDdxVlJTbVE2ajVBemFhTjBqYi13TjJsa3ZwRVh2Qkh5VE5hR05XM1hhUllNdGQ0Um45bWlQbGJVTmdKajNfSF9HNm5jUGx3WHRORdIB7wFBVV95cUxNTDNNSkd3d2l3aE8zdE5Eck9lMjJCcURlT3hQUy00cjFQcGpHc0s4M2lER3pQakFpcVQzTFdac2J2Qklrb0RmclFDbWpGYXE4WnVFcWtyNm9YekdaWjhPejBDLW5XRXB6cldFWXh1anlGSWllZl9YdG5XV0VPMGwzTlMxV0RaQllJSExXTi02OS1QZWlieE53UTVSR09yRzhvNEF4SDdxVlJTbVE2ajVBemFhTjBqYi13TjJsa3ZwRVh2Qkh5VE5hR05XM1hhUllNdGQ0Um45bWlQbGJVTmdKajNfSF9HNm5jUGx3WHRORQ?oc=5",
@@ -820,6 +1074,24 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwRjZJdHRZZDgzVWhaZ2xzMVF3Rnh1VnZudXhaTXZDQ2FBaWFXTWtnOF9vT3JRUkpwejlxa0hiMDdiaWk2SkxQdExjVm5GUXpJMkNwb01nVVNIeHlic3h0RlN3?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "finance.biggo.com",
+   "title": "[Sunrex Technology FY2026 Q3 Earnings Call] Memory Shortage and RMB Appreciation Deal a Double Blow — First Three Quarters EPS Just NT$0.77, Down 70% Year-on-Year",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwRjZJdHRZZDgzVWhaZ2xzMVF3Rnh1VnZudXhaTXZDQ2FBaWFXTWtnOF9vT3JRUkpwejlxa0hiMDdiaWk2SkxQdExjVm5GUXpJMkNwb01nVVNIeHlic3h0RlN3?oc=5",
+   "date": "2026-12-04T06:54:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings",
+    "memory"
+   ]
+  },
+  {
    "id": "https://selectra.info/finance/actualites/marche/livret-a-plafond-banque-de-france-lecornu-fevrier",
    "source": "Banque de France",
    "region": "fr",
@@ -841,7 +1113,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObU44RnFqaGF1amNVMDNMUmZtWTZWc1NTMV92dklXVDd1Q2hjazZLb3lZaFNfOTExOVJJNkJLcW1QUnh6dUdBTDVLay1XdjlkZi1DYU1PdnpZY1RZUzZrc0d0cDU4cFdGSkJjRndMazB1WXNkMnVOZlg0aGdnXzVteEJpY2lEQjVEc0NLd0xNdFhHczc5ZnRmMmxLYjRxTjVYdnZwY0NwRlU3bE1SRng2SEtHMS0xUmhsYzA4RXdVRGZ4UXVnMWfSAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:10:54.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "",
    "topics": [
     "calls"
@@ -944,6 +1216,19 @@
    "topics": []
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZ3JaVTRHT2tEd3cwWEkwS28xM3N2cEhLWDlFdkNIbmtNRXJLQ1dGZmdwSF9HanU0U2hxTUNnamtBOWFCWlk0dF9VV1hMZmFIRFdWUGVEaVJ1QW1Dendqa0ZCWV9tQURuazdtVU5JbGo0UWYwWl9VV1RjbVBzdEpzcm5rT0FpRjhpTmFJUXBXLWZLb0xXRWhpNVcydGdFWlRWWXczelJWaGQ4Z21mZktjcGxkNDFnOEs4eVR5TUFzWTEwbmZWR3ExRV9yeW1FRXBVajlaay1UNzZWUjhXS1RPcGRieWJxbUxtZTd6Y1EwbHJCN1ZmT3A0c2Y5UGNMRmZxWmJQTTVBV3VrQjZ4V2w5NHNSbm9GZ0tRbjRBUVhGZWZ2bzg?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "melty.fr",
+   "title": "\"Ce n'est pas une arnaque\" : 8 millions de Français risquent de passer à côté d'un avantage financier, cet appel de votre banquier ne doit surtout pas être ignoré",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZ3JaVTRHT2tEd3cwWEkwS28xM3N2cEhLWDlFdkNIbmtNRXJLQ1dGZmdwSF9HanU0U2hxTUNnamtBOWFCWlk0dF9VV1hMZmFIRFdWUGVEaVJ1QW1Dendqa0ZCWV9tQURuazdtVU5JbGo0UWYwWl9VV1RjbVBzdEpzcm5rT0FpRjhpTmFJUXBXLWZLb0xXRWhpNVcydGdFWlRWWXczelJWaGQ4Z21mZktjcGxkNDFnOEs4eVR5TUFzWTEwbmZWR3ExRV9yeW1FRXBVajlaay1UNzZWUjhXS1RPcGRieWJxbUxtZTd6Y1EwbHJCN1ZmT3A0c2Y5UGNMRmZxWmJQTTVBV3VrQjZ4V2w5NHNSbm9GZ0tRbjRBUVhGZWZ2bzg?oc=5",
+   "date": "2026-12-03T19:32:48.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon",
    "source": "PyTorch Foundation",
    "region": "intl",
@@ -955,6 +1240,21 @@
    "summary": "TL;DR What happens when you put open source AI, powerful edge hardware, and a room full of highly motivated developers together for 48 hours? At the ExecuTorch Hackathon at Founder’s... The post From Models to Moments: What Developers Built During ExecuTorch Hackathon appeared first on PyTorch .",
    "topics": [
     "memory"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSms5ZjlYLXY5SmFReTV5dlowdXFndGhDUTA2UV9nQkd6MWNtdWQtb1NmT0tlaktRdHF3X1A3MDJWazhrN0I3QU43eUdVb2d2T29uS01Tb0psNHJUQnBEZW9pRE10aUJkbkdGRlkyS0JSX216N3E0Rm9vdHdNSFdENU16X2FRWlhxOTM5UnBpX01ueldUQWdQbktuMWk3cTIzX2hR?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "azcentral.com and The Arizona Republic",
+   "title": "What the Uncrustables shortage means for Arizona Costco shoppers",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSms5ZjlYLXY5SmFReTV5dlowdXFndGhDUTA2UV9nQkd6MWNtdWQtb1NmT0tlaktRdHF3X1A3MDJWazhrN0I3QU43eUdVb2d2T29uS01Tb0psNHJUQnBEZW9pRE10aUJkbkdGRlkyS0JSX216N3E0Rm9vdHdNSFdENU16X2FRWlhxOTM5UnBpX01ueldUQWdQbktuMWk3cTIzX2hR?oc=5",
+   "date": "2026-12-03T18:00:26.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -970,6 +1270,19 @@
    "topics": [
     "agents"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaEFDZ0x0VlU3U003b295eGJ4ODA1M1dCRnpKb0g5VVJwNXdBTDZCN2xsTjBWdDV1dHFuZWxpYnBjV2hVNENzRGlxNkdHOWlvTDB6bEE1WTJ3MTJta1B2TmtZSFF1U0hVYzBGMUs2YjRwZG54c1ZONUVIRER6VUsxeUVGNFdpZ2ZnM0EtdTh2RU14RFdqSmNmYUJkSGFWaER4WVBRVDJpeGs0ZFFHR3FRTU40elJDV1Qtdk5Xb1JJZGNCUlo0b0hRUkZjaFc5UGNHb0YtNFJfUWtXdw?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Les Echos",
+   "title": "« Pour avoir un vrai effet, il faut monter le plafond du Livret A à 30.000 euros »",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaEFDZ0x0VlU3U003b295eGJ4ODA1M1dCRnpKb0g5VVJwNXdBTDZCN2xsTjBWdDV1dHFuZWxpYnBjV2hVNENzRGlxNkdHOWlvTDB6bEE1WTJ3MTJta1B2TmtZSFF1U0hVYzBGMUs2YjRwZG54c1ZONUVIRER6VUsxeUVGNFdpZ2ZnM0EtdTh2RU14RFdqSmNmYUJkSGFWaER4WVBRVDJpeGs0ZFFHR3FRTU40elJDV1Qtdk5Xb1JJZGNCUlo0b0hRUkZjaFc5UGNHb0YtNFJfUWtXdw?oc=5",
+   "date": "2026-12-03T17:06:56.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026",
@@ -1033,23 +1346,6 @@
    ]
   },
   {
-   "id": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
-   "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
-   "date": "2026-12-03T17:00:00.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support…",
-   "topics": [
-    "bottlenecks",
-    "capacity",
-    "inference",
-    "memory"
-   ]
-  },
-  {
    "id": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud",
    "source": "Google Cloud",
    "region": "intl",
@@ -1067,6 +1363,23 @@
     "memory",
     "agents",
     "calls"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+   "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
+   "date": "2026-12-03T17:00:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support…",
+   "topics": [
+    "bottlenecks",
+    "capacity",
+    "inference",
+    "memory"
    ]
   },
   {
@@ -1255,6 +1568,32 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3NuOTV0ZnhkdGt2VWUzSlZwZkNNRXQxVnJ3QTVCd2J5Rk5DZ0gwejZ2bXBmQ2xXRHQzVzVWQnJ0cVp3SzlrLWFGUTZUZThtajIzUHVjdTk2OTdvMkw4ajZwWGs3WDRkNnFkMGtwVmFMRE9tX0xHS3hJTlFkYjMyT3picFdFUElPVVlzOEhRalFoWG1BTVV1NUdBc2s4dw?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Europe 1",
+   "title": "La Banque de France contre un appel d'air pour le Livret A",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3NuOTV0ZnhkdGt2VWUzSlZwZkNNRXQxVnJ3QTVCd2J5Rk5DZ0gwejZ2bXBmQ2xXRHQzVzVWQnJ0cVp3SzlrLWFGUTZUZThtajIzUHVjdTk2OTdvMkw4ajZwWGs3WDRkNnFkMGtwVmFMRE9tX0xHS3hJTlFkYjMyT3picFdFUElPVVlzOEhRalFoWG1BTVV1NUdBc2s4dw?oc=5",
+   "date": "2026-12-03T13:06:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOaHVTZ0NqUC1kaVNOUXhIWWF3cFN5WGZDcjQteFVyYmxwTTdOZGtQMjdpTngzaTBGdWxxVzRucURxcXBhM0VYYVlEZ2xLQU81VnNoQUJHQzFZTk13UzRFR2ZCQlh1TnBfS1JTZnZyVDVBbHdDcU5aRzYyX3MwbXhPMUdPa18xclhXQVpnbXBuQ2VyclhYMWVzVm0yMl9hdmI0TC1XdEZ3dEE4NEx2M1lxQ01MVk1Ya3h5WWpkU3BITHJUeXNQMGNMUHA0OXZiMGRmUUNVelFldUQ4aXJYTTEwOEVQWGphWVoxTGtpTUVZQ1dzbzE1eWZPa1RRYmo4d1oxdU5DRkVnM2l1cXliQzJKMnhqY2ViYldHM2VYUG1zTU1WcHl4dGRDWHgxR1dHMHVSYlZSbnZuOGtqU0NaMmNwbXhaRlZqQQ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "BFM",
+   "title": "On vous promet un meilleur rendement de votre assurance vie si vous acceptez de risquer une partie de votre épargne: la Banque de France alerte",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOaHVTZ0NqUC1kaVNOUXhIWWF3cFN5WGZDcjQteFVyYmxwTTdOZGtQMjdpTngzaTBGdWxxVzRucURxcXBhM0VYYVlEZ2xLQU81VnNoQUJHQzFZTk13UzRFR2ZCQlh1TnBfS1JTZnZyVDVBbHdDcU5aRzYyX3MwbXhPMUdPa18xclhXQVpnbXBuQ2VyclhYMWVzVm0yMl9hdmI0TC1XdEZ3dEE4NEx2M1lxQ01MVk1Ya3h5WWpkU3BITHJUeXNQMGNMUHA0OXZiMGRmUUNVelFldUQ4aXJYTTEwOEVQWGphWVoxTGtpTUVZQ1dzbzE1eWZPa1RRYmo4d1oxdU5DRkVnM2l1cXliQzJKMnhqY2ViYldHM2VYUG1zTU1WcHl4dGRDWHgxR1dHMHVSYlZSbnZuOGtqU0NaMmNwbXhaRlZqQQ?oc=5",
+   "date": "2026-12-03T13:05:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement",
    "source": "Google",
    "region": "intl",
@@ -1311,20 +1650,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "National Grid and SP Energy submit multi-billion dollar grid plans as data centers swamp UK connection queue",
-   "url": "https://www.datacenterdynamics.com/en/news/national-grid-and-sp-energy-submit-multi-billion-dollar-grid-plans-as-data-centers-swamp-uk-connection-queue/",
-   "date": "2026-12-03T12:20:44.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
-   "summary": "Ofgem expected to provide a final decision on the plans in 2028",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://openai.com/index/how-we-measure-alignment",
    "source": "OpenAI",
    "region": "intl",
@@ -1339,43 +1664,19 @@
    ]
   },
   {
-   "id": "https://www.moneyvox.fr/livret-a/actualites/111542/la-hausse-du-plafond-au-1er-fevrier-2027-critique-par-la-banque-de-france",
-   "source": "Banque de France",
-   "region": "fr",
+   "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGZZa2tkbWptVWRRQVBTZlVEdUIyZlNOa1BUWnpvOFpFUDVFckVoUzdsUEJDZVJZaFFnclRwbnZTQWl0bUcxRFBmYU1YZXRseDVPUm5YNUdwYmR4MHNUUXpNU0FaYmVtSnpjZTRldjJTd0hPY2JLb0NGSUpSS0FwanRna1pVTjVvMmRF?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
    "kind": "search",
-   "publisher": "MoneyVox",
-   "title": "Livret A : la hausse du plafond au 1er février 2027 critiqué par la Banque de France",
-   "url": "https://www.moneyvox.fr/livret-a/actualites/111542/la-hausse-du-plafond-au-1er-fevrier-2027-critique-par-la-banque-de-france",
-   "date": "2026-12-03T06:59:00.000Z",
-   "firstSeen": "2026-12-04T09:40:15.235Z",
-   "summary": "Le gouverneur de la Banque de France n'a pas fait jeudi la promotion du Livret A, bien au contraire : Emmanuel Moulin a critiqué le projet de relèvement de son plafond souhaité par le Premier ministre ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.lerevenu.com/diversifier-placements/livrets-epargne-logement/livret-a-la-banque-de-france-s-oppose-a-la-hausse-du-plafond-voulue-par-le-gouvernement",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Revenu",
-   "title": "Livret A : la Banque de France s’oppose à la hausse du plafond voulue par le gouvernement",
-   "url": "https://www.lerevenu.com/diversifier-placements/livrets-epargne-logement/livret-a-la-banque-de-france-s-oppose-a-la-hausse-du-plafond-voulue-par-le-gouvernement/",
-   "date": "2026-12-03T04:50:00.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
-   "summary": "La Banque de France s’oppose au relèvement du plafond du Livret A à 30 000 euros, envisagé par le gouvernement pour février 2027.",
-   "topics": []
-  },
-  {
-   "id": "https://www.bfmtv.com/economie/patrimoine/placements-epargne/le-gouverneur-de-la-banque-de-france-n-est-pas-d-accord-avec-lecornu-et-le-fait-savoir-il-pense-qu-augmenter-le-plafond-du-livret-a-n-est-pas-une-bonne-chose_AD-202612030461.html",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "BFMTV",
-   "title": "Le gouverneur de la Banque de France n'est pas d'accord avec Lecornu et le fait savoir: il pense qu'augmenter le plafond du Livret A n'est pas une bonne chose",
-   "url": "https://www.bfmtv.com/economie/patrimoine/placements-epargne/le-gouverneur-de-la-banque-de-france-n-est-pas-d-accord-avec-lecornu-et-le-fait-savoir-il-pense-qu-augmenter-le-plafond-du-livret-a-n-est-pas-une-bonne-chose_AD-202612030461.html",
-   "date": "2026-12-03T03:27:00.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
-   "summary": "Le gouverneur de la Banque de France, Emmanuel Moulin, s'est prononcé contre le relèvement du plafond du Livret A. Sébastien Lecornu, le Premier ministre, avait manifesté son souhait de l'augmenter à ...",
-   "topics": []
+   "publisher": "Coinpaper",
+   "title": "Uncrustables Shortage? Smucker Faces a $1 Billion Problem",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGZZa2tkbWptVWRRQVBTZlVEdUIyZlNOa1BUWnpvOFpFUDVFckVoUzdsUEJDZVJZaFFnclRwbnZTQWl0bUcxRFBmYU1YZXRseDVPUm5YNUdwYmR4MHNUUXpNU0FaYmVtSnpjZTRldjJTd0hPY2JLb0NGSUpSS0FwanRna1pVTjVvMmRF?oc=5",
+   "date": "2026-12-03T06:08:52.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-09",
@@ -1463,6 +1764,36 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc2RfOENNWjBzQ1VZR3U2SzJOUERZVkYyZ1ZEX1lrenk2eVNXa1BNOVZtdWJYblJLMl9yaGE1STJzZG4tNHpWbmxEZkdnbDVVbmRpRVFOb1llQVl0SGFWcEdZdjN1Wm9RYWJQTWUxWFVjcHJHZFBFV3YxRFVnQXl5ZUpBdmNGQXk3dHc?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "MySA",
+   "title": "Is there an Uncrustables shortage in San Antonio? Here's what we know",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc2RfOENNWjBzQ1VZR3U2SzJOUERZVkYyZ1ZEX1lrenk2eVNXa1BNOVZtdWJYblJLMl9yaGE1STJzZG4tNHpWbmxEZkdnbDVVbmRpRVFOb1llQVl0SGFWcEdZdjN1Wm9RYWJQTWUxWFVjcHJHZFBFV3YxRFVnQXl5ZUpBdmNGQXk3dHc?oc=5",
+   "date": "2026-12-02T22:38:25.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaDFoUmxwQXdDME90TUVXZlRuRzJKSlU4aDV0WGNaNTFQZDZncXlDVERWQXlRSmt4ZlJUdDBKM21JcXRWaTJlYk91S0RiNVI4RW16eDRRQ1lLTTFWQWZkSmtuaFFGWEJpdVBLaWd3TEdjTng0MFA1cU1UWDhUNmFjWFRNdzZLcEVYcDhaNExiWmRpb3lTdUVaTFI3R2dnRnpPeThJMWE1c3lUU1U5THRV0gG0AUFVX3lxTE1TM0FHQzdNcy1qdS1jcmtHMVZtLXNpenhfQnpWZ1NnUU92WGVDZlpLSDJFLXh4RkRIYS1SUFhpNzdkcEhIeFpPb000YmR1eGtKQ1RnZURXWENwakFESmFkREhudjV3Y1lTSTUzX1FpMEZVbHNDZm1JVWVVMV9HdGh4REFOelhya0h5c2dkNmxMNk5lUjhaSnNrTHNxTHZ4TURuakRKU25NV1JGLXBtaFFxbno0eg?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "ABC News - Breaking News, Latest News and Videos",
+   "title": "Uncrustables shortage? JM Smucker says they will expand production to meet demand",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaDFoUmxwQXdDME90TUVXZlRuRzJKSlU4aDV0WGNaNTFQZDZncXlDVERWQXlRSmt4ZlJUdDBKM21JcXRWaTJlYk91S0RiNVI4RW16eDRRQ1lLTTFWQWZkSmtuaFFGWEJpdVBLaWd3TEdjTng0MFA1cU1UWDhUNmFjWFRNdzZLcEVYcDhaNExiWmRpb3lTdUVaTFI3R2dnRnpPeThJMWE1c3lUU1U5THRV0gG0AUFVX3lxTE1TM0FHQzdNcy1qdS1jcmtHMVZtLXNpenhfQnpWZ1NnUU92WGVDZlpLSDJFLXh4RkRIYS1SUFhpNzdkcEhIeFpPb000YmR1eGtKQ1RnZURXWENwakFESmFkREhudjV3Y1lTSTUzX1FpMEZVbHNDZm1JVWVVMV9HdGh4REFOelhya0h5c2dkNmxMNk5lUjhaSnNrTHNxTHZ4TURuakRKU25NV1JGLXBtaFFxbno0eg?oc=5",
+   "date": "2026-12-02T22:03:28.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
    "id": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed",
    "source": "TechCrunch",
    "region": "intl",
@@ -1474,6 +1805,21 @@
    "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2t6NkdINjhTMjN1ekpDTXZXZGFWYnRDdG5RaUdvNzR0RlFUQzhYWTRyM3BCVlNWVnRzdFpsQkNjNWozRkp4a1dPNlBUTGE0SkN5Mm5DM1BEQWxJZ1hkU1JnSFVqRGJiWjFiTlBEUTd2TVprXzVhdnJCZF84Q1VpVnUzNFlyWUtadGRzTVV5b05PaEptRk53aHgtbE1INEE?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "USA Today",
+   "title": "Are Uncrustables running out? What we know about shortage risk",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2t6NkdINjhTMjN1ekpDTXZXZGFWYnRDdG5RaUdvNzR0RlFUQzhYWTRyM3BCVlNWVnRzdFpsQkNjNWozRkp4a1dPNlBUTGE0SkN5Mm5DM1BEQWxJZ1hkU1JnSFVqRGJiWjFiTlBEUTd2TVprXzVhdnJCZF84Q1VpVnUzNFlyWUtadGRzTVV5b05PaEptRk53aHgtbE1INEE?oc=5",
+   "date": "2026-12-02T21:20:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -1501,6 +1847,21 @@
    "firstSeen": "2026-12-03T15:03:23.196Z",
    "summary": "TorchCodec 1.0 is here! TorchCodec started out as a video decoding library with a simple goal: efficiently turning encoded videos into RGB video frame tensors. Since then, it has grown... The post TorchCodec 1.0: The Media Layer of PyTorch appeared first on PyTorch .",
    "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQempvd3NzWjJGOVg2WjdEMWNyWGdzb1otci1OYXE4MElhY0x4a0EtYmVxbm1iNFptQjRTYkNoNndWaEZvOURqUXRzUUFaY0ExVVFhWHc3NUY4ZnI2eUJWdWFqRjlTRHFpeWg2d3BZbjVKazRrT2tMVWw1VVdBUkQ1TzJFa0VpTEN4OHZTUUZ6WWhXQdIBlwFBVV95cUxQV0pJV2tGTV9tZUt0dFBCa2FJUE5kbkRNLXdKQXpsVEJxU2JtMlVYSlRjWjF3ZnRnZjMzWUZENWcxdFMwMmdldm9HeUI4VF9pYlM5bUNaRG9iTHlWLUFIZDRiejZ1elNCOXpsVmRJYy1qZ2RqOUZsU3NTcWsyZ3JFNVllUnZRSnFFUTFVVVh6RURMUTM3enBZ?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "ABC7 Los Angeles",
+   "title": "America's appetite for Uncrustables leading to possible shortage",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQempvd3NzWjJGOVg2WjdEMWNyWGdzb1otci1OYXE4MElhY0x4a0EtYmVxbm1iNFptQjRTYkNoNndWaEZvOURqUXRzUUFaY0ExVVFhWHc3NUY4ZnI2eUJWdWFqRjlTRHFpeWg2d3BZbjVKazRrT2tMVWw1VVdBUkQ1TzJFa0VpTEN4OHZTUUZ6WWhXQdIBlwFBVV95cUxQV0pJV2tGTV9tZUt0dFBCa2FJUE5kbkRNLXdKQXpsVEJxU2JtMlVYSlRjWjF3ZnRnZjMzWUZENWcxdFMwMmdldm9HeUI4VF9pYlM5bUNaRG9iTHlWLUFIZDRiejZ1elNCOXpsVmRJYy1qZ2RqOUZsU3NTcWsyZ3JFNVllUnZRSnFFUTFVVVh6RURMUTM3enBZ?oc=5",
+   "date": "2026-12-02T17:36:28.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
   },
   {
    "id": "https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161",
@@ -1587,7 +1948,7 @@
    "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
    "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
    "date": "2026-12-02T17:00:00.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can…",
    "topics": [
     "bottlenecks",
@@ -1605,11 +1966,26 @@
    "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
    "url": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
    "date": "2026-12-02T17:00:00.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source demo generator for Gemini helps our partners deliver this, automating custom Google Cloud demo builds end to…",
    "topics": [
     "capacity",
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWmYxSFFxX2V6ZE81VzluSE52QWVtWmFMQVpPbGtYSGFVTnBXcTZVNGdac0xqU2NrSmp6ZjNuWjFWWDNFUEJqN2VXVmVWTXMydmVPSXh3Yy1DSzFXa09KUm1Nbm5JQzVxTGVMbzEtUE94V2NlUXF2NFdmc3NuYXQwNF84aDc1M1VBWWV0Xw?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "People.com",
+   "title": "Uncrustables Face Shortage as Demand Is Exceeding Supply",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWmYxSFFxX2V6ZE81VzluSE52QWVtWmFMQVpPbGtYSGFVTnBXcTZVNGdac0xqU2NrSmp6ZjNuWjFWWDNFUEJqN2VXVmVWTXMydmVPSXh3Yy1DSzFXa09KUm1Nbm5JQzVxTGVMbzEtUE94V2NlUXF2NFdmc3NuYXQwNF84aDc1M1VBWWV0Xw?oc=5",
+   "date": "2026-12-02T16:46:31.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -1652,6 +2028,36 @@
    "summary": "&ldquo;The administration is going to pay a very high price if they try to do what they&#39;ve done over the last couple years and have a political vendetta against solar and wind projects,&rdquo;&nbsp;Rep. Josh Harder, D-Calif., told Utility Dive.",
    "topics": [
     "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLTRySzZGcUgwcnZYTVNvdEwyWjg3T3hWUUZWOHF5TDllOW91M1JqOWRPMnVvMzBUSmdBbFVDZWY2a2J4eVp4Mi14Z2dTVEhVZTBpN0ZVN3Vja0dwWTJCSmZvcE5ONzZjXzYyUVdLd2VwUlZzNldPeFljZUFDWTRSeUVIOWNZWlAtdHhLUHZOSjhIcG1qWDlWZjBBekJ4c0NldnMtajE4TjFYYy13SW13OGkteEFpaTBSRVRBck1wZ0RsaVRrVkI5cGh30gHeAUFVX3lxTFBWMUxIZ0hIMTVIdGNsa1JtVXhDRi16WXo5TVVzR3NTU3ppSElnUWpkNGMxOTFRbFpjM081Si00bkdYbVhTVlFDUDFnSElVMWdOb2ZfU2QwRG1Gd0w5MEY0VXJRWmI4MWhCS1dObEgtRUxyd0lLZDIwWHhjVTZOWWs1emJCUXBGNWlqOXhLeUtlX0toeHBxdVlERkZOdHprM3pEREVZeUJxV1hjU1hVTmNXemFBWVBMSUhaM0VyNjlkdGxMa2Ryel96dGg5bGViQWQzVXpObmxYMm1mMUZJdw?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "95.5 WSB",
+   "title": "Uncrustables shortage? Smuckers says demand outpacing production",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLTRySzZGcUgwcnZYTVNvdEwyWjg3T3hWUUZWOHF5TDllOW91M1JqOWRPMnVvMzBUSmdBbFVDZWY2a2J4eVp4Mi14Z2dTVEhVZTBpN0ZVN3Vja0dwWTJCSmZvcE5ONzZjXzYyUVdLd2VwUlZzNldPeFljZUFDWTRSeUVIOWNZWlAtdHhLUHZOSjhIcG1qWDlWZjBBekJ4c0NldnMtajE4TjFYYy13SW13OGkteEFpaTBSRVRBck1wZ0RsaVRrVkI5cGh30gHeAUFVX3lxTFBWMUxIZ0hIMTVIdGNsa1JtVXhDRi16WXo5TVVzR3NTU3ppSElnUWpkNGMxOTFRbFpjM081Si00bkdYbVhTVlFDUDFnSElVMWdOb2ZfU2QwRG1Gd0w5MEY0VXJRWmI4MWhCS1dObEgtRUxyd0lLZDIwWHhjVTZOWWs1emJCUXBGNWlqOXhLeUtlX0toeHBxdVlERkZOdHprM3pEREVZeUJxV1hjU1hVTmNXemFBWVBMSUhaM0VyNjlkdGxMa2Ryel96dGg5bGViQWQzVXpObmxYMm1mMUZJdw?oc=5",
+   "date": "2026-12-02T15:31:45.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR0I4dmJtRWNyU3c1Z044VDdIZEFtdGo3eUtNR1ZSdE5pV2pJT3ZUSWhaNnMxRHU2RXV6c2FZNHZxOXIwVWpXVk5NU0N6WV9yRTVhU0ltYnVVV1hoRGFOREZjcFAyZTRrOWdzbFBNaXlBUXJtUmYwVmZxU2FBZ1lQc2JtSXQwS0ZfbnFaODVLZllxdUJLdzA4cUpfWkVhdTkzdkJsazVzWWpQR3pnWkJJ?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Newswav",
+   "title": "Uncrustables looming shortage sends internet into meltdown: ‘The horror!’",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR0I4dmJtRWNyU3c1Z044VDdIZEFtdGo3eUtNR1ZSdE5pV2pJT3ZUSWhaNnMxRHU2RXV6c2FZNHZxOXIwVWpXVk5NU0N6WV9yRTVhU0ltYnVVV1hoRGFOREZjcFAyZTRrOWdzbFBNaXlBUXJtUmYwVmZxU2FBZ1lQc2JtSXQwS0ZfbnFaODVLZllxdUJLdzA4cUpfWkVhdTkzdkJsazVzWWpQR3pnWkJJ?oc=5",
+   "date": "2026-12-02T15:30:25.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
    ]
   },
   {
@@ -1698,17 +2104,34 @@
    ]
   },
   {
-   "id": "https://www.france24.com/fr/info-en-continu/20261202-le-gouverneur-de-la-banque-de-france-plaide-pour-la-cr%C3%A9ation-d-un-tr%C3%A9sor-europ%C3%A9en",
-   "source": "Banque de France",
-   "region": "fr",
+   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc2N2UDNFNnFPRklPcnRlQ0VMZE9tSkxFOGtLRmVBN0V0UzlYY0lpQ2xad1pjMWhGSE0wY0RPd3V2TFFOclB6eXl6dk9NeEJTMDZIU3Q2YlVVZF85VU1KdF9MME56WVRXZjIxbDViV0JvdXRBYmdoTTM3bmdYQVIzcHFVeURBYjlvSUFZc1g4d3hIRTIwRTV5YXJuTWJxUzEwZDBiejRtVGNnX3FDWEV5dEVsaVJkNTBsakRXTTY1Y3o?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
    "kind": "search",
-   "publisher": "France 24",
-   "title": "Le gouverneur de la Banque de France plaide pour la création d'un Trésor européen",
-   "url": "https://www.france24.com/fr/info-en-continu/20261202-le-gouverneur-de-la-banque-de-france-plaide-pour-la-cr%C3%A9ation-d-un-tr%C3%A9sor-europ%C3%A9en",
-   "date": "2026-12-02T14:22:00.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
-   "summary": "Le gouverneur de la Banque de France, Emmanuel Moulin, a plaidé mercredi pour la création d'un Trésor européen, notamment pour financer des grands projets nouveaux.",
-   "topics": []
+   "publisher": "WNEP",
+   "title": "A shortage of Uncrustables? Reports say the popular sandwich could face supply problems soon",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc2N2UDNFNnFPRklPcnRlQ0VMZE9tSkxFOGtLRmVBN0V0UzlYY0lpQ2xad1pjMWhGSE0wY0RPd3V2TFFOclB6eXl6dk9NeEJTMDZIU3Q2YlVVZF85VU1KdF9MME56WVRXZjIxbDViV0JvdXRBYmdoTTM3bmdYQVIzcHFVeURBYjlvSUFZc1g4d3hIRTIwRTV5YXJuTWJxUzEwZDBiejRtVGNnX3FDWEV5dEVsaVJkNTBsakRXTTY1Y3o?oc=5",
+   "date": "2026-12-02T14:56:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaU5ZMjhNbEt2ZGR4TXl6UnI4b1hId0JFYjdEdmJvc2hoNUlIVHluT2pHOGRKeWZFLUZ5Q3RJdUJTQkc5dDZfZm13a3BQYUNCOWdGYU9lMWQ5d2hocVBZSVk3TUtOV1oya1NXWXc3VTl1cURpZGRlNTFsUFhwRk5Sa0Zjb2cwU1VQdzJ1dFZFeUpkS2UtVUNxUnJNX0NfeGRhMXFF?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Nasdaq",
+   "title": "Super Micro Computer Is Tackling a Major AI Bottleneck—Is Its Stock Too Cheap?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaU5ZMjhNbEt2ZGR4TXl6UnI4b1hId0JFYjdEdmJvc2hoNUlIVHluT2pHOGRKeWZFLUZ5Q3RJdUJTQkc5dDZfZm13a3BQYUNCOWdGYU9lMWQ5d2hocVBZSVk3TUtOV1oya1NXWXc3VTl1cURpZGRlNTFsUFhwRk5Sa0Zjb2cwU1VQdzJ1dFZFeUpkS2UtVUNxUnJNX0NfeGRhMXFF?oc=5",
+   "date": "2026-12-02T14:15:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
   },
   {
    "id": "https://blog.cloudflare.com/varlock-joins-cloudflare",
@@ -1740,6 +2163,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOVVNDU1EwMEpKX09JcjJ4UmMta1VaamF0UEducnR2TjJHRFhGM1pvM2VNWG9uU3RfdUNidVEwOExrUVFQVnZlYzN1VjZnVm96OEkyeG00RERkMnNZcGR2V1ctYXk1VkRLZHlTTURyd3EwWHBpZHRpNzNEazlrVEhUaEVhV0FSSjNja0loX0ZUZGc0RFNuUlJCc2lRWG1rRjZWdVRQLWJYQ1d5Y2oxZmJLUkN4ZTB5bi1NamJMTF90anptVFRpOGtXSk5ZS1FuWWs3MzBIcDNsM3FNZFpPVllCQ2RzVkR3b09nMmlMbnhtUHVxaHB2Z2VXdnlPbVIyYTFCRXRPWTlUMlNpWGduRGhENjF5OS10aWJpNlE0cDZDU2RabTB4LUtSdnIwcHjSAbICQVVfeXFMT2RJZGdzTnVsYkw1Y0ozdWFHWFhHRzNrXzdfcTR1RjJxUTE1ejdfVThqeXpFZnZ1RjAxNzZFQnpsT0ZSRER4Z1VjaDRLUHZ0M1JEdzBNS19RWndUZkxGY2lzdFBsTVBWbmdfeXI1LW9FanNVcmd6Vnl3WWF2eC05ZE5XZ2JaRS1DQXpOWXFXUXVOWEpnUUlTa3o4LVJvVTZ2YzlQbnQtdm14SzBfRUdSR3ZvbTY5OW5XU20weFBWc3BYMVdWRTlFUmNuYXNIZG5oZVlXblBTZ2FIcjlDMm1QMU83dktaYndwRXZDbnpuSG5ZOHN2aURwZ0ZjcDBZcHVuLTRMZjFqNW1vRkd5UnZGQTUxNGtrd2hOSU5RTU4ycnVjZWdGNFFvUndna21Dc0NNODZn?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "The Economic Times",
+   "title": "PB&J sandwich shortage: Smucker's bought Uncrustables for $1 million in 1998; now its $1 billion brand is",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOVVNDU1EwMEpKX09JcjJ4UmMta1VaamF0UEducnR2TjJHRFhGM1pvM2VNWG9uU3RfdUNidVEwOExrUVFQVnZlYzN1VjZnVm96OEkyeG00RERkMnNZcGR2V1ctYXk1VkRLZHlTTURyd3EwWHBpZHRpNzNEazlrVEhUaEVhV0FSSjNja0loX0ZUZGc0RFNuUlJCc2lRWG1rRjZWdVRQLWJYQ1d5Y2oxZmJLUkN4ZTB5bi1NamJMTF90anptVFRpOGtXSk5ZS1FuWWs3MzBIcDNsM3FNZFpPVllCQ2RzVkR3b09nMmlMbnhtUHVxaHB2Z2VXdnlPbVIyYTFCRXRPWTlUMlNpWGduRGhENjF5OS10aWJpNlE0cDZDU2RabTB4LUtSdnIwcHjSAbICQVVfeXFMT2RJZGdzTnVsYkw1Y0ozdWFHWFhHRzNrXzdfcTR1RjJxUTE1ejdfVThqeXpFZnZ1RjAxNzZFQnpsT0ZSRER4Z1VjaDRLUHZ0M1JEdzBNS19RWndUZkxGY2lzdFBsTVBWbmdfeXI1LW9FanNVcmd6Vnl3WWF2eC05ZE5XZ2JaRS1DQXpOWXFXUXVOWEpnUUlTa3o4LVJvVTZ2YzlQbnQtdm14SzBfRUdSR3ZvbTY5OW5XU20weFBWc3BYMVdWRTlFUmNuYXNIZG5oZVlXblBTZ2FIcjlDMm1QMU83dktaYndwRXZDbnpuSG5ZOHN2aURwZ0ZjcDBZcHVuLTRMZjFqNW1vRkd5UnZGQTUxNGtrd2hOSU5RTU4ycnVjZWdGNFFvUndna21Dc0NNODZn?oc=5",
+   "date": "2026-12-02T13:54:24.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
+  },
+  {
    "id": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
    "source": "TechCrunch",
    "region": "intl",
@@ -1765,6 +2203,24 @@
    "summary": "NIST and U.S. Army researchers have created accurate nanometer-scale simulations of these materials that match real-world tests, making their results potentially applicable to a wide range of similar materials.",
    "topics": [
     "memory"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4VVpZWmxVTG1sdnlDRGFod1Qzcm1oUy1GWGIwT2Jvb0Q1Z2dabmZnZnJ6bkNPSUFoRGR3OTNqem1teER5YkxyU21xYk9QaUxUODBMMkpUZW5DS2pRbVM1Ri1R?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "finance.biggo.com",
+   "title": "[Eternal Precision Mechanics FY2026 Q3 Earnings Call] Taiwan's Eternal Precision Mechanics Q3 revenue soars to NT$908 million, up 92% QoQ; orders booked through 2029, capacity shortage becomes biggest…",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4VVpZWmxVTG1sdnlDRGFod1Qzcm1oUy1GWGIwT2Jvb0Q1Z2dabmZnZnJ6bkNPSUFoRGR3OTNqem1teER5YkxyU21xYk9QaUxUODBMMkpUZW5DS2pRbVM1Ri1R?oc=5",
+   "date": "2026-12-02T09:14:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings",
+    "capacity"
    ]
   },
   {
@@ -1824,17 +2280,19 @@
    ]
   },
   {
-   "id": "https://actucrypto.info/ethereum/cryptomonnaies-menace-quantique-ethereum-banque-france",
-   "source": "Banque de France",
-   "region": "fr",
+   "id": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQVMtN1VLOUs5REJaNjJOblctZlBucTRfSmhzY0xyXzBvRnd6VHVGVExuRUtCZU9qNW16SFMxekZJd1Y1bG15Uk00eVpDLUhrX3Y4UE9hb3VTUDhBS01zaXlkOHlNN3ZqMlNwb2pVZlgtQzFHbVZuencxTjI2aEFpUzZ0dmtxdmxCMGFBZWEwckVCUkttdE45WHdFell2MENFM1k4algtc2pMWnlfekNnLTNMWmV6TW9lVkYyZUp3Mm03bFNsMFFuMzZ0c2ZrT0IwcmdBRGxPdUsxRmhCem5vT3l1elNHc3ppZVdHaW55NnZHaHc1Q21TV3RBUldhQkRra0RRdTQtWQ?oc=5",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
    "kind": "search",
-   "publisher": "Actu Crypto .info",
-   "title": "Cryptomonnaies : la Banque de France alerte sur la menace quantique, Ethereum envisage une riposte pour 2028",
-   "url": "https://actucrypto.info/ethereum/cryptomonnaies-menace-quantique-ethereum-banque-france/",
-   "date": "2026-12-02T00:56:00.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "Les banques et les cryptomonnaies doivent préparer leur transition cryptographique. Ethereum pourrait accélérer son calendrier face aux risques quantiques.",
-   "topics": []
+   "publisher": "TradingView",
+   "title": "HPE: Strong demand meets supply constraints, with networking gains and 2027 cash flow ahead",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQVMtN1VLOUs5REJaNjJOblctZlBucTRfSmhzY0xyXzBvRnd6VHVGVExuRUtCZU9qNW16SFMxekZJd1Y1bG15Uk00eVpDLUhrX3Y4UE9hb3VTUDhBS01zaXlkOHlNN3ZqMlNwb2pVZlgtQzFHbVZuencxTjI2aEFpUzZ0dmtxdmxCMGFBZWEwckVCUkttdE45WHdFell2MENFM1k4algtc2pMWnlfekNnLTNMWmV6TW9lVkYyZUp3Mm03bFNsMFFuMzZ0c2ZrT0IwcmdBRGxPdUsxRmhCem5vT3l1elNHc3ppZVdHaW55NnZHaHc1Q21TV3RBUldhQkRra0RRdTQtWQ?oc=5",
+   "date": "2026-12-02T00:40:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "bottlenecks"
+   ]
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-eurohpc-2026-aifsw-15",
@@ -2046,7 +2504,7 @@
    "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
    "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
    "date": "2026-12-01T17:00:00.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector maintenance in autonomous embedding tables, and natural-language retrieval, you can…",
    "topics": [
     "bottlenecks",
@@ -2312,19 +2770,6 @@
    "topics": [
     "calls"
    ]
-  },
-  {
-   "id": "https://cryptoast.fr/amf-feu-vert-transfert-titres-blockchain-projet-reunit-banque-france-edf-totalenergies",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Cryptoast",
-   "title": "L'AMF donne son feu vert au transfert de titres sur blockchain dans un projet qui réunit la Banque de France, EDF et TotalEnergies",
-   "url": "https://cryptoast.fr/amf-feu-vert-transfert-titres-blockchain-projet-reunit-banque-france-edf-totalenergies/",
-   "date": "2026-12-01T05:59:00.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "L’AMF valide les règles qui permettront de transférer sur blockchain des titres utilisés par les entreprises pour financer leur trésorerie.",
-   "topics": []
   },
   {
    "id": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents",
@@ -2613,19 +3058,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU0diTEpWYjZlZE94amxpMDBtUE5VWlJ2eUxTUXEtaEVUYlhsb0pzcG51cFhra0FvLWJTcjZ3bEtjTEt3c0ZJZ19nZ19rbUcwZXVnZDFRNDJMTTBkUDEtU0lUSF9US3l2VmNfZnVwUjlCSTBxcFJfcjQ1VjBNd3FueXp3QTBmMFppYWNkT0I2ZVhhZ1hHazVVTFYtZVhNUHU4Z2lyTlZzRHB5SmdRbW4tV1lWVVdod3p3R3Q0ZnNNd0tYc0w0dlItcEptbmkzZjVnc1BlTXBMSmxSSnppQ2lRVzlB?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "JDN",
-   "title": "Les défaillances d'entreprises atteignent un record et touchent de plus en plus de PME",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU0diTEpWYjZlZE94amxpMDBtUE5VWlJ2eUxTUXEtaEVUYlhsb0pzcG51cFhra0FvLWJTcjZ3bEtjTEt3c0ZJZ19nZ19rbUcwZXVnZDFRNDJMTTBkUDEtU0lUSF9US3l2VmNfZnVwUjlCSTBxcFJfcjQ1VjBNd3FueXp3QTBmMFppYWNkT0I2ZVhhZ1hHazVVTFYtZVhNUHU4Z2lyTlZzRHB5SmdRbW4tV1lWVVdod3p3R3Q0ZnNNd0tYc0w0dlItcEptbmkzZjVnc1BlTXBMSmxSSnppQ2lRVzlB?oc=5",
-   "date": "2026-11-30T09:03:25.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
-  },
-  {
    "id": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
    "source": "Commission · Digital strategy",
    "region": "eu",
@@ -2652,32 +3084,6 @@
    ]
   },
   {
-   "id": "https://www.journaldunet.com/management/direction-generale/1559251-defaillances-d-entreprises-le-taux-de-survie-le-plus-cite-date-d-avant-la-hausse",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Journal du Net",
-   "title": "Les défaillances d'entreprises atteignent un record et touchent de plus en plus de PME",
-   "url": "https://www.journaldunet.com/management/direction-generale/1559251-defaillances-d-entreprises-le-taux-de-survie-le-plus-cite-date-d-avant-la-hausse/",
-   "date": "2026-11-30T02:03:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "La France compte 71 139 défaillances d'entreprises en un an, un record depuis 2000. Une entreprise sur deux passait le cap des cinq ans avant cette hausse. Qu'en sera-t-il pour celles créées en 2026 ?",
-   "topics": []
-  },
-  {
-   "id": "https://www.banque-france.fr/fr/communiques-de-presse/quantum-transition-la-banque-de-france-appelle-le-secteur-financier-se-preparer-des-maintenant-aux",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Banque de France",
-   "title": "« The Quantum Transition » : la Banque de France appelle le secteur financier à se préparer dès maintenant aux défis des technologies quantiques",
-   "url": "https://www.banque-france.fr/fr/communiques-de-presse/quantum-transition-la-banque-de-france-appelle-le-secteur-financier-se-preparer-des-maintenant-aux",
-   "date": "2026-11-29T16:00:00.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "Dans le cadre de la présidence française du G7, la Banque de France a organisé, le 27 novembre 2026 à Paris, la conférence internationale « The Quantum Transition For Finance. Acting Now », sous la pr ...",
-   "topics": []
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1ZNNFNNNlhsNFhIeU9YbkdxRXJPN1BJSTJkbGR6dUpid1MwT2NVVXUwMUZjSTJmdmpobGk3RUFCNzBoRzhqX1doRm8wbVpvNXlVREh3UjNQeS1OLUN2RzZxYWhGVzRlQ0VhWWJ1dWhtcmpOcmZ3MXJnTDBDTk1hRS1QX2JsWnhENFF6Zlk3NVdxWkROcE80d2Iyek1sN2VqR2l3cy1FSzBEdjJMS0xQdGZvM2ZMYnhLT242Q1BMYm0yc3JlNkw4?oc=5",
    "source": "Appels à projets",
    "region": "fr",
@@ -2691,32 +3097,6 @@
    "topics": [
     "calls"
    ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWFdzN0N4SVZRZG5oY1pmYkY3b20tNjJ5UGhWRmJ5RklPaGpBa09Ibk5mRHNKMlozSV9jdVEyRk9lV09VZ3JuNXVMbVNkamt2SkZOaHFHVTd6Y3I4cVJubVhNZnAzNGpLUEtuenhPRFdSY1dncnppLXdCQnREMVpkQlpYV0NWTklSS1hQZkhoQXY5dVI3R1FuUjRIc0cyekI4SWp5N3ZfZnZYNF95Mjdzbm95MFVuMkIzLUZlVVR0WFhuY2swS0RmcXhaWDJNSS1RSG9Zd3h1b01QSUd5UFc3SA?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Serie News",
-   "title": "Capital sur M6 : les bons réflexes face à un faux conseiller bancaire, de l’appel à la contestation",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWFdzN0N4SVZRZG5oY1pmYkY3b20tNjJ5UGhWRmJ5RklPaGpBa09Ibk5mRHNKMlozSV9jdVEyRk9lV09VZ3JuNXVMbVNkamt2SkZOaHFHVTd6Y3I4cVJubVhNZnAzNGpLUEtuenhPRFdSY1dncnppLXdCQnREMVpkQlpYV0NWTklSS1hQZkhoQXY5dVI3R1FuUjRIc0cyekI4SWp5N3ZfZnZYNF95Mjdzbm95MFVuMkIzLUZlVVR0WFhuY2swS0RmcXhaWDJNSS1RSG9Zd3h1b01QSUd5UFc3SA?oc=5",
-   "date": "2026-11-29T08:12:11.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOLU1WcFlraW5OY0hwRTBMbXZfeEVnX2Q2d1dvOFBrR01ON253MTJwejdHZ0VGRFZqcmd0Z2dDRE1QeGFrVFdpWkd5Slg3X0t4WW50Tkl3TVFScVhmWHY1NGlrdUplMzJmeFlWM2oxVHJmODQ?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Andlil",
-   "title": "« La Bourse ne finance pas l’économie » : vrai ou faux ?",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOLU1WcFlraW5OY0hwRTBMbXZfeEVnX2Q2d1dvOFBrR01ON253MTJwejdHZ0VGRFZqcmd0Z2dDRE1QeGFrVFdpWkd5Slg3X0t4WW50Tkl3TVFScVhmWHY1NGlrdUplMzJmeFlWM2oxVHJmODQ?oc=5",
-   "date": "2026-11-28T21:37:15.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaHhsZ1RTT3lJMkQ2T2tKVEJaX0xKYlVzVnhOR0JsdXBsc3UycXh4ZVpvYXNRckl0RlZRTVRxdVcwRTV5eGNUQmxiRnkzZGt6MkkxRkNybDQtc3dORVBGeG5qaW1rNTJ0dFhGdmJJY0s5eUl0WkRMMjRFaFU4b1BWZFplU1pKbDZ6VGc?oc=5",
@@ -2795,48 +3175,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOWpsR1hsWWhJcEZZSkNKR0htbWNPOUxjaHNPVm5Xb0l0MkF4S1lCajE2TjREaU5WVDhydEhOWWFWRzF3azhEYkdab3drOU9lVDhvQllFS3M4aGJNWmFzUDdwVWlFWDRmejRMVm9OZ181endHVkpwUnVwVkJtODdGYTRSZVQtZEdscDFrcGozZ2Z3V0swS3pkTEFRREVfa3BrNk1OcmZlR3NsQllFTloweHpVN2U3ckt0MXV4UHJuLTJ2UExxcmtJMW4wTm9UUmJhek9HY0tzaXnSAd4BQVVfeXFMTUYxMXlJU3ZPanRaT1poZVVfNzhJRkVHenFuRExLbkxiQ2tLSnFNa3pVU2M4UFlpSFR1MEtCdzVpNjN6emFnMnNVMmszalg5MmhsSjlNOUk2bVJYTV85eEVDTlpGd3JuQmdFMEVWcW5iSkZxVkFReUF2a1ZKcFRrYzc5ZzBtM2VNWkRlalJNOFBtLTIxemRCRkg5Y2YtR201Ri1BUVQ1SzY0blktV2VUa2diLTJuaTVGYWNjazZqZ1djSEppUng5LUN1LVhzSWtTdVJkUUhBYXdxWnllS2Z3?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
-   "title": "Apply now for Demand-Side 3C Pilot Demonstrators on Converged Telco Edge Cloud Infrastructure Call",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOWpsR1hsWWhJcEZZSkNKR0htbWNPOUxjaHNPVm5Xb0l0MkF4S1lCajE2TjREaU5WVDhydEhOWWFWRzF3azhEYkdab3drOU9lVDhvQllFS3M4aGJNWmFzUDdwVWlFWDRmejRMVm9OZ181endHVkpwUnVwVkJtODdGYTRSZVQtZEdscDFrcGozZ2Z3V0swS3pkTEFRREVfa3BrNk1OcmZlR3NsQllFTloweHpVN2U3ckt0MXV4UHJuLTJ2UExxcmtJMW4wTm9UUmJhek9HY0tzaXnSAd4BQVVfeXFMTUYxMXlJU3ZPanRaT1poZVVfNzhJRkVHenFuRExLbkxiQ2tLSnFNa3pVU2M4UFlpSFR1MEtCdzVpNjN6emFnMnNVMmszalg5MmhsSjlNOUk2bVJYTV85eEVDTlpGd3JuQmdFMEVWcW5iSkZxVkFReUF2a1ZKcFRrYzc5ZzBtM2VNWkRlalJNOFBtLTIxemRCRkg5Y2YtR201Ri1BUVQ1SzY0blktV2VUa2diLTJuaTVGYWNjazZqZ1djSEppUng5LUN1LVhzSWtTdVJkUUhBYXdxWnllS2Z3?oc=5",
-   "date": "2026-11-27T18:13:19.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "",
-   "topics": [
-    "memory",
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kb01KeWltYmoyNlJlbGJxOUdBLUJfWHBxdV9OV3FKVk5OdWRGam83SkxMVmNfY1dGcGk2ZDVoalVDbzFESHZjYjR2YUNlLU1mUFFfTGpSbV95UHc2NlMzdUU4V0p3bktKUnFzdjhPQ09IUnh1QWtQY01tZw?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Juristique",
-   "title": "SMIC, inflation, récession et NVIDIA : l’actualité économique 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kb01KeWltYmoyNlJlbGJxOUdBLUJfWHBxdV9OV3FKVk5OdWRGam83SkxMVmNfY1dGcGk2ZDVoalVDbzFESHZjYjR2YUNlLU1mUFFfTGpSbV95UHc2NlMzdUU4V0p3bktKUnFzdjhPQ09IUnh1QWtQY01tZw?oc=5",
-   "date": "2026-11-27T15:37:39.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0VUQXBVVlZEVlFsT2gzbnVndFlVeVJUeEZnQVNQWnQxWGpoTUk3c1lyWC01RlV2bktBc2dSaTNoaXFTUlBaNzZGT1dyRWhkQ0RfYXctNC03Q0hWdlZIUFNuQ1ZwMjh4aDZ1UnZpM0VhVWZpS1NqMldwTlhOR1FLdlFpUjZTazMtRTVIVnNIU3I2NDJsZ3VIMmo0MkZtbG9JRnRvblFKeFc1N3RSdGhhdElsS2Q4dTVSNHpCUEVRWnRZV0hKb1E?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "www.weblex.fr",
-   "title": "Communication des données financières des entreprises par la Banque de France : du nouveau",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV0VUQXBVVlZEVlFsT2gzbnVndFlVeVJUeEZnQVNQWnQxWGpoTUk3c1lyWC01RlV2bktBc2dSaTNoaXFTUlBaNzZGT1dyRWhkQ0RfYXctNC03Q0hWdlZIUFNuQ1ZwMjh4aDZ1UnZpM0VhVWZpS1NqMldwTlhOR1FLdlFpUjZTazMtRTVIVnNIU3I2NDJsZ3VIMmo0MkZtbG9JRnRvblFKeFc1N3RSdGhhdElsS2Q4dTVSNHpCUEVRWnRZV0hKb1E?oc=5",
-   "date": "2026-11-27T11:59:56.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzVZSDY1c3pQSzNra1VsbnZYYmd5VjcyRXhYSE91d0RPemkzQnoybEstVl9DVHBCN0NCbldJVGNSNENBblpFaENQLWVsSEp2Nm04NldtLVc3N1ZsLWVhdURGQ1J4X243UWp5MkRKZkU4VXFtSHVzLXBFX09UbU1BcXUxdnhJVnExNUJxTDZUdVd4TW5vLTc3UDY5N2dXTUJaVFhkVFNFLU5KV0Z3dmduWtIBtgFBVV95cUxObGdkalk0ZU1BVG1EWlNtQmZfQTNtSkR2QmFLM0dHV2dvYnEtdzEydzFNRnNTTkZHRE9MMmtvZGp0cE1peWVNVHdOQXg1Q0pHT25kTDZQVF91Qld0OGlVWHVnVFJkeHRiT2pPNlllWTRncXdsbHgzdloyclR4cHY1SDE3SnhZajdDblVKTTlkZ05UdTNndVpsc1JwV1NkVVliZXNWTlJyaHp0enFRQ0ZfVnRnQjhaUQ?oc=5",
    "source": "EU calls for proposals",
    "region": "eu",
@@ -2850,19 +3188,6 @@
    "topics": [
     "calls"
    ]
-  },
-  {
-   "id": "https://fr.finance.yahoo.com/actualites/cr%C3%A9dit-immobilier-va-sen-ressentir-210825562.html",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Yahoo Finance",
-   "title": "Votre crédit immobilier va s'en ressentir, prévient l'ex-gouverneur de la Banque de France avant le verdict de S&P",
-   "url": "https://fr.finance.yahoo.com/actualites/cr%C3%A9dit-immobilier-va-sen-ressentir-210825562.html",
-   "date": "2026-11-27T08:08:00.000Z",
-   "firstSeen": "2026-11-30T18:35:22.777Z",
-   "summary": "François Villeroy de Galhau n’a pas besoin de la note de Standard & Poor’s pour poser un constat : «La crise budgétaire a d’une certaine façon déjà commencé.» Et elle n’est pas sans conséquence. Votre ...",
-   "topics": []
   },
   {
    "id": "https://www.maddyness.com/2026/11/27/agents-ia-tpe-validation-humaine",
@@ -2982,19 +3307,6 @@
    "topics": [
     "calls"
    ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFFacHhCMUJXRS1xT1lheHVZVzVHV3d6cmZDeFpvSG5xY0N3RTljSkpDZ3lGc0FSMzhFeHlYS21OQTZUQTFhTlhoLVo0dkhHTmpzcmhPVUxiRUgxT0dKZnhUekpMSGhYVXJiOUtNblVKRzF5RFJITnBCSlhUMjZMRFVNVWRfQVl6?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Planete Business",
-   "title": "Climat des affaires : les entreprises françaises abordent la fin d’année avec prudence",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFFacHhCMUJXRS1xT1lheHVZVzVHV3d6cmZDeFpvSG5xY0N3RTljSkpDZ3lGc0FSMzhFeHlYS21OQTZUQTFhTlhoLVo0dkhHTmpzcmhPVUxiRUgxT0dKZnhUekpMSGhYVXJiOUtNblVKRzF5RFJITnBCSlhUMjZMRFVNVWRfQVl6?oc=5",
-   "date": "2026-11-26T15:39:04.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
   },
   {
    "id": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObU1GVWtXTzRtRmVnVklpODJiVFBadTJseWQ0ckFHTlAyd25tODR2MllUWXEwTm55TTl2T1ZwcGZ3QlBCMXlTWk04WFVlUUZRcGlrRG1udUtLNlhCdzFOejk0UlFwVVdLdmtFM2ZWOHpPZ2dPVVlkWjdFRnVQbTdxdEphVTZtaTVHdGhRbXg5d1l2UjhPTFc5blpOTWdJbnZJR21VR3dRVi1DWmlGMWNoREFSTDZUR2RLVzFOSFllN2Y2ZDYzZXRuWGNNanVtTkJIdUJsY2V5aERFRHZ4Rkk3WVVIZ0pjaktOMU1rYnIxRnRLcG9vSGFQSjIyaGRiX2ZQN2RISnEyXzFmRHJ5MUVodWoxMWQ1R1BpMnF4ZEJQSWFteHJZWUdsY2twWXV1UQ?oc=5",
@@ -3433,19 +3745,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjh0akVXdmxPZXF2QUJjWVV2em9iVHdFYXJFanNvZXpoUDJsT2F0dk1ub1p1S1p4eFQwRnZlbUVpZDg1QjZrTV9hdHhOejE5aFVJeENtWnc0NHN6YmhGYW5WRlZ3WmlUT1lURmk4eEM1SktMekw5OUQ0NFU5aFB6MzZRdkszcWF6QUNlZWk4ZGkzUmJUcFgzRE16cFFlZ012WFU2aUQ1NzVyM3c?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Les Petites Affiches Matot Braine",
-   "title": "Le présent tourmenté n’entame pas l’optimisme de l’économie",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjh0akVXdmxPZXF2QUJjWVV2em9iVHdFYXJFanNvZXpoUDJsT2F0dk1ub1p1S1p4eFQwRnZlbUVpZDg1QjZrTV9hdHhOejE5aFVJeENtWnc0NHN6YmhGYW5WRlZ3WmlUT1lURmk4eEM1SktMekw5OUQ0NFU5aFB6MzZRdkszcWF6QUNlZWk4ZGkzUmJUcFgzRE16cFFlZ012WFU2aUQ1NzVyM3c?oc=5",
-   "date": "2026-11-25T07:10:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
-  },
-  {
    "id": "https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer",
    "source": "Y Combinator",
    "region": "intl",
@@ -3585,19 +3884,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yQ0JMX2E2MXZuMHFiRVdmUDhlU2JxQkRNN1lUSk1qOEVzRmRFU2NTS21McTdGZ2RkUE1ldzllemdFY1NvSW10aVpVT2JYZl9tcHlaZU5XWGROa2VORTBJNFA1NXRjZXJqQlRFMHdpRy1nZWJRanlPcS1lVQ?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Econostrum.info",
-   "title": "Billets de 5 euros : la Banque de France veut changer la donne",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yQ0JMX2E2MXZuMHFiRVdmUDhlU2JxQkRNN1lUSk1qOEVzRmRFU2NTS21McTdGZ2RkUE1ldzllemdFY1NvSW10aVpVT2JYZl9tcHlaZU5XWGROa2VORTBJNFA1NXRjZXJqQlRFMHdpRy1nZWJRanlPcS1lVQ?oc=5",
-   "date": "2026-11-24T14:03:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOHFLMGNNSkhSbkZQNXNoSXBBeWZBckU0MEdxMVRfM2p5bjFMblkwNVhHTXpRSFVwNWNSdUczX1VaRkF6bnY5b1IyYWwzSHZKdVVDbEdLTS1DMzRWamVUUExvckdQejVCWFNDVVV3SmZ6QjR0YnAtakV4SEVvbWQxc2xHMzJDb2k0YnBtdjh4ZmprbFg4TzB1NmFmN3E4SVN4TmNhd3BCMVhhOWJJWEFaZ1VXZTJOZzNwMzdsMTZDbDVpYkdzLVdMOGNQNm83N1AzOGNCOHRXMWMwMVU1SWhwSW13?oc=5",
    "source": "Earnings calls: bottlenecks",
    "region": "intl",
@@ -3673,24 +3959,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10QmUyZWFDdjFPZW1EUTlCZExkclljM0h6cmlaMl80Wi05VVhKYnFEU3pKOFZ4c2U3RWVhV0s4VjNsNU04dzdRV09NT0xINkctQjJ4Zk55bG9wUnJSVExZUA?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "finance.biggo.com",
-   "title": "[Kawai Musical Instruments FY2026 Q2 Earnings Call] Full-Year Operating Profit Forecast Cut 61% from ¥1.8 Billion to ¥700 Million; European Protests, Semiconductor Shortage, and Sluggish Domestic…",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10QmUyZWFDdjFPZW1EUTlCZExkclljM0h6cmlaMl80Wi05VVhKYnFEU3pKOFZ4c2U3RWVhV0s4VjNsNU04dzdRV09NT0xINkctQjJ4Zk55bG9wUnJSVExZUA?oc=5",
-   "date": "2026-11-23T23:54:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "earnings-bottleneck",
-    "bottlenecks",
-    "earnings",
-    "capacity"
-   ]
-  },
-  {
    "id": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
    "source": "TechCrunch",
    "region": "intl",
@@ -3719,32 +3987,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObFd6QnFEN05XdjVtRUN2bnM3NktrVnJmT0MzQ3BnbmNpRHdVemZ5QnVTSGNSYmY1dXJxbFh6VkRCWWc2R0JRVmRVZVZsRDh4SjlwUDAwVHp0dTluaFZyQ1NiN2tlbGVtYWY4VTg3bV9pa3hOYmFGRXJZZGloczJYZXk5bmNQM2RqLXVuMFNaUFJKNFpkSjFLVmU5WlRNcjlqOWRIeWdRYVF0RzEzU000MXJFYVpRSWhLOGhUb2pCWWhoTGx1eFU0eks2NmNsUmthUUNPT1RUWi1Lc2FYTlBDTUoyVGNtT0pLeW1JZGlJU21ib1AtNGxmQjQ1bXM?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Actu.fr",
-   "title": "\"Une femme sur 4 n'a pas de compte bancaire\" : comment la Banque de France agit-elle contre les violences économiques ?",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObFd6QnFEN05XdjVtRUN2bnM3NktrVnJmT0MzQ3BnbmNpRHdVemZ5QnVTSGNSYmY1dXJxbFh6VkRCWWc2R0JRVmRVZVZsRDh4SjlwUDAwVHp0dTluaFZyQ1NiN2tlbGVtYWY4VTg3bV9pa3hOYmFGRXJZZGloczJYZXk5bmNQM2RqLXVuMFNaUFJKNFpkSjFLVmU5WlRNcjlqOWRIeWdRYVF0RzEzU000MXJFYVpRSWhLOGhUb2pCWWhoTGx1eFU0eks2NmNsUmthUUNPT1RUWi1Lc2FYTlBDTUoyVGNtT0pLeW1JZGlJU21ib1AtNGxmQjQ1bXM?oc=5",
-   "date": "2026-11-23T18:00:02.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5tTmhEcU5xTVlMczJjaXc2Y2ljTC1mN1lUVFItYi1qd09GajRVajdsWS1KWHRSaXpRWWVydHJDSkdDSXR2SFZaLVlpanQ0NmFCek9CcC1mek9MZkJhQU9EZFM4dXVpZndPZGwyUUoxSTkzSDBrOXBMY0FjcHVZU013bnpLdGNob05IVHN1R3B1akct?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "La finance pour tous",
-   "title": "L’essor de l’IA dans les entreprises en France",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5tTmhEcU5xTVlMczJjaXc2Y2ljTC1mN1lUVFItYi1qd09GajRVajdsWS1KWHRSaXpRWWVydHJDSkdDSXR2SFZaLVlpanQ0NmFCek9CcC1mek9MZkJhQU9EZFM4dXVpZndPZGwyUUoxSTkzSDBrOXBMY0FjcHVZU013bnpLdGNob05IVHN1R3B1akct?oc=5",
-   "date": "2026-11-23T16:27:47.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
-  },
-  {
    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls",
    "source": "Google",
    "region": "intl",
@@ -3771,19 +4013,6 @@
    "topics": [
     "grid"
    ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWo1WGVjX2U5eVVBXy1QdmJWOEcwd0oyZ3ctYmtZTVdjSngtdWxIS0piUnpvWUlSQkdjWjZJa2dNb0hkVnBYZnI4MXBnV2xTSk5RdFRyMER0OWJ5NlRxZGlYc1RYaXVuVk9kQTd0ZkZQTndaZEIxa0pUOFNNMm9PakFtY3dMWklLc1VXaTVncWFmclhyamsyTGZNbzJHQWZIQWNB?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Fiscalonline",
-   "title": "Lingots d’or et succession : le prix obtenu aux enchères prime sur le cours publié par la Banque de France",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeWo1WGVjX2U5eVVBXy1QdmJWOEcwd0oyZ3ctYmtZTVdjSngtdWxIS0piUnpvWUlSQkdjWjZJa2dNb0hkVnBYZnI4MXBnV2xTSk5RdFRyMER0OWJ5NlRxZGlYc1RYaXVuVk9kQTd0ZkZQTndaZEIxa0pUOFNNMm9PakFtY3dMWklLc1VXaTVncWFmclhyamsyTGZNbzJHQWZIQWNB?oc=5",
-   "date": "2026-11-23T14:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:58.992Z",
-   "summary": "",
-   "topics": []
   },
   {
    "id": "https://anr.fr/fr/detail/call/2024?no_cache=1",
@@ -4179,7 +4408,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -4257,21 +4486,6 @@
    "summary": "L’appel à projets 2026-2027 de la Stratégie nationale pour l’alimentation, la nutrition et le climat (SNANC) est ouvert depuis le 9 novembre 2026. Il vise à accompagner les initiatives en faveur d’une ...",
    "topics": [
     "calls"
-   ]
-  },
-  {
-   "id": "https://uk.finance.yahoo.com/news/live/nvidia-earnings-live-nvidia-posts-q3-beat-board-says-it-will-not-reinstate-jensen-huang-as-ceo-221428433.html",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Yahoo Finance UK",
-   "title": "Nvidia earnings live: Nvidia posts Q3 beat as revenue rose 103% YOY to $115.8B, board says it will not reinstate Jensen Huang as CEO",
-   "url": "https://uk.finance.yahoo.com/news/live/nvidia-earnings-live-nvidia-posts-q3-beat-board-says-it-will-not-reinstate-jensen-huang-as-ceo-221428433.html",
-   "date": "2026-11-18T01:18:00.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "Nvidia interim CEO Colette Kress said the company saw $2.4 billion in revenue from sales of its Hopper platform to China in Q3, but it is no longer shipping to the country. CFO and Interim CEO Colette ...",
-   "topics": [
-    "earnings"
    ]
   },
   {
@@ -4617,22 +4831,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPY1liNlBNNG9zMnV3QjRCa2dLODM3ajBEYVo1alBkUzhGOHkxV1N2RzlKN1NtTklfdGZEUTVLVkpRN3BmMUNWWUwweENZc2VPclVDSEZRT2dDYVV0RVk3MGYtTV92c1lTWHcteFh6XzZIWGNsTk16cDVpZEIwZ1VnM19nRHROaWJkMWRlMlFTQm9UZlpRZVZnU2RfakFDaWZVVDJELVkzSnpjZXlNOGhFR0hoMXB6OGZSTENyalpnRkhycE1uQ1g5UjFmRGVjUGlVV2Y1dHdZbEttcjN4M0Z6WWtmMjR3U29pbFY5TW16TnlUdmtodndNWTBrUdIBgAJBVV95cUxQZldNZmNrZFBpY2JoWVlPQi14T2RmeU9rb3UyN1g4WFZyRjU1eE5xS0RFY0xJWm1rZU5uNDdySFA2MVZGYkw5dzB4RS1vUVRkVlpldnplaXdBcExwQzRtTDFQZVRNQUd6M0V2S0hkYktoZXZuZEVXdGVhQnUyOVBCZFdlRlRLQkkwS196cl9tUWVPeV9FMXcxem5wMFQzeExkX2IxWGpSLXViV3dpeWVXbHNlZzZEY0NCZmlEVGF2TlhWZ3VqNDhlSkswQ2tZS0VGS3E2VzZPdFBkaFl4NDJaeG1vZGtTREpKOGRHM0NERFFBcFlqWThjT3IyOVdncEZ6?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "ET Datacenters",
-   "title": "AI data centre demand drives chip shortage, raises costs for Indian automakers",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPY1liNlBNNG9zMnV3QjRCa2dLODM3ajBEYVo1alBkUzhGOHkxV1N2RzlKN1NtTklfdGZEUTVLVkpRN3BmMUNWWUwweENZc2VPclVDSEZRT2dDYVV0RVk3MGYtTV92c1lTWHcteFh6XzZIWGNsTk16cDVpZEIwZ1VnM19nRHROaWJkMWRlMlFTQm9UZlpRZVZnU2RfakFDaWZVVDJELVkzSnpjZXlNOGhFR0hoMXB6OGZSTENyalpnRkhycE1uQ1g5UjFmRGVjUGlVV2Y1dHdZbEttcjN4M0Z6WWtmMjR3U29pbFY5TW16TnlUdmtodndNWTBrUdIBgAJBVV95cUxQZldNZmNrZFBpY2JoWVlPQi14T2RmeU9rb3UyN1g4WFZyRjU1eE5xS0RFY0xJWm1rZU5uNDdySFA2MVZGYkw5dzB4RS1vUVRkVlpldnplaXdBcExwQzRtTDFQZVRNQUd6M0V2S0hkYktoZXZuZEVXdGVhQnUyOVBCZFdlRlRLQkkwS196cl9tUWVPeV9FMXcxem5wMFQzeExkX2IxWGpSLXViV3dpeWVXbHNlZzZEY0NCZmlEVGF2TlhWZ3VqNDhlSkswQ2tZS0VGS3E2VzZPdFBkaFl4NDJaeG1vZGtTREpKOGRHM0NERFFBcFlqWThjT3IyOVdncEZ6?oc=5",
-   "date": "2026-11-16T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks",
-    "grid"
-   ]
-  },
-  {
    "id": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
    "source": "OpenAI",
    "region": "intl",
@@ -4668,7 +4866,7 @@
    "publisher": "BigGo Finance",
    "title": "Six major analog chipmakers post revenue gains as AI squeezes capacity, lead times stretch to 32 weeks",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mcnJHWVIxMWZfYjZXTTRrSmgtdFFlaVdSLTN0dzRZcmM2WWY5ZXJFeU1BZG5SQjFpX2VoV1Y0dGZEMWhTYlVBNFhqRnFfaEQwYzRadUU0a0RxVmQ2UUQ3allKQ282djU3a2xsaDB4NlpOdk1Qc0E?oc=5",
-   "date": "2026-11-15T08:00:00.000Z",
+   "date": "2026-11-16T01:33:26.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "",
    "topics": [
@@ -4676,21 +4874,6 @@
     "bottlenecks",
     "earnings",
     "capacity"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbVQwaXlEdWFoLXZYZlg1QkdyVG9Gb2JjM2JPQ0JpTjRUbHFBS09NTk4xZTIyX0gxV1pBZU1wMGZwUDNTc1ktZmd4cHRZbkpwZDVEVHlIRnpWV2xaWXgwdGdpblhnVGE4SjU2RGtTeDBCMDVzam53ZzRMdzh2X3RjTXlqWU9RWkJHaXl4U09zSVBfUklmdmpDSHdobWYxTnBGa0RoNk5vc3FIZjhocGZzTGpFMU5ldlJMVUhNRXZBUEJsdnpTTHYtN3hUb0treVJp0gHWAUFVX3lxTFBMTVVpaS01eWI5XzhkV1Jmc2RQNzlseEFrTllBMGN6NDZTVlFROW5RT2Y3QTFVbmFXcVRKdXF2Yy14RnNuNFU0Q0k1UUNEWlBhZUtCa2xvYlRhYnFZNWtxSlpQc3oxaFNzdC1mMGFlRjJ5RlV3Sm4zOWVPdjUwQVJCOFl0UVVOVVE4c1BzcmFFOXV6MkwtbHBWLWdCZU0wU0d0cllnU1hJSGZ4V0RlN3F4ZEpISUo2UktybnJITVB6VDhlODVmaU5aNTBZcUQ1ejBDTDkwNHc?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Business Standard",
-   "title": "Indian auto companies face cost pressures amid AI-led chip shortage",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbVQwaXlEdWFoLXZYZlg1QkdyVG9Gb2JjM2JPQ0JpTjRUbHFBS09NTk4xZTIyX0gxV1pBZU1wMGZwUDNTc1ktZmd4cHRZbkpwZDVEVHlIRnpWV2xaWXgwdGdpblhnVGE4SjU2RGtTeDBCMDVzam53ZzRMdzh2X3RjTXlqWU9RWkJHaXl4U09zSVBfUklmdmpDSHdobWYxTnBGa0RoNk5vc3FIZjhocGZzTGpFMU5ldlJMVUhNRXZBUEJsdnpTTHYtN3hUb0treVJp0gHWAUFVX3lxTFBMTVVpaS01eWI5XzhkV1Jmc2RQNzlseEFrTllBMGN6NDZTVlFROW5RT2Y3QTFVbmFXcVRKdXF2Yy14RnNuNFU0Q0k1UUNEWlBhZUtCa2xvYlRhYnFZNWtxSlpQc3oxaFNzdC1mMGFlRjJ5RlV3Sm4zOWVPdjUwQVJCOFl0UVVOVVE4c1BzcmFFOXV6MkwtbHBWLWdCZU0wU0d0cllnU1hJSGZ4V0RlN3F4ZEpISUo2UktybnJITVB6VDhlODVmaU5aNTBZcUQ1ejBDTDkwNHc?oc=5",
-   "date": "2026-11-15T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
    ]
   },
   {
@@ -4747,37 +4930,6 @@
    "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOWNhZUptYlFyU2dSRHpQNnhXU29FVHc0a19sTGZqTGYzZWYzeU1EZVh1emxBU2lUb1BkMTBJbGpWOUlUV0dFVnQ3REJTenNuN3MzQm93Q1dVMjBWb19BNV8zdURPVzZVUjdDeWtaUExra0IxbUtvb1dkbWtkMFhPajIyalE2aDMyX2NQaUNLWklhU0xSM3NsbkF3aEFaOXdxeWhaSy1DN3h5ZDQ2UVpCYkFZV3BYLVBuemFyUVhnb19VTkg1LUJqaEFOR2o?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Automotive Logistics",
-   "title": "Fiat production in Italy disrupted amid Stellantis chip shortage",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOWNhZUptYlFyU2dSRHpQNnhXU29FVHc0a19sTGZqTGYzZWYzeU1EZVh1emxBU2lUb1BkMTBJbGpWOUlUV0dFVnQ3REJTenNuN3MzQm93Q1dVMjBWb19BNV8zdURPVzZVUjdDeWtaUExra0IxbUtvb1dkbWtkMFhPajIyalE2aDMyX2NQaUNLWklhU0xSM3NsbkF3aEFaOXdxeWhaSy1DN3h5ZDQ2UVpCYkFZV3BYLVBuemFyUVhnb19VTkg1LUJqaEFOR2o?oc=5",
-   "date": "2026-11-13T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2xPZldxaXViTXloeU9ueHpEcm9xVE9PUzZtNHNjcHJwSWdaX25SRWltSkhHQzhZNFlLTy0yWWtSOHNXcmdkNy1Vc3JzanVFQ0lfa2xCLVF6bEJhRmhHcFRlb1Y1VTJkSkk0VllXbC1Vb1NMUENwWEQ3WW8tT3VreTQ1S0tmQ2JMdC1Db2RiTzdiN1JTd1Nyb1hVdlZxSXJERk80RWdEQ1E5WGRub1p2OVphRGNLaWlDenlBSGFMaw?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "富途牛牛",
-   "title": "Cerebras Conference Call: Secures Major Microsoft Contract; HBM Shortage Presents Opportunity; WSE-5 Chip to Enter Mass Production Next Summer",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2xPZldxaXViTXloeU9ueHpEcm9xVE9PUzZtNHNjcHJwSWdaX25SRWltSkhHQzhZNFlLTy0yWWtSOHNXcmdkNy1Vc3JzanVFQ0lfa2xCLVF6bEJhRmhHcFRlb1Y1VTJkSkk0VllXbC1Vb1NMUENwWEQ3WW8tT3VreTQ1S0tmQ2JMdC1Db2RiTzdiN1JTd1Nyb1hVdlZxSXJERk80RWdEQ1E5WGRub1p2OVphRGNLaWlDenlBSGFMaw?oc=5",
-   "date": "2026-11-13T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks",
-    "memory"
    ]
   },
   {
@@ -4966,37 +5118,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTzVsZ1VLMVI5aVJvcTkxUlBpaW5JdXNMcE8zelpxQ1REWW1pbWhfckJCeTFlYy1LTW9DRHFDdVd2VU9kR1NsM3RmLUNuSU9ocDdNNHNaeTZ4S2l5TkdpbnF1OEFHWl9yMzlVb3NEaWNSUG1OOUV4Y0dDZ0VJV3l4aEQzak1hZmlfczhqd19vQ3J0VlJLTkVTS3NVY01OX1k?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Fortune",
-   "title": "Memory chip CEO warns 2027 shortage will be so bad that ‘even money can’t buy goods’",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTzVsZ1VLMVI5aVJvcTkxUlBpaW5JdXNMcE8zelpxQ1REWW1pbWhfckJCeTFlYy1LTW9DRHFDdVd2VU9kR1NsM3RmLUNuSU9ocDdNNHNaeTZ4S2l5TkdpbnF1OEFHWl9yMzlVb3NEaWNSUG1OOUV4Y0dDZ0VJV3l4aEQzak1hZmlfczhqd19vQ3J0VlJLTkVTS3NVY01OX1k?oc=5",
-   "date": "2026-11-10T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks",
-    "memory"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzNwVnd1UTdrZVRUVWFxNHNFUDdwcDl4dGFDdWNvQkJ2SHB1bUlTYVpCRHE3YmROODNFb1IxRGRfQ3R5Ti1ZanNYUEZRRU5WclRweU10U2UzQ2tacFdwb2pJR2lmdk1QTDhtUXBCNjBUbXllU0U2SF9BZTJobkhnOGpqYWUzdHNfWTVUVlVuWTQ?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Yahoo Finance",
-   "title": "CLMT Q3 2026 deep dive: margin compression and supply constraints shape outlook",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzNwVnd1UTdrZVRUVWFxNHNFUDdwcDl4dGFDdWNvQkJ2SHB1bUlTYVpCRHE3YmROODNFb1IxRGRfQ3R5Ti1ZanNYUEZRRU5WclRweU10U2UzQ2tacFdwb2pJR2lmdk1QTDhtUXBCNjBUbXllU0U2SF9BZTJobkhnOGpqYWUzdHNfWTVUVlVuWTQ?oc=5",
-   "date": "2026-11-10T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
-   ]
-  },
-  {
    "id": "https://openai.com/index/cogent-security",
    "source": "OpenAI",
    "region": "intl",
@@ -5069,38 +5190,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWo3S3c2Rzh6Y2JZVk1XcmNKa1NIYTIySGdGdHp0VFMzMGh0dHdhMVpiVlpiM0N6bXN6ZkJCbmswMzc2ck1scl82dDhza21rX1lvbXZyTlRybzg0VUl1c1had0pNYXFqUV8wYWJfdDc3ME8zczZEU1BvbDlmaDZSX2ZJM1BMSTBhM293cXJZVQ?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Yahoo Finance",
-   "title": "CMI Q3 2026 deep dive: data center demand and supply constraints shape outlook",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZWo3S3c2Rzh6Y2JZVk1XcmNKa1NIYTIySGdGdHp0VFMzMGh0dHdhMVpiVlpiM0N6bXN6ZkJCbmswMzc2ck1scl82dDhza21rX1lvbXZyTlRybzg0VUl1c1had0pNYXFqUV8wYWJfdDc3ME8zczZEU1BvbDlmaDZSX2ZJM1BMSTBhM293cXJZVQ?oc=5",
-   "date": "2026-11-08T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks",
-    "grid"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTThxMkk5U1RjcEhBZ1lNeU1RS2VtaFhrOWVNODRoM1lUWWVFa2NxekZNOUwxVzVSREJCbUZyRWtuSFRZcTAxdEJQQXRvbkxBa3JzLW1NSTVSS3lvZnp3M0hxUUIxZ3F4UGtkaVFHQWRXdm9nU3pJUXExeUVOYzd3R3NGQUtzbHp2SlNWd0w5TjY3aTA?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Yahoo Finance",
-   "title": "MCHP Q3 CY2026 deep dive: data center design wins offset by cautious outlook and supply constraints",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTThxMkk5U1RjcEhBZ1lNeU1RS2VtaFhrOWVNODRoM1lUWWVFa2NxekZNOUwxVzVSREJCbUZyRWtuSFRZcTAxdEJQQXRvbkxBa3JzLW1NSTVSS3lvZnp3M0hxUUIxZ3F4UGtkaVFHQWRXdm9nU3pJUXExeUVOYzd3R3NGQUtzbHp2SlNWd0w5TjY3aTA?oc=5",
-   "date": "2026-11-08T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks",
-    "grid"
-   ]
-  },
-  {
    "id": "https://www.energy.gov/articles/energy-secretary-builds-progress-strengthen-puerto-ricos-energy-reliability",
    "source": "U.S. Department of Energy",
    "region": "intl",
@@ -5115,21 +5204,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3M1d2FhNnZNbnl3UTJjcGhGektIdFdhWGpTZkU0cVpySi1qVnptMG9fSnAyTHdVNG5SS2VVTEFEdzJES1R3djZ1YWdJMjdwcEszSkZ4ZkJ3V0gwZkRIYW9HWFBlNlhqM2dpOElYeG9LbHJhTjVuN1NMLUlFU04tWmRXZGUzTTZjYlBUUzYtYXljRS12WFZfblpkSHYxdw?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Yahoo Finance",
-   "title": "The Chip Shortage Is Back, and Microchip Says AI Customers Are Crowding Everyone Out",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3M1d2FhNnZNbnl3UTJjcGhGektIdFdhWGpTZkU0cVpySi1qVnptMG9fSnAyTHdVNG5SS2VVTEFEdzJES1R3djZ1YWdJMjdwcEszSkZ4ZkJ3V0gwZkRIYW9HWFBlNlhqM2dpOElYeG9LbHJhTjVuN1NMLUlFU04tWmRXZGUzTTZjYlBUUzYtYXljRS12WFZfblpkSHYxdw?oc=5",
-   "date": "2026-11-07T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
-   ]
-  },
-  {
    "id": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-you-feed-breach-digital-services-act-harmful-rabbit-holes",
    "source": "Commission · Digital strategy",
    "region": "eu",
@@ -5140,23 +5214,6 @@
    "firstSeen": "2026-11-30T18:28:05.829Z",
    "summary": "Commission preliminarily finds TikTok’s ‘For You’ feed in breach of Digital Services Act for harmful ‘rabbit holes’ effect Anonymous (not verified) Fri, 11/06/2026 - 12:09 The European Commission has preliminarily found TikTok in breach of the Digital Services Act (DSA) for the so-called ‘rabbit hole effect’ of its…",
    "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSWFrd2RVRVMxWE1mY042RGRoN2pFMms1djktTDlhc1RINFd4azNXTFpveDA3ZUhpUWc5Yjk0VzRIRjg4QmFQYnRHeHlyY0xpVmtXdEhFZ19ERmhFYzhlYUFUN09qbDduc2w2N256M0h3ZFFnQTRqUVA4RmM2YmI0VTNlRFRQY3hod0NJS3JNaE9mYTRiNGo2QXdCSVduak1SbGs0YVA2NVFJTzRQYVI4ZzMxUXJBc0lYVFpiSVpRS2YydlNRZkcyVUxSaDlSVTBzVnY5OC1GLTVFeUVKZ0ljVHRNaw?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "The Globe and Mail",
-   "title": "MCHP Q2 Earnings Call Highlights Supply Constraints and Growth",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSWFrd2RVRVMxWE1mY042RGRoN2pFMms1djktTDlhc1RINFd4azNXTFpveDA3ZUhpUWc5Yjk0VzRIRjg4QmFQYnRHeHlyY0xpVmtXdEhFZ19ERmhFYzhlYUFUN09qbDduc2w2N256M0h3ZFFnQTRqUVA4RmM2YmI0VTNlRFRQY3hod0NJS3JNaE9mYTRiNGo2QXdCSVduak1SbGs0YVA2NVFJTzRQYVI4ZzMxUXJBc0lYVFpiSVpRS2YydlNRZkcyVUxSaDlSVTBzVnY5OC1GLTVFeUVKZ0ljVHRNaw?oc=5",
-   "date": "2026-11-06T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "earnings-bottleneck",
-    "bottlenecks",
-    "earnings"
-   ]
   },
   {
    "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-de-julien-garrel-au-poste-de-directeur-du-developpement-nucleaire-international-d-edf",
@@ -5235,7 +5292,7 @@
    "source": "EU calls for proposals",
    "region": "eu",
    "kind": "search",
-   "publisher": "fundsforNGOs",
+   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
    "title": "Call for Missing Persons: Prevention and Investigation",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMmk0NnZGeW5wM0FjTHRWWkpVQVgwMzF5dEYwbzJxMHhoR01fMlJJdUVGUURWeTZfbTc0QlRxNG9jT0ZMZFc1ajhqTkVhejRDRXZnVjBQV3dtcEhhVTJsZWdOYkZHRVF1bUs5UTl0dUY4ajFOcElRblJnSEFZZW5sQlNZTmxRNDBmOE9CSU05aUw5Nmd3TndmM2pIb9IBoAFBVV95cUxNTUpLYlhQMlM5MU05Vl8weTlxZlY2WDVGMkJHTFBDNGkxNFNmNTMtNEZrTTlNaTZDbld6UElDbWVBNWhRUWpuS0FHZ1Myb0l1ZWEyRlNmZzZZTG5ucnYxcXJWWFA2LWUxNlN6T1F1SUhPeHllbk5MY2ZCTzV1THk4UVZEc1FySWtFMDZwRTB0UURYbF9zMDhUNlhOVWI1cHoz?oc=5",
    "date": "2026-11-05T08:00:00.000Z",
@@ -5243,57 +5300,6 @@
    "summary": "",
    "topics": [
     "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2NCVnJmZmJpQkxMSldKZ2pSQnJmZjV5Mm4xRVJUZGVUQ0UtT2d2MmV6N1lnSWpMejc2ajJhaWowODFnRkk0MkZwNFhqSzV2UlpZZ05FRkxBVFVaM2RoeXpiZlAycFc0WG83UlJza2otZV9jRHp0SXRLSWRKd0dXY3h4UXVYbjNwY1llelFCMlhIZFB4ai1rYWZDRE0?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Yahoo Finance",
-   "title": "SITM Q3 Earnings Call Highlights AI Demand and Supply Constraints",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2NCVnJmZmJpQkxMSldKZ2pSQnJmZjV5Mm4xRVJUZGVUQ0UtT2d2MmV6N1lnSWpMejc2ajJhaWowODFnRkk0MkZwNFhqSzV2UlpZZ05FRkxBVFVaM2RoeXpiZlAycFc0WG83UlJza2otZV9jRHp0SXRLSWRKd0dXY3h4UXVYbjNwY1llelFCMlhIZFB4ai1rYWZDRE0?oc=5",
-   "date": "2026-11-05T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "earnings-bottleneck",
-    "bottlenecks",
-    "earnings"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HZG1xMXNPWnoweENXMHN2YUxLdXhCRjJsUXdqd05Bc0xUaEphX2VlTkxWMFRPcG5sVlUxWjNJR05oMzV1U2RxNnpmeVdrTTN6NTJVQUNsNmtERk9GOWc?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "BigGo Finance",
-   "title": "[Applied Optoelectronics Q3 2026 Earnings Call] AAOI Posts Record $269.9M Revenue, Signs $1B-$1.5B 1.6T LTA, but Q4 Data Center Outlook Cut by DSP Shortage",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HZG1xMXNPWnoweENXMHN2YUxLdXhCRjJsUXdqd05Bc0xUaEphX2VlTkxWMFRPcG5sVlUxWjNJR05oMzV1U2RxNnpmeVdrTTN6NTJVQUNsNmtERk9GOWc?oc=5",
-   "date": "2026-11-05T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "earnings-bottleneck",
-    "bottlenecks",
-    "earnings",
-    "grid"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdnpxMk9ueU8yMTBTaDJjaGdRSXVrOUt4dHNCTmZqekE3Uld4c3VQNHY4RGtjc0Nxd3kycDBfd0prT1NIYTM4Tjczbm1OU2NGYzRNMXpvRzRSZGpfLU9PYlRHUnpNV29BSUNKNGV0V3NEc1dIRTRlRmszRjJScnpreWI4RGZQOWlOTThKQkU0UTJoN2x1UnJCdlJYYmxGaVdqcGtqTEc5bw?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Yahoo Finance",
-   "title": "Apple Flagged Supply Constraints and Rising Memory Costs Ahead of Its December Quarter. Here’s What to Know.",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdnpxMk9ueU8yMTBTaDJjaGdRSXVrOUt4dHNCTmZqekE3Uld4c3VQNHY4RGtjc0Nxd3kycDBfd0prT1NIYTM4Tjczbm1OU2NGYzRNMXpvRzRSZGpfLU9PYlRHUnpNV29BSUNKNGV0V3NEc1dIRTRlRmszRjJScnpreWI4RGZQOWlOTThKQkU0UTJoN2x1UnJCdlJYYmxGaVdqcGtqTEc5bw?oc=5",
-   "date": "2026-11-05T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks",
-    "memory"
    ]
   },
   {
@@ -5350,38 +5356,6 @@
    "summary": "Call for evidence on advertising repositories Anonymous (not verified) Wed, 11/04/2026 - 11:10 &nbsp; Opening: 04 November 2026 &nbsp; Closing: 09 December 2026 The Commission is seeking feedback on upcoming technical guidelines concerning advertising repositories under the Digital Services Act (DSA). The feedback is…",
    "topics": [
     "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9teHNnclFXYnFwSU1fUTBLS1R4X1pKSVJGVXR0VkpGVGZLc0NTOHFTQTRjbXBjemxNUUo3elZXeUVOdk1ZRTVOdXBoZWJZYi1yLUViLWJwN1AyMHdOMFE?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "BigGo Finance",
-   "title": "[Uber Technologies Q3 2026 Earnings Call] Uber's EPS Jumps 35% to Record $10.4B Free Cash Flow, but Mobility Growth Stumbles on Driver Shortage in Brazil and India",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9teHNnclFXYnFwSU1fUTBLS1R4X1pKSVJGVXR0VkpGVGZLc0NTOHFTQTRjbXBjemxNUUo3elZXeUVOdk1ZRTVOdXBoZWJZYi1yLUViLWJwN1AyMHdOMFE?oc=5",
-   "date": "2026-11-04T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "earnings-bottleneck",
-    "bottlenecks",
-    "earnings"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHloU0pGdElocTlTLWhIVkpLWVlQOXdnX3pUaGgxZVMzWW1jOXVzU2dCSG5WVTBHT0Rldno4dXlOTTd1V3BJUFJtTy05Um1nTTFQQWxybFdGcXVDc2hfV3FQbHVmZl9MUjBvNXlnWWlEQ2gyY1lTTnZjNlEtaXVCbkxUeWFqeEJXazRmVnBWanlkR1oyT1hrb3RDOGl1SkZ5?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "PYMNTS.com",
-   "title": "Uber Battles Driver Shortage as Gross Bookings Jump 20%",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObHloU0pGdElocTlTLWhIVkpLWVlQOXdnX3pUaGgxZVMzWW1jOXVzU2dCSG5WVTBHT0Rldno4dXlOTTd1V3BJUFJtTy05Um1nTTFQQWxybFdGcXVDc2hfV3FQbHVmZl9MUjBvNXlnWWlEQ2gyY1lTTnZjNlEtaXVCbkxUeWFqeEJXazRmVnBWanlkR1oyT1hrb3RDOGl1SkZ5?oc=5",
-   "date": "2026-11-04T08:00:00.000Z",
-   "firstSeen": "2026-12-01T08:33:28.443Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
    ]
   },
   {
@@ -6086,7 +6060,7 @@
    "title": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&nbsp; &nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/hy24-signe-un-accord-en-vue-de-l-acquisition-d-hynamics-avec-edf-pulse-ventures",
    "date": "2026-10-14T10:06:20.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&amp;nbsp; &amp;nbsp; Anonyme Mer 14/10/2026 - 12:06 2026_CP_Hynamics_vdef.pdf 2026_CP_Hynamics_vdef.pdf (262.43 Ko) Hy24, gestionnaire français d’actifs et le plus grand au monde spécialisé dans l’hydrogène bas-carbone ainsi que ses…",
    "topics": [
     "grid"
@@ -6135,6 +6109,20 @@
    "topics": [
     "grid",
     "inference"
+   ]
+  },
+  {
+   "id": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
+   "source": "AMD",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Introducing AMD Helion, Agentic AI Compute at Rack Scale",
+   "url": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
+   "date": "2026-10-12T13:00:00.000Z",
+   "firstSeen": "2026-12-05T07:43:34.402Z",
+   "summary": "",
+   "topics": [
+    "agents"
    ]
   }
  ]
