@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:28:16.199Z",
+ "updated": "2026-12-06T07:28:58.514Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -119,7 +119,7 @@
    "feed": "https://ir.amd.com/news-events/press-releases/rss",
    "ok": true,
    "items": 1,
-   "added": 0
+   "added": 1
   },
   {
    "name": "PyTorch Foundation",
@@ -235,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 14,
-   "added": 3
+   "added": 0
   },
   {
    "name": "SemiAnalysis",
@@ -289,7 +289,7 @@
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
    "items": 11,
-   "added": 3
+   "added": 2
   },
   {
    "name": "ANR · appels à projets",
@@ -331,10 +331,10 @@
    "name": "Appels à projets",
    "region": "fr",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
+   "feed": "https://news.google.com/rss/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
    "ok": true,
-   "items": 4,
-   "added": 0
+   "items": 31,
+   "added": 19
   },
   {
    "name": "Banque de France",
@@ -525,6 +525,22 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWkwZFBNWUxWX2pPSlh3UUw4bzhkdHNpNVBZQW1jeEpyZXR6T3J5eHF1Q3hZeDFTS0taV3VnYUp4Qk02empBanpkSmVGcENUc2J6V09ldm1qTHNsRkxZVHpPV2VhT19CY09jNmxoaGptMjFmRTVqM2FtbUhYTHBTZExoY2htN3QtbnRBMDZR?oc=5",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Economie Matin",
+   "title": "Semi-conducteurs : les 550 millions d’euros de France 2030 ne sont pas encore des chèques",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWkwZFBNWUxWX2pPSlh3UUw4bzhkdHNpNVBZQW1jeEpyZXR6T3J5eHF1Q3hZeDFTS0taV3VnYUp4Qk02empBanpkSmVGcENUc2J6V09ldm1qTHNsRkxZVHpPV2VhT19CY09jNmxoaGptMjFmRTVqM2FtbUhYTHBTZExoY2htN3QtbnRBMDZR?oc=5",
+   "date": "2026-12-04T19:32:56.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "",
+   "topics": [
+    "capacity",
+    "calls"
+   ]
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -659,21 +675,6 @@
    ]
   },
   {
-   "id": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
-   "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
-   "date": "2026-12-04T17:00:00.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
-   "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a…",
-   "topics": [
-    "inference",
-    "agents"
-   ]
-  },
-  {
    "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
    "source": "Google Cloud",
    "region": "intl",
@@ -681,7 +682,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-04T17:00:00.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -691,6 +692,21 @@
     "memory",
     "agents",
     "calls"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+   "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+   "date": "2026-12-04T17:00:00.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a…",
+   "topics": [
+    "inference",
+    "agents"
    ]
   },
   {
@@ -732,6 +748,21 @@
    "topics": [
     "grid",
     "capacity"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01QlFaZ3hucEF3TkFRUjlkamI0LWxHSlcxQmk5RXNsQ2JZN01URklDUTJ2bVBGZGRNb3pmY01lZk5kcFZtMnkzSUt5RFp6RUlnZy1xcWotNzFMM2VaaE5zd1g4cWVacHhfcXJlaGpkWlhzckFmY1p2alU2Q3NMZw?oc=5",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "ANRS Maladies infectieuses émergentes",
+   "title": "France 2030 - Annonce des lauréats de l’appel à projets 2026 du PEPR MIE",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01QlFaZ3hucEF3TkFRUjlkamI0LWxHSlcxQmk5RXNsQ2JZN01URklDUTJ2bVBGZGRNb3pmY01lZk5kcFZtMnkzSUt5RFp6RUlnZy1xcWotNzFMM2VaaE5zd1g4cWVacHhfcXJlaGpkWlhzckFmY1p2alU2Q3NMZw?oc=5",
+   "date": "2026-12-04T15:46:20.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -1038,7 +1069,7 @@
    "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
    "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
    "date": "2026-12-04T10:00:25.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
    "summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA). Last year we rolled out…",
    "topics": [
     "agents"
@@ -1053,7 +1084,7 @@
    "title": "CFAs: Artificial Intelligence for Smart European Health Data Space Compliance Support – DG SANTE",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUN0ZnotOC1DSjBZd2JhRGhScHU3cVJsQWFFcDhEblk2UGdVOGpnS0hHNnZaWTBPRFVRTi0zQzVsekFMTDRLQ1FPSDhlN3Bkd210LWxSTExIMGRFZ0ZHUDNyWExkMkNnd01TdFJabTczX0NvSTdBbkJIVW9YMGNfdzdFM0R6Q3ZYVzBDS010UC1GU0ZNMmZnQ2lLMnhWVkdOVE1oRTZXcjAtcUJWaHR6ckQ0U2t4Y2h3dkdsblBUYVR4V3I5bFZLOTJWM1hPNEtnMEN3Nzhfd9IB1wFBVV95cUxOOUN0ZnotOC1DSjBZd2JhRGhScHU3cVJsQWFFcDhEblk2UGdVOGpnS0hHNnZaWTBPRFVRTi0zQzVsekFMTDRLQ1FPSDhlN3Bkd210LWxSTExIMGRFZ0ZHUDNyWExkMkNnd01TdFJabTczX0NvSTdBbkJIVW9YMGNfdzdFM0R6Q3ZYVzBDS010UC1GU0ZNMmZnQ2lLMnhWVkdOVE1oRTZXcjAtcUJWaHR6ckQ0U2t4Y2h3dkdsblBUYVR4V3I5bFZLOTJWM1hPNEtnMEN3Nzhfdw?oc=5",
    "date": "2026-12-04T09:19:27.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
    "summary": "",
    "topics": [
     "calls"
@@ -1102,6 +1133,22 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWJnYm8tTkp0eVU5SmZHZjhQaTZibHZkY1pRTzJlRm5Rb2IzREdUZGNFanpWVnM5N0QwQU05QUlIbUk5V3VacDFZTDR6QTRlWGd2TUp1YlpiNEJVRnotaFNhMmJKam0yMG5YU29DSkhpeVVHRnFKbHMySHMxZXVPN2xEUkJFRFpwUVphRDVSQmVwTkdSQXZRYm9NR1JRdjk0R1dYMzBEWmVrdw?oc=5",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Bamada.net",
+   "title": "France 2030 : Macron retient trois projets supplémentaires de petits réacteurs nucléaires",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWJnYm8tTkp0eVU5SmZHZjhQaTZibHZkY1pRTzJlRm5Rb2IzREdUZGNFanpWVnM5N0QwQU05QUlIbUk5V3VacDFZTDR6QTRlWGd2TUp1YlpiNEJVRnotaFNhMmJKam0yMG5YU29DSkhpeVVHRnFKbHMySHMxZXVPN2xEUkJFRFpwUVphRDVSQmVwTkdSQXZRYm9NR1JRdjk0R1dYMzBEWmVrdw?oc=5",
+   "date": "2026-12-04T08:30:08.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "",
+   "topics": [
+    "grid",
+    "calls"
+   ]
+  },
+  {
    "id": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
    "source": "Commission · Digital strategy",
    "region": "eu",
@@ -1112,6 +1159,22 @@
    "firstSeen": "2026-12-04T09:40:15.235Z",
    "summary": "Call for evidence on the Digital Services Act evaluation Anonymous (not verified) Fri, 12/04/2026 - 09:13 &nbsp; Opening: 04 December 2026 &nbsp; Closing: 22 January 2027 The Commission is seeking input for the evaluation of the Digital Services Act (DSA). This will help assess the extent to which the DSA has met its…",
    "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWjJCcERwQ3pDTFZCSFR2c1VYYW8xZTAyTkVkem5qNzhoYm95T0oxVnFibDB2OWVYbG1fZ1RNQmQ4UGQzY2RSRXd6UEgzVjBLcERvdnA1TW1UeDZnMjVSbGZ6YlRvM3dtQ0tVcDd4OF92c0NrWGsxcl9xZ3FKWTBRUFg0NGhEbklHajhnMlY4ZlhEZjZFU3VEZV8tWk5pQQ?oc=5",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Entrevue.fr",
+   "title": "Nucléaire : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs modulaires dans le cadre de France 2030",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWjJCcERwQ3pDTFZCSFR2c1VYYW8xZTAyTkVkem5qNzhoYm95T0oxVnFibDB2OWVYbG1fZ1RNQmQ4UGQzY2RSRXd6UEgzVjBLcERvdnA1TW1UeDZnMjVSbGZ6YlRvM3dtQ0tVcDd4OF92c0NrWGsxcl9xZ3FKWTBRUFg0NGhEbklHajhnMlY4ZlhEZjZFU3VEZV8tWk5pQQ?oc=5",
+   "date": "2026-12-04T07:00:00.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "",
+   "topics": [
+    "grid",
     "calls"
    ]
   },
@@ -1131,6 +1194,22 @@
     "bottlenecks",
     "earnings",
     "memory"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc1N3SHlGQmIwWnVvWGJmblk4WXZwblBjVDVSREZGWFJWeFc1Q1BRQ1R2N3ZMbjlhd3FqN2toWlUyTGx3YUpLdGpYNUxCRXcyX0Y1TTZpaldyVTBWSWx3WHY1Nmg2MEVlUlE0ZTRsVW5kazlnLTBmOEU4RDNmSkcyd2xTSTBYaDlsVHF4bG5SQWREODFZc0t4MkMtTVlKSXRrNzVNRVB4RGlCaG90b0hWRXgzY0NsMDdqaWhlN2d5VFlhYmdvemw4dkxOWWhTZWswWTRTSlZ2UzhFOVV5TXZWZnNMTGg?oc=5",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Midi Libre",
+   "title": "Au sommet France 2030, Emmanuel Macron annonce trois projets de petits réacteurs nucléaires modulaires",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc1N3SHlGQmIwWnVvWGJmblk4WXZwblBjVDVSREZGWFJWeFc1Q1BRQ1R2N3ZMbjlhd3FqN2toWlUyTGx3YUpLdGpYNUxCRXcyX0Y1TTZpaldyVTBWSWx3WHY1Nmg2MEVlUlE0ZTRsVW5kazlnLTBmOEU4RDNmSkcyd2xTSTBYaDlsVHF4bG5SQWREODFZc0t4MkMtTVlKSXRrNzVNRVB4RGlCaG90b0hWRXgzY0NsMDdqaWhlN2d5VFlhYmdvemw4dkxOWWhTZWswWTRTSlZ2UzhFOVV5TXZWZnNMTGg?oc=5",
+   "date": "2026-12-04T06:29:00.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "",
+   "topics": [
+    "grid",
+    "calls"
    ]
   },
   {
@@ -1155,7 +1234,22 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObU44RnFqaGF1amNVMDNMUmZtWTZWc1NTMV92dklXVDd1Q2hjazZLb3lZaFNfOTExOVJJNkJLcW1QUnh6dUdBTDVLay1XdjlkZi1DYU1PdnpZY1RZUzZrc0d0cDU4cFdGSkJjRndMazB1WXNkMnVOZlg0aGdnXzVteEJpY2lEQjVEc0NLd0xNdFhHczc5ZnRmMmxLYjRxTjVYdnZwY0NwRlU3bE1SRng2SEtHMS0xUmhsYzA4RXdVRGZ4UXVnMWfSAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:10:54.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWM3N2dEcnY5NTVQUlV0TnlibGd3elBjckdWdXlrb3JqajNKak00Skl2MENDV2RWODZkTERuOXVHV0hvNFhLc3FuSm94Y0xyLWxFTlQxTll0cmhlek5uQmZVMVI1bDNpcTM4a2dJeFZENTJNU3pIM2dOczdLMXVTbklaVUs3QnZXWWhWVFBaMXhQVDg0MFQ2VHVib3hBUk1B?oc=5",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Décideurs du Sport par Patrick Bayeux",
+   "title": "France 2030 mobilise 10 millions d’euros pour la recherche sur la très haute performance sportive",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWM3N2dEcnY5NTVQUlV0TnlibGd3elBjckdWdXlrb3JqajNKak00Skl2MENDV2RWODZkTERuOXVHV0hvNFhLc3FuSm94Y0xyLWxFTlQxTll0cmhlek5uQmZVMVI1bDNpcTM4a2dJeFZENTJNU3pIM2dOczdLMXVTbklaVUs3QnZXWWhWVFBaMXhQVDg0MFQ2VHVib3hBUk1B?oc=5",
+   "date": "2026-12-04T04:32:44.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
    "summary": "",
    "topics": [
     "calls"
@@ -1173,6 +1267,21 @@
    "firstSeen": "2026-12-04T09:40:15.235Z",
    "summary": "La Banque de France s’oppose au relèvement du plafond du Livret A en février 2027, craignant un détournement de l’épargne des entreprises.",
    "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVVOWUhCeGxaNERVR05qajJUV2VQZE42TF84djFIbUQtZDBLazBDcFI5NS1kR0NzU3JVM2psUS1aOVpUdnAzVURLZjRwYzQzcTMyR21ZMk1XeXBUVHUtREo4NWN3eVZKQ05PSGZMTlhYYUxVQ1ZENkVDZmhIXzAzdDhnTFFqRTlEWkI3U1dyQk1Ja0NncmliX0FkWlV1ek03c0t6QjhBN0ZPVFpUQnVhbFpaSVZxVGluY3pDXzZ3VmRTUQ?oc=5",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Presse Agence",
+   "title": "Besançon : France Horlogerie lauréate de France 2030",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVVOWUhCeGxaNERVR05qajJUV2VQZE42TF84djFIbUQtZDBLazBDcFI5NS1kR0NzU3JVM2psUS1aOVpUdnAzVURLZjRwYzQzcTMyR21ZMk1XeXBUVHUtREo4NWN3eVZKQ05PSGZMTlhYYUxVQ1ZENkVDZmhIXzAzdDhnTFFqRTlEWkI3U1dyQk1Ja0NncmliX0FkWlV1ek03c0t6QjhBN0ZPVFpUQnVhbFpaSVZxVGluY3pDXzZ3VmRTUQ?oc=5",
+   "date": "2026-12-04T00:00:00.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
   },
   {
    "id": "https://www.franceinfo.fr/replay-radio/le-brief-eco/la-banque-de-france-n-est-pas-d-accord-avec-le-relevement-du-plafond-du-livret-a_8290886.html",
@@ -1245,6 +1354,22 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmVFQ3hzUWc2M2U0bjhlZnhDVTNPTndvZzdBeTFORTlSZFhNRTNvdDNQM0VYd2RYUGN5TDJfcHZkeTF4MWYyTFQyMVI5MW45RFEzclFTQ1RrMFluaTNyekRiSS04bFYyN2hSTklGdXZRWnBKNmI0WmZBQXdDQ2pCa0pBa1VRaWdVa215ZXpsNjNnOVFGQ2dkZU1lZmQ3RWFHRkNrZU1vZlIyN0FmM2tiU0tVTXpMVHpN?oc=5",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "CNews",
+   "title": "France 2030 : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmVFQ3hzUWc2M2U0bjhlZnhDVTNPTndvZzdBeTFORTlSZFhNRTNvdDNQM0VYd2RYUGN5TDJfcHZkeTF4MWYyTFQyMVI5MW45RFEzclFTQ1RrMFluaTNyekRiSS04bFYyN2hSTklGdXZRWnBKNmI0WmZBQXdDQ2pCa0pBa1VRaWdVa215ZXpsNjNnOVFGQ2dkZU1lZmQ3RWFHRkNrZU1vZlIyN0FmM2tiU0tVTXpMVHpN?oc=5",
+   "date": "2026-12-03T20:46:05.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "",
+   "topics": [
+    "grid",
+    "calls"
+   ]
+  },
+  {
    "id": "https://fr.news.yahoo.com/livret-gouverneur-banque-france-s-121600881.html",
    "source": "Banque de France",
    "region": "fr",
@@ -1269,6 +1394,22 @@
    "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "",
    "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMGpFRm9tNmdvNm01cTVxalhUN0RVUkZMUUFXSWJDWWs2UFNqd3JXRVdoZUtucXFOR0lsMjJOa1MyU1NIdUp6UXhlLUpBRzEzckczb2xUTTVRYjVyZFR1X3lXVWFOQkxaRWU1bFRHUEdnQzh0MkhxVTY0c2JiUkNOZ01ZMktraEpDeWJzeXR1SnNaNVI0Nl96dlctV1RmSV9FaHBaTy1BT293RmFZMGU4RmpZM1k4ZmZWY3k0TXZoWlpGamFyLTNxM2puTmhqQnhBbmZ5dTRLeDU?oc=5",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Connaissance des Énergies",
+   "title": "France 2030 : Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMGpFRm9tNmdvNm01cTVxalhUN0RVUkZMUUFXSWJDWWs2UFNqd3JXRVdoZUtucXFOR0lsMjJOa1MyU1NIdUp6UXhlLUpBRzEzckczb2xUTTVRYjVyZFR1X3lXVWFOQkxaRWU1bFRHUEdnQzh0MkhxVTY0c2JiUkNOZ01ZMktraEpDeWJzeXR1SnNaNVI0Nl96dlctV1RmSV9FaHBaTy1BT293RmFZMGU4RmpZM1k4ZmZWY3k0TXZoWlpGamFyLTNxM2puTmhqQnhBbmZ5dTRLeDU?oc=5",
+   "date": "2026-12-03T19:16:00.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "",
+   "topics": [
+    "grid",
+    "calls"
+   ]
   },
   {
    "id": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon",
@@ -1415,7 +1556,7 @@
    "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
    "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
    "date": "2026-12-03T17:00:00.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
    "summary": "Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support…",
    "topics": [
     "bottlenecks",
@@ -1948,7 +2089,7 @@
    "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
    "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
    "date": "2026-12-02T17:00:00.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
    "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can…",
    "topics": [
     "bottlenecks",
@@ -1966,7 +2107,7 @@
    "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
    "url": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
    "date": "2026-12-02T17:00:00.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
    "summary": "Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source demo generator for Gemini helps our partners deliver this, automating custom Google Cloud demo builds end to…",
    "topics": [
     "capacity",
@@ -2224,6 +2365,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTmR6OWR6ZTVVbjJZT1hUYzZsUTVSYTJfWVNFS1V5dzZNa2VDNTBURV9fd3lTMDdPMWFJSk13OUpITmQ2RWMwNE90N3ZDbi1TR2ZLY3pfazl2ZlM5UjlvbDdzdy1OUVBXaUQ5NUpHQmgtSDVkMHFaVDZqeldoc2lNc1RjT3NxY3ZwWjc3ZkFqYkcxeUM5OXBWNlVrazRId3dld2NaNlIyUUVvWFhUd2lPZlpYYThSdlhjR2RwY1hMdE1XUQ?oc=5",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "La Gazette France",
+   "title": "France 2030 : Nancy décroche 2,5 millions d'euros pour son Pôle «Métie ...",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTmR6OWR6ZTVVbjJZT1hUYzZsUTVSYTJfWVNFS1V5dzZNa2VDNTBURV9fd3lTMDdPMWFJSk13OUpITmQ2RWMwNE90N3ZDbi1TR2ZLY3pfazl2ZlM5UjlvbDdzdy1OUVBXaUQ5NUpHQmgtSDVkMHFaVDZqeldoc2lNc1RjT3NxY3ZwWjc3ZkFqYkcxeUM5OXBWNlVrazRId3dld2NaNlIyUUVvWFhUd2lPZlpYYThSdlhjR2RwY1hMdE1XUQ?oc=5",
+   "date": "2026-12-02T09:07:00.000Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
    "source": "Commission · Digital strategy",
    "region": "eu",
@@ -2464,8 +2620,7 @@
    "firstSeen": "2026-12-02T10:50:25.545Z",
    "summary": "In our previous post, Cross-cloud conversational analytics made simple with open standards , we showed how Google Cloud's borderless Lakehouse lets you query Snowflake, Databricks and AWS Glue data in place from BigQuery. Once the data is reachable, the next step is to make sure that AI agents answer questions the same…",
    "topics": [
-    "agents",
-    "calls"
+    "agents"
    ]
   },
   {
@@ -2493,6 +2648,8 @@
    "firstSeen": "2026-12-02T10:50:25.545Z",
    "summary": "When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI agents, correlating application signals with the underlying network only gets more…",
    "topics": [
+    "inference",
+    "memory",
     "agents"
    ]
   },
@@ -2504,7 +2661,7 @@
    "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
    "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
    "date": "2026-12-01T17:00:00.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
    "summary": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector maintenance in autonomous embedding tables, and natural-language retrieval, you can…",
    "topics": [
     "bottlenecks",
@@ -3339,21 +3496,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQeUVyeXpZVFVrYkd1S2lhY2J1NTdZOVB0aGg3NUh2bDBMTE9GQmw4WWZkaEF0QnVUVDMxeUU3VC1KRW9rbmtBZkYxdzR2YU9lcG4yQm44Qi1iTko2S205MWhUXy11WUtMUlptX2ZlNmRaVk9jQko1Tk92a0tiRXVRS2RwamVJNDVaSm9GR3pVS2c3Yk1wWkI2aHF0a3JGS2lpRnB2dURhZkFMYXNnRGVCYXNQTDJjVlF4SUhFSms3MEF5UEJSMjNvWjJxdUU4NUNYZzVabHlBSE8wYkNNcVRabXAtUlh3N3BqZ0dSN3BFWml3LUpVNXkyYkMzYTdfa0VFUWo3b3JqNW9laDhuak84VnlBblB0Z3Jmc3dDSzh6LWZPRG1Xbkh0RzUzXzN2XzJ4bHFsVlNn?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Télégramme",
-   "title": "Lauréat de l’appel à projet France 2030, le Pôle audiovisuel de Douarnenez franchit une étape décisive",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQeUVyeXpZVFVrYkd1S2lhY2J1NTdZOVB0aGg3NUh2bDBMTE9GQmw4WWZkaEF0QnVUVDMxeUU3VC1KRW9rbmtBZkYxdzR2YU9lcG4yQm44Qi1iTko2S205MWhUXy11WUtMUlptX2ZlNmRaVk9jQko1Tk92a0tiRXVRS2RwamVJNDVaSm9GR3pVS2c3Yk1wWkI2aHF0a3JGS2lpRnB2dURhZkFMYXNnRGVCYXNQTDJjVlF4SUhFSms3MEF5UEJSMjNvWjJxdUU4NUNYZzVabHlBSE8wYkNNcVRabXAtUlh3N3BqZ0dSN3BFWml3LUpVNXkyYkMzYTdfa0VFUWo3b3JqNW9laDhuak84VnlBblB0Z3Jmc3dDSzh6LWZPRG1Xbkh0RzUzXzN2XzJ4bHFsVlNn?oc=5",
-   "date": "2026-11-26T15:06:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NRE9Pb2ZGX1N1cXBydEJPNVNMU0c2TnlUajhNYS1NdERLZWx5dVRLV0FHVDFNaHQ3NExwbXA0VlUzNG9XVFhCalQ1blZuRkNVaThpWmtaT2JfY3hWNlh6TmtsUEVsQ09nWHNyblRocHp1QmY4dDdVaV9pSQ?oc=5",
    "source": "Appels à projets",
    "region": "fr",
@@ -3408,51 +3550,6 @@
    "title": "Communiqué · L'Archipel des Récits, lauréat d'un appel à projets de France 2030",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNll3bGY4aVdwWU54ZzNSUE5EU0dNcWJ6ZzNBY3czYzg1U2VtT1pMcjM4Y3h3Wkp1Y3Q1Slpnd1RZck1RX3pfX21FcXFHbVRJZVQwNk4tMmhDOUtURmR2M3Q0em9rbEt6c2x5Ml9QbWVva29ibkRQakxGeVF4b0hCQXhuMW96alhtcHh6RVlrekNUVXN5TngweUpsT0djSmhLcWEwMkhRMWxxd3ZzREhDLXIwckRvckVG?oc=5",
    "date": "2026-11-26T09:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPWEU1MHQ4Nm10eHVNaFV6MGxmSmZVM1hlb3JLRzR1a1ZUZnFVVmdrV21QR3BYMmRfMmxnX0JKejJZdGtTdHZ6aVpWVjUxMEM3NVVtQnRUaEhhRWtLMVhkWngtSVp4UWFnTXBHVlBWQWFmVGM5VUdYQXhjeE9qMmZPRjFENkJ0TTh3U19oc2NZSVJ4cXZxcWgtSnpEZ2hEcVdNOEY5Q0gxNWpHZHF1WEtyN19hUjlsakFVdWJYOGpCTkVvSVpIenAtZmI2MUFpNkppXzhMQjNCcVduZ2VWYlpTQW1UQTctWFl1d0JHTzNGWlRDT0tyUEFrcTBnQXlOUTZBSnNFVURRaE9rdGdtdUx0NHBiVjQtMmFMc3BkU1FGQnQ3QzI1SE9YNlJ1V1dIR2xuNk1jMjQyRWEtcF9fa25yZGJxaTFLLTAwN1ZOLXpESE95bWZtOC0wTTk3WTQyLXZoNVVyWTVwRjdSWVRobWV6eWEybw?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "L'Usine Nouvelle",
-   "title": "«L’idée est d’aider à mener à bien des projets qui permettront à leurs porteurs de gagner des marchés» : Bpifrance lance un nouvel appel à projets d’innovation du programme i-Démo",
-   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPWEU1MHQ4Nm10eHVNaFV6MGxmSmZVM1hlb3JLRzR1a1ZUZnFVVmdrV21QR3BYMmRfMmxnX0JKejJZdGtTdHZ6aVpWVjUxMEM3NVVtQnRUaEhhRWtLMVhkWngtSVp4UWFnTXBHVlBWQWFmVGM5VUdYQXhjeE9qMmZPRjFENkJ0TTh3U19oc2NZSVJ4cXZxcWgtSnpEZ2hEcVdNOEY5Q0gxNWpHZHF1WEtyN19hUjlsakFVdWJYOGpCTkVvSVpIenAtZmI2MUFpNkppXzhMQjNCcVduZ2VWYlpTQW1UQTctWFl1d0JHTzNGWlRDT0tyUEFrcTBnQXlOUTZBSnNFVURRaE9rdGdtdUx0NHBiVjQtMmFMc3BkU1FGQnQ3QzI1SE9YNlJ1V1dIR2xuNk1jMjQyRWEtcF9fa25yZGJxaTFLLTAwN1ZOLXpESE95bWZtOC0wTTk3WTQyLXZoNVVyWTVwRjdSWVRobWV6eWEybw?oc=5",
-   "date": "2026-11-26T08:30:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYUh4Yk1uWVlNUjQwZ0QtcGNjbWp4RUN6S2FrRkttOURsUk0zWU8xd01nODdSMnZBWHJELUtHcC1SVjRwdGk0bVBuYXBrSUV3c1E5MTMtNm1RR29FMGRNYk81VFpQdVZSN1JzNEhyOU14VjJ2WEhNWmFtZkEzY2dtU3ZfSnRmajh3Z1JhXzJ1bkdQaV9zcnN4M1ZsYWZlT3NpRWFLaTNKcHNtOXpkZnJoa3AyYl9VbXF5cGwyQ3FkVFVvMWlaOTlnREtrT0lCWGplbzQwajJqTzZZVlJCZVp4M1ltWmc5UW5sZHVSRlcwaGc?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Ministère de la Culture",
-   "title": "La Cité du Textile de Demain, Pôle territorial des industries culturelles et créatives, France 2030",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYUh4Yk1uWVlNUjQwZ0QtcGNjbWp4RUN6S2FrRkttOURsUk0zWU8xd01nODdSMnZBWHJELUtHcC1SVjRwdGk0bVBuYXBrSUV3c1E5MTMtNm1RR29FMGRNYk81VFpQdVZSN1JzNEhyOU14VjJ2WEhNWmFtZkEzY2dtU3ZfSnRmajh3Z1JhXzJ1bkdQaV9zcnN4M1ZsYWZlT3NpRWFLaTNKcHNtOXpkZnJoa3AyYl9VbXF5cGwyQ3FkVFVvMWlaOTlnREtrT0lCWGplbzQwajJqTzZZVlJCZVp4M1ltWmc5UW5sZHVSRlcwaGc?oc=5",
-   "date": "2026-11-26T08:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQm1jd2ZnZ3RlR1hQOUxYUVBKSDVIWFByZm5CMEVrRTNOeVp2a1NmRzdkVjZxb1BnWlptUEFpWnh3Wk1TRXRGNkxEZmt1RXV4S2RsVXh1dTJrRVdwUERILTRpMFcxcWtmeExINUpkTmYweWN0SE9vRk1SdmQ5dTVNOUFXMldrTE9CZjhieEZIOHVlMTRkX0tJWXdvUDBSSHVfc1U5eXdQRDhEbFVmeTRJdEJvY0s0SXVsMmEwaGNtMm8wZXVENklUQnJiZVFTYmxtX2JXRFlPV29JanAxMFZiMW1hMA?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Quotidien de La Réunion",
-   "title": "France 2030 : La Réunion décroche 2,5 millions d’euros pour ses industries culturelles et créatives",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQm1jd2ZnZ3RlR1hQOUxYUVBKSDVIWFByZm5CMEVrRTNOeVp2a1NmRzdkVjZxb1BnWlptUEFpWnh3Wk1TRXRGNkxEZmt1RXV4S2RsVXh1dTJrRVdwUERILTRpMFcxcWtmeExINUpkTmYweWN0SE9vRk1SdmQ5dTVNOUFXMldrTE9CZjhieEZIOHVlMTRkX0tJWXdvUDBSSHVfc1U5eXdQRDhEbFVmeTRJdEJvY0s0SXVsMmEwaGNtMm8wZXVENklUQnJiZVFTYmxtX2JXRFlPV29JanAxMFZiMW1hMA?oc=5",
-   "date": "2026-11-26T07:58:00.000Z",
    "firstSeen": "2026-11-30T18:32:02.174Z",
    "summary": "",
    "topics": [
@@ -4100,36 +4197,6 @@
    ]
   },
   {
-   "id": "https://www.ecologie.gouv.fr/presse/appel-projets-europeen-life-42-projets-laureats-impliquant-acteurs-francais",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "ecologie.gouv",
-   "title": "Appel à projets européen « LIFE » : 42 projets lauréats impliquant des acteurs français",
-   "url": "https://www.ecologie.gouv.fr/presse/appel-projets-europeen-life-42-projets-laureats-impliquant-acteurs-francais",
-   "date": "2026-11-22T16:00:00.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "Partager sur Facebook Partager sur Linkedin Partager sur X Partager l’adresse de la page par courriel Copier dans le presse-papier La Commission européenne a publié le 19 octobre 2026 les principaux ...",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnZJS18yNmY5ejJGakNUTG5fVEZQSVdLcmk5enE3elJIMzBNN25DZ0diNjV0ZDlCSV8zQ21UaGxlOWJUbXY0NjZDSE5leW9nSGJGdktkZTVjODY5SHZiZXRXTW01RzRmc1hzNXRqQ2dMdk1TWURLQTNZUmlNbXZLVGlQWjJVbmR3a0JCNnp1Y0c?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "shattered.io",
-   "title": "Plan cyber : 200 M€ France 2030, post-quantique inclus",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnZJS18yNmY5ejJGakNUTG5fVEZQSVdLcmk5enE3elJIMzBNN25DZ0diNjV0ZDlCSV8zQ21UaGxlOWJUbXY0NjZDSE5leW9nSGJGdktkZTVjODY5SHZiZXRXTW01RzRmc1hzNXRqQ2dMdk1TWURLQTNZUmlNbXZLVGlQWjJVbmR3a0JCNnp1Y0c?oc=5",
-   "date": "2026-11-22T10:53:21.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://blog.cloudflare.com/ruby2shell-waf-protection",
    "source": "Cloudflare",
    "region": "intl",
@@ -4141,21 +4208,6 @@
    "summary": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
    "topics": [
     "memory"
-   ]
-  },
-  {
-   "id": "https://www.ecologie.gouv.fr/presse/appel-projets-decarbonation-du-transport-services-maritimes-33-projets-laureats-premiere",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Ministère de la Transition écologique",
-   "title": "Appel à projets pour la décarbonation du transport et des services maritimes : 33 projets lauréats pour la première édition",
-   "url": "https://www.ecologie.gouv.fr/presse/appel-projets-decarbonation-du-transport-services-maritimes-33-projets-laureats-premiere",
-   "date": "2026-11-20T16:00:00.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "Philippe Tabarot, ministre des Transports, Catherine Chabaud, ministre déléguée chargée de la Mer et de la Pêche, et Sébastien Martin, ministre délégué chargé de l'Industrie, ont annoncé les lauréats ...",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -4200,21 +4252,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYUZTVm1McHc4OGRxQ0VybzBkWFI1VVZVVXBNcXdLbzhGQ1cxWndBd1lOMzdmNF9pYjZKdjZxVktQYWxLTVBzZWgtSTdtYXNHTXhZRjZra1NUYThLUHFGcjN0M0c1VERQY09SOURUbjUzWjVRSTNOZ1ZXc1J1M1BZS21Wb3pFWWdRcno2b05jaWhSZk10OVpkMlBMV1JuY1I0RF96Q1hYcjdjeU1IN2VCd3BmeHkwNnhyWVowWUtiRkswdVFYdXZqZjNyWnc1WGlkMGhZbVp2bzVHZjR1SkJ3d1o0ejZ1andHcG9OMTBLTmkzTWJpUjkySjdpZTM?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le marin",
-   "title": "Appel à projets décarbonation du maritime : découvrez les 33 projets sélectionnés par l’Ademe",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYUZTVm1McHc4OGRxQ0VybzBkWFI1VVZVVXBNcXdLbzhGQ1cxWndBd1lOMzdmNF9pYjZKdjZxVktQYWxLTVBzZWgtSTdtYXNHTXhZRjZra1NUYThLUHFGcjN0M0c1VERQY09SOURUbjUzWjVRSTNOZ1ZXc1J1M1BZS21Wb3pFWWdRcno2b05jaWhSZk10OVpkMlBMV1JuY1I0RF96Q1hYcjdjeU1IN2VCd3BmeHkwNnhyWVowWUtiRkswdVFYdXZqZjNyWnc1WGlkMGhZbVp2bzVHZjR1SkJ3d1o0ejZ1andHcG9OMTBLTmkzTWJpUjkySjdpZTM?oc=5",
-   "date": "2026-11-20T08:00:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://blog.cloudflare.com/nginx2root",
    "source": "Cloudflare",
    "region": "intl",
@@ -4226,21 +4263,6 @@
    "summary": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
    "topics": [
     "memory"
-   ]
-  },
-  {
-   "id": "https://lemarin.ouest-france.fr/shipping/appel-a-projets-decarbonation-du-maritime-decouvrez-les-33-projets-selectionnes-par-lademe-9674778c-e43c-11f1-9a72-32f9104dab1b",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "lemarin.ouest-france",
-   "title": "Appel à projets décarbonation du maritime : découvrez les 33 projets sélectionnés par l’Ademe",
-   "url": "https://lemarin.ouest-france.fr/shipping/appel-a-projets-decarbonation-du-maritime-decouvrez-les-33-projets-selectionnes-par-lademe-9674778c-e43c-11f1-9a72-32f9104dab1b",
-   "date": "2026-11-19T23:16:00.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "Les ministres des Transports, de la Mer et de l’Industrie ont dévoilé les 33 lauréats retenus par l’Ademe dans le cadre du premier appel à projets pour la décarbonation du maritime, vendredi 20 ...",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -4423,7 +4445,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -4486,21 +4508,6 @@
    "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://solidarites.gouv.fr/appel-projets-snanc-2026-2027-pour-des-environnements-alimentaires-sains-et-durables",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "solidarites.gouv.fr",
-   "title": "Appel à projets SNANC 2026-2027 : pour des environnements alimentaires sains et durables",
-   "url": "https://solidarites.gouv.fr/appel-projets-snanc-2026-2027-pour-des-environnements-alimentaires-sains-et-durables",
-   "date": "2026-11-18T04:00:00.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "L’appel à projets 2026-2027 de la Stratégie nationale pour l’alimentation, la nutrition et le climat (SNANC) est ouvert depuis le 9 novembre 2026. Il vise à accompagner les initiatives en faveur d’une ...",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -6075,7 +6082,7 @@
    "title": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&nbsp; &nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/hy24-signe-un-accord-en-vue-de-l-acquisition-d-hynamics-avec-edf-pulse-ventures",
    "date": "2026-10-14T10:06:20.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
+   "firstSeen": "2026-12-06T07:28:58.514Z",
    "summary": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&amp;nbsp; &amp;nbsp; Anonyme Mer 14/10/2026 - 12:06 2026_CP_Hynamics_vdef.pdf 2026_CP_Hynamics_vdef.pdf (262.43 Ko) Hy24, gestionnaire français d’actifs et le plus grand au monde spécialisé dans l’hydrogène bas-carbone ainsi que ses…",
    "topics": [
     "grid"
