@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:29:26.902Z",
+ "updated": "2026-12-07T08:05:54.202Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -28,8 +28,8 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 76,
-   "added": 51
+   "items": 75,
+   "added": 50
   },
   {
    "name": "NLnet",
@@ -65,7 +65,7 @@
    "feed": "https://blogs.microsoft.com/feed/",
    "ok": true,
    "items": 3,
-   "added": 0
+   "added": 1
   },
   {
    "name": "AWS",
@@ -91,7 +91,7 @@
    "kind": "primary",
    "feed": "https://about.fb.com/feed/",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "added": 1
   },
   {
@@ -226,7 +226,7 @@
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
    "items": 8,
-   "added": 1
+   "added": 0
   },
   {
    "name": "DatacenterDynamics",
@@ -235,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 14,
-   "added": 1
+   "added": 0
   },
   {
    "name": "SemiAnalysis",
@@ -288,7 +288,7 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 10,
+   "items": 11,
    "added": 2
   },
   {
@@ -342,8 +342,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 7,
-   "added": 3
+   "items": 9,
+   "added": 7
   },
   {
    "name": "STMicroelectronics",
@@ -395,7 +395,7 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 4,
+   "items": 6,
    "added": 0
   },
   {
@@ -409,6 +409,58 @@
   }
  ],
  "items": [
+  {
+   "id": "https://www.sudouest.fr/politique/le-probleme-tient-a-l-incertitude-politique-le-gouverneur-de-la-banque-de-france-appelle-a-adopter-un-budget-qui-reduise-le-deficit-31819754.php",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Sud Ouest",
+   "title": "« Le problème tient à l’incertitude politique » : le gouverneur de la Banque de France appelle à adopter « un budget qui réduise le déficit »",
+   "url": "https://www.sudouest.fr/politique/le-probleme-tient-a-l-incertitude-politique-le-gouverneur-de-la-banque-de-france-appelle-a-adopter-un-budget-qui-reduise-le-deficit-31819754.php",
+   "date": "2026-12-06T16:00:00.000Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
+   "summary": "Emmanuel Moulin estime que la France « ne traverse pas une crise financière » et que la solution à son problème est « entre les mains » du Parlement ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.bfmtv.com/economie/bce-une-hausse-des-taux-probablement-necessaire-en-decembre-estime-le-gouverneur-de-la-banque-de-france_AD-202612070069.html",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "BFMTV",
+   "title": "BCE: une hausse des taux \"probablement nécessaire\" en décembre, estime le gouverneur de la Banque de France",
+   "url": "https://www.bfmtv.com/economie/bce-une-hausse-des-taux-probablement-necessaire-en-decembre-estime-le-gouverneur-de-la-banque-de-france_AD-202612070069.html",
+   "date": "2026-12-06T16:00:00.000Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
+   "summary": "Face à une inflation qui atteint 3,7% en zone euro, Emmanuel Moulin, gouverneur de la Banque de France, estime qu'un nouveau relèvement des taux directeurs sera probablement nécessaire en décembre, ap ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.cnews.fr/france/2026-12-06/budget-le-gouverneur-de-la-banque-de-france-appelle-les-parlementaires-reduire-le",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "CNEWS",
+   "title": "Budget : le gouverneur de la Banque de France appelle les parlementaires à réduire le déficit",
+   "url": "https://www.cnews.fr/france/2026-12-06/budget-le-gouverneur-de-la-banque-de-france-appelle-les-parlementaires-reduire-le",
+   "date": "2026-12-06T15:01:00.000Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
+   "summary": "Alors que les discussions budgétaires entrent dans leur dernière ligne droite, le gouverneur de la Banque de France, Emmanuel Moulin, appelle les parlementaires à ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.lefigaro.fr/flash-eco/le-gouverneur-de-la-banque-de-france-appelle-a-adopter-un-budget-qui-reduise-le-deficit-20261206",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Figaro",
+   "title": "Le gouverneur de la Banque de France appelle à adopter «un budget qui réduise le déficit»",
+   "url": "https://www.lefigaro.fr/flash-eco/le-gouverneur-de-la-banque-de-france-appelle-a-adopter-un-budget-qui-reduise-le-deficit-20261206",
+   "date": "2026-12-06T13:06:00.000Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
+   "summary": "Selon Emmanuel Moulin, «le problème de la France tient à l’incertitude politique et aux difficultés budgétaires». Il avait déjà déclaré en octobre que «les parlementaires et l’exécutif doivent prendre ...",
+   "topics": []
+  },
   {
    "id": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650",
    "source": "Utility Dive",
@@ -710,7 +762,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-04T17:00:00.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -730,7 +782,7 @@
    "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
    "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
    "date": "2026-12-04T17:00:00.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a…",
    "topics": [
     "inference",
@@ -1097,7 +1149,7 @@
    "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
    "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
    "date": "2026-12-04T10:00:25.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA). Last year we rolled out…",
    "topics": [
     "agents"
@@ -1112,7 +1164,7 @@
    "title": "CFAs: Artificial Intelligence for Smart European Health Data Space Compliance Support – DG SANTE",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUN0ZnotOC1DSjBZd2JhRGhScHU3cVJsQWFFcDhEblk2UGdVOGpnS0hHNnZaWTBPRFVRTi0zQzVsekFMTDRLQ1FPSDhlN3Bkd210LWxSTExIMGRFZ0ZHUDNyWExkMkNnd01TdFJabTczX0NvSTdBbkJIVW9YMGNfdzdFM0R6Q3ZYVzBDS010UC1GU0ZNMmZnQ2lLMnhWVkdOVE1oRTZXcjAtcUJWaHR6ckQ0U2t4Y2h3dkdsblBUYVR4V3I5bFZLOTJWM1hPNEtnMEN3Nzhfd9IB1wFBVV95cUxOOUN0ZnotOC1DSjBZd2JhRGhScHU3cVJsQWFFcDhEblk2UGdVOGpnS0hHNnZaWTBPRFVRTi0zQzVsekFMTDRLQ1FPSDhlN3Bkd210LWxSTExIMGRFZ0ZHUDNyWExkMkNnd01TdFJabTczX0NvSTdBbkJIVW9YMGNfdzdFM0R6Q3ZYVzBDS010UC1GU0ZNMmZnQ2lLMnhWVkdOVE1oRTZXcjAtcUJWaHR6ckQ0U2t4Y2h3dkdsblBUYVR4V3I5bFZLOTJWM1hPNEtnMEN3Nzhfdw?oc=5",
    "date": "2026-12-04T09:19:27.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "",
    "topics": [
     "calls"
@@ -1262,7 +1314,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObU44RnFqaGF1amNVMDNMUmZtWTZWc1NTMV92dklXVDd1Q2hjazZLb3lZaFNfOTExOVJJNkJLcW1QUnh6dUdBTDVLay1XdjlkZi1DYU1PdnpZY1RZUzZrc0d0cDU4cFdGSkJjRndMazB1WXNkMnVOZlg0aGdnXzVteEJpY2lEQjVEc0NLd0xNdFhHczc5ZnRmMmxLYjRxTjVYdnZwY0NwRlU3bE1SRng2SEtHMS0xUmhsYzA4RXdVRGZ4UXVnMWfSAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:10:54.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "",
    "topics": [
     "calls"
@@ -1483,19 +1535,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaEFDZ0x0VlU3U003b295eGJ4ODA1M1dCRnpKb0g5VVJwNXdBTDZCN2xsTjBWdDV1dHFuZWxpYnBjV2hVNENzRGlxNkdHOWlvTDB6bEE1WTJ3MTJta1B2TmtZSFF1U0hVYzBGMUs2YjRwZG54c1ZONUVIRER6VUsxeUVGNFdpZ2ZnM0EtdTh2RU14RFdqSmNmYUJkSGFWaER4WVBRVDJpeGs0ZFFHR3FRTU40elJDV1Qtdk5Xb1JJZGNCUlo0b0hRUkZjaFc5UGNHb0YtNFJfUWtXdw?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Les Echos",
-   "title": "« Pour avoir un vrai effet, il faut monter le plafond du Livret A à 30.000 euros »",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaEFDZ0x0VlU3U003b295eGJ4ODA1M1dCRnpKb0g5VVJwNXdBTDZCN2xsTjBWdDV1dHFuZWxpYnBjV2hVNENzRGlxNkdHOWlvTDB6bEE1WTJ3MTJta1B2TmtZSFF1U0hVYzBGMUs2YjRwZG54c1ZONUVIRER6VUsxeUVGNFdpZ2ZnM0EtdTh2RU14RFdqSmNmYUJkSGFWaER4WVBRVDJpeGs0ZFFHR3FRTU40elJDV1Qtdk5Xb1JJZGNCUlo0b0hRUkZjaFc5UGNHb0YtNFJfUWtXdw?oc=5",
-   "date": "2026-12-03T17:06:56.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": []
-  },
-  {
    "id": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026",
    "source": "PyTorch Foundation",
    "region": "intl",
@@ -1584,7 +1623,7 @@
    "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
    "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
    "date": "2026-12-03T17:00:00.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support…",
    "topics": [
     "bottlenecks",
@@ -1663,19 +1702,6 @@
    "topics": [
     "grid"
    ]
-  },
-  {
-   "id": "https://bourse.fortuneo.fr/actualites/france-le-nombre-de-defaillances-d-entreprises-est-reste-stable-en-octobre-selon-la-banque-de-france-5484784",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Fortuneo Bourse",
-   "title": "France : le nombre de défaillances d'entreprises est resté stable en octobre, selon la Banque de France",
-   "url": "https://bourse.fortuneo.fr/actualites/france-le-nombre-de-defaillances-d-entreprises-est-reste-stable-en-octobre-selon-la-banque-de-france-5484784",
-   "date": "2026-12-03T16:00:00.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "Le nombre de défaillances d'entreprises est resté stable à un niveau élevé en octobre en France, en raison d'une conjoncture dégradée à laquelle s'ajoutent des chocs et des incertitudes qui ont ...",
-   "topics": []
   },
   {
    "id": "https://www.datacenterdynamics.com/en/news/mitsubishi-chemical-invests-in-data-center-cooling-firm-zutacore",
@@ -1762,32 +1788,6 @@
    "topics": [
     "grid"
    ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3NuOTV0ZnhkdGt2VWUzSlZwZkNNRXQxVnJ3QTVCd2J5Rk5DZ0gwejZ2bXBmQ2xXRHQzVzVWQnJ0cVp3SzlrLWFGUTZUZThtajIzUHVjdTk2OTdvMkw4ajZwWGs3WDRkNnFkMGtwVmFMRE9tX0xHS3hJTlFkYjMyT3picFdFUElPVVlzOEhRalFoWG1BTVV1NUdBc2s4dw?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Europe 1",
-   "title": "La Banque de France contre un appel d'air pour le Livret A",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV3NuOTV0ZnhkdGt2VWUzSlZwZkNNRXQxVnJ3QTVCd2J5Rk5DZ0gwejZ2bXBmQ2xXRHQzVzVWQnJ0cVp3SzlrLWFGUTZUZThtajIzUHVjdTk2OTdvMkw4ajZwWGs3WDRkNnFkMGtwVmFMRE9tX0xHS3hJTlFkYjMyT3picFdFUElPVVlzOEhRalFoWG1BTVV1NUdBc2s4dw?oc=5",
-   "date": "2026-12-03T13:06:00.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOaHVTZ0NqUC1kaVNOUXhIWWF3cFN5WGZDcjQteFVyYmxwTTdOZGtQMjdpTngzaTBGdWxxVzRucURxcXBhM0VYYVlEZ2xLQU81VnNoQUJHQzFZTk13UzRFR2ZCQlh1TnBfS1JTZnZyVDVBbHdDcU5aRzYyX3MwbXhPMUdPa18xclhXQVpnbXBuQ2VyclhYMWVzVm0yMl9hdmI0TC1XdEZ3dEE4NEx2M1lxQ01MVk1Ya3h5WWpkU3BITHJUeXNQMGNMUHA0OXZiMGRmUUNVelFldUQ4aXJYTTEwOEVQWGphWVoxTGtpTUVZQ1dzbzE1eWZPa1RRYmo4d1oxdU5DRkVnM2l1cXliQzJKMnhqY2ViYldHM2VYUG1zTU1WcHl4dGRDWHgxR1dHMHVSYlZSbnZuOGtqU0NaMmNwbXhaRlZqQQ?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "BFM",
-   "title": "On vous promet un meilleur rendement de votre assurance vie si vous acceptez de risquer une partie de votre épargne: la Banque de France alerte",
-   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOaHVTZ0NqUC1kaVNOUXhIWWF3cFN5WGZDcjQteFVyYmxwTTdOZGtQMjdpTngzaTBGdWxxVzRucURxcXBhM0VYYVlEZ2xLQU81VnNoQUJHQzFZTk13UzRFR2ZCQlh1TnBfS1JTZnZyVDVBbHdDcU5aRzYyX3MwbXhPMUdPa18xclhXQVpnbXBuQ2VyclhYMWVzVm0yMl9hdmI0TC1XdEZ3dEE4NEx2M1lxQ01MVk1Ya3h5WWpkU3BITHJUeXNQMGNMUHA0OXZiMGRmUUNVelFldUQ4aXJYTTEwOEVQWGphWVoxTGtpTUVZQ1dzbzE1eWZPa1RRYmo4d1oxdU5DRkVnM2l1cXliQzJKMnhqY2ViYldHM2VYUG1zTU1WcHl4dGRDWHgxR1dHMHVSYlZSbnZuOGtqU0NaMmNwbXhaRlZqQQ?oc=5",
-   "date": "2026-12-03T13:05:00.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": []
   },
   {
    "id": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement",
@@ -2102,7 +2102,7 @@
    "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
    "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
    "date": "2026-12-02T17:00:00.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can…",
    "topics": [
     "bottlenecks",
@@ -2120,7 +2120,7 @@
    "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
    "url": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
    "date": "2026-12-02T17:00:00.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source demo generator for Gemini helps our partners deliver this, automating custom Google Cloud demo builds end to…",
    "topics": [
     "capacity",
@@ -2674,7 +2674,7 @@
    "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
    "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
    "date": "2026-12-01T17:00:00.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector maintenance in autonomous embedding tables, and natural-language retrieval, you can…",
    "topics": [
     "bottlenecks",
@@ -4050,9 +4050,7 @@
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to…",
    "topics": [
-    "memory",
-    "agents",
-    "calls"
+    "agents"
    ]
   },
   {
@@ -4458,7 +4456,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -4524,6 +4522,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGNFYXRhem9URkxETm5zYzY3bWNvZ2phSkZ1WGRKdTdLMlliVVA1dHZuMk1fTlZjM21BSXhFNnpPZXYzS1poV01jQU5zWEttcm12UTZCemJzTEZyOU9ibTVPaHZlY3MwRFFGX0RqaE5Va2FiSER1ZHNRczQ2NnozNVdGTWJIVTBXaS1OUGxIbEZsdllDNVdob0ZhVVVCbk9mM2tWSmZnaVBGc1ExbkFLQW5n?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Agence Europe",
+   "title": "European Commission launches 2027 Erasmus+ call for proposals",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGNFYXRhem9URkxETm5zYzY3bWNvZ2phSkZ1WGRKdTdLMlliVVA1dHZuMk1fTlZjM21BSXhFNnpPZXYzS1poV01jQU5zWEttcm12UTZCemJzTEZyOU9ibTVPaHZlY3MwRFFGX0RqaE5Va2FiSER1ZHNRczQ2NnozNVdGTWJIVTBXaS1OUGxIbEZsdllDNVdob0ZhVVVCbk9mM2tWSmZnaVBGc1ExbkFLQW5n?oc=5",
+   "date": "2026-11-18T08:00:00.000Z",
+   "firstSeen": "2026-12-03T15:03:23.196Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2024-governance-01-7",
    "source": "EU Funding & Tenders",
    "region": "eu",
@@ -4536,21 +4549,6 @@
    "topics": [
     "calls",
     "agents"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGNFYXRhem9URkxETm5zYzY3bWNvZ2phSkZ1WGRKdTdLMlliVVA1dHZuMk1fTlZjM21BSXhFNnpPZXYzS1poV01jQU5zWEttcm12UTZCemJzTEZyOU9ibTVPaHZlY3MwRFFGX0RqaE5Va2FiSER1ZHNRczQ2NnozNVdGTWJIVTBXaS1OUGxIbEZsdllDNVdob0ZhVVVCbk9mM2tWSmZnaVBGc1ExbkFLQW5n?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "Agence Europe",
-   "title": "European Commission launches 2027 Erasmus+ call for proposals",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGNFYXRhem9URkxETm5zYzY3bWNvZ2phSkZ1WGRKdTdLMlliVVA1dHZuMk1fTlZjM21BSXhFNnpPZXYzS1poV01jQU5zWEttcm12UTZCemJzTEZyOU9ibTVPaHZlY3MwRFFGX0RqaE5Va2FiSER1ZHNRczQ2NnozNVdGTWJIVTBXaS1OUGxIbEZsdllDNVdob0ZhVVVCbk9mM2tWSmZnaVBGc1ExbkFLQW5n?oc=5",
-   "date": "2026-11-17T23:00:00.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
-   "summary": "",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -6095,7 +6093,7 @@
    "title": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&nbsp; &nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/hy24-signe-un-accord-en-vue-de-l-acquisition-d-hynamics-avec-edf-pulse-ventures",
    "date": "2026-10-14T10:06:20.000Z",
-   "firstSeen": "2026-12-06T20:29:26.902Z",
+   "firstSeen": "2026-12-07T08:05:54.202Z",
    "summary": "Hy24 signe un accord en vue de l’acquisition d’Hynamics avec EDF Pulse Ventures&amp;nbsp; &amp;nbsp; Anonyme Mer 14/10/2026 - 12:06 2026_CP_Hynamics_vdef.pdf 2026_CP_Hynamics_vdef.pdf (262.43 Ko) Hy24, gestionnaire français d’actifs et le plus grand au monde spécialisé dans l’hydrogène bas-carbone ainsi que ses…",
    "topics": [
     "grid"
