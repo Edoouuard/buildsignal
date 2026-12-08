@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:58:15.850Z",
+ "updated": "2026-12-08T18:21:50.988Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -19,8 +19,8 @@
    "kind": "primary",
    "feed": "https://www.ycombinator.com/blog/rss/",
    "ok": true,
-   "items": 14,
-   "added": 1
+   "items": 15,
+   "added": 2
   },
   {
    "name": "OpenAI",
@@ -28,8 +28,8 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 74,
-   "added": 49
+   "items": 73,
+   "added": 48
   },
   {
    "name": "NLnet",
@@ -38,7 +38,7 @@
    "feed": "https://nlnet.nl/feed.atom",
    "ok": true,
    "items": 9,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Google",
@@ -46,7 +46,7 @@
    "kind": "primary",
    "feed": "https://blog.google/rss/",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "added": 1
   },
   {
@@ -56,7 +56,7 @@
    "feed": "https://cloudblog.withgoogle.com/rss/",
    "ok": true,
    "items": 20,
-   "added": 7
+   "added": 9
   },
   {
    "name": "Microsoft",
@@ -92,7 +92,7 @@
    "feed": "https://about.fb.com/feed/",
    "ok": true,
    "items": 2,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Apple",
@@ -109,8 +109,8 @@
    "kind": "primary",
    "feed": "https://nvidianews.nvidia.com/releases.xml",
    "ok": true,
-   "items": 9,
-   "added": 0
+   "items": 10,
+   "added": 1
   },
   {
    "name": "AMD",
@@ -137,7 +137,7 @@
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
    "items": 4,
-   "added": 1
+   "added": 0
   },
   {
    "name": "MLCommons",
@@ -146,7 +146,7 @@
    "feed": "https://mlcommons.org/feed/",
    "ok": true,
    "items": 12,
-   "added": 1
+   "added": 3
   },
   {
    "name": "Mozilla Foundation",
@@ -189,8 +189,8 @@
    "kind": "primary",
    "feed": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
-   "items": 6,
-   "added": 3
+   "items": 7,
+   "added": 5
   },
   {
    "name": "Bank of England",
@@ -226,7 +226,7 @@
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
    "items": 8,
-   "added": 5
+   "added": 1
   },
   {
    "name": "DatacenterDynamics",
@@ -234,8 +234,8 @@
    "kind": "press",
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
-   "items": 14,
-   "added": 14
+   "items": 11,
+   "added": 9
   },
   {
    "name": "SemiAnalysis",
@@ -252,8 +252,8 @@
    "kind": "press",
    "feed": "https://techcrunch.com/category/startups/feed/",
    "ok": true,
-   "items": 4,
-   "added": 0
+   "items": 5,
+   "added": 1
   },
   {
    "name": "EU Funding & Tenders",
@@ -261,8 +261,8 @@
    "kind": "primary",
    "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
    "ok": true,
-   "items": 37,
-   "added": 12
+   "items": 36,
+   "added": 11
   },
   {
    "name": "Commission · Digital strategy",
@@ -271,7 +271,7 @@
    "feed": "https://digital-strategy.ec.europa.eu/en/rss.xml",
    "ok": true,
    "items": 10,
-   "added": 0
+   "added": 1
   },
   {
    "name": "European Central Bank",
@@ -288,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 13,
-   "added": 4
+   "items": 11,
+   "added": 1
   },
   {
    "name": "ANR · appels à projets",
@@ -298,7 +298,7 @@
    "feed": "https://anr.fr/rss/?aap",
    "ok": true,
    "items": 16,
-   "added": 3
+   "added": 16
   },
   {
    "name": "EDF",
@@ -306,8 +306,8 @@
    "kind": "primary",
    "feed": "https://www.edf.fr/tous-les-communiques/feed",
    "ok": true,
-   "items": 6,
-   "added": 4
+   "items": 7,
+   "added": 5
   },
   {
    "name": "La French Tech",
@@ -324,8 +324,8 @@
    "kind": "press",
    "feed": "https://www.maddyness.com/feed/",
    "ok": true,
-   "items": 0,
-   "added": 0
+   "items": 1,
+   "added": 1
   },
   {
    "name": "Appels à projets",
@@ -342,8 +342,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 11,
-   "added": 7
+   "items": 9,
+   "added": 2
   },
   {
    "name": "STMicroelectronics",
@@ -396,7 +396,7 @@
    "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
    "items": 5,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -404,11 +404,352 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 1,
-   "added": 1
+   "items": 3,
+   "added": 3
   }
  ],
  "items": [
+  {
+   "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates",
+   "source": "Google",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Scaling AI solutions in accessibility, food security, health, and wildfires",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/",
+   "date": "2026-12-08T17:00:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Scaling societal impact through AI Collaboratives for Accessibility, Food Security, Health, and Wildfires.",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Building Twist, a multimodal content understanding platform",
+   "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
+   "date": "2026-12-08T17:00:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…",
+   "topics": [
+    "inference",
+    "memory",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+   "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+   "date": "2026-12-08T17:00:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Authors: Bill Jia, VP Engineering; Ting Liu, VP Engineering Fellow; Daniel Jacobson, Product Manager Finding software bugs automatically only helps if engineering teams can land fixes just as fast. In a recent post on securing infrastructure code with agentic AI , the Google AI &amp; Infrastructure team shared how we…",
+   "topics": [
+    "inference",
+    "memory",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Developer's guide to Nano Banana 3",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
+   "date": "2026-12-08T17:00:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Nano Banana 3 is now available to developers in Gemini for business via the API . Building on the generation and editing foundations of earlier Nano Banana releases, this model introduces production-focused controls for resolution, layout, grounding, compositing, and post-processing. Nano Banana 3 expands what you can…",
+   "topics": [
+    "inference"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+   "date": "2026-12-08T17:00:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Today, we're introducing Nano Banana 3 , our best and most precise image model yet: edit individual parts of an image, split visuals into reusable layers, output layered SVGs with live editable text via the API, and keep products and characters consistent edit after edit. For businesses, that means getting out of the…",
+   "topics": [
+    "inference",
+    "memory",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
+   "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+   "date": "2026-12-08T17:00:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay consistent, even as model…",
+   "topics": [
+    "bottlenecks",
+    "inference"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
+   "url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
+   "date": "2026-12-08T16:53:49.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Acquired from aluminum rolling and recycling company Speira",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem",
+   "source": "TechCrunch",
+   "region": "intl",
+   "kind": "press",
+   "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+   "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+   "date": "2026-12-08T16:41:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing big-name customers.",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates",
+   "source": "Y Combinator",
+   "region": "intl",
+   "kind": "primary",
+   "title": "2027 YC Application and Demo Day Dates",
+   "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates/",
+   "date": "2026-12-08T16:36:36.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "We’re excited to share our 2027 dates so founders, investors, and our broader community can plan ahead.",
+   "topics": []
+  },
+  {
+   "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-salue-les-orientations-definies-dans-le-cadre-du-sixieme-conseil-de-politique-nucleaire",
+   "source": "EDF",
+   "region": "fr",
+   "kind": "primary",
+   "title": "EDF salue les orientations définies dans le cadre du sixième Conseil de politique nucléaire",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-salue-les-orientations-definies-dans-le-cadre-du-sixieme-conseil-de-politique-nucleaire",
+   "date": "2026-12-08T16:24:42.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "EDF salue les orientations définies dans le cadre du sixième Conseil de politique nucléaire Anonyme Mar 08/12/2026 - 17:24 CP_EDF-salue-les-orientations-definies-dans-le-cadre-du-sixieme-Conseil-de-politique-nucleaire.pdf CP_EDF-salue-les-orientations-definies-dans-le-cadre-du-sixieme-Conseil-de-politique-nucleaire.pdf…",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+   "source": "NVIDIA",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "date": "2026-12-08T16:12:03.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field…",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Scala Data Centers to host Cerebras infrastructure in Brazil",
+   "url": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil/",
+   "date": "2026-12-08T16:09:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Will be Cerebras' first deployment in the country",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/opinions/why-your-liquid-cooling-investment-needs-dedicated-power-protection",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sponsored: Why your liquid cooling investment needs dedicated power protection",
+   "url": "https://www.datacenterdynamics.com/en/opinions/why-your-liquid-cooling-investment-needs-dedicated-power-protection/",
+   "date": "2026-12-08T16:00:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Most enterprise operators don't ask about CDU backup power until it's too late. Discover why enterprise data centers need dedicated UPS protection for liquid cooling CDUs",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic",
+   "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/",
+   "date": "2026-12-08T16:00:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Welcome to the first Cloud CISO Perspectives for December 2026. Today, Jeanette Manfra shares her guidance for CISOs who want to engineer systemic resilience for their organizations. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this on the…",
+   "topics": [
+    "capacity",
+    "memory",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
+   "url": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/",
+   "date": "2026-12-08T15:10:34.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Second manufacturing facility in the UAE",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner",
+   "source": "Maddyness",
+   "region": "fr",
+   "kind": "press",
+   "title": "Hugo Mercier, co-fondateur de l’agent IA Twin, engagé dans un bras de fer avec Meta : «On va gagner»",
+   "url": "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner/",
+   "date": "2026-12-08T15:05:09.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "L’article Hugo Mercier, co-fondateur de l’agent IA Twin, engagé dans un bras de fer avec Meta : «On va gagner» est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
+   "url": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/",
+   "date": "2026-12-08T15:00:46.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Could feature 3.3GW generation plant",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/whitepapers/confident-but-wrong",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Confident but wrong",
+   "url": "https://www.datacenterdynamics.com/en/whitepapers/confident-but-wrong/",
+   "date": "2026-12-08T14:51:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Why agentic AI for digital infrastructure depends on authoritative knowledge and data",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
+   "url": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
+   "date": "2026-12-08T14:38:58.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "The appeals court&rsquo;s decision affects the Department of Energy practice of issuing &ldquo;emergency&rdquo; orders to keep seven power plants from retiring as scheduled.",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "DayOne plans €5bn data center near former coal power station in Portugal",
+   "url": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/",
+   "date": "2026-12-08T12:02:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Construction could start next year",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+   "source": "NIST",
+   "region": "intl",
+   "kind": "primary",
+   "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+   "url": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+   "date": "2026-12-08T12:00:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "The finalized update to the NIST Privacy Framework will support organizations’ use of the framework alongside NIST’s Cybersecurity Framework.",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "ERCOT asks Texas data centers to voluntarily disclose energy and water use ahead of 2027 legislative session",
+   "url": "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/",
+   "date": "2026-12-08T08:39:42.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "So far, only six have volunteered to do so",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+   "source": "Commission · Digital strategy",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+   "date": "2026-12-08T08:16:28.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and…",
+   "topics": []
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/marketwatch/can-ai-make-data-center-cooling-autonomous-without-compromising-reliability",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sponsored: Can AI make data center cooling autonomous – without compromising reliability?",
+   "url": "https://www.datacenterdynamics.com/en/marketwatch/can-ai-make-data-center-cooling-autonomous-without-compromising-reliability/",
+   "date": "2026-12-08T08:00:00.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "AI’s growing compute demands triggered a fundamental rethink of infrastructure optimization. Now, machine learning, digital twins, and control safeguards are helping operators move from reaction to anticipation",
+   "topics": [
+    "grid"
+   ]
+  },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-05",
    "source": "EU Funding & Tenders",
@@ -667,6 +1008,20 @@
    ]
   },
   {
+   "id": "https://anr.fr/fr/detail/call/pre-annonce-ep-brainhealth-elsa-2027-aspects-ethiques-legaux-et-sociaux-en-lien-avec-la-recherc",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Pré-annonce : EP BrainHealth ELSA 2027 - Aspects éthiques, légaux et sociaux en lien avec la recherche sur la santé du cerveau",
+   "url": "https://anr.fr/fr/detail/call/pre-annonce-ep-brainhealth-elsa-2027-aspects-ethiques-legaux-et-sociaux-en-lien-avec-la-recherc/",
+   "date": "2026-12-07T15:08:13.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Dans ce cadre, les organismes de financement de l’EP BrainHealth ont convenu de lancer un appel transnational conjoint , cofinancé par la Commission européenne, sur les aspects éthiques, légaux et sociaux (ELSA) liés à la recherche sur la santé cérébrale. L’objectif de l’appel EPBrainHealth-ELSA est de faciliter la…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/core-ai-holdings-forms-jv-with-radiant-space-on-plasma-powered-orbital-data-centers",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -690,9 +1045,7 @@
    "date": "2026-12-07T15:03:03.000Z",
    "firstSeen": "2026-12-08T01:58:15.850Z",
    "summary": "Dans ce cadre, les organismes de financement de l’EP BrainHealth ont convenu de lancer un appel transnational conjoint , cofinancé par la Commission européenne, sur les aspects éthiques, légaux et sociaux (ELSA) liés à la recherche sur la santé cérébrale. L’objectif de l’appel EPBrainHealth-ELSA est de faciliter la…",
-   "topics": [
-    "calls"
-   ]
+   "topics": []
   },
   {
    "id": "https://www.datacenterdynamics.com/en/news/oxbridge-re-targets-30mw-of-us-data-center-power-capacity-in-2027",
@@ -710,6 +1063,20 @@
    ]
   },
   {
+   "id": "https://anr.fr/fr/detail/call/pre-annonce-ep-brainhealth-2027-call-2-ameliorer-la-stratification-multimodale-des-pathologies-c",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Pré-annonce : EP BrainHealth 2027 Call 2 - Améliorer la stratification multimodale des pathologies cérébrales pour un meilleur diagnostic, pronostic et suivi de l'évolution des maladies",
+   "url": "https://anr.fr/fr/detail/call/pre-annonce-ep-brainhealth-2027-call-2-ameliorer-la-stratification-multimodale-des-pathologies-c/",
+   "date": "2026-12-07T14:48:16.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Pour cet appel cofinancé par la Commission européenne, le partenariat EP BrainHealth invite les candidats à proposer des projets associant une approche holistique de la santé cérébrale et une compréhension approfondie des mécanismes biologiques. Plus précisément, les propositions devront porter sur l’amélioration de la…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://anr.fr/fr/detail/call/2029?no_cache=1",
    "source": "ANR · appels à projets",
    "region": "fr",
@@ -719,9 +1086,7 @@
    "date": "2026-12-07T14:47:32.000Z",
    "firstSeen": "2026-12-08T01:58:15.850Z",
    "summary": "Pour cet appel cofinancé par la Commission européenne, le partenariat EP BrainHealth invite les candidats à proposer des projets associant une approche holistique de la santé cérébrale et une compréhension approfondie des mécanismes biologiques. Plus précisément, les propositions devront porter sur l’amélioration de la…",
-   "topics": [
-    "calls"
-   ]
+   "topics": []
   },
   {
    "id": "https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540",
@@ -738,6 +1103,20 @@
    ]
   },
   {
+   "id": "https://anr.fr/fr/detail/call/pre-annonce-ep-brainhealth-2027-call-1-combinaison-innovante-dinterventions-preventives-ou-prec",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Pré-annonce : EP BrainHealth 2027 Call 1 - Combinaison innovante d'interventions préventives ou précoces fondées sur les mécanismes connus des troubles cérébraux",
+   "url": "https://anr.fr/fr/detail/call/pre-annonce-ep-brainhealth-2027-call-1-combinaison-innovante-dinterventions-preventives-ou-prec/",
+   "date": "2026-12-07T14:32:42.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Le partenariat EP BrainHealth invite les candidats à proposer des projets combinant une approche holistique de la santé cérébrale et une compréhension biologique approfondie. L'objectif de cet appel est de faciliter la recherche multinationale, collaborative et interdisciplinaire en abordant des questions…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://anr.fr/fr/detail/call/2027?no_cache=1",
    "source": "ANR · appels à projets",
    "region": "fr",
@@ -747,9 +1126,7 @@
    "date": "2026-12-07T14:26:38.000Z",
    "firstSeen": "2026-12-08T01:58:15.850Z",
    "summary": "Le partenariat EP BrainHealth invite les candidats à proposer des projets combinant une approche holistique de la santé cérébrale et une compréhension biologique approfondie. L'objectif de cet appel est de faciliter la recherche multinationale, collaborative et interdisciplinaire en abordant des questions…",
-   "topics": [
-    "calls"
-   ]
+   "topics": []
   },
   {
    "id": "https://www.datacenterdynamics.com/en/news/cypherpunk-acquires-15mw-tennessee-data-center-for-zcash-mining",
@@ -998,48 +1375,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
-   "url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
-   "date": "2026-12-05T15:00:49.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
-   "summary": "Companies targeting paper mill in Ehime, following similar GetWorks deal in Kushiro",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Sponsored: The progression of power",
-   "url": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
-   "date": "2026-12-05T08:00:00.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
-   "summary": "How AI and high-density workloads are catalyzing an evolution in data center power distribution",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
-   "url": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
-   "date": "2026-12-05T06:00:38.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "Funding will be used to expand inference platform and compute footprint",
-   "topics": [
-    "inference"
-   ]
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jQUJ2UTVJNU5sQy1QNUxtVy1YVWdKMS10Qno1Q3B4YnA0X2U4M3hQRUY2RzItTTgyVWd5VXRwblFOUnJHaWRoNjlZOEh1dnRCelhfeVhGb0RhMHFnUmNkSw?oc=5",
    "source": "Earnings calls: bottlenecks",
    "region": "intl",
@@ -1057,48 +1392,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
-   "url": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
-   "date": "2026-12-04T19:39:36.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "Data center expected to be operational in 2028",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
-   "url": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",
-   "date": "2026-12-04T19:37:25.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "Company planning five-building campus, leased to unnamed hyperscaler",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
-   "url": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
-   "date": "2026-12-04T19:34:42.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "Project located in Harlingen",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWkwZFBNWUxWX2pPSlh3UUw4bzhkdHNpNVBZQW1jeEpyZXR6T3J5eHF1Q3hZeDFTS0taV3VnYUp4Qk02empBanpkSmVGcENUc2J6V09ldm1qTHNsRkxZVHpPV2VhT19CY09jNmxoaGptMjFmRTVqM2FtbUhYTHBTZExoY2htN3QtbnRBMDZR?oc=5",
    "source": "Appels à projets",
    "region": "fr",
@@ -1112,48 +1405,6 @@
    "topics": [
     "capacity",
     "calls"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Microsoft and Adani Group partner on data center in Dholera, India",
-   "url": "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india/",
-   "date": "2026-12-04T19:27:41.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "Details not yet shared",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/former-cu-boulder-professor-kyri-baker-moves-to-google-deepmind-to-work-on-grid-operations-and-planning",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Former CU Boulder professor Kyri Baker moves to Google DeepMind to work on grid operations and planning",
-   "url": "https://www.datacenterdynamics.com/en/news/former-cu-boulder-professor-kyri-baker-moves-to-google-deepmind-to-work-on-grid-operations-and-planning/",
-   "date": "2026-12-04T19:12:07.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "Joins the company full-time",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/google-acquires-property-for-data-center-project-in-rincon-georgia",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Google acquires property for data center project in Rincon, Georgia",
-   "url": "https://www.datacenterdynamics.com/en/news/google-acquires-property-for-data-center-project-in-rincon-georgia/",
-   "date": "2026-12-04T18:05:47.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "Joins other Google projects in Georgia",
-   "topics": [
-    "grid"
    ]
   },
   {
@@ -1213,7 +1464,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-04T17:00:00.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -1233,7 +1484,7 @@
    "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
    "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
    "date": "2026-12-04T17:00:00.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a…",
    "topics": [
     "inference",
@@ -1543,25 +1794,10 @@
    "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
    "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
    "date": "2026-12-04T10:00:25.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA). Last year we rolled out…",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUN0ZnotOC1DSjBZd2JhRGhScHU3cVJsQWFFcDhEblk2UGdVOGpnS0hHNnZaWTBPRFVRTi0zQzVsekFMTDRLQ1FPSDhlN3Bkd210LWxSTExIMGRFZ0ZHUDNyWExkMkNnd01TdFJabTczX0NvSTdBbkJIVW9YMGNfdzdFM0R6Q3ZYVzBDS010UC1GU0ZNMmZnQ2lLMnhWVkdOVE1oRTZXcjAtcUJWaHR6ckQ0U2t4Y2h3dkdsblBUYVR4V3I5bFZLOTJWM1hPNEtnMEN3Nzhfd9IB1wFBVV95cUxOOUN0ZnotOC1DSjBZd2JhRGhScHU3cVJsQWFFcDhEblk2UGdVOGpnS0hHNnZaWTBPRFVRTi0zQzVsekFMTDRLQ1FPSDhlN3Bkd210LWxSTExIMGRFZ0ZHUDNyWExkMkNnd01TdFJabTczX0NvSTdBbkJIVW9YMGNfdzdFM0R6Q3ZYVzBDS010UC1GU0ZNMmZnQ2lLMnhWVkdOVE1oRTZXcjAtcUJWaHR6ckQ0U2t4Y2h3dkdsblBUYVR4V3I5bFZLOTJWM1hPNEtnMEN3Nzhfdw?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
-   "title": "CFAs: Artificial Intelligence for Smart European Health Data Space Compliance Support – DG SANTE",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUN0ZnotOC1DSjBZd2JhRGhScHU3cVJsQWFFcDhEblk2UGdVOGpnS0hHNnZaWTBPRFVRTi0zQzVsekFMTDRLQ1FPSDhlN3Bkd210LWxSTExIMGRFZ0ZHUDNyWExkMkNnd01TdFJabTczX0NvSTdBbkJIVW9YMGNfdzdFM0R6Q3ZYVzBDS010UC1GU0ZNMmZnQ2lLMnhWVkdOVE1oRTZXcjAtcUJWaHR6ckQ0U2t4Y2h3dkdsblBUYVR4V3I5bFZLOTJWM1hPNEtnMEN3Nzhfd9IB1wFBVV95cUxOOUN0ZnotOC1DSjBZd2JhRGhScHU3cVJsQWFFcDhEblk2UGdVOGpnS0hHNnZaWTBPRFVRTi0zQzVsekFMTDRLQ1FPSDhlN3Bkd210LWxSTExIMGRFZ0ZHUDNyWExkMkNnd01TdFJabTczX0NvSTdBbkJIVW9YMGNfdzdFM0R6Q3ZYVzBDS010UC1GU0ZNMmZnQ2lLMnhWVkdOVE1oRTZXcjAtcUJWaHR6ckQ0U2t4Y2h3dkdsblBUYVR4V3I5bFZLOTJWM1hPNEtnMEN3Nzhfdw?oc=5",
-   "date": "2026-12-04T09:19:27.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
-   "summary": "",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -1681,7 +1917,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "",
    "topics": [
     "calls"
@@ -2064,7 +2300,7 @@
    "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
    "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
    "date": "2026-12-03T17:00:00.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support…",
    "topics": [
     "bottlenecks",
@@ -2100,6 +2336,20 @@
    "topics": [
     "bottlenecks",
     "agents"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/france-2030-ppr-sport-de-tres-haute-performance-et-innovation-appel-a-projets-2026",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "France 2030 - PPR \"Sport de Très Haute Performance et Innovation\" - Appel à projets - 2026",
+   "url": "https://anr.fr/fr/detail/call/france-2030-ppr-sport-de-tres-haute-performance-et-innovation-appel-a-projets-2026/",
+   "date": "2026-12-03T15:20:47.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "L’appel à projets s’articule autour de quatre défis scientifiques : Les facteurs humains et sociaux de la performance ; Les interactions entre le sportif et son environnement ; Les interactions entre le sportif, les technologies, les équipements et le matériel ; L’individualisation, la prédiction, l’analyse des données…",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -2428,8 +2678,6 @@
    "firstSeen": "2026-12-03T15:03:23.196Z",
    "summary": "Modern AI workflows demand instant access to operational data. Earlier this year, Google Cloud announced Conversational Analytics in Google Data Cloud , bringing autonomous data agents and natural language exploration to AlloyDB for PostgreSQL , BigQuery , Cloud SQL (MySQL and PostgreSQL), Looker, and Spanner . Today…",
    "topics": [
-    "inference",
-    "memory",
     "agents"
    ]
   },
@@ -2444,41 +2692,6 @@
    "firstSeen": "2026-12-03T15:03:23.196Z",
    "summary": "Agents can help turn compliance regulation reviews and background checks into operational reality. They can help slash auditing costs and accelerate time-to-market, but they also introduce a security paradox: How do you trust an agent with sensitive data without exposing it to the host infrastructure, the model…",
    "topics": [
-    "capacity",
-    "memory",
-    "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
-   "url": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
-   "date": "2026-12-02T17:00:00.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
-   "summary": "At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can…",
-   "topics": [
-    "bottlenecks",
-    "grid",
-    "capacity",
-    "inference",
-    "memory"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
-   "url": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
-   "date": "2026-12-02T17:00:00.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
-   "summary": "Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source demo generator for Gemini helps our partners deliver this, automating custom Google Cloud demo builds end to…",
-   "topics": [
-    "capacity",
     "agents"
    ]
   },
@@ -2667,8 +2880,7 @@
    "firstSeen": "2026-12-03T15:03:23.196Z",
    "summary": "At Google Cloud, we are committed to upholding the highest standards of security, compliance, and digital sovereignty to foster trust across regulated customers including defense ministries, public sector institutions, and allied commands. Google Cloud has achieved official security approval for NATO Restricted…",
    "topics": [
-    "agents",
-    "calls"
+    "agents"
    ]
   },
   {
@@ -2928,7 +3140,6 @@
    "firstSeen": "2026-12-02T10:50:25.545Z",
    "summary": "Google Cloud Next is heading back to Mandalay Bay Convention Center on April 13–15, 2027, and registration is live . If you lock in your ticket before January 28, 2027, you can get it for $1,099 USD, and get the earliest access to available hotels. With agentic transformation on practically every organization’s plan…",
    "topics": [
-    "memory",
     "agents"
    ]
   },
@@ -2987,34 +3198,6 @@
    "date": "2026-12-01T17:00:00.000Z",
    "firstSeen": "2026-12-02T10:50:25.545Z",
    "summary": "In our previous post, Cross-cloud conversational analytics made simple with open standards , we showed how Google Cloud's borderless Lakehouse lets you query Snowflake, Databricks and AWS Glue data in place from BigQuery. Once the data is reachable, the next step is to make sure that AI agents answer questions the same…",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
-   "url": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
-   "date": "2026-12-01T17:00:00.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "The most time-consuming part of a security investigation usually happens before anyone makes a decision. Analysts look up indicators, jump between the SIEM, EDR, and cloud consoles to piece together what happened, and then write a final report once the case closes. This work falls on teams that are already stretched…",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
-   "url": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
-   "date": "2026-12-01T17:00:00.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI agents, correlating application signals with the underlying network only gets more…",
    "topics": [
     "agents"
    ]
@@ -3253,7 +3436,7 @@
    "source": "EU calls for proposals",
    "region": "eu",
    "kind": "search",
-   "publisher": "fundsforNGOs",
+   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
    "title": "Call for Proposals: Advancing Artificial Intelligence in Healthcare Through Local Performance Assessment",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcEZPMXliNjBraWdZU3B6VXZkeTB1WUJCSFB6ZzJnaUI0WkZkX0VzclVER2pmTzNRRGRDQjVfVjNYWnhUeHV2SmprdXpYdHBDYlk1Z1VPcVdHQXdLQXdnTEVHZkNtTzNHM3F1NDBNM1NJM1JDcGc5MHcyN3lPaXlteWNhSjNtZE9UWi12TWFPRkYxMmljemNGZTRoOTZzZlpJTXd1V0ppc1hJdHM4SmVETFdYdk5rMjJXVGlGUFhiTDhQUFljQXhNZUF5ZzBGOUI2WjZiNWpHc1dMeXdvZXBN0gHkAUFVX3lxTFBlUUhXSk5tRDFzQ1poNVd1eFd0d2R4aW1Xc3FMTW9MbU15UXRtWW53Z1YzYVdreHh1MUlqMDNlVzRfdmRsUHZ3ZWF5ZjBzWVcwaU1BbDVNYTJHR3YyRDYxbUhYNEtPei1SM0xmSjlaYjNUSmxNUVRpdU1IR196RnpVcTJCdVhNbk1ScXkzcndfcS00LUF2ZkpPVDRUR3ZoelgzYkdUV3RqS0U4Rm9id2VjdmdKUjFYbWp3c3AxeXlqMVFFbGZHc0NnSVN6ZGJPSkhfUGlOS2ZaSXNLa243OFR4eDZPOQ?oc=5",
    "date": "2026-12-01T09:36:38.000Z",
@@ -3291,20 +3474,6 @@
    "summary": "",
    "topics": [
     "calls"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
-   "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
-   "date": "2026-12-01T03:44:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and synthesize answers…",
-   "topics": [
-    "agents"
    ]
   },
   {
@@ -3431,21 +3600,6 @@
    "summary": "L’article IA : Photoroom accélère dans la vidéo en pleine révolution du commerce agentique est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "What’s new in AI infrastructure and orchestration in November",
-   "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-   "date": "2026-11-30T17:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "What’s the difference between AI infrastructure and traditional compute infrastructure? Accelerators, for one. In a month dominated by news of GPUs and their makers, we worked to dramatically expand the TPU ecosystem with new hardware, features, and tools that make them increasingly powerful and relevant to a broad…",
-   "topics": [
-    "capacity",
-    "memory"
    ]
   },
   {
@@ -4220,20 +4374,6 @@
    "topics": []
   },
   {
-   "id": "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646",
-   "source": "Utility Dive",
-   "region": "intl",
-   "kind": "press",
-   "title": "FirstEnergy utilities get approval for $2.5B gas plant in West Virginia",
-   "url": "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/",
-   "date": "2026-11-24T17:26:49.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Consumer advocates and environmental groups opposed the project, citing concerns over load growth projections and shifting of project risk to ratepayers.",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026",
    "source": "AWS",
    "region": "intl",
@@ -4385,6 +4525,20 @@
    "url": "https://anr.fr/fr/detail/call/2024?no_cache=1",
    "date": "2026-11-23T11:19:39.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "La recherche stratégique est l’étude des rapports de forces dans les relations internationales et de toutes leurs modalités constitutives. Elle a pour objectif de mieux saisir les différents aspects de la compétition de puissance, dans les phases de préparation, de conduite, comme de résolution des conflits armés, y…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/appel-a-projets-pour-le-label-centre-dexcellence-dgris-2026",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Appel à projets pour le Label \"Centre d'excellence\" DGRIS 2026",
+   "url": "https://anr.fr/fr/detail/call/appel-a-projets-pour-le-label-centre-dexcellence-dgris-2026/",
+   "date": "2026-11-23T11:19:39.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "La recherche stratégique est l’étude des rapports de forces dans les relations internationales et de toutes leurs modalités constitutives. Elle a pour objectif de mieux saisir les différents aspects de la compétition de puissance, dans les phases de préparation, de conduite, comme de résolution des conflits armés, y…",
    "topics": [
     "calls"
@@ -4653,7 +4807,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -4684,6 +4838,20 @@
    "url": "https://anr.fr/fr/detail/call/2022?no_cache=1",
    "date": "2026-11-18T11:05:13.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Alors que la résistance aux antibiotiques serait responsable de la mort de 1.27 millions de personnes en 2019 (Murray et al., 2022) et que la résistance aux fongicides gagne du terrain, il est désormais urgent d’agir sans attendre. Sans actions de prévention efficaces, et sans nouveaux traitements ou protocoles de…",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/eup-ohamr-2027-comprendre-modeliser-et-arreter-la-transmission-de-la-resistance-aux-antimicrobien",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "EUP OHAMR 2027 : Comprendre, modéliser et arrêter la transmission de la résistance aux antimicrobiens",
+   "url": "https://anr.fr/fr/detail/call/eup-ohamr-2027-comprendre-modeliser-et-arreter-la-transmission-de-la-resistance-aux-antimicrobien/",
+   "date": "2026-11-18T11:05:13.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Alors que la résistance aux antibiotiques serait responsable de la mort de 1.27 millions de personnes en 2019 (Murray et al., 2022) et que la résistance aux fongicides gagne du terrain, il est désormais urgent d’agir sans attendre. Sans actions de prévention efficaces, et sans nouveaux traitements ou protocoles de…",
    "topics": [
     "grid",
@@ -4975,20 +5143,6 @@
    ]
   },
   {
-   "id": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery",
-   "source": "NVIDIA",
-   "region": "intl",
-   "kind": "primary",
-   "title": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-   "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-   "date": "2026-11-16T16:00:16.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology. The speedups are helping scientists analyze larger datasets and model more complex systems. The new…",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
    "id": "https://mlcommons.org/2026/11/mlperf-training-v6-1-results",
    "source": "MLCommons",
    "region": "intl",
@@ -5271,6 +5425,20 @@
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "Il vise des chercheuses et chercheurs déjà reconnu(e)s dans leurs domaines de spécialité vaccinale respectifs, en poste en France ou à l'étranger, et arrivant à un stade de leur carrière où elles/ils pourront élargir leur spectre d’activité et de responsabilité. Pour les chercheurs/ses basé(e)s en France, la…",
    "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/france-2030-appel-a-candidatures-france-vaccins-chaires-seniors-en-innovation-vaccinale-csi",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "France 2030 - Appel à candidatures « France Vaccins » - Chaires Séniors en Innovation Vaccinale (CSIV)",
+   "url": "https://anr.fr/fr/detail/call/france-2030-appel-a-candidatures-france-vaccins-chaires-seniors-en-innovation-vaccinale-csi/",
+   "date": "2026-11-10T15:36:25.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "Il vise des chercheuses et chercheurs déjà reconnu(e)s dans leurs domaines de spécialité vaccinale respectifs, en poste en France ou à l'étranger, et arrivant à un stade de leur carrière où elles/ils pourront élargir leur spectre d’activité et de responsabilité. Pour les chercheurs/ses basé(e)s en France, la…",
+   "topics": [
     "grid",
     "calls"
    ]
@@ -5299,6 +5467,20 @@
    "url": "https://anr.fr/fr/detail/call/2019?no_cache=1",
    "date": "2026-11-10T13:56:26.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
+   "summary": "Objectifs L’ambition de ces laboratoires est d’accroitre l’excellence et la visibilité de la recherche française en produisant des avancées scientifiques de premier plan. Ces laboratoires ont ainsi vocation à s’inscrire dans des réseaux européens d’excellence et à développer des partenariats de recherche structurants…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/france-2030-laboratoires-dexcellence-labex-2030-appel-a-projets-2026",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "France 2030 - Laboratoires d’excellence « LabEx 2030 » - Appel à projets – 2026",
+   "url": "https://anr.fr/fr/detail/call/france-2030-laboratoires-dexcellence-labex-2030-appel-a-projets-2026/",
+   "date": "2026-11-10T13:56:26.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Objectifs L’ambition de ces laboratoires est d’accroitre l’excellence et la visibilité de la recherche française en produisant des avancées scientifiques de premier plan. Ces laboratoires ont ainsi vocation à s’inscrire dans des réseaux européens d’excellence et à développer des partenariats de recherche structurants…",
    "topics": [
     "calls"
@@ -5527,9 +5709,7 @@
    "date": "2026-11-04T14:04:13.000Z",
    "firstSeen": "2026-11-30T18:28:05.829Z",
    "summary": "Independent study on the impact of age assurance on fundamental rights and costs for businesses Anonymous (not verified) Wed, 11/04/2026 - 15:04 An independent study analyses the impacts of age assurance on fundamental rights and the costs for businesses concerned. Age assurance is key for a safer online environment as…",
-   "topics": [
-    "agents"
-   ]
+   "topics": []
   },
   {
    "id": "https://blog.cloudflare.com/personal-agents-visibility-control",
@@ -5859,6 +6039,18 @@
    "date": "2026-10-28T16:46:09.000Z",
    "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "L’agriculture européenne est confrontée à des défis croissants, notamment en raison du changement climatique, de la raréfaction des ressources, de la volatilité des marchés et de l’instabilité géopolitique. Elle doit garantir la sécurité alimentaire et préserver l’environnement, tout en restant économiquement viable et…",
+   "topics": []
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/pre-annonce-agroecology4-2027-accelerer-les-transitions-des-systemes-agroecologiques-pour-des-sys",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Pré-annonce AGROECOLOGY4 2027 – \"Accélérer les transitions des systèmes agroécologiques pour des systèmes agricoles et alimentaires résilients et compétitifs\"",
+   "url": "https://anr.fr/fr/detail/call/pre-annonce-agroecology4-2027-accelerer-les-transitions-des-systemes-agroecologiques-pour-des-sys/",
+   "date": "2026-10-28T16:46:09.000Z",
+   "firstSeen": "2026-12-08T18:21:50.988Z",
+   "summary": "L’agriculture européenne est confrontée à des défis croissants, notamment en raison du changement climatique, de la raréfaction des ressources, de la volatilité des marchés et de l’instabilité géopolitique. Elle doit garantir la sécurité alimentaire et préserver l’environnement, tout en restant économiquement viable et…",
    "topics": [
     "calls"
    ]
@@ -5916,216 +6108,6 @@
    "summary": "",
    "topics": [
     "earnings"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXhQOGc0SzNFMU5WOXplZHNPMXVDNy1XeGRMSVRKcnAwczNqQ2pDblhtREw3RDZNU3YzSW9rX3NVanlyMm44Qlhqc1RKYzBEcVBSQWJYbHpZWWRwaUpENTRGeUc0Tk9TeS1xeUNud0FrenJGYVNIbENVZlNGUHNnQjNUNlhlY3V4OWlYbWxZVmlKa3lGbDZzb09oY015cC1wWlA4?oc=5",
-   "source": "European earnings: constraints",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "Zacks Investment Research",
-   "title": "Nokia Q3 Earnings Call Highlights AI Growth and 2027 Outlook",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXhQOGc0SzNFMU5WOXplZHNPMXVDNy1XeGRMSVRKcnAwczNqQ2pDblhtREw3RDZNU3YzSW9rX3NVanlyMm44Qlhqc1RKYzBEcVBSQWJYbHpZWWRwaUpENTRGeUc0Tk9TeS1xeUNud0FrenJGYVNIbENVZlNGUHNnQjNUNlhlY3V4OWlYbWxZVmlKa3lGbDZzb09oY015cC1wWlA4?oc=5",
-   "date": "2026-10-23T07:00:00.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "",
-   "topics": [
-    "earnings"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVpha005SE02c3hlYk0xa3ozSXhDdHNBZXYtVDlLaG05QmlHS2Rnbl9qUm1hcGZCbXFLdkpPVXA5c2xuekJVMTRId2o2Z1lWQTh5T1RLdHJZRlNudzkwZjhGajZ5bFNuTk1abXFHZm1wZlFYWThWdmZUVHFxeExTbGJVczFaMVhWN3gtT3NzOVJENFluM2VMMkZOZlJsQ0o3bnQ0ZkVLZmJEQ1RUeUlsZTdrOEM2cWlYUFBmWWMwdjlpRWE3T01PUlFheWdhODNLYnhWWkdCYTllUQ?oc=5",
-   "source": "European earnings: constraints",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "Eastern Progress",
-   "title": "Nokia Q3 Earnings Call Highlights AI Growth and 2027 Outlook",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVpha005SE02c3hlYk0xa3ozSXhDdHNBZXYtVDlLaG05QmlHS2Rnbl9qUm1hcGZCbXFLdkpPVXA5c2xuekJVMTRId2o2Z1lWQTh5T1RLdHJZRlNudzkwZjhGajZ5bFNuTk1abXFHZm1wZlFYWThWdmZUVHFxeExTbGJVczFaMVhWN3gtT3NzOVJENFluM2VMMkZOZlJsQ0o3bnQ0ZkVLZmJEQ1RUeUlsZTdrOEM2cWlYUFBmWWMwdjlpRWE3T01PUlFheWdhODNLYnhWWkdCYTllUQ?oc=5",
-   "date": "2026-10-23T07:00:00.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "",
-   "topics": [
-    "earnings"
-   ]
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available",
-   "source": "AWS",
-   "region": "intl",
-   "kind": "primary",
-   "title": "AWS Continuum for code vulnerabilities is now generally available",
-   "url": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available/",
-   "date": "2026-10-22T20:33:10.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "AWS Continuum for code vulnerabilities is a new security service that uses AI to automatically find, validate, and prioritize code vulnerabilities in your environment, then delivers ready-to-review fixes as pull requests replacing what previously took hours of manual investigation and days of cross-team coordination.",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://insidelines.pjm.com/pjm-ferc-focus-on-large-load-challenges-at-tech-conference",
-   "source": "PJM",
-   "region": "intl",
-   "kind": "primary",
-   "title": "PJM, FERC Focus on Large Load Challenges at Tech Conference",
-   "url": "https://insidelines.pjm.com/pjm-ferc-focus-on-large-load-challenges-at-tech-conference/",
-   "date": "2026-10-22T20:01:54.000Z",
-   "firstSeen": "2026-11-30T18:15:55.991Z",
-   "summary": "PJM joined industry leaders Wednesday to discuss the novel and significant operating and planning challenges associated with the accelerating growth and energy use patterns of data centers. Mounting supply concerns caused by the demand growth from these large load customers, combined with the lag in development of new…",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://anr.fr/fr/detail/call/2015?no_cache=1",
-   "source": "ANR · appels à projets",
-   "region": "fr",
-   "kind": "primary",
-   "title": "ERDERA 2027 : Catalyser la recherche collaborative pour les maladies rares récemment identifiées",
-   "url": "https://anr.fr/fr/detail/call/2015?no_cache=1",
-   "date": "2026-10-22T16:57:26.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "La maladie doit avoir été rapportée pour la première fois dans la littérature évaluée par des pairs à partir du 1er janvier 2010, y compris l'association de la maladie avec un mécanisme causal suspecté (par exemple, l'association gène-maladie). Les candidats doivent fournir la publication principale rapportant cela. La…",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWE9wall2WUJVWElhSkNGYlRPSDNHeFhfblJzSFhhNEpQOE9DeGxvd3AzcWZ0VmYtX21JdEFqSmdJbGwzcG1sc2RLNGcxRVVHVXQ2N1ZBdzhwRG5mTC1fX0tmQ2wzbnRkd2QzclZFVWwtbElqYjZqdnZMNmdfODF6V3VJLXRBcFRUalRKcXVDR29vTWFncWhqYTlCODUxNkRwcXNlVjRxTjFraW1EYjM1dUFuNjFCRVNpZW5zc3ZoT0hwVlFDQTFVZ0tWTnZQSXVLOFhhbW1mZEs2dw?oc=5",
-   "source": "European earnings: constraints",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "Morningstar",
-   "title": "Nokia Earnings: Optical System Demand Remains Durable Despite Artificial Intelligence Fears",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWE9wall2WUJVWElhSkNGYlRPSDNHeFhfblJzSFhhNEpQOE9DeGxvd3AzcWZ0VmYtX21JdEFqSmdJbGwzcG1sc2RLNGcxRVVHVXQ2N1ZBdzhwRG5mTC1fX0tmQ2wzbnRkd2QzclZFVWwtbElqYjZqdnZMNmdfODF6V3VJLXRBcFRUalRKcXVDR29vTWFncWhqYTlCODUxNkRwcXNlVjRxTjFraW1EYjM1dUFuNjFCRVNpZW5zc3ZoT0hwVlFDQTFVZ0tWTnZQSXVLOFhhbW1mZEs2dw?oc=5",
-   "date": "2026-10-22T07:00:00.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "",
-   "topics": [
-    "earnings"
-   ]
-  },
-  {
-   "id": "https://anr.fr/fr/detail/call/2012?no_cache=1",
-   "source": "ANR · appels à projets",
-   "region": "fr",
-   "kind": "primary",
-   "title": "EP PerMed - Appel à projets transnational conjoint 2027 - Thérapie Cellulaire et Génique pour la Médecine Personnalisée (CGT4PM2027)",
-   "url": "https://anr.fr/fr/detail/call/2012?no_cache=1",
-   "date": "2026-10-21T11:25:07.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "Les pays suivants (24) participent à la préparation de l’appel : Allemagne, Autriche, Belgique, Canada, Espagne, Estonie, Finlande, France, Hongrie, Irlande, Israël*, Italie, Lettonie, Lituanie, Luxembourg, Norvège, Pays-Bas, Pologne, Portugal, République Tchèque, République Slovaque, Roumanie, Suède, et Turquie (la…",
-   "topics": [
-    "agents",
-    "calls"
-   ]
-  },
-  {
-   "id": "https://anr.fr/fr/detail/call/2010?no_cache=1",
-   "source": "ANR · appels à projets",
-   "region": "fr",
-   "kind": "primary",
-   "title": "ERA4Health 2027 - NanoDiagNCD - Nanotechnologies et technologies clés génériques pour le développement d'outils de diagnostic visant à améliorer la détection et la prise en charge clinique des…",
-   "url": "https://anr.fr/fr/detail/call/2010?no_cache=1",
-   "date": "2026-10-21T10:23:52.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "L’Agence nationale de la recherche, en partenariat avec 16 pays, lance un nouvel appel à projets international dans le cadre du partenariat ERA4Health. Le budget total de cette action s’élève à environ 15 millions d’euros. Cet appel permettra une collaboration transnationale de scientifiques multidisciplinaires pour…",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://www.ycombinator.com/blog/how-vin-bui-became-engineer-1-at-nowadays-and-started-treating-it-like-his-own-company",
-   "source": "Y Combinator",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How Vin Bui became engineer #1 at Nowadays — and started treating it like his own company",
-   "url": "https://www.ycombinator.com/blog/how-vin-bui-became-engineer-1-at-nowadays-and-started-treating-it-like-his-own-company/",
-   "date": "2026-10-20T15:30:50.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Vin found Nowadays on Work at a Startup, saw a codebase he could fix, and joined as the first engineer. Now he builds AI voice tools and mentors the team.",
-   "topics": []
-  },
-  {
-   "id": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
-   "source": "NLnet",
-   "region": "intl",
-   "kind": "primary",
-   "title": "NLnet Publishes More Stringent Generative AI Policy",
-   "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
-   "date": "2026-10-20T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:15:55.991Z",
-   "summary": "NLnet has published a new version of its generative AI policy (version 2.0). The revised policy is more restrictive than prior versions, stemming from the foundation's practical experience with thousands of applications processed since the previous policy was published. Generative AI can no longer be used for writing…",
-   "topics": [
-    "agents",
-    "calls"
-   ]
-  },
-  {
-   "id": "https://www.ycombinator.com/blog/how-ryder-kemper-became-employee-7-at-corgi-insurance-and-never-left-san-francisco",
-   "source": "Y Combinator",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How Ryder Kemper became employee #7 at Corgi Insurance — and never left San Francisco",
-   "url": "https://www.ycombinator.com/blog/how-ryder-kemper-became-employee-7-at-corgi-insurance-and-never-left-san-francisco/",
-   "date": "2026-10-19T18:58:11.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Ryder flew to SF for a work trial, moved furniture in a Mystery Machine bus, and decided to stay. Here's what building from day one looks like.",
-   "topics": []
-  },
-  {
-   "id": "https://insidelines.pjm.com/first-gridadvance-summit-explores-applying-ai-to-the-rto",
-   "source": "PJM",
-   "region": "intl",
-   "kind": "primary",
-   "title": "First GridAdvance Summit Explores Applying AI to the RTO",
-   "url": "https://insidelines.pjm.com/first-gridadvance-summit-explores-applying-ai-to-the-rto/",
-   "date": "2026-10-19T16:33:44.000Z",
-   "firstSeen": "2026-11-30T18:15:55.991Z",
-   "summary": "Innovation will play a critical role in building the capabilities, processes and solutions we need to meet the demands of the new industrial revolution driven by artificial intelligence. Last Thursday, industry and engineering experts gathered at PJM’s Valley Forge, Pennsylvania, campus for the first annual GridAdvance…",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://anr.fr/fr/detail/call/2008?no_cache=1",
-   "source": "ANR · appels à projets",
-   "region": "fr",
-   "kind": "primary",
-   "title": "RCH JTC 2027 : Fondations pour un patrimoine culturel résilient face au climat : Évaluation et analyse de l’impact et des risques, Prévention des dommages et des pertes",
-   "url": "https://anr.fr/fr/detail/call/2008?no_cache=1",
-   "date": "2026-10-19T15:56:59.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "Cet appel à projets transnational conjoint du partenariat européen RCH (Resilient Cultural Heritage) vise à soutenir la recherche, l’innovation et la coopération transnationale en vue de contribuer au renforcement de la préservation du patrimoine culturel face au changement climatique et à la mise en œuvre de solutions…",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://anr.fr/fr/detail/call/2006?no_cache=1",
-   "source": "ANR · appels à projets",
-   "region": "fr",
-   "kind": "primary",
-   "title": "THCS – Appel transnational conjoint 2027 : transformer les professionnels de santé et du soin pour des systèmes durables et résilients",
-   "url": "https://anr.fr/fr/detail/call/2006?no_cache=1",
-   "date": "2026-10-19T15:02:40.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
-   "summary": "Les systèmes de santé et de soin européens font face à une pénurie durable de professionnels, aggravée par le vieillissement de la population, l’augmentation des maladies chroniques et la dégradation des conditions de travail. Les difficultés de recrutement et de fidélisation, l’épuisement professionnel et les…",
-   "topics": [
-    "bottlenecks",
-    "calls"
-   ]
-  },
-  {
-   "id": "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider",
-   "source": "Microsoft",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Securing the agentic insider",
-   "url": "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider/",
-   "date": "2026-10-19T13:00:02.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "In the last few months, concerns have arisen about AI safety as a growing number of incidents were publicly disclosed. These incidents exposed how powerful models have become and how they represent a significant threat if not handled well. And with the global race on innovation, the challenge will compound as models…",
-   "topics": [
-    "agents"
    ]
   }
  ]
