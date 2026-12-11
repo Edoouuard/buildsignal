@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:39:27.347Z",
+ "updated": "2026-12-11T15:02:46.332Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -20,7 +20,7 @@
    "feed": "https://www.ycombinator.com/blog/rss/",
    "ok": true,
    "items": 15,
-   "added": 4
+   "added": 11
   },
   {
    "name": "OpenAI",
@@ -46,8 +46,8 @@
    "kind": "primary",
    "feed": "https://blog.google/rss/",
    "ok": true,
-   "items": 3,
-   "added": 1
+   "items": 2,
+   "added": 0
   },
   {
    "name": "Google Cloud",
@@ -56,7 +56,7 @@
    "feed": "https://cloudblog.withgoogle.com/rss/",
    "ok": true,
    "items": 20,
-   "added": 12
+   "added": 3
   },
   {
    "name": "Microsoft",
@@ -128,7 +128,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 2
+   "added": 0
   },
   {
    "name": "CNCF",
@@ -146,7 +146,7 @@
    "feed": "https://mlcommons.org/feed/",
    "ok": true,
    "items": 12,
-   "added": 3
+   "added": 6
   },
   {
    "name": "Mozilla Foundation",
@@ -172,7 +172,7 @@
    "feed": "https://insidelines.pjm.com/feed/",
    "ok": true,
    "items": 10,
-   "added": 2
+   "added": 1
   },
   {
    "name": "RMI",
@@ -226,7 +226,7 @@
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
    "items": 7,
-   "added": 3
+   "added": 0
   },
   {
    "name": "DatacenterDynamics",
@@ -234,8 +234,8 @@
    "kind": "press",
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
-   "items": 13,
-   "added": 13
+   "items": 11,
+   "added": 5
   },
   {
    "name": "SemiAnalysis",
@@ -252,8 +252,8 @@
    "kind": "press",
    "feed": "https://techcrunch.com/category/startups/feed/",
    "ok": true,
-   "items": 5,
-   "added": 1
+   "items": 4,
+   "added": 0
   },
   {
    "name": "EU Funding & Tenders",
@@ -288,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 9,
-   "added": 2
+   "items": 10,
+   "added": 3
   },
   {
    "name": "ANR · appels à projets",
@@ -298,7 +298,7 @@
    "feed": "https://anr.fr/rss/?aap",
    "ok": true,
    "items": 17,
-   "added": 9
+   "added": 8
   },
   {
    "name": "EDF",
@@ -325,7 +325,7 @@
    "feed": "https://www.maddyness.com/feed/",
    "ok": true,
    "items": 1,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Appels à projets",
@@ -342,7 +342,7 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "added": 4
   },
   {
@@ -393,10 +393,9 @@
    "name": "European earnings: constraints",
    "region": "eu",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": true,
-   "items": 6,
-   "added": 5
+   "feed": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29&format=rss&setlang=en&cc=GB",
+   "ok": false,
+   "error": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22le"
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -410,6 +409,121 @@
  ],
  "items": [
   {
+   "id": "https://blog.cloudflare.com/open-sourcing-infire",
+   "source": "Cloudflare",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+   "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+   "date": "2026-12-11T14:00:00.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+   "topics": [
+    "capacity",
+    "inference"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage",
+   "url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/",
+   "date": "2026-12-11T12:37:45.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "Will apply to facilities with a capacity of 15MW or more",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Global colocation revenues surpass $20bn in Q3 2026",
+   "url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/",
+   "date": "2026-12-11T12:07:42.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "An increase of 18 percent YoY",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "AWS buys 150 acres for data center project in Aurora, Colorado",
+   "url": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
+   "date": "2026-12-11T12:05:26.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "Land was purchased for $78.65m",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry",
+   "source": "CNCF",
+   "region": "intl",
+   "kind": "primary",
+   "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
+   "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
+   "date": "2026-12-11T12:00:00.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "A coding workflow can finish successfully after doing the same work twice. The first implementation reaches review, the reviewer asks for changes, and the agent edits the code and runs the tests again. The final result...",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "CDC plans 480MW data center campus outside Melbourne, Australia",
+   "url": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
+   "date": "2026-12-11T08:59:14.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "Takes over HyperDC's project near Geelong",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/digital-realty-starts-work-on-27mw-data-center-in-jakarta-indonesia",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Digital Realty starts work on 27MW data center in Jakarta, Indonesia",
+   "url": "https://www.datacenterdynamics.com/en/news/digital-realty-starts-work-on-27mw-data-center-in-jakarta-indonesia/",
+   "date": "2026-12-11T08:40:00.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "Company adding new building to existing campus",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
+   "title": "Call for Proposals: Democracy and Human Rights for Actions in the Philippines",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
+   "date": "2026-12-11T04:54:10.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "source": "EDF",
    "region": "fr",
@@ -417,7 +531,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -1139,7 +1253,7 @@
    "title": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow",
    "url": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/",
    "date": "2026-12-09T17:00:00.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
    "summary": "As modern data architectures evolve, organizations often need to migrate or continuously synchronize data between Lakehouse type storage solutions. One common scenario is syncing data between a Delta Lake lakehouse and Google's Apache Iceberg-powered borderless Lakehouse . Existing solutions do not provide a scalable…",
    "topics": [
     "inference"
@@ -1301,20 +1415,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Alatyr plans first data center in space by 2030",
-   "url": "https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030/",
-   "date": "2026-12-09T14:30:40.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "French startup aims for modular systems managed by robots",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
    "source": "Google",
    "region": "intl",
@@ -1382,21 +1482,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "China Telecom launches Hong Kong data center",
-   "url": "https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center/",
-   "date": "2026-12-09T14:23:28.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "Has a total planned capacity of 100MW",
-   "topics": [
-    "grid",
-    "capacity"
-   ]
-  },
-  {
    "id": "https://insidelines.pjm.com/pjm-capacity-auction-for-2029-2030-delivery-year-opens",
    "source": "PJM",
    "region": "intl",
@@ -1413,20 +1498,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure",
-   "url": "https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure/",
-   "date": "2026-12-09T13:46:24.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "Non-binding agreement intends to develop an integrated approach to power infrastructure",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://www.utilitydive.com/news/heres-a-plan-to-save-texas-ratepayers-up-to-22-billion-in-transmission-co/876650",
    "source": "Utility Dive",
    "region": "intl",
@@ -1436,34 +1507,6 @@
    "date": "2026-12-09T13:26:24.000Z",
    "firstSeen": "2026-12-10T02:59:09.073Z",
    "summary": "Texans deserve an answer to a simple question: Are we getting the best price for new infrastructure? Under current law, we never ask, says former PUCT chair Barry Smitherman.",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
-   "url": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
-   "date": "2026-12-09T12:31:30.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "A test case for vanadium redox flow battery systems",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
-   "url": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/",
-   "date": "2026-12-09T12:17:03.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "Construction at the site expected to commence in early 2027",
    "topics": [
     "grid"
    ]
@@ -1516,7 +1559,7 @@
    "title": "Building Twist, a multimodal content understanding platform",
    "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
    "date": "2026-12-09T02:00:00.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
    "summary": "An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…",
    "topics": [
     "inference",
@@ -1590,7 +1633,7 @@
    "title": "The ultimate Nano Banana 3 prompting guide",
    "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
    "date": "2026-12-08T17:00:00.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
    "summary": "Creativity starts with a prompt. Our earlier guide shared best practices for creating compelling images with Nano Banana 2 and Nano Banana Pro. Now, Nano Banana 3 is our best image model yet, built to give creatives more precision and control, including understanding individual objects, depth layers, typography, and…",
    "topics": [
     "grid",
@@ -2547,7 +2590,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
    "summary": "",
    "topics": [
     "calls"
@@ -4222,6 +4265,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90b3cxcUhHbVNBMnNwUzdMOEpIUmJhbmRZYWdtZjZTSXhZVkxidTc4SWFqdWUxMUdOOEg3SFFwZGdzVG05Q1VKOFVfa3ZsWk5pd2I5b3pmVUNxZUkwVjJVV3ZSM2dNRU1wTHFwLWtVcDNtc3p3a2x5WTh0MTk?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "University College Dublin",
+   "title": "2027 E+ call for proposals",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90b3cxcUhHbVNBMnNwUzdMOEpIUmJhbmRZYWdtZjZTSXhZVkxidTc4SWFqdWUxMUdOOEg3SFFwZGdzVG05Q1VKOFVfa3ZsWk5pd2I5b3pmVUNxZUkwVjJVV3ZSM2dNRU1wTHFwLWtVcDNtc3p3a2x5WTh0MTk?oc=5",
+   "date": "2026-11-27T18:36:28.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzVZSDY1c3pQSzNra1VsbnZYYmd5VjcyRXhYSE91d0RPemkzQnoybEstVl9DVHBCN0NCbldJVGNSNENBblpFaENQLWVsSEp2Nm04NldtLVc3N1ZsLWVhdURGQ1J4X243UWp5MkRKZkU4VXFtSHVzLXBFX09UbU1BcXUxdnhJVnExNUJxTDZUdVd4TW5vLTc3UDY5N2dXTUJaVFhkVFNFLU5KV0Z3dmduWtIBtgFBVV95cUxObGdkalk0ZU1BVG1EWlNtQmZfQTNtSkR2QmFLM0dHV2dvYnEtdzEydzFNRnNTTkZHRE9MMmtvZGp0cE1peWVNVHdOQXg1Q0pHT25kTDZQVF91Qld0OGlVWHVnVFJkeHRiT2pPNlllWTRncXdsbHgzdloyclR4cHY1SDE3SnhZajdDblVKTTlkZ05UdTNndVpsc1JwV1NkVVliZXNWTlJyaHp0enFRQ0ZfVnRnQjhaUQ?oc=5",
    "source": "EU calls for proposals",
    "region": "eu",
@@ -5149,7 +5207,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -6081,60 +6139,6 @@
     "agents",
     "calls"
    ]
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026",
-   "source": "AWS",
-   "region": "intl",
-   "kind": "primary",
-   "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
-   "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/",
-   "date": "2026-11-02T16:45:48.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "The agentic launches that stayed with me last week had nothing to do with how capable a model is. They were about reach. AWS Step Functions, which already orchestrates over 220 AWS services, can now be handed to an agent as a tool, so workflows teams already trust became callable without a rewrite. In the […]",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://blog.cloudflare.com/dns-targeted-zone-builds",
-   "source": "Cloudflare",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How we halved DNS build delay and cut memory use by 85%",
-   "url": "https://blog.cloudflare.com/dns-targeted-zone-builds/",
-   "date": "2026-11-02T14:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Zone setting changes used to rebuild entire DNS zones, even ones with tens of millions of records. Here is how we built a planner that picks the smallest safe build, cutting full builds by 40%, peak memory by 85%, and halving build delay.",
-   "topics": [
-    "memory"
-   ]
-  },
-  {
-   "id": "https://www.nist.gov/news-events/news/2026/11/self-employed-solopreneur-nist-has-cybersecurity-guide-just-you",
-   "source": "NIST",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You",
-   "url": "https://www.nist.gov/news-events/news/2026/11/self-employed-solopreneur-nist-has-cybersecurity-guide-just-you",
-   "date": "2026-11-02T12:00:00.000Z",
-   "firstSeen": "2026-11-30T18:28:05.829Z",
-   "summary": "The guide is designed to help solopreneurs prioritize and implement a selection of actions from the NIST Cybersecurity Framework that would best help their businesses.",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://www.ycombinator.com/blog/how-harsh-vardhan-goenka-became-founding-engineer-1-at-kalpa-labs",
-   "source": "Y Combinator",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How Harsh Vardhan Goenka became founding engineer #1 at Kalpa Labs",
-   "url": "https://www.ycombinator.com/blog/how-harsh-vardhan-goenka-became-founding-engineer-1-at-kalpa-labs/",
-   "date": "2026-10-30T18:31:21.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "From ICPC World Finals to competitive programming clubs to building generalist audio models as the first engineer at a YC startup.",
-   "topics": []
   }
  ]
 }
