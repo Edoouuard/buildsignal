@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:02:46.332Z",
+ "updated": "2026-12-12T09:32:37.849Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -20,7 +20,7 @@
    "feed": "https://www.ycombinator.com/blog/rss/",
    "ok": true,
    "items": 15,
-   "added": 11
+   "added": 12
   },
   {
    "name": "OpenAI",
@@ -56,7 +56,7 @@
    "feed": "https://cloudblog.withgoogle.com/rss/",
    "ok": true,
    "items": 20,
-   "added": 3
+   "added": 7
   },
   {
    "name": "Microsoft",
@@ -74,7 +74,7 @@
    "feed": "https://aws.amazon.com/blogs/aws/feed/",
    "ok": true,
    "items": 11,
-   "added": 2
+   "added": 3
   },
   {
    "name": "Cloudflare",
@@ -82,7 +82,7 @@
    "kind": "primary",
    "feed": "https://blog.cloudflare.com/rss/",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "added": 1
   },
   {
@@ -128,7 +128,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 0
+   "added": 1
   },
   {
    "name": "CNCF",
@@ -137,7 +137,7 @@
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
    "items": 6,
-   "added": 1
+   "added": 0
   },
   {
    "name": "MLCommons",
@@ -190,7 +190,7 @@
    "feed": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
    "items": 6,
-   "added": 3
+   "added": 4
   },
   {
    "name": "Bank of England",
@@ -217,7 +217,7 @@
    "feed": "https://www.energy.gov/rss/newsroom.xml",
    "ok": true,
    "items": 5,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Utility Dive",
@@ -225,8 +225,8 @@
    "kind": "press",
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
-   "items": 7,
-   "added": 0
+   "items": 9,
+   "added": 3
   },
   {
    "name": "DatacenterDynamics",
@@ -234,8 +234,8 @@
    "kind": "press",
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
-   "items": 11,
-   "added": 5
+   "items": 12,
+   "added": 9
   },
   {
    "name": "SemiAnalysis",
@@ -289,7 +289,7 @@
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
    "items": 10,
-   "added": 3
+   "added": 2
   },
   {
    "name": "ANR · appels à projets",
@@ -333,8 +333,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 4,
-   "added": 3
+   "items": 5,
+   "added": 4
   },
   {
    "name": "Banque de France",
@@ -342,8 +342,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 5,
-   "added": 4
+   "items": 4,
+   "added": 1
   },
   {
    "name": "STMicroelectronics",
@@ -393,9 +393,10 @@
    "name": "European earnings: constraints",
    "region": "eu",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29&format=rss&setlang=en&cc=GB",
-   "ok": false,
-   "error": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22le"
+   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+   "ok": true,
+   "items": 6,
+   "added": 5
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -403,11 +404,310 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 2,
-   "added": 2
+   "items": 1,
+   "added": 1
   }
  ],
  "items": [
+  {
+   "id": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+   "date": "2026-12-11T21:00:00.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Co-authors: Jason Davenport , Engineering Manager Wei Hsia, Developer Relations Research Engineer What surprised us in 1,300+ agent runs Give an autonomous coding agent a spec and go do something else. Come back later and the job looks done. The code compiles, the unit suites pass, and the agent's summary says that it…",
+   "topics": [
+    "memory",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027",
+   "source": "PyTorch Foundation",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Save the Dates for PyTorch Conferences in 2027",
+   "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
+   "date": "2026-12-11T19:27:20.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Expanding our footprint, PyTorch Conference will bring the global open source AI community together across Europe, China, India, and North America in 2027 to accelerate open intelligence and explore the... The post Save the Dates for PyTorch Conferences in 2027 appeared first on PyTorch .",
+   "topics": []
+  },
+  {
+   "id": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+   "source": "U.S. Department of Energy",
+   "region": "intl",
+   "kind": "primary",
+   "title": "DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
+   "url": "https://www.energy.gov/articles/doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+   "date": "2026-12-11T19:05:51.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Ceremony on Cerro Pachón celebrates an observatory transforming how scientists watch the changing Universe",
+   "topics": [
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Practical steps to harden your cloud against machine-speed account takeover",
+   "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+   "date": "2026-12-11T18:20:00.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments. Adversaries are increasingly targeting enterprise environments across all major cloud and SaaS…",
+   "topics": [
+    "capacity",
+    "inference",
+    "agents",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sea gets approval for 40MW data center in Singapore",
+   "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+   "date": "2026-12-11T17:23:37.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Will be located in Jurong Island Data Center Park",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "What’s new with Google Cloud",
+   "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+   "date": "2026-12-11T17:00:00.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
+   "topics": [
+    "bottlenecks",
+    "grid",
+    "capacity",
+    "inference",
+    "memory",
+    "agents",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+   "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/",
+   "date": "2026-12-11T17:00:00.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Security teams across organizations today don't lack data—they're overwhelmed by it. They are usually buried in alerts. Every detection tool generates isolated warnings, and AI-driven traffic is accelerating signal volume faster than analysts can triage. Closing that visibility gap is central to Thales ’ data security…",
+   "topics": [
+    "capacity",
+    "memory",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
+   "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
+   "date": "2026-12-11T17:00:00.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes into production requires a different approach beyond traditional text-based…",
+   "topics": [
+    "inference",
+    "memory",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
+   "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
+   "date": "2026-12-11T17:00:00.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "People are using AI at work , and leaders want measurable value , not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them moving. Five checks for a production-ready pilot A pilot’s adoption often comes…",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Data center project in Reșița, Romania, canceled",
+   "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
+   "date": "2026-12-11T16:44:38.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "The development in western Romania failed to secure the requisite power, fiber, and water network connections",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+   "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+   "date": "2026-12-11T16:42:01.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Company is joining Fontainebleau Digital and Warfield 18 LLC as development partners",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+   "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+   "date": "2026-12-11T16:37:24.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Disqualifies 18 proposed projects as part of data center audit",
+   "topics": [
+    "grid",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
+   "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+   "date": "2026-12-11T16:26:49.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Hopes the efforts will prevent chips illegally being sold on to China",
+   "topics": [
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sponsored: Rear-door heat exchangers explained: Cooling capacity, applications, and key considerations",
+   "url": "https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations/",
+   "date": "2026-12-11T16:00:00.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "RDHx solutions offer a flexible, scalable cooling approach for high-performance computing (HPC) and AI workloads in both existing and new data centers",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://blog.cloudflare.com/pq-your-domain",
+   "source": "Cloudflare",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+   "url": "https://blog.cloudflare.com/pq-your-domain/",
+   "date": "2026-12-11T15:59:41.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Digital Realty breaks ground on Cyberjaya data center",
+   "url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/",
+   "date": "2026-12-11T15:51:40.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "KUL12 to add 14MW of capacity",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
+   "url": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/",
+   "date": "2026-12-11T15:48:44.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Vantage to continue to operate facility, AIIM eyes further data center investments in SA",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "After the grid date, who reads the first fault?",
+   "url": "https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault/",
+   "date": "2026-12-11T15:29:30.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "And a look into how these faults can be managed",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+   "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+   "date": "2026-12-11T14:07:04.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "The Texas grid operator&rsquo;s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+   "topics": [
+    "grid",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVI2OGM5eVlkOXVHeHB3d0hENWdNYVd6b05UR2RLMHljMEM3Z1NSMEUyV2NQMGVmU21oRkhYdjFOaU5YVldJZG5DRHVWd0F0UFBZX190R2YwUzc3UG5Cd2wtdTZnYWlxSzZ0b0ZDcU1XT0ZBNDg4TzB4Tjh3V1VhaEUwbDc4emlwLUZabTdXZXNUN0NPSXAyWGFsQWlRRUkyT0d5YXZIREt2UHM?oc=5",
+   "source": "European earnings: constraints",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Zacks Investment Research",
+   "title": "Ciena Q4 Earnings Call Highlights AI Demand and Supply Constraints",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVI2OGM5eVlkOXVHeHB3d0hENWdNYVd6b05UR2RLMHljMEM3Z1NSMEUyV2NQMGVmU21oRkhYdjFOaU5YVldJZG5DRHVWd0F0UFBZX190R2YwUzc3UG5Cd2wtdTZnYWlxSzZ0b0ZDcU1XT0ZBNDg4TzB4Tjh3V1VhaEUwbDc4emlwLUZabTdXZXNUN0NPSXAyWGFsQWlRRUkyT0d5YXZIREt2UHM?oc=5",
+   "date": "2026-12-11T14:04:44.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings"
+   ]
+  },
   {
    "id": "https://blog.cloudflare.com/open-sourcing-infire",
    "source": "Cloudflare",
@@ -421,6 +721,20 @@
    "topics": [
     "capacity",
     "inference"
+   ]
+  },
+  {
+   "id": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "FERC to flex new transmission powers, but staffing could pose challenge",
+   "url": "https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/",
+   "date": "2026-12-11T13:44:26.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "The new law requires FERC to take actions in the coming months on rulemaking, coordination with other federal agencies and collecting data from transmission providers.",
+   "topics": [
+    "grid"
    ]
   },
   {
@@ -531,7 +845,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -576,11 +890,11 @@
    "source": "Utility Dive",
    "region": "intl",
    "kind": "press",
-   "title": "‘The most detailed utility data ever made public’ could change everything",
+   "title": "‘The most detailed utility data ever made public’ could level playing field, experts say",
    "url": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
    "date": "2026-12-10T17:00:00.000Z",
    "firstSeen": "2026-12-10T22:39:27.347Z",
-   "summary": "Virginia is the first state to require utilities to report detailed grid utilization data. Publishing such data could inform better decision-making by utilities, experts say, but it&rsquo;s also&nbsp;a powerful tool of public scrutiny and potentially a threat to their profits.",
+   "summary": "Virginia is the first state to require detailed grid utilization data. Publishing such data could inform better decision-making by utilities &mdash; but by allowing greater public scrutiny, it&rsquo;s potentially a threat to their profits.",
    "topics": [
     "grid"
    ]
@@ -699,6 +1013,20 @@
    ]
   },
   {
+   "id": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
+   "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
+   "date": "2026-12-10T16:59:31.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "Renewables development is facing &ldquo;significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,&rdquo; the power authority said.",
+   "topics": [
+    "capacity"
+   ]
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/edgeconnex-plans-finnish-data-center-campus-in-vaasa",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -798,15 +1126,30 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRlFuT0J4OHFBYUZjOEdoVFBkNFl5a3hHWmN0Q1NwaXRVR1kyQWlLS0hkZTlQbkJSRjhpVmhEYzJQQ2VsRnQ1S3RIbWZldmRhdE1KazhLYjc2c3lpSXRSMUhGcFlsYTRPMnJ6N1lXdDFyNUpFSDRjU3ZzR2p3aWpQc3lWWWdwS3JDQnh3U3RPeGpNMkxBbXJGdHJkcW9va2p6dFVMSktfNjBnTkVOY21rb21qTXd0dEpOeTJqS1JzcUVCNkRvSmRJTnBOWlAxclVteUQ3eWxtNDFCd9IB3wFBVV95cUxQRFl6dV9PRHVDRFBTTVotbjJDQnBmSXdFeGpCTmNXMUthODVoQ1JITmtJcFRHbG9ueGh2VFJheWhHMEh6NkZhalZESk5lSnhuWTRLVjU5WVBwLW5qbkQ3N0tqUU1XU05LQ2R3X19MRDdyVHBjRG4zeGRtNTlGdnlubGt3cFQ5M1RuMFRIN0ZTLVprdUkwNWJQR0lST1R5Y2JZcDFqLVNjRi1EeFdNSmtDdFJTa2l5czJCNlhvZVQ1bGhsQUtpS0xtaU00YWZwVTFERDJtLTc1QlZiYUs1OVlB?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
+   "title": "5 Places to Find Funding for Garment Workers’ Rights Projects in Bangladesh",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRlFuT0J4OHFBYUZjOEdoVFBkNFl5a3hHWmN0Q1NwaXRVR1kyQWlLS0hkZTlQbkJSRjhpVmhEYzJQQ2VsRnQ1S3RIbWZldmRhdE1KazhLYjc2c3lpSXRSMUhGcFlsYTRPMnJ6N1lXdDFyNUpFSDRjU3ZzR2p3aWpQc3lWWWdwS3JDQnh3U3RPeGpNMkxBbXJGdHJkcW9va2p6dFVMSktfNjBnTkVOY21rb21qTXd0dEpOeTJqS1JzcUVCNkRvSmRJTnBOWlAxclVteUQ3eWxtNDFCd9IB3wFBVV95cUxQRFl6dV9PRHVDRFBTTVotbjJDQnBmSXdFeGpCTmNXMUthODVoQ1JITmtJcFRHbG9ueGh2VFJheWhHMEh6NkZhalZESk5lSnhuWTRLVjU5WVBwLW5qbkQ3N0tqUU1XU05LQ2R3X19MRDdyVHBjRG4zeGRtNTlGdnlubGt3cFQ5M1RuMFRIN0ZTLVprdUkwNWJQR0lST1R5Y2JZcDFqLVNjRi1EeFdNSmtDdFJTa2l5czJCNlhvZVQ1bGhsQUtpS0xtaU00YWZwVTFERDJtLTc1QlZiYUs1OVlB?oc=5",
+   "date": "2026-12-10T15:53:59.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502",
    "source": "Utility Dive",
    "region": "intl",
    "kind": "press",
-   "title": "The AP1000 Is ready. No one wants to go first after Vogtle.",
+   "title": "The AP1000 is ready. No one wants to go first after Vogtle.",
    "url": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
    "date": "2026-12-10T15:47:45.000Z",
    "firstSeen": "2026-12-10T22:39:27.347Z",
-   "summary": "The AP1000 is ready. No one wants to go first after Vogtle because the financial risk is lopsided, writes&nbsp;Joy Jiang, a nuclear energy innovation analyst at the Breakthrough Institute.",
+   "summary": "The financial risk is lopsided: A regulated utility earns nothing extra for building a reactor on budget, but it can lose billions in disallowed costs if it runs over, writes&nbsp;Joy Jiang, an analyst at the Breakthrough Institute.",
    "topics": [
     "grid"
    ]
@@ -966,20 +1309,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/meta-vows-off-ndas-for-data-center-projects",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Meta vows off NDAs for data center projects",
-   "url": "https://www.datacenterdynamics.com/en/news/meta-vows-off-ndas-for-data-center-projects/",
-   "date": "2026-12-10T10:07:40.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
-   "summary": "Follows suit of fellow hyperscalers",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework",
    "source": "Google Cloud",
    "region": "intl",
@@ -1025,20 +1354,6 @@
    "summary": "L’article Know Your Agent : qui autorise un agent IA à engager une entreprise ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/marketwatch/fiber-cant-be-an-afterthought-for-ai-data-centers",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Sponsored: Fiber can’t be an afterthought for AI data centers",
-   "url": "https://www.datacenterdynamics.com/en/marketwatch/fiber-cant-be-an-afterthought-for-ai-data-centers/",
-   "date": "2026-12-10T08:00:00.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
-   "summary": "AFL's Keith Sullivan explains why cabling has become one of the hardest parts of an AI build to get right",
-   "topics": [
-    "grid"
    ]
   },
   {
@@ -1187,20 +1502,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Data Center Coalition adds community conditions for membership",
-   "url": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
-   "date": "2026-12-09T17:00:40.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "Include commitments to disclose and address water usage",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship",
    "source": "Google",
    "region": "intl",
@@ -1253,53 +1554,10 @@
    "title": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow",
    "url": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/",
    "date": "2026-12-09T17:00:00.000Z",
-   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
    "summary": "As modern data architectures evolve, organizations often need to migrate or continuously synchronize data between Lakehouse type storage solutions. One common scenario is syncing data between a Delta Lake lakehouse and Google's Apache Iceberg-powered borderless Lakehouse . Existing solutions do not provide a scalable…",
    "topics": [
     "inference"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/bulk-infrastructure-selected-as-data-center-provider-for-norwegian-tax-administration",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Bulk Infrastructure selected as data center provider for Norwegian Tax Administration",
-   "url": "https://www.datacenterdynamics.com/en/news/bulk-infrastructure-selected-as-data-center-provider-for-norwegian-tax-administration/",
-   "date": "2026-12-09T16:43:18.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "Will use Bulk's OS-IX data center in Oslo",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/primary-digital-infrastructure-sells-lambda-leased-missouri-data-center-campus-to-new-ai-investment-firm-numeriosai",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Primary Digital Infrastructure sells Lambda-leased Missouri data center campus to new AI investment firm Numerios.AI",
-   "url": "https://www.datacenterdynamics.com/en/news/primary-digital-infrastructure-sells-lambda-leased-missouri-data-center-campus-to-new-ai-investment-firm-numeriosai/",
-   "date": "2026-12-09T16:34:18.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "Primary affiliate Primary Digital Development will retain an interest in the facility",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/aws-launches-uk-semiconductor-accelerator-commits-25m-in-cloud-credits-and-specialized-support",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "AWS launches UK Semiconductor Accelerator, commits £25m in cloud credits and specialized support",
-   "url": "https://www.datacenterdynamics.com/en/news/aws-launches-uk-semiconductor-accelerator-commits-25m-in-cloud-credits-and-specialized-support/",
-   "date": "2026-12-09T16:30:00.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "Applications open in Q1 2027",
-   "topics": [
-    "capacity",
-    "calls"
    ]
   },
   {
@@ -1314,34 +1572,6 @@
    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/opinions/nsa-data-destruction-requirements-for-digital-media-and-paper-documents",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Sponsored: NSA data destruction requirements for digital media and paper documents",
-   "url": "https://www.datacenterdynamics.com/en/opinions/nsa-data-destruction-requirements-for-digital-media-and-paper-documents/",
-   "date": "2026-12-09T16:00:00.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "For organizations entrusted with sensitive or classified information, secure destruction isn’t just a disposal task. It’s an essential part of a comprehensive security strategy",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/opinions/indias-data-center-boom-the-new-driving-force-for-innovation",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "India’s data center boom – the new driving force for innovation",
-   "url": "https://www.datacenterdynamics.com/en/opinions/indias-data-center-boom-the-new-driving-force-for-innovation/",
-   "date": "2026-12-09T15:30:37.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "And the sustainability changes that need to be made",
-   "topics": [
-    "grid"
    ]
   },
   {
@@ -1401,20 +1631,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
-   "url": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/",
-   "date": "2026-12-09T14:40:43.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "Signs Heads of Terms agreement with KNIC",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
    "source": "Google",
    "region": "intl",
@@ -1439,10 +1655,6 @@
    "firstSeen": "2026-12-10T02:59:09.073Z",
    "summary": "Generative AI has already changed how work gets done. But today, this work happens across many disconnected systems — from issues in Jira and files in Box to telemetry in Datadog, customer records in Salesforce, and relational databases in Oracle AI Database. For the first time, Google Cloud is launching partner…",
    "topics": [
-    "bottlenecks",
-    "grid",
-    "inference",
-    "memory",
     "agents"
    ]
   },
@@ -1457,9 +1669,6 @@
    "firstSeen": "2026-12-10T02:59:09.073Z",
    "summary": "Every enterprise adopts AI differently based on its organizational structure, specific use cases, and risk tolerance. For some, that looks like putting AI in the hands of every employee on day one and tailoring workflows as teams scale. For others, it means automating backend processes, embedding agents directly into…",
    "topics": [
-    "bottlenecks",
-    "capacity",
-    "inference",
     "agents"
    ]
   },
@@ -1474,11 +1683,8 @@
    "firstSeen": "2026-12-10T02:59:09.073Z",
    "summary": "Two months ago at Gemini at Work , we introduced the Gemini agent as a single, universal agent for work. You give it objectives, not step-by-step instructions. From one prompt window, it draws on your business context, memory, and reusable skills to complete multi-step work across research, analysis, code, and media…",
    "topics": [
-    "grid",
-    "inference",
     "memory",
-    "agents",
-    "calls"
+    "agents"
    ]
   },
   {
@@ -1552,22 +1758,6 @@
    ]
   },
   {
-   "id": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Building Twist, a multimodal content understanding platform",
-   "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
-   "date": "2026-12-09T02:00:00.000Z",
-   "firstSeen": "2026-12-11T15:02:46.332Z",
-   "summary": "An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An engineer needs good descriptions of the latest episodes to improve a recommendation system. Three different teams with three…",
-   "topics": [
-    "inference",
-    "memory",
-    "agents"
-   ]
-  },
-  {
    "id": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710",
    "source": "Utility Dive",
    "region": "intl",
@@ -1606,8 +1796,6 @@
    "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Authors: Bill Jia, VP Engineering; Ting Liu, VP Engineering Fellow; Daniel Jacobson, Product Manager Finding software bugs automatically only helps if engineering teams can land fixes just as fast. In a recent post on securing infrastructure code with agentic AI , the Google AI &amp; Infrastructure team shared how we…",
    "topics": [
-    "inference",
-    "memory",
     "agents"
    ]
   },
@@ -1623,22 +1811,6 @@
    "summary": "For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training data, live streaming updates, and low-latency online serving must all work together and stay consistent, even as model…",
    "topics": [
     "inference"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "The ultimate Nano Banana 3 prompting guide",
-   "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana/",
-   "date": "2026-12-08T17:00:00.000Z",
-   "firstSeen": "2026-12-11T15:02:46.332Z",
-   "summary": "Creativity starts with a prompt. Our earlier guide shared best practices for creating compelling images with Nano Banana 2 and Nano Banana Pro. Now, Nano Banana 3 is our best image model yet, built to give creatives more precision and control, including understanding individual objects, depth layers, typography, and…",
-   "topics": [
-    "grid",
-    "memory",
-    "agents"
    ]
   },
   {
@@ -1764,20 +1936,6 @@
    ]
   },
   {
-   "id": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
-   "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
-   "date": "2026-12-07T23:00:00.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
-   "summary": "Since launching Gemini 4 Hydrogen and Gemini 4 Neon on Google Cloud, forward-looking enterprises are moving fast to bring agents to production, with launch volume more than doubling what we saw for Gemini 3 Pro. 1 Today, we’ll share how you can make the most out of Hydrogen and Neon by showing real-world examples of…",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
    "id": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update",
    "source": "Google",
    "region": "intl",
@@ -1789,20 +1947,6 @@
    "summary": "Google updates Fitbit Edge with smarter workout controls, auto-bedtime mode, and custom themes. Get the details on what's new.",
    "topics": [
     "memory"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Automating CI/CD and AgentOps for BigQuery data agents",
-   "url": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
-   "date": "2026-12-07T17:00:00.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
-   "summary": "With Conversational Analytics in BigQuery generally available (GA), domain experts and analysts can build and publish no-code data agents in minutes. Putting those agents into production across an enterprise, however, requires more than manual console updates. In this post, we share a practical AgentOps blueprint for…",
-   "topics": [
-    "agents"
    ]
   },
   {
@@ -2145,34 +2289,6 @@
    "topics": [
     "capacity",
     "calls"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-   "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-   "date": "2026-12-04T17:00:00.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge…",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "A guide to improve your brand safety",
-   "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
-   "date": "2026-12-04T17:00:00.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of potential…",
-   "topics": [
-    "agents"
    ]
   },
   {
@@ -2578,21 +2694,6 @@
    "summary": "",
    "topics": [
     "grid",
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
-   "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
-   "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-11T15:02:46.332Z",
-   "summary": "",
-   "topics": [
     "calls"
    ]
   },
@@ -3704,34 +3805,6 @@
    ]
   },
   {
-   "id": "https://www.utilitydive.com/news/duke-energy-indiana-requests-431m-rate-hike-for-coal-plants-grid-upgrades/876004",
-   "source": "Utility Dive",
-   "region": "intl",
-   "kind": "press",
-   "title": "Duke Indiana requests $431M rate hike for coal plants, grid upgrades",
-   "url": "https://www.utilitydive.com/news/duke-energy-indiana-requests-431m-rate-hike-for-coal-plants-grid-upgrades/876004/",
-   "date": "2026-12-01T15:59:27.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "The utility has yet to sign a large load customer agreement, but its director of rate administration said rapid large load growth is &ldquo;expected&rdquo; to raise demand &quot;substantially.&quot;",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.utilitydive.com/news/firstenergy-ohio-defends-rate-hike-request-ahead-of-public-hearings/875985",
-   "source": "Utility Dive",
-   "region": "intl",
-   "kind": "press",
-   "title": "FirstEnergy Ohio defends rate hikes ahead of public hearings",
-   "url": "https://www.utilitydive.com/news/firstenergy-ohio-defends-rate-hike-request-ahead-of-public-hearings/875985/",
-   "date": "2026-12-01T14:11:45.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "A PUCO staff report issued Monday recommended steep cuts to the utilities&rsquo; requests, including more than $20 million in unattributed miscellaneous general expenses&nbsp;and $394,000 for coffee service.",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance",
    "source": "PyTorch Foundation",
    "region": "intl",
@@ -4131,20 +4204,6 @@
    "topics": [
     "capacity",
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853",
-   "source": "Utility Dive",
-   "region": "intl",
-   "kind": "press",
-   "title": "SPP expands with new Colorado member, $22.8B transmission plan",
-   "url": "https://www.utilitydive.com/news/spp-expands-black-hills-colorado-transmission-plan/875853/",
-   "date": "2026-11-30T13:38:18.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Peak electricity demand in the Southwest Power Pool&rsquo;s territory could grow 90% by 2035, according to the grid operator&rsquo;s&nbsp;2026 Integrated Transmission Plan.",
-   "topics": [
-    "grid"
    ]
   },
   {
@@ -5207,7 +5266,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -5629,6 +5688,22 @@
     "bottlenecks",
     "earnings",
     "capacity"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnBqOU5pTTNfUTRZcnVqa05RcDNJR2JQVnpSb2M5UEVSNExYYzNXWWRZYnRNYU1qbnZWRFF4bGhqeUQ4MFNkbFlrYmhxVy1FMFZsMkE4MzV3eUhmVGd2Z3E4SG5oNGtnY3RjWDNQOERiTTlBRVg5bTctZGM2Z1g4NHMzRHdPQ0dCTzFFby1iUE1MSXAtNkJCQlFkYzhPVEIzM1FJ?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Akademie věd",
+   "title": "NATO Science for Peace and Security Programme call for proposals",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnBqOU5pTTNfUTRZcnVqa05RcDNJR2JQVnpSb2M5UEVSNExYYzNXWWRZYnRNYU1qbnZWRFF4bGhqeUQ4MFNkbFlrYmhxVy1FMFZsMkE4MzV3eUhmVGd2Z3E4SG5oNGtnY3RjWDNQOERiTTlBRVg5bTctZGM2Z1g4NHMzRHdPQ0dCTzFFby1iUE1MSXAtNkJCQlFkYzhPVEIzM1FJ?oc=5",
+   "date": "2026-11-15T08:00:00.000Z",
+   "firstSeen": "2026-12-12T09:32:37.849Z",
+   "summary": "",
+   "topics": [
+    "agents",
+    "calls"
    ]
   },
   {
@@ -6068,77 +6143,6 @@
    "firstSeen": "2026-11-30T18:28:05.829Z",
    "summary": "Independent study on the impact of age assurance on fundamental rights and costs for businesses Anonymous (not verified) Wed, 11/04/2026 - 15:04 An independent study analyses the impacts of age assurance on fundamental rights and the costs for businesses concerned. Age assurance is key for a safer online environment as…",
    "topics": []
-  },
-  {
-   "id": "https://blog.cloudflare.com/personal-agents-visibility-control",
-   "source": "Cloudflare",
-   "region": "intl",
-   "kind": "primary",
-   "title": "See the agents, set the terms: New visibility and control for personal agents",
-   "url": "https://blog.cloudflare.com/personal-agents-visibility-control/",
-   "date": "2026-11-04T14:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Personal AI agents have changed how users interact with the web, blurring the lines between automated and human traffic. Learn how Cloudflare gives site owners visibility and control to manage personal agent access.",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-advertising-repositories",
-   "source": "Commission · Digital strategy",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Call for evidence on advertising repositories",
-   "url": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-advertising-repositories",
-   "date": "2026-11-04T10:10:00.000Z",
-   "firstSeen": "2026-11-30T18:28:05.829Z",
-   "summary": "Call for evidence on advertising repositories Anonymous (not verified) Wed, 11/04/2026 - 11:10 &nbsp; Opening: 04 November 2026 &nbsp; Closing: 09 December 2026 The Commission is seeking feedback on upcoming technical guidelines concerning advertising repositories under the Digital Services Act (DSA). The feedback is…",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
-   "source": "Commission · Digital strategy",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI",
-   "url": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
-   "date": "2026-11-03T10:49:00.000Z",
-   "firstSeen": "2026-11-30T18:28:05.829Z",
-   "summary": "Call for proposals: EU AI Media Platform – Modular multilingual public-interest infrastructure for European news and audiovisual media (IA) - Apply AI Anonymous (not verified) Tue, 11/03/2026 - 11:49 &nbsp; Opening: 20 October 2026 &nbsp; Closing: 16 February 2027 This call will support pilots for AI-enabled media…",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://digital-strategy.ec.europa.eu/en/events/web-summit-2026",
-   "source": "Commission · Digital strategy",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Web Summit 2026",
-   "url": "https://digital-strategy.ec.europa.eu/en/events/web-summit-2026",
-   "date": "2026-11-03T10:13:35.000Z",
-   "firstSeen": "2026-11-30T18:28:05.829Z",
-   "summary": "Web Summit 2026 Anonymous (not verified) Tue, 11/03/2026 - 11:13 &nbsp; 10 November 2026 - 12 November 2026 DG Connect will be at Web Summit in Lisbon from 10 to 12 November. Main link https://digital-strategy.ec.europa.eu/en/news/digitaleu-web-summit-2026-support… Related topics Cloud computing Start-ups…",
-   "topics": []
-  },
-  {
-   "id": "https://nlnet.nl/news/2026/20261103-call.html",
-   "source": "NLnet",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Apply for funding before January 3rd 2027",
-   "url": "https://nlnet.nl/news/2026/20261103-call.html",
-   "date": "2026-11-03T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:15:55.991Z",
-   "summary": "Deadline for submission: January 3 rd 2027, 12.00 (noon) CET. Submit a proposal Do you have a valuable idea in the area of digital commons and networked technology, that will contribute towards achieving a more open information society and serves as a building block for an open internet stack? Could you use financial…",
-   "topics": [
-    "grid",
-    "capacity",
-    "agents",
-    "calls"
-   ]
   }
  ]
 }
