@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:24:16.390Z",
+ "updated": "2026-12-13T21:31:56.609Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -28,8 +28,8 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 73,
-   "added": 48
+   "items": 72,
+   "added": 47
   },
   {
    "name": "NLnet",
@@ -217,7 +217,7 @@
    "feed": "https://www.energy.gov/rss/newsroom.xml",
    "ok": true,
    "items": 5,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Utility Dive",
@@ -235,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 13,
-   "added": 1
+   "added": 0
   },
   {
    "name": "SemiAnalysis",
@@ -288,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 11,
-   "added": 2
+   "items": 10,
+   "added": 1
   },
   {
    "name": "ANR · appels à projets",
@@ -342,7 +342,7 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 6,
+   "items": 9,
    "added": 4
   },
   {
@@ -395,8 +395,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 5,
-   "added": 4
+   "items": 6,
+   "added": 5
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -404,8 +404,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 2,
-   "added": 2
+   "items": 3,
+   "added": 3
   }
  ],
  "items": [
@@ -486,7 +486,7 @@
    "title": "Practical steps to harden your cloud against machine-speed account takeover",
    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
    "date": "2026-12-11T18:20:00.000Z",
-   "firstSeen": "2026-12-13T04:24:16.390Z",
+   "firstSeen": "2026-12-13T21:31:56.609Z",
    "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments. Adversaries are increasingly targeting enterprise environments across all major cloud and SaaS…",
    "topics": [
     "capacity",
@@ -549,7 +549,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-11T17:00:00.000Z",
-   "firstSeen": "2026-12-13T04:24:16.390Z",
+   "firstSeen": "2026-12-13T21:31:56.609Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -569,7 +569,7 @@
    "title": "Why AI pilots stall in the first few weeks, and how to keep them moving",
    "url": "https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/",
    "date": "2026-12-11T17:00:00.000Z",
-   "firstSeen": "2026-12-13T04:24:16.390Z",
+   "firstSeen": "2026-12-13T21:31:56.609Z",
    "summary": "People are using AI at work , and leaders want measurable value , not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them moving. Five checks for a production-ready pilot A pilot’s adoption often comes…",
    "topics": [
     "agents"
@@ -873,7 +873,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-13T04:24:16.390Z",
+   "firstSeen": "2026-12-13T21:31:56.609Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -1151,21 +1151,6 @@
    "summary": "Rejig in place to push ‘next phase of growth’",
    "topics": [
     "grid"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRlFuT0J4OHFBYUZjOEdoVFBkNFl5a3hHWmN0Q1NwaXRVR1kyQWlLS0hkZTlQbkJSRjhpVmhEYzJQQ2VsRnQ1S3RIbWZldmRhdE1KazhLYjc2c3lpSXRSMUhGcFlsYTRPMnJ6N1lXdDFyNUpFSDRjU3ZzR2p3aWpQc3lWWWdwS3JDQnh3U3RPeGpNMkxBbXJGdHJkcW9va2p6dFVMSktfNjBnTkVOY21rb21qTXd0dEpOeTJqS1JzcUVCNkRvSmRJTnBOWlAxclVteUQ3eWxtNDFCd9IB3wFBVV95cUxQRFl6dV9PRHVDRFBTTVotbjJDQnBmSXdFeGpCTmNXMUthODVoQ1JITmtJcFRHbG9ueGh2VFJheWhHMEh6NkZhalZESk5lSnhuWTRLVjU5WVBwLW5qbkQ3N0tqUU1XU05LQ2R3X19MRDdyVHBjRG4zeGRtNTlGdnlubGt3cFQ5M1RuMFRIN0ZTLVprdUkwNWJQR0lST1R5Y2JZcDFqLVNjRi1EeFdNSmtDdFJTa2l5czJCNlhvZVQ1bGhsQUtpS0xtaU00YWZwVTFERDJtLTc1QlZiYUs1OVlB?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
-   "title": "5 Places to Find Funding for Garment Workers’ Rights Projects in Bangladesh",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRlFuT0J4OHFBYUZjOEdoVFBkNFl5a3hHWmN0Q1NwaXRVR1kyQWlLS0hkZTlQbkJSRjhpVmhEYzJQQ2VsRnQ1S3RIbWZldmRhdE1KazhLYjc2c3lpSXRSMUhGcFlsYTRPMnJ6N1lXdDFyNUpFSDRjU3ZzR2p3aWpQc3lWWWdwS3JDQnh3U3RPeGpNMkxBbXJGdHJkcW9va2p6dFVMSktfNjBnTkVOY21rb21qTXd0dEpOeTJqS1JzcUVCNkRvSmRJTnBOWlAxclVteUQ3eWxtNDFCd9IB3wFBVV95cUxQRFl6dV9PRHVDRFBTTVotbjJDQnBmSXdFeGpCTmNXMUthODVoQ1JITmtJcFRHbG9ueGh2VFJheWhHMEh6NkZhalZESk5lSnhuWTRLVjU5WVBwLW5qbkQ3N0tqUU1XU05LQ2R3X19MRDdyVHBjRG4zeGRtNTlGdnlubGt3cFQ5M1RuMFRIN0ZTLVprdUkwNWJQR0lST1R5Y2JZcDFqLVNjRi1EeFdNSmtDdFJTa2l5czJCNlhvZVQ1bGhsQUtpS0xtaU00YWZwVTFERDJtLTc1QlZiYUs1OVlB?oc=5",
-   "date": "2026-12-10T15:53:59.000Z",
-   "firstSeen": "2026-12-13T04:24:16.390Z",
-   "summary": "",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -1568,7 +1553,7 @@
    "title": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow",
    "url": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/",
    "date": "2026-12-09T17:00:00.000Z",
-   "firstSeen": "2026-12-13T04:24:16.390Z",
+   "firstSeen": "2026-12-13T21:31:56.609Z",
    "summary": "As modern data architectures evolve, organizations often need to migrate or continuously synchronize data between Lakehouse type storage solutions. One common scenario is syncing data between a Delta Lake lakehouse and Google's Apache Iceberg-powered borderless Lakehouse . Existing solutions do not provide a scalable…",
    "topics": [
     "inference"
@@ -5095,7 +5080,7 @@
    "title": "Funding for Economic Transformation in Conflict- and Migration-Prone Regions of Ethiopia",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeDVqTGh1VXdjZGJBcG5mX3ZuNkdjdEhzZE1kZmJFRGU1SEo4d0FSa1c3YU12N0tyZXg4WFJxN2VZemY4RjdXaDBERTR4T1lGZ0hKN1A5WXg1RU91bzV1WGRnOEluU3hQMUMzdktlY2JfMndBZGxaYldzal9FUGREbFlOV3dHUy02VU56WjZzYTRoampSN0tDeFQyemVPdXE2S1J3Mzcwbl9lNzVHR2Z6RFB0VWVFR2gyRUZKS1pzY0ZNeHRqVjJ4VzVtUlpPby05T1lpcHg4YkY0d9IB3wFBVV95cUxNcWxYZVczeVNqUFpNVmZ6TmpaaHJaNnJfQjVMUm9MLTIyNlJqTUFscl9sTXAtNXM3WFRJWGZFLW1ucXdnNHpjU0djaTh5OU5YUVdPcEt2Q0EwTk4wY1JqUUp0UE1oQTRUMUdVLS1WTi1HbVBSaHdzOGNCa3UyUl9WVGZ1Z0RpX2NzMjdPN0NtcndIaTZKWXpMTHNiYmkwOC1OVXF6cHBuNWVMekNtUklSVjV5NkNNNzRnaGFnbGlneGl1LVFZcWFKdG1TOUQxenc5Mkhqc05IX1RPUnVwYU9Z?oc=5",
    "date": "2026-11-20T08:00:00.000Z",
-   "firstSeen": "2026-12-13T04:24:16.390Z",
+   "firstSeen": "2026-12-13T21:31:56.609Z",
    "summary": "",
    "topics": [
     "calls"
@@ -5295,7 +5280,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-13T04:24:16.390Z",
+   "firstSeen": "2026-12-13T21:31:56.609Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -6144,6 +6129,23 @@
    "topics": [
     "grid",
     "capacity"
+   ]
+  },
+  {
+   "id": "https://nlnet.nl/news/2026/20261103-call.html",
+   "source": "NLnet",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Apply for funding before January 3rd 2027",
+   "url": "https://nlnet.nl/news/2026/20261103-call.html",
+   "date": "2026-11-03T00:00:00.000Z",
+   "firstSeen": "2026-12-13T21:31:56.609Z",
+   "summary": "Deadline for submission: January 3 rd 2027, 12.00 (noon) CET. Submit a proposal Do you have a valuable idea in the area of digital commons and networked technology, that will contribute towards achieving a more open information society and serves as a building block for an open internet stack? Could you use financial…",
+   "topics": [
+    "grid",
+    "capacity",
+    "agents",
+    "calls"
    ]
   }
  ]
