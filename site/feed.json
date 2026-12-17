@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:50:25.538Z",
+ "updated": "2026-12-17T13:00:00.891Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -74,7 +74,7 @@
    "feed": "https://aws.amazon.com/blogs/aws/feed/",
    "ok": true,
    "items": 12,
-   "added": 5
+   "added": 4
   },
   {
    "name": "Cloudflare",
@@ -128,7 +128,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 0
+   "added": 1
   },
   {
    "name": "CNCF",
@@ -136,7 +136,7 @@
    "kind": "primary",
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "added": 0
   },
   {
@@ -163,15 +163,16 @@
    "kind": "primary",
    "feed": "https://bostondynamics.com/feed/",
    "ok": false,
-   "error": "https://bostondynamics.com/feed/ → HTTP 415"
+   "error": "https://bostondynamics.com/feed/ → no items (application/rss+xml; charset=UTF-8: <?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xm)"
   },
   {
    "name": "PJM",
    "region": "intl",
    "kind": "primary",
    "feed": "https://insidelines.pjm.com/feed/",
-   "ok": false,
-   "error": "https://insidelines.pjm.com/feed/ → no items (text/html: <html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=)"
+   "ok": true,
+   "items": 10,
+   "added": 3
   },
   {
    "name": "RMI",
@@ -188,8 +189,8 @@
    "kind": "primary",
    "feed": "https://www.nist.gov/news-events/news/rss.xml",
    "ok": true,
-   "items": 5,
-   "added": 3
+   "items": 4,
+   "added": 2
   },
   {
    "name": "Bank of England",
@@ -233,8 +234,8 @@
    "kind": "press",
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
-   "items": 10,
-   "added": 0
+   "items": 11,
+   "added": 9
   },
   {
    "name": "SemiAnalysis",
@@ -285,18 +286,18 @@
    "name": "EU calls for proposals",
    "region": "eu",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": true,
-   "items": 10,
-   "added": 0
+   "feed": "https://www.bing.com/news/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29&format=rss&setlang=en&cc=GB",
+   "ok": false,
+   "error": "https://www.bing.com/news/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29&format=rss&setlang=en&cc=GB → no items (application/xml; charset=utf-8: <?xml version=\"1.0\" encoding=\"utf-8\" ?><rss version=\"2.0\""
   },
   {
    "name": "ANR · appels à projets",
    "region": "fr",
    "kind": "primary",
    "feed": "https://anr.fr/rss/?aap",
-   "ok": false,
-   "error": "https://anr.fr/rss/?aap → timeout"
+   "ok": true,
+   "items": 20,
+   "added": 8
   },
   {
    "name": "EDF",
@@ -322,7 +323,7 @@
    "kind": "press",
    "feed": "https://www.maddyness.com/feed/",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "added": 0
   },
   {
@@ -340,7 +341,7 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 6,
+   "items": 3,
    "added": 2
   },
   {
@@ -391,10 +392,9 @@
    "name": "European earnings: constraints",
    "region": "eu",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": true,
-   "items": 6,
-   "added": 5
+   "feed": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29&format=rss&setlang=en&cc=GB",
+   "ok": false,
+   "error": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22le"
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -402,11 +402,151 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 1,
-   "added": 1
+   "items": 3,
+   "added": 3
   }
  ],
  "items": [
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/microsoft-data-centers-in-new-jersey-and-france-face-lawsuits",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Microsoft data centers in New Jersey and France face lawsuits",
+   "url": "https://www.datacenterdynamics.com/en/news/microsoft-data-centers-in-new-jersey-and-france-face-lawsuits/",
+   "date": "2026-12-17T12:40:36.000Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
+   "summary": "Complaints focus on noise and potential energy draw",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/plans-filed-for-45mw-data-center-in-chicago-illinois",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Plans filed for 45MW data center in Chicago, Illinois",
+   "url": "https://www.datacenterdynamics.com/en/news/plans-filed-for-45mw-data-center-in-chicago-illinois/",
+   "date": "2026-12-17T12:30:47.000Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
+   "summary": "Site once earmarked for development by Equinix",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026",
+   "source": "PyTorch Foundation",
+   "region": "intl",
+   "kind": "primary",
+   "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
+   "url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/",
+   "date": "2026-12-17T12:27:20.000Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
+   "summary": "PyTorch Foundation Ambassadors continue to bring communities together around the world, creating opportunities to learn, share knowledge and contribute to the open source AI ecosystem. Building on our November Community... The post PyTorch Foundation Ambassador Community Highlights December 2026 appeared first on…",
+   "topics": []
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/grid-management-firm-camus-energy-expands-partnership-with-pennsylvania-utility-ppl",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Grid management firm Camus Energy expands partnership with Pennsylvania utility PPL",
+   "url": "https://www.datacenterdynamics.com/en/news/grid-management-firm-camus-energy-expands-partnership-with-pennsylvania-utility-ppl/",
+   "date": "2026-12-17T12:20:30.000Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
+   "summary": "Will see the company deploy its FlexConnect technology across the utility’s footprint",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/bridge-dc-signs-mou-with-itochu-to-develop-data-centers-in-japan",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Bridge DC signs MoU with Itochu to develop data centers in Japan",
+   "url": "https://www.datacenterdynamics.com/en/news/bridge-dc-signs-mou-with-itochu-to-develop-data-centers-in-japan/",
+   "date": "2026-12-17T11:55:43.000Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
+   "summary": "Bridge targeting “several hundred megawatts” of capacity in the country",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/colt-dcs-data-center-in-london-reaches-ready-for-service",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Colt DCS data center in London reaches ready for service",
+   "url": "https://www.datacenterdynamics.com/en/news/colt-dcs-data-center-in-london-reaches-ready-for-service/",
+   "date": "2026-12-17T11:48:16.000Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
+   "summary": "31MW London 4 launches a year later than planned",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/beale-infrastructure-tops-out-data-center-outside-tulsa-oklahoma",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Beale Infrastructure tops out data center outside Tulsa, Oklahoma",
+   "url": "https://www.datacenterdynamics.com/en/news/beale-infrastructure-tops-out-data-center-outside-tulsa-oklahoma/",
+   "date": "2026-12-17T11:12:02.000Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
+   "summary": "Google set to lease campus",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "European data center startup Calcore secures €31m in pre-seed funding",
+   "url": "https://www.datacenterdynamics.com/en/news/european-data-center-startup-calcore-secures-31m-in-pre-seed-funding/",
+   "date": "2026-12-17T11:07:05.000Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
+   "summary": "Company targeting modular builds at energy-rich sites",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/whitepapers/ups-behavior-under-grid-disturbances",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "UPS behavior under grid disturbances",
+   "url": "https://www.datacenterdynamics.com/en/whitepapers/ups-behavior-under-grid-disturbances/",
+   "date": "2026-12-17T10:44:08.000Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
+   "summary": "Fault ride through features in Vertiv™ large power UPS",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/marketwatch/why-modern-dcim-is-the-foundation-for-ai-ready-data-centers",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sponsored: Why modern DCIM is the foundation for AI-ready data centers",
+   "url": "https://www.datacenterdynamics.com/en/marketwatch/why-modern-dcim-is-the-foundation-for-ai-ready-data-centers/",
+   "date": "2026-12-17T08:00:00.000Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
+   "summary": "As AI workloads increase power and cooling demands, data center operators need a trusted operational data foundation to unlock stranded capacity, improve efficiency, and enable intelligent automation",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2021-innovsmes-01-01",
    "source": "EU Funding & Tenders",
@@ -602,7 +742,7 @@
    "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
    "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
    "date": "2026-12-16T17:00:00.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage…",
    "topics": [
     "bottlenecks",
@@ -1093,7 +1233,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -1187,7 +1327,7 @@
    "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
    "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
    "date": "2026-12-15T17:00:00.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now mediating a growing share of…",
    "topics": [
     "inference",
@@ -1203,7 +1343,7 @@
    "title": "Optimizing token usage with semantic caching",
    "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
    "date": "2026-12-15T17:00:00.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consistent results without continuously scaling…",
    "topics": [
     "capacity",
@@ -1221,7 +1361,9 @@
    "date": "2026-12-15T16:58:59.000Z",
    "firstSeen": "2026-12-16T21:02:55.703Z",
    "summary": "ASTRID vise à soutenir des projets à caractère fortement exploratoire et innovant, pour une durée de 18 à 36 mois. Le montant maximum des aides allouées est limité à 400 k€. La nature des travaux de recherche est spécifiquement duale (retombées à la fois civiles et militaires). Un large éventail de thématiques…",
-   "topics": []
+   "topics": [
+    "agents"
+   ]
   },
   {
    "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
@@ -1231,7 +1373,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -1378,78 +1520,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
-   "url": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
-   "date": "2026-12-15T15:00:17.000Z",
-   "firstSeen": "2026-12-16T08:32:17.389Z",
-   "summary": "First 50MW phase due live 2028",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/glesys-brings-first-4mw-live-at-oulu-data-center-finland",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Glesys brings first 4MW live at Oulu data center, Finland",
-   "url": "https://www.datacenterdynamics.com/en/news/glesys-brings-first-4mw-live-at-oulu-data-center-finland/",
-   "date": "2026-12-15T14:52:20.000Z",
-   "firstSeen": "2026-12-16T08:32:17.389Z",
-   "summary": "Company brings capacity online at former Nokia site",
-   "topics": [
-    "grid",
-    "capacity"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/tokyo-tatemono-joins-capitaland-on-osaka-data-center-development",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Tokyo Tatemono joins CapitaLand on Osaka data center development",
-   "url": "https://www.datacenterdynamics.com/en/news/tokyo-tatemono-joins-capitaland-on-osaka-data-center-development/",
-   "date": "2026-12-15T14:40:43.000Z",
-   "firstSeen": "2026-12-16T08:32:17.389Z",
-   "summary": "50MW project due live in 2029",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "CoreWeave secures further $4.3 billion credit facility for GPU purchases",
-   "url": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
-   "date": "2026-12-15T14:20:37.000Z",
-   "firstSeen": "2026-12-16T08:32:17.389Z",
-   "summary": "Adds to more than $14 billion already secured this year",
-   "topics": [
-    "capacity"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
-   "url": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
-   "date": "2026-12-15T14:00:56.000Z",
-   "firstSeen": "2026-12-16T08:32:17.389Z",
-   "summary": "Capacity to be deployed at Yilan plant",
-   "topics": [
-    "grid",
-    "capacity"
-   ]
-  },
-  {
    "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber",
    "source": "Google",
    "region": "intl",
@@ -1471,7 +1541,7 @@
    "title": "From Lean to everyday QA: Formal methods for technical docs",
    "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
    "date": "2026-12-15T14:00:00.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "You've probably seen Lean in headlines about AI models solving hard math proofs, or recent research using proof assistants to verify library code. The same family of formal methods also works for everyday quality assurance on documentation. In this post, we show how you can pair a constraint solver with Gemini to catch…",
    "topics": [
     "capacity",
@@ -1482,35 +1552,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/whitepapers/tcs-piping-in-liquid-cooled-ai-data-centers",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "TCS piping in liquid-cooled AI data centers",
-   "url": "https://www.datacenterdynamics.com/en/whitepapers/tcs-piping-in-liquid-cooled-ai-data-centers/",
-   "date": "2026-12-15T13:04:05.000Z",
-   "firstSeen": "2026-12-15T13:55:41.269Z",
-   "summary": "Preventing contamination from design to mechanical hand-off",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/corevex-digital-launches-to-deploy-prefabricated-ai-data-centers-at-energized-sites",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Corevex Digital launches to deploy prefabricated AI data centers at energized sites",
-   "url": "https://www.datacenterdynamics.com/en/news/corevex-digital-launches-to-deploy-prefabricated-ai-data-centers-at-energized-sites/",
-   "date": "2026-12-15T13:00:48.000Z",
-   "firstSeen": "2026-12-15T13:55:41.269Z",
-   "summary": "Claims model will circumvent interconnection bottlenecks",
-   "topics": [
-    "bottlenecks",
-    "grid"
-   ]
-  },
-  {
    "id": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-run-governed-bigquery-forecasting-from-google-antigravity",
    "source": "Google Cloud",
    "region": "intl",
@@ -1518,40 +1559,12 @@
    "title": "How to run governed BigQuery forecasting from Google Antigravity",
    "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-run-governed-bigquery-forecasting-from-google-antigravity/",
    "date": "2026-12-15T12:58:00.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "Forecasting on warehouse data often means switching between your code editor, the BigQuery console, CSV exports, and a custom forecasting script. The shortcut, pasting a sensitive schema into an unmanaged chat, is worse because your data leaves the controls that your organization set up. This post shows how to keep…",
    "topics": [
     "inference",
     "agents",
     "calls"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Nscale and Ionic Digital briefly explored merger",
-   "url": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/",
-   "date": "2026-12-15T12:44:46.000Z",
-   "firstSeen": "2026-12-15T13:55:41.269Z",
-   "summary": "Could have been a quick route to public markets for data center firm",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/atnorth",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "atNorth to explore the use of data center waste heat for direct air capture at DEN02 data center in Denmark",
-   "url": "https://www.datacenterdynamics.com/en/news/atnorth/",
-   "date": "2026-12-15T12:32:01.000Z",
-   "firstSeen": "2026-12-15T13:55:41.269Z",
-   "summary": "Partners with the University of Southern Denmark (SDU), Søren Jensen Engineering, and Solar A/S on the initiative",
-   "topics": [
-    "grid"
    ]
   },
   {
@@ -1855,7 +1868,7 @@
    "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
    "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
    "date": "2026-12-14T17:00:00.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "Over the past year, we rebuilt two core pieces of the Dataflow streaming shuffle: how Streaming Engine backend workers deliver messages to each other over remote procedure calls (RPCs), and how they commit state. Both changes are on by default for Streaming Engine pipelines, so you don't need to change your code or…",
    "topics": [
     "bottlenecks",
@@ -1872,7 +1885,7 @@
    "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
    "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
    "date": "2026-12-14T17:00:00.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "When applications running in Google Kubernetes Engine (GKE) connect to external partner APIs, payment processors, or regulated on-premises databases, the receiving firewall almost always requires a predictable source IP address on its allowlist. Currently, Cloud NAT handles source-based egress predictability for…",
    "topics": [
     "bottlenecks",
@@ -2206,7 +2219,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -2925,7 +2938,9 @@
    "date": "2026-12-07T15:08:13.000Z",
    "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Dans ce cadre, les organismes de financement de l’EP BrainHealth ont convenu de lancer un appel transnational conjoint , cofinancé par la Commission européenne, sur les aspects éthiques, légaux et sociaux (ELSA) liés à la recherche sur la santé cérébrale. L’objectif de l’appel EPBrainHealth-ELSA est de faciliter la…",
-   "topics": []
+   "topics": [
+    "calls"
+   ]
   },
   {
    "id": "https://anr.fr/fr/detail/call/2031?no_cache=1",
@@ -2949,7 +2964,9 @@
    "date": "2026-12-07T14:48:16.000Z",
    "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Pour cet appel cofinancé par la Commission européenne, le partenariat EP BrainHealth invite les candidats à proposer des projets associant une approche holistique de la santé cérébrale et une compréhension approfondie des mécanismes biologiques. Plus précisément, les propositions devront porter sur l’amélioration de la…",
-   "topics": []
+   "topics": [
+    "calls"
+   ]
   },
   {
    "id": "https://anr.fr/fr/detail/call/2029?no_cache=1",
@@ -2987,7 +3004,9 @@
    "date": "2026-12-07T14:32:42.000Z",
    "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Le partenariat EP BrainHealth invite les candidats à proposer des projets combinant une approche holistique de la santé cérébrale et une compréhension biologique approfondie. L'objectif de cet appel est de faciliter la recherche multinationale, collaborative et interdisciplinaire en abordant des questions…",
-   "topics": []
+   "topics": [
+    "calls"
+   ]
   },
   {
    "id": "https://anr.fr/fr/detail/call/2027?no_cache=1",
@@ -5872,7 +5891,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "firstSeen": "2026-12-17T13:00:00.891Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -5919,7 +5938,8 @@
    "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Alors que la résistance aux antibiotiques serait responsable de la mort de 1.27 millions de personnes en 2019 (Murray et al., 2022) et que la résistance aux fongicides gagne du terrain, il est désormais urgent d’agir sans attendre. Sans actions de prévention efficaces, et sans nouveaux traitements ou protocoles de…",
    "topics": [
-    "grid"
+    "grid",
+    "calls"
    ]
   },
   {
@@ -6108,20 +6128,6 @@
    "summary": "PJM has developed a new process designed to cut in half the time it takes to study new power generation and transmission service for large electricity users, including data centers. The Fast Energization process reduces projected timelines from two years to one and addresses the ongoing shortfall in new generation…",
    "topics": [
     "grid"
-   ]
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026",
-   "source": "AWS",
-   "region": "intl",
-   "kind": "primary",
-   "title": "AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)",
-   "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/",
-   "date": "2026-11-16T17:55:46.000Z",
-   "firstSeen": "2026-12-17T05:50:25.538Z",
-   "summary": "A second delivery of the same message can reveal more about an application than its happy-path demo. I like tools that make those cases easier to investigate while a change is still small. Last week’s launch of AWS Emulator brings part of that work onto your own machine: developers and coding agents can exercise AWS…",
-   "topics": [
-    "agents"
    ]
   }
  ]
