@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:02:55.703Z",
+ "updated": "2026-12-17T05:50:25.538Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -20,7 +20,7 @@
    "feed": "https://www.ycombinator.com/blog/rss/",
    "ok": true,
    "items": 15,
-   "added": 12
+   "added": 11
   },
   {
    "name": "OpenAI",
@@ -29,7 +29,7 @@
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
    "items": 74,
-   "added": 53
+   "added": 56
   },
   {
    "name": "NLnet",
@@ -47,7 +47,7 @@
    "feed": "https://blog.google/rss/",
    "ok": true,
    "items": 5,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google Cloud",
@@ -56,7 +56,7 @@
    "feed": "https://cloudblog.withgoogle.com/rss/",
    "ok": true,
    "items": 20,
-   "added": 15
+   "added": 7
   },
   {
    "name": "Microsoft",
@@ -74,7 +74,7 @@
    "feed": "https://aws.amazon.com/blogs/aws/feed/",
    "ok": true,
    "items": 12,
-   "added": 4
+   "added": 5
   },
   {
    "name": "Cloudflare",
@@ -83,7 +83,7 @@
    "feed": "https://blog.cloudflare.com/rss/",
    "ok": true,
    "items": 8,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Meta",
@@ -101,7 +101,7 @@
    "feed": "https://www.apple.com/newsroom/rss-feed.rss",
    "ok": true,
    "items": 1,
-   "added": 1
+   "added": 0
   },
   {
    "name": "NVIDIA",
@@ -128,7 +128,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 1
+   "added": 0
   },
   {
    "name": "CNCF",
@@ -163,16 +163,15 @@
    "kind": "primary",
    "feed": "https://bostondynamics.com/feed/",
    "ok": false,
-   "error": "https://bostondynamics.com/feed/ → no items (application/rss+xml; charset=UTF-8: <?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xm)"
+   "error": "https://bostondynamics.com/feed/ → HTTP 415"
   },
   {
    "name": "PJM",
    "region": "intl",
    "kind": "primary",
    "feed": "https://insidelines.pjm.com/feed/",
-   "ok": true,
-   "items": 10,
-   "added": 3
+   "ok": false,
+   "error": "https://insidelines.pjm.com/feed/ → no items (text/html: <html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=)"
   },
   {
    "name": "RMI",
@@ -217,7 +216,7 @@
    "feed": "https://www.energy.gov/rss/newsroom.xml",
    "ok": true,
    "items": 7,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Utility Dive",
@@ -226,7 +225,7 @@
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
    "items": 8,
-   "added": 3
+   "added": 0
   },
   {
    "name": "DatacenterDynamics",
@@ -235,7 +234,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 10,
-   "added": 10
+   "added": 0
   },
   {
    "name": "SemiAnalysis",
@@ -252,7 +251,7 @@
    "kind": "press",
    "feed": "https://techcrunch.com/category/startups/feed/",
    "ok": true,
-   "items": 7,
+   "items": 6,
    "added": 0
   },
   {
@@ -271,7 +270,7 @@
    "feed": "https://digital-strategy.ec.europa.eu/en/rss.xml",
    "ok": true,
    "items": 10,
-   "added": 2
+   "added": 0
   },
   {
    "name": "European Central Bank",
@@ -288,17 +287,16 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 11,
-   "added": 1
+   "items": 10,
+   "added": 0
   },
   {
    "name": "ANR · appels à projets",
    "region": "fr",
    "kind": "primary",
    "feed": "https://anr.fr/rss/?aap",
-   "ok": true,
-   "items": 20,
-   "added": 13
+   "ok": false,
+   "error": "https://anr.fr/rss/?aap → timeout"
   },
   {
    "name": "EDF",
@@ -342,8 +340,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 4,
-   "added": 3
+   "items": 6,
+   "added": 2
   },
   {
    "name": "STMicroelectronics",
@@ -396,7 +394,7 @@
    "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
    "items": 6,
-   "added": 4
+   "added": 5
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -404,11 +402,25 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 2,
-   "added": 2
+   "items": 1,
+   "added": 1
   }
  ],
  "items": [
+  {
+   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2021-innovsmes-01-01",
+   "source": "EU Funding & Tenders",
+   "region": "eu",
+   "kind": "primary",
+   "title": "European Partnership on Innovative SMEs",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2021-innovsmes-01-01",
+   "date": "2026-12-17T00:00:00.000Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "summary": "Open call · deadline 2027-03-04 · HORIZON-EIE-2021-INNOVSMES-01-01",
+   "topics": [
+    "calls"
+   ]
+  },
   {
    "id": "https://insidelines.pjm.com/we-are-at-a-reliability-crossroads",
    "source": "PJM",
@@ -523,24 +535,6 @@
    ]
   },
   {
-   "id": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
-   "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
-   "date": "2026-12-16T17:00:00.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
-   "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage…",
-   "topics": [
-    "bottlenecks",
-    "capacity",
-    "inference",
-    "memory",
-    "agents"
-   ]
-  },
-  {
    "id": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow",
    "source": "Google Cloud",
    "region": "intl",
@@ -597,6 +591,24 @@
    "summary": "Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for other users, or stall a production…",
    "topics": [
     "inference",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
+   "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
+   "date": "2026-12-16T17:00:00.000Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage…",
+   "topics": [
+    "bottlenecks",
+    "capacity",
+    "inference",
+    "memory",
     "agents"
    ]
   },
@@ -897,6 +909,19 @@
    ]
   },
   {
+   "id": "https://www.cointribune.com/euroclear-et-banque-de-france-lancent-les-premiers-titres-neu-cp-tokenises",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Cointribune",
+   "title": "Euroclear et Banque de France lancent les premiers titres NEU CP tokenisés",
+   "url": "https://www.cointribune.com/euroclear-et-banque-de-france-lancent-les-premiers-titres-neu-cp-tokenises/",
+   "date": "2026-12-16T07:59:00.000Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "summary": "Tokenisation : la Banque de France et Euroclear lancent les premiers NEU CP tokenisés (300 Md€), réglés en monnaie de banque centrale.",
+   "topics": []
+  },
+  {
    "id": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
    "source": "Meta",
    "region": "intl",
@@ -1068,7 +1093,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -1162,7 +1187,7 @@
    "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
    "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
    "date": "2026-12-15T17:00:00.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
    "summary": "For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now mediating a growing share of…",
    "topics": [
     "inference",
@@ -1178,7 +1203,7 @@
    "title": "Optimizing token usage with semantic caching",
    "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
    "date": "2026-12-15T17:00:00.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
    "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consistent results without continuously scaling…",
    "topics": [
     "capacity",
@@ -1196,9 +1221,7 @@
    "date": "2026-12-15T16:58:59.000Z",
    "firstSeen": "2026-12-16T21:02:55.703Z",
    "summary": "ASTRID vise à soutenir des projets à caractère fortement exploratoire et innovant, pour une durée de 18 à 36 mois. Le montant maximum des aides allouées est limité à 400 k€. La nature des travaux de recherche est spécifiquement duale (retombées à la fois civiles et militaires). Un large éventail de thématiques…",
-   "topics": [
-    "agents"
-   ]
+   "topics": []
   },
   {
    "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
@@ -1208,7 +1231,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -1448,7 +1471,7 @@
    "title": "From Lean to everyday QA: Formal methods for technical docs",
    "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
    "date": "2026-12-15T14:00:00.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
    "summary": "You've probably seen Lean in headlines about AI models solving hard math proofs, or recent research using proof assistants to verify library code. The same family of formal methods also works for everyday quality assurance on documentation. In this post, we show how you can pair a constraint solver with Gemini to catch…",
    "topics": [
     "capacity",
@@ -1495,7 +1518,7 @@
    "title": "How to run governed BigQuery forecasting from Google Antigravity",
    "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-run-governed-bigquery-forecasting-from-google-antigravity/",
    "date": "2026-12-15T12:58:00.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
    "summary": "Forecasting on warehouse data often means switching between your code editor, the BigQuery console, CSV exports, and a custom forecasting script. The shortcut, pasting a sensitive schema into an unmanaged chat, is worse because your data leaves the controls that your organization set up. This post shows how to keep…",
    "topics": [
     "inference",
@@ -1564,7 +1587,7 @@
    "source": "EU calls for proposals",
    "region": "eu",
    "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
+   "publisher": "fundsforNGOs",
    "title": "80+ Must-See High-Impact Grants for Social and Environmental Change – Apply before the Year ends!",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeFg3ZFNuUi10bkRpZlhCdENXaWdkZXZqWHN4cTgxMjNtaVNYWldqWEk5Vi1vMnc3OEhtRUNZclR1TUh2cy1ncHBhamNnZVdhLVV3UUhJQ0NUMU8zSFZWNTJ0bi14WnhNcEFNWERmbnc2ZXlHVVRzXzlma0dDZ3pDZklvZVRlSmRiTkdMNnBDVWdBc21NNEhrS3dhcERZZVRDQWdHQktVWlNaVk9sRDNBOFdvaUVRZUlzZ3JDSF9Uek5iMzZkbkJFb01zM2LSAdIBQVVfeXFMTXczSXgtVXRKdGg0bHA0bHh0MkN6TE5FRHJXMjNkUUtyVk1kV19LOEVlOUFCRVdYaFJFbGNFQUpGYkJrTkFBMmxZRl9DVXV5RC1hZXVoMFRvQjQyMXhLNUZUTFc3UHkxRTdPS2M4V2d6enpkZkFHYkJ0QnoyYk1xb1R0bW1oNHo4bVE2TmVxejR2bGZrS0lQd2tPT25sMU93bU1Ob0JON1hVdXNKT1RqU2Z2ZVU2TGUyeENPeUFtT2YwQ0dVQ21mRnNqNTlwZE9VNW5R?oc=5",
    "date": "2026-12-15T11:01:10.000Z",
@@ -1626,21 +1649,6 @@
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOU4tZGdDaGRhamZNcFMxOUduZlBXRU4tUllUbE9ZcFh0RU93cVl3bXFVLUwtS2FmQWo2LXJNU0txR1BhTWtuVmJuYWtCVTBmaG5WU1dJR3JVNVNyZVhST2w0eXl0NnNKYWY5YmdQRzQ1S3kyQXJ0S3J5dDE5OFQ4RVJjV2tabFJ3bk9UMG9jU1V1NWFIUFd6TzFFaHFuSjU3bDVNalVMOVBhNzFHMXNFVVBLWdIBuAFBVV95cUxPeXBSc3ZuRjNmYlF1V3JmOC1OazNyTm16VDNlTGo3dHVXaGZ5QmZPZG5YY3A3ZnRTQ2ZTY2JVeHFJckR1dC15bXpaR05DVndGOElCeTI5QTJlN2lkbkVBblhXV05HeXE2T3laNGhtbGJWZmk5SnpIWnNSR1VCZTV6N3pmcENTeXdvWTFBZUtEOWFYMVRvbTF2cmdpRzNoQ2plczhTaVJNSElNQ3RYSUQ5cVBvNzNKOUpp?oc=5",
    "date": "2026-12-15T04:59:43.000Z",
    "firstSeen": "2026-12-15T13:55:41.269Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN1ZBYl9seE1PbU13ajNqTFZNQ2pTeVk3MlUtUE03bXBEQzY1NnBJWkFqNFFvMVpWZWk1YVc5cC1Ib1UtdWRheHVESXVOUDF3OS14NG1sU2otQUxtUlpDdTIxZW96ZGc4eTVBR2Q1dkxzMG0tMVZhRXB0NWsxejYzVldZdWRtYW9xRzVaQ1BmbGVNd1k3VHNLN191cFlrY0FSVE9wd3AzcGNHRmIyY210OHQyUWdMRFNmTnRrcWFGVlBxUzlUQ1pzMkFhUXJMR3FrcEY5TGZxXzNaMXMwTzRhTTdn0gHnAUFVX3lxTE11d3JxaGdsZUdQWElHeWh6TVNEa2tTdFhWZkFBbGNETVQ3ekxrTjRKSk5HWTJnVXpiY2NpSlcwLWpST2doVHBGSFpOejZZRUZHLTlZTFUtTHh5NmhzNi1aRG5DcjlVR2Qtb0pZY3pSUFctQnIzTE13aTFaUjNzUndqMjc4cC1lVU5DeDdoZ09IQl9Eb09JRm1XVzNuMmhXdFVQQ3A2eXRXc3doU19LMGNCVjhxWU1BNnpwbkhPQ3lUWTdvOTBNWmlmZkJFcGhmZXAwNVM5eVJFQU1Qck1BQmotRFZRSGtFMA?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
-   "title": "NOFO: Pillar IV Upgrading the EU’s Independent Knowledge on China’s Science, Technology and Innovation System",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN1ZBYl9seE1PbU13ajNqTFZNQ2pTeVk3MlUtUE03bXBEQzY1NnBJWkFqNFFvMVpWZWk1YVc5cC1Ib1UtdWRheHVESXVOUDF3OS14NG1sU2otQUxtUlpDdTIxZW96ZGc4eTVBR2Q1dkxzMG0tMVZhRXB0NWsxejYzVldZdWRtYW9xRzVaQ1BmbGVNd1k3VHNLN191cFlrY0FSVE9wd3AzcGNHRmIyY210OHQyUWdMRFNmTnRrcWFGVlBxUzlUQ1pzMkFhUXJMR3FrcEY5TGZxXzNaMXMwTzRhTTdn0gHnAUFVX3lxTE11d3JxaGdsZUdQWElHeWh6TVNEa2tTdFhWZkFBbGNETVQ3ekxrTjRKSk5HWTJnVXpiY2NpSlcwLWpST2doVHBGSFpOejZZRUZHLTlZTFUtTHh5NmhzNi1aRG5DcjlVR2Qtb0pZY3pSUFctQnIzTE13aTFaUjNzUndqMjc4cC1lVU5DeDdoZ09IQl9Eb09JRm1XVzNuMmhXdFVQQ3A2eXRXc3doU19LMGNCVjhxWU1BNnpwbkhPQ3lUWTdvOTBNWmlmZkJFcGhmZXAwNVM5eVJFQU1Qck1BQmotRFZRSGtFMA?oc=5",
-   "date": "2026-12-15T04:44:39.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
    "summary": "",
    "topics": [
     "calls"
@@ -1847,7 +1855,7 @@
    "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
    "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
    "date": "2026-12-14T17:00:00.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
    "summary": "Over the past year, we rebuilt two core pieces of the Dataflow streaming shuffle: how Streaming Engine backend workers deliver messages to each other over remote procedure calls (RPCs), and how they commit state. Both changes are on by default for Streaming Engine pipelines, so you don't need to change your code or…",
    "topics": [
     "bottlenecks",
@@ -1864,7 +1872,7 @@
    "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
    "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
    "date": "2026-12-14T17:00:00.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
    "summary": "When applications running in Google Kubernetes Engine (GKE) connect to external partner APIs, payment processors, or regulated on-premises databases, the receiving firewall almost always requires a predictable source IP address on its allowlist. Currently, Cloud NAT handles source-based egress predictability for…",
    "topics": [
     "bottlenecks",
@@ -2198,7 +2206,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -2917,9 +2925,7 @@
    "date": "2026-12-07T15:08:13.000Z",
    "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Dans ce cadre, les organismes de financement de l’EP BrainHealth ont convenu de lancer un appel transnational conjoint , cofinancé par la Commission européenne, sur les aspects éthiques, légaux et sociaux (ELSA) liés à la recherche sur la santé cérébrale. L’objectif de l’appel EPBrainHealth-ELSA est de faciliter la…",
-   "topics": [
-    "calls"
-   ]
+   "topics": []
   },
   {
    "id": "https://anr.fr/fr/detail/call/2031?no_cache=1",
@@ -2943,9 +2949,7 @@
    "date": "2026-12-07T14:48:16.000Z",
    "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Pour cet appel cofinancé par la Commission européenne, le partenariat EP BrainHealth invite les candidats à proposer des projets associant une approche holistique de la santé cérébrale et une compréhension approfondie des mécanismes biologiques. Plus précisément, les propositions devront porter sur l’amélioration de la…",
-   "topics": [
-    "calls"
-   ]
+   "topics": []
   },
   {
    "id": "https://anr.fr/fr/detail/call/2029?no_cache=1",
@@ -2983,9 +2987,7 @@
    "date": "2026-12-07T14:32:42.000Z",
    "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Le partenariat EP BrainHealth invite les candidats à proposer des projets combinant une approche holistique de la santé cérébrale et une compréhension biologique approfondie. L'objectif de cet appel est de faciliter la recherche multinationale, collaborative et interdisciplinaire en abordant des questions…",
-   "topics": [
-    "calls"
-   ]
+   "topics": []
   },
   {
    "id": "https://anr.fr/fr/detail/call/2027?no_cache=1",
@@ -3293,19 +3295,6 @@
    "publisher": "Devizu.news",
    "title": "Défaillances d'entreprises : 4.388 nouveaux défauts sur douze mois dans l'industrie à fin octobre 2026",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tOGV1LW5lTVJOVGVLblZ2d05jVXJLVjhxWVZyLXJOeVpiSUZvNDFQTXk5VGtWNGt5WHliVHV3VzgzNERrMXVDaFR4VlBsRzZDaWZhTElFeHJFRlp0RlRibk56bG9oN2o5?oc=5",
-   "date": "2026-12-04T15:29:00.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UdzlOX3dPMHJVRmVDaWotb05mWlUwa3RlR0NyWmF4U0cyb2NBcEN4Rzkwbm0ycS0tQkE3RDRWcF9CUk5vMDBzM3ZhQzJMd21vTWprb0VXdGlFNE1ZVG1iczBuTkZrbTFBUHd5NE44bkd1MndFRFZNOFZrR1Y?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Devizu.news",
-   "title": "Défaillances d'entreprises : 9.995 nouveaux défauts sur douze mois dans l'hébergement et la restauration à fin octobre 2026",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UdzlOX3dPMHJVRmVDaWotb05mWlUwa3RlR0NyWmF4U0cyb2NBcEN4Rzkwbm0ycS0tQkE3RDRWcF9CUk5vMDBzM3ZhQzJMd21vTWprb0VXdGlFNE1ZVG1iczBuTkZrbTFBUHd5NE44bkd1MndFRFZNOFZrR1Y?oc=5",
    "date": "2026-12-04T15:29:00.000Z",
    "firstSeen": "2026-12-05T07:43:34.402Z",
    "summary": "",
@@ -4778,20 +4767,6 @@
    ]
   },
   {
-   "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-2-ria",
-   "source": "EU Funding & Tenders",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Quantum Chips: Enabling Technologies",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-chips-2026-quantum-2-ria",
-   "date": "2026-12-01T00:00:00.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "Open call · deadline 2027-03-31 · HORIZON-JU-CHIPS-2026-QUANTUM-2-RIA",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno",
    "source": "CNCF",
    "region": "intl",
@@ -5897,7 +5872,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -5944,8 +5919,7 @@
    "firstSeen": "2026-12-08T18:21:50.988Z",
    "summary": "Alors que la résistance aux antibiotiques serait responsable de la mort de 1.27 millions de personnes en 2019 (Murray et al., 2022) et que la résistance aux fongicides gagne du terrain, il est désormais urgent d’agir sans attendre. Sans actions de prévention efficaces, et sans nouveaux traitements ou protocoles de…",
    "topics": [
-    "grid",
-    "calls"
+    "grid"
    ]
   },
   {
@@ -6134,6 +6108,20 @@
    "summary": "PJM has developed a new process designed to cut in half the time it takes to study new power generation and transmission service for large electricity users, including data centers. The Fast Energization process reduces projected timelines from two years to one and addresses the ongoing shortfall in new generation…",
    "topics": [
     "grid"
+   ]
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026",
+   "source": "AWS",
+   "region": "intl",
+   "kind": "primary",
+   "title": "AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)",
+   "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/",
+   "date": "2026-11-16T17:55:46.000Z",
+   "firstSeen": "2026-12-17T05:50:25.538Z",
+   "summary": "A second delivery of the same message can reveal more about an application than its happy-path demo. I like tools that make those cases easier to investigate while a change is still small. Last week’s launch of AWS Emulator brings part of that work onto your own machine: developers and coding agents can exercise AWS…",
+   "topics": [
+    "agents"
    ]
   }
  ]
