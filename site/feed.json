@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:20:02.943Z",
+ "updated": "2026-12-18T12:42:43.456Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -56,7 +56,7 @@
    "feed": "https://cloudblog.withgoogle.com/rss/",
    "ok": true,
    "items": 20,
-   "added": 6
+   "added": 5
   },
   {
    "name": "Microsoft",
@@ -137,7 +137,7 @@
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
    "items": 6,
-   "added": 0
+   "added": 1
   },
   {
    "name": "MLCommons",
@@ -198,8 +198,8 @@
    "kind": "primary",
    "feed": "https://www.bankofengland.co.uk/rss/news",
    "ok": true,
-   "items": 2,
-   "added": 0
+   "items": 3,
+   "added": 1
   },
   {
    "name": "TrendForce",
@@ -235,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 13,
-   "added": 0
+   "added": 6
   },
   {
    "name": "SemiAnalysis",
@@ -261,8 +261,8 @@
    "kind": "primary",
    "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
    "ok": true,
-   "items": 30,
-   "added": 5
+   "items": 29,
+   "added": 4
   },
   {
    "name": "Commission · Digital strategy",
@@ -288,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 12,
-   "added": 2
+   "items": 13,
+   "added": 1
   },
   {
    "name": "ANR · appels à projets",
@@ -314,8 +314,9 @@
    "region": "fr",
    "kind": "primary",
    "feed": "https://lafrenchtech.gouv.fr/fr/feed/",
-   "ok": false,
-   "error": "https://lafrenchtech.gouv.fr/fr/feed/ → timeout; https://lafrenchtech.gouv.fr/feed/ → timeout"
+   "ok": true,
+   "items": 1,
+   "added": 1
   },
   {
    "name": "Maddyness",
@@ -341,8 +342,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 7,
-   "added": 3
+   "items": 8,
+   "added": 8
   },
   {
    "name": "STMicroelectronics",
@@ -383,7 +384,7 @@
    "name": "Résultats : goulots signalés",
    "region": "fr",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%28r%C3%A9sultats%20OR%20%22chiffre%20d%27affaires%22%20OR%20trimestre%29%20%28p%C3%A9nurie%20OR%20%22goulot%20d%27%C3%A9tranglement%22%20OR%20%22contraintes%20d%27approvisionnement%22%20OR%20%22capacit%C3%A9s%20de%20production%22%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
+   "feed": "https://www.bing.com/news/search?q=%28r%C3%A9sultats%20OR%20%22chiffre%20d%27affaires%22%20OR%20trimestre%29%20%28p%C3%A9nurie%20OR%20%22goulot%20d%27%C3%A9tranglement%22%20OR%20%22contraintes%20d%27approvisionnement%22%20OR%20%22capacit%C3%A9s%20de%20production%22%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
    "items": 0,
    "added": 0
@@ -403,11 +404,162 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 1,
-   "added": 1
+   "items": 0,
+   "added": 0
   }
  ],
  "items": [
+  {
+   "id": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update",
+   "source": "CNCF",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Istio PQC Update",
+   "url": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
+   "date": "2026-12-18T12:30:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA...",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure",
+   "url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/",
+   "date": "2026-12-18T12:27:27.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "Will pair GRC's single-phase immersion cooling technology with Anax's turboexpanders",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/swedish-firm-signs-deal-to-build-three-300mw-data-centers-in-oman",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Swedish firm signs deal to build three 300MW data centers in Oman",
+   "url": "https://www.datacenterdynamics.com/en/news/swedish-firm-signs-deal-to-build-three-300mw-data-centers-in-oman/",
+   "date": "2026-12-18T12:25:43.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "The announcement didn’t include details about the location and financing",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
+   "url": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/",
+   "date": "2026-12-18T12:21:48.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "Part of the Group's broader Saemangeum AI Valley initiative",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Nautilus sells floating barge data center in California",
+   "url": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california/",
+   "date": "2026-12-18T12:18:32.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "Company sells its proof-of-concept facility for $25 million",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/sangrix-enters-into-363m-in-securities-purchase-agreements-to-fund-ai-pivot",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sangrix enters into $36.3m in securities purchase agreements to fund AI pivot",
+   "url": "https://www.datacenterdynamics.com/en/news/sangrix-enters-into-363m-in-securities-purchase-agreements-to-fund-ai-pivot/",
+   "date": "2026-12-18T10:33:08.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "Former cryptominer says proceeds will be used to purchase GPUs",
+   "topics": [
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Morgan Stanley to invest up to $600m in AI data center developer Colovore",
+   "url": "https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore/",
+   "date": "2026-12-18T10:31:09.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "Preferred equity commitment to be drawn in stages for US expansion",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+   "source": "Bank of England",
+   "region": "intl",
+   "kind": "primary",
+   "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+   "date": "2026-12-18T10:00:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and the Society of Lloyd’s (Lloyd’s) have agreed to take forward a new approach for senior management function appointments at Lloyd’s managing agents, following the successful completion of a pilot.",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.leparisien.fr/economie/sous-nos-pieds-des-tonnes-dor-quand-la-banque-de-france-a-protege-lor-de-la-lituanie-18-12-2026-2BRJQ4EFBBAGZBL7CRQV6IHZKI.php",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Parisien",
+   "title": "« Sous nos pieds, des tonnes d’or » : quand la Banque de France a protégé l’or… de la Lituanie",
+   "url": "https://www.leparisien.fr/economie/sous-nos-pieds-des-tonnes-dor-quand-la-banque-de-france-a-protege-lor-de-la-lituanie-18-12-2026-2BRJQ4EFBBAGZBL7CRQV6IHZKI.php",
+   "date": "2026-12-18T03:48:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "Sous Paris… se cache de l’or. L’immense Souterraine, sous la Banque de France, abrite notamment les réserves de pays étrangers. Parmi elles, ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.lerevenu.com/actualite-economique/france/croissance-la-banque-de-france-revoit-encore-ses-previsions-a-la-baisse",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Revenu",
+   "title": "Croissance : la Banque de France revoit encore ses prévisions à la baisse",
+   "url": "https://www.lerevenu.com/actualite-economique/france/croissance-la-banque-de-france-revoit-encore-ses-previsions-a-la-baisse/",
+   "date": "2026-12-18T01:38:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "La Banque de France abaisse ses prévisions de croissance pour 2026 et 2027, sur fond de tensions énergétiques et d'incertitudes économiques.",
+   "topics": []
+  },
+  {
+   "id": "https://www.lesechos.fr/economie-france/conjoncture/plus-dinflation-moins-de-croissance-le-nouveau-cocktail-economique-qui-attend-la-france-2268608",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Les Echos",
+   "title": "Plus d'inflation, moins de croissance : pour la Banque de France, le retour du déficit à 5 % en 2027 est « atteignable » mais sous conditions",
+   "url": "https://www.lesechos.fr/economie-france/conjoncture/plus-dinflation-moins-de-croissance-le-nouveau-cocktail-economique-qui-attend-la-france-2268608",
+   "date": "2026-12-18T01:10:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "L'activité économique progresserait de 0,5 % l'an prochain, selon la Banque de France qui a relevé de 1 point sa prévision d'inflation.",
+   "topics": []
+  },
   {
    "id": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler",
    "source": "Google Cloud",
@@ -416,12 +568,77 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
     "agents"
    ]
+  },
+  {
+   "id": "https://www.abcbourse.com/marches/croissance-inflation-deficit-la-banque-de-france-assombrit-les-perspectives_707873",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "ABC Bourse",
+   "title": "Croissance, inflation, déficit : la Banque de France assombrit les perspectives pour 2027",
+   "url": "https://www.abcbourse.com/marches/croissance-inflation-deficit-la-banque-de-france-assombrit-les-perspectives_707873",
+   "date": "2026-12-18T00:34:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "La Banque de France a revu à la baisse ses prévisions de croissance pour l'économie française. L'institution ne table plus que sur une progression du ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.moneyvox.fr/banque/actualites/111787/deficit-croissance-les-sombes-previsions-de-la-banque-de-france-pour-2027",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "MoneyVox",
+   "title": "Déficit, croissance... Les sombes prévisions de La Banque de France pour 2027",
+   "url": "https://www.moneyvox.fr/banque/actualites/111787/deficit-croissance-les-sombes-previsions-de-la-banque-de-france-pour-2027",
+   "date": "2026-12-18T00:16:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "La Banque de France a annoncé vendredi abaisser sa prévision de croissance pour 2027, à un « modeste » 0,5 %, notamment en raison d'une inflation qui devrait rester élevée, et estime que le déficit pu ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.leparisien.fr/economie/budget-la-banque-de-france-estime-le-deficit-public-a-54-du-pib-en-2027-et-abaisse-sa-prevision-de-croissance-a-05-18-12-2026-2CUQJZVLGFGQ5C3J2IOB3RILXU.php",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Parisien",
+   "title": "Budget : la Banque de France estime le déficit public à 5,4 % du PIB en 2027, et abaisse sa prévision de croissance à 0,5 %",
+   "url": "https://www.leparisien.fr/economie/budget-la-banque-de-france-estime-le-deficit-public-a-54-du-pib-en-2027-et-abaisse-sa-prevision-de-croissance-a-05-18-12-2026-2CUQJZVLGFGQ5C3J2IOB3RILXU.php",
+   "date": "2026-12-17T23:19:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "« Après l’amélioration observée en 2025, le déficit public se dégraderait à 5,5 % du PIB en 2026 », estime même la Banque de France ce vendr ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-banque-de-france-ne-croit-pas-aux-5-du-gouvernement-et-table-sur-un-deficit-public-de-5-4-en-2027_AD-202612180214.html",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "BFMTV",
+   "title": "La Banque de France doute des 5% prévus par le gouvernement et table plutôt sur un déficit public de 5,4% en 2027",
+   "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/la-banque-de-france-ne-croit-pas-aux-5-du-gouvernement-et-table-sur-un-deficit-public-de-5-4-en-2027_AD-202612180214.html",
+   "date": "2026-12-17T23:14:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "\"Après l'amélioration observée en 2025, le déficit public se dégraderait à 5,5% du PIB en 2026, sous l'effet de la hausse de la charge d'intérêts et de la dégradation de la conjoncture et ne se ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.lefigaro.fr/conjoncture/la-banque-de-france-revise-sa-prevision-de-croissance-2027-fortement-a-la-baisse-20261218",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Figaro",
+   "title": "La Banque de France révise à la baisse sa prévision de croissance pour 2027 et estime que le déficit dérapera encore",
+   "url": "https://www.lefigaro.fr/conjoncture/la-banque-de-france-revise-sa-prevision-de-croissance-2027-fortement-a-la-baisse-20261218",
+   "date": "2026-12-17T23:00:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "L’institution s’attend à « un coup d’arrêt en 2026, à 0,2 % », et à une croissance « modeste en 2027, autour de 0,5 %. » ...",
+   "topics": []
   },
   {
    "id": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
@@ -551,7 +768,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -904,7 +1121,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -913,6 +1130,21 @@
     "inference",
     "memory",
     "agents",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.midilibre.fr/2026/12/17/exposer-a-lespace-saint-ravy-en-2027-2028-dates-criteres-et-conditions-de-lappel-a-projets-a-montpellier-13708549.php",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Midi Libre",
+   "title": "Exposer à l’espace Saint-Ravy en 2027-2028 : dates, critères et conditions de l’appel à projets à Montpellier",
+   "url": "https://www.midilibre.fr/2026/12/17/exposer-a-lespace-saint-ravy-en-2027-2028-dates-criteres-et-conditions-de-lappel-a-projets-a-montpellier-13708549.php",
+   "date": "2026-12-17T07:42:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "Du 11 janvier au 12 février 2027, la ville de Montpellier invite les jeunes artistes locaux à postuler pour exposer à l’espace Saint-Ravy. Sept projets seront retenus pour une exposition de quatre sem ...",
+   "topics": [
     "calls"
    ]
   },
@@ -1032,21 +1264,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
-   "url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
-   "date": "2026-12-16T17:40:26.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
-   "summary": "Round led by Prelude Ventures will fund deployment of capacity",
-   "topics": [
-    "capacity",
-    "memory"
-   ]
-  },
-  {
    "id": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies",
    "source": "Y Combinator",
    "region": "intl",
@@ -1057,20 +1274,6 @@
    "firstSeen": "2026-12-16T21:02:55.703Z",
    "summary": "Today we're excited to share the 2026 YC Top Companies list. The list includes the 100 most valuable private YC companies as of November 1, 2026.",
    "topics": []
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
-   "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
-   "date": "2026-12-16T17:20:40.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
-   "summary": "Will be the sole tenant of IC3 SuperWest",
-   "topics": [
-    "grid"
-   ]
   },
   {
    "id": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui",
@@ -1140,7 +1343,7 @@
    "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
    "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
    "date": "2026-12-16T17:00:00.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage…",
    "topics": [
     "bottlenecks",
@@ -1148,34 +1351,6 @@
     "inference",
     "memory",
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/uks-norfolk-and-norwich-nhs-trust-requests-to-keep-data-center-on-site",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "UK's Norfolk and Norwich NHS Trust requests to keep data center on-site",
-   "url": "https://www.datacenterdynamics.com/en/news/uks-norfolk-and-norwich-nhs-trust-requests-to-keep-data-center-on-site/",
-   "date": "2026-12-16T16:24:32.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
-   "summary": "Norfolk and Norwich University Hospital NHS Foundation Trust wants to remain on-prem",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "STMicrolectronics acquires laser tech from Almae Technologies to support multibillion-dollar optical interconnect supply deal with AWS",
-   "url": "https://www.datacenterdynamics.com/en/news/stmicrolectronics-acquires-laser-tech-from-almae-technologies-to-support-multibillion-dollar-optical-interconnect-supply-deal-with-aws/",
-   "date": "2026-12-16T16:22:57.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
-   "summary": "European chipmaker has also unveiled cloud optical interconnect platform ST Lumiere",
-   "topics": [
-    "grid"
    ]
   },
   {
@@ -1193,20 +1368,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/whitepapers/sustainable-procurement-for-resilient-low-carbon-data-centers",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Sustainable procurement for resilient, low-carbon data centers",
-   "url": "https://www.datacenterdynamics.com/en/whitepapers/sustainable-procurement-for-resilient-low-carbon-data-centers/",
-   "date": "2026-12-16T16:16:38.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
-   "summary": "How lifecycle-driven purchasing strengthens resilience, lowers emissions, and reduces total cost of ownership",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040",
    "source": "Utility Dive",
    "region": "intl",
@@ -1216,20 +1377,6 @@
    "date": "2026-12-16T16:14:20.000Z",
    "firstSeen": "2026-12-16T21:02:55.703Z",
    "summary": "&ldquo;It&#39;s a way to ensure that data centers don&#39;t shift any of their costs, including fuel costs, to existing customers,&rdquo; said Tom Krause, public information officer for the Georgia Public Service Commission.",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/nebius-taps-neos-networks-for-multi-terabit-connectivity-to-support-uk-ai-expansion",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Nebius taps Neos Networks for multi-terabit connectivity to support UK AI expansion",
-   "url": "https://www.datacenterdynamics.com/en/news/nebius-taps-neos-networks-for-multi-terabit-connectivity-to-support-uk-ai-expansion/",
-   "date": "2026-12-16T16:13:26.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
-   "summary": "Will support Nebius' deployment at Vantage Data Centers’ Newport campus in South Wales",
    "topics": [
     "grid"
    ]
@@ -1618,7 +1765,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -1651,6 +1798,8 @@
    "firstSeen": "2026-12-16T08:32:17.389Z",
    "summary": "BigQuery allows LLMs to query massive spatial datasets with ease. And with Google Maps Platform Geospatial Analytics datasets, you can unlock the full value of geospatial insights that involve workflows that go beyond generating a single SQL query. Geospatial Analytics brings three datasets into BigQuery — Places…",
    "topics": [
+    "bottlenecks",
+    "grid",
     "agents"
    ]
   },
@@ -1665,7 +1814,10 @@
    "firstSeen": "2026-12-16T08:32:17.389Z",
    "summary": "Snap aims to help people discover relevant content and connect with friends on Snapchat. This case study focuses on improving the computational efficiency of a video recommendation model used in the recommendation workflow. Generative retrieval is one component of the video recommendation workflow, generating…",
    "topics": [
-    "capacity"
+    "bottlenecks",
+    "capacity",
+    "inference",
+    "agents"
    ]
   },
   {
@@ -1679,8 +1831,6 @@
    "firstSeen": "2026-12-16T08:32:17.389Z",
    "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can steer outbound traffic by destination…",
    "topics": [
-    "bottlenecks",
-    "grid",
     "capacity",
     "agents"
    ]
@@ -1693,28 +1843,12 @@
    "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
    "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
    "date": "2026-12-15T17:00:00.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now mediating a growing share of…",
    "topics": [
     "inference",
     "memory",
     "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Optimizing token usage with semantic caching",
-   "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
-   "date": "2026-12-15T17:00:00.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
-   "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consistent results without continuously scaling…",
-   "topics": [
-    "capacity",
-    "inference",
-    "memory"
    ]
   },
   {
@@ -1739,7 +1873,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -2046,6 +2180,21 @@
    "date": "2026-12-15T00:00:00.000Z",
    "firstSeen": "2026-12-15T13:55:41.269Z",
    "summary": "Open call · deadline 2027-04-14 · HORIZON-CL5-2027-03-D5-03",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.ladepeche.fr/2026/12/15/le-village-de-razengues-lance-un-appel-a-projets-pour-animer-le-coeur-du-village-13703792.php",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "La Dépêche",
+   "title": "Le village de Razengues lance un appel à projets pour animer le cœur du village",
+   "url": "https://www.ladepeche.fr/2026/12/15/le-village-de-razengues-lance-un-appel-a-projets-pour-animer-le-coeur-du-village-13703792.php",
+   "date": "2026-12-14T21:39:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "La municipalité de Razengues travaille pour redonner vie au cœur du village et réunir les habitants des environs. Elle appelle tous les porteurs de projets, professionnels, producteurs, artisans et as ...",
    "topics": [
     "calls"
    ]
@@ -2428,7 +2577,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -3312,56 +3461,19 @@
    "topics": []
   },
   {
-   "id": "https://www.sudouest.fr/politique/le-probleme-tient-a-l-incertitude-politique-le-gouverneur-de-la-banque-de-france-appelle-a-adopter-un-budget-qui-reduise-le-deficit-31819754.php",
-   "source": "Banque de France",
+   "id": "https://www.touleco.fr/France-2030-Un-noiuvel-appel-a-projets-pour-les-PME-et-ETI,54632",
+   "source": "Appels à projets",
    "region": "fr",
    "kind": "search",
-   "publisher": "Sud Ouest",
-   "title": "« Le problème tient à l’incertitude politique » : le gouverneur de la Banque de France appelle à adopter « un budget qui réduise le déficit »",
-   "url": "https://www.sudouest.fr/politique/le-probleme-tient-a-l-incertitude-politique-le-gouverneur-de-la-banque-de-france-appelle-a-adopter-un-budget-qui-reduise-le-deficit-31819754.php",
-   "date": "2026-12-06T23:27:00.000Z",
-   "firstSeen": "2026-12-07T08:05:54.202Z",
-   "summary": "Emmanuel Moulin estime que la France « ne traverse pas une crise financière » et que la solution à son problème est « entre les mains » du Parlement ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.bfmtv.com/economie/bce-une-hausse-des-taux-probablement-necessaire-en-decembre-estime-le-gouverneur-de-la-banque-de-france_AD-202612070069.html",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "BFMTV",
-   "title": "BCE: une hausse des taux \"probablement nécessaire\" en décembre, estime le gouverneur de la Banque de France",
-   "url": "https://www.bfmtv.com/economie/bce-une-hausse-des-taux-probablement-necessaire-en-decembre-estime-le-gouverneur-de-la-banque-de-france_AD-202612070069.html",
-   "date": "2026-12-06T21:22:00.000Z",
-   "firstSeen": "2026-12-07T08:05:54.202Z",
-   "summary": "Face à une inflation qui atteint 3,7% en zone euro, Emmanuel Moulin, gouverneur de la Banque de France, estime qu'un nouveau relèvement des taux directeurs sera probablement nécessaire en décembre, ap ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.cnews.fr/france/2026-12-06/budget-le-gouverneur-de-la-banque-de-france-appelle-les-parlementaires-reduire-le",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "CNEWS",
-   "title": "Budget : le gouverneur de la Banque de France appelle les parlementaires à réduire le déficit",
-   "url": "https://www.cnews.fr/france/2026-12-06/budget-le-gouverneur-de-la-banque-de-france-appelle-les-parlementaires-reduire-le",
-   "date": "2026-12-06T15:01:00.000Z",
-   "firstSeen": "2026-12-07T08:05:54.202Z",
-   "summary": "Alors que les discussions budgétaires entrent dans leur dernière ligne droite, le gouverneur de la Banque de France, Emmanuel Moulin, appelle les parlementaires à ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.lefigaro.fr/flash-eco/le-gouverneur-de-la-banque-de-france-appelle-a-adopter-un-budget-qui-reduise-le-deficit-20261206",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Figaro",
-   "title": "Le gouverneur de la Banque de France appelle à adopter «un budget qui réduise le déficit»",
-   "url": "https://www.lefigaro.fr/flash-eco/le-gouverneur-de-la-banque-de-france-appelle-a-adopter-un-budget-qui-reduise-le-deficit-20261206",
-   "date": "2026-12-06T13:06:00.000Z",
-   "firstSeen": "2026-12-07T08:05:54.202Z",
-   "summary": "Selon Emmanuel Moulin, «le problème de la France tient à l’incertitude politique et aux difficultés budgétaires». Il avait déjà déclaré en octobre que «les parlementaires et l’exécutif doivent prendre ...",
-   "topics": []
+   "publisher": "ToulÉco",
+   "title": "France 2030. Un nouvel appel à projets pour les PME et ETI industrielles",
+   "url": "https://www.touleco.fr/France-2030-Un-noiuvel-appel-a-projets-pour-les-PME-et-ETI,54632",
+   "date": "2026-12-06T16:00:00.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "Dans le cadre du plan d'investissement France 2030, l'État et le Conseil régional lancent un nouvel appels à projets pour accélérer la modernisation des PME et ETI industrielles. Il est doté ...",
+   "topics": [
+    "calls"
+   ]
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jQUJ2UTVJNU5sQy1QNUxtVy1YVWdKMS10Qno1Q3B4YnA0X2U4M3hQRUY2RzItTTgyVWd5VXRwblFOUnJHaWRoNjlZOEh1dnRCelhfeVhGb0RhMHFnUmNkSw?oc=5",
@@ -3422,58 +3534,6 @@
    "topics": [
     "calls"
    ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43MDk1WGsySGdyTGxkSkVUVm9lMzFDRVJpUVNVT3BXc2c5LTFNbGxoQjBfOGptRnpUWlM5aEUyTjdHME9OVlhvYmNRTjVMS010U3EzWHBaQy1pU201TUdjMXJjY0ltSV9FT1VSSzE0RHNveVl4?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Devizu.news",
-   "title": "Défaillances d'entreprises : 9.092 nouveaux défauts sur douze mois dans le soutien aux entreprises à fin octobre 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43MDk1WGsySGdyTGxkSkVUVm9lMzFDRVJpUVNVT3BXc2c5LTFNbGxoQjBfOGptRnpUWlM5aEUyTjdHME9OVlhvYmNRTjVMS010U3EzWHBaQy1pU201TUdjMXJjY0ltSV9FT1VSSzE0RHNveVl4?oc=5",
-   "date": "2026-12-04T15:30:00.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfaGJZSkRnd0pZV1l3U1FtNHNKU1FPbHgteEV5SUZVdjNzajNwcFU1UTVnZy1LMEhMaUk5OVJzOWw2U1Eyb1E1UmlMSVVobWVpWk5TN09nbnpmbFNKeTRHQlVuc1d4UnEwVUE?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Devizu.news",
-   "title": "Défaillances d'entreprises : 2.666 nouveaux défauts sur douze mois dans les activités immobilières à fin octobre 2026",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfaGJZSkRnd0pZV1l3U1FtNHNKU1FPbHgteEV5SUZVdjNzajNwcFU1UTVnZy1LMEhMaUk5OVJzOWw2U1Eyb1E1UmlMSVVobWVpWk5TN09nbnpmbFNKeTRHQlVuc1d4UnEwVUE?oc=5",
-   "date": "2026-12-04T15:30:00.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wTXVZWFBuNm9GNjhSSFRTX0NpUFE2emtvNUZMS29Td3MxQmJBd21wT1NONWdpanlhdVlRWUVKbHZQNE9wWEVyenhfNmxqWTByU2w2R2gycWtBWGVkeWtHa1lyNmdQNWJjeVY0?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Devizu.news",
-   "title": "Défaillances d'entreprises : 2.172 nouveaux défauts sur douze mois dans l'information et la communication à fin octobre 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wTXVZWFBuNm9GNjhSSFRTX0NpUFE2emtvNUZMS29Td3MxQmJBd21wT1NONWdpanlhdVlRWUVKbHZQNE9wWEVyenhfNmxqWTByU2w2R2gycWtBWGVkeWtHa1lyNmdQNWJjeVY0?oc=5",
-   "date": "2026-12-04T15:30:00.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": []
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DejhsNXZjaF9DZk1xeWt4cUFCa3hvY0EwdFBrSkgwMmt0ZXRDTGRYQlgyYWpJcEN0a0tuLVdsZTc3T0lxN3FkVmlzMmpxSzMtdVhha2F2TzN6U2FEWW80WjJJU25uOHBadkRxV2Joay1ldjVn?oc=5",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Devizu.news",
-   "title": "Défaillances d'entreprises : 7.318 nouveaux défauts sur douze mois dans l'enseignement et la santé à fin octobre 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DejhsNXZjaF9DZk1xeWt4cUFCa3hvY0EwdFBrSkgwMmt0ZXRDTGRYQlgyYWpJcEN0a0tuLVdsZTc3T0lxN3FkVmlzMmpxSzMtdVhha2F2TzN6U2FEWW80WjJJU25uOHBadkRxV2Joay1ldjVn?oc=5",
-   "date": "2026-12-04T15:30:00.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": []
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZm1BZ1UySlhvaUR0OU9GUlN3ekh1QTFIZWJEX3QtTV8wWXY2bEVZOXZJX0wxTzc3UkxwTUU3ZWpjR184emlpeDRlQmQ3aERrcGYwdy1mZDAtd2xZNm50dHpqZlRXTElSTi1BdGZPS0xaY3FFNWgzcjk5TFp2TDUxRVR4VDZiVlBmZjJNZVN3ZUZEM2tyOUstNk1YV3VWbzdkTThZWFBYV3lYMmNMSHExSXRCR0ktYjZGR1FoWFNBU3c2aGRvVUJwSmNFVk9TcDNlM2hKZDk4dTNZYldvaFE?oc=5",
@@ -4682,6 +4742,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFdRc1psbWNpZUpWTXNOd2JYZ3ViQ2FXYjB0eEFJYWRuX1k4Q3kySFMtYkhScFdfR1J3NE5Uc1dGbEhjTnF0SWZhcnM2MVgyQWNQYzF5M05XT1BPZWlQbDY2UmdhVEJnZ2kzWXo3QUFkZ0xlaFZfdlZvS3JFUEVnNUF0R051OVlkWG1oa2ozcDNBN29saUdnZGg3SGzSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
+   "title": "NOFO: Jean Monnet Network on external policy EU-Canada",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFdRc1psbWNpZUpWTXNOd2JYZ3ViQ2FXYjB0eEFJYWRuX1k4Q3kySFMtYkhScFdfR1J3NE5Uc1dGbEhjTnF0SWZhcnM2MVgyQWNQYzF5M05XT1BPZWlQbDY2UmdhVEJnZ2kzWXo3QUFkZ0xlaFZfdlZvS3JFUEVnNUF0R051OVlkWG1oa2ozcDNBN29saUdnZGg3SGzSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
+   "date": "2026-12-01T11:05:43.000Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
    "source": "NVIDIA",
    "region": "intl",
@@ -5310,36 +5385,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObU1GVWtXTzRtRmVnVklpODJiVFBadTJseWQ0ckFHTlAyd25tODR2MllUWXEwTm55TTl2T1ZwcGZ3QlBCMXlTWk04WFVlUUZRcGlrRG1udUtLNlhCdzFOejk0UlFwVVdLdmtFM2ZWOHpPZ2dPVVlkWjdFRnVQbTdxdEphVTZtaTVHdGhRbXg5d1l2UjhPTFc5blpOTWdJbnZJR21VR3dRVi1DWmlGMWNoREFSTDZUR2RLVzFOSFllN2Y2ZDYzZXRuWGNNanVtTkJIdUJsY2V5aERFRHZ4Rkk3WVVIZ0pjaktOMU1rYnIxRnRLcG9vSGFQSjIyaGRiX2ZQN2RISnEyXzFmRHJ5MUVodWoxMWQ1R1BpMnF4ZEJQSWFteHJZWUdsY2twWXV1UQ?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Ouest-France",
-   "title": "À Brest, l’Archipel des récits décroche 2 M€ de France 2030 pour développer les industries culturelles",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObU1GVWtXTzRtRmVnVklpODJiVFBadTJseWQ0ckFHTlAyd25tODR2MllUWXEwTm55TTl2T1ZwcGZ3QlBCMXlTWk04WFVlUUZRcGlrRG1udUtLNlhCdzFOejk0UlFwVVdLdmtFM2ZWOHpPZ2dPVVlkWjdFRnVQbTdxdEphVTZtaTVHdGhRbXg5d1l2UjhPTFc5blpOTWdJbnZJR21VR3dRVi1DWmlGMWNoREFSTDZUR2RLVzFOSFllN2Y2ZDYzZXRuWGNNanVtTkJIdUJsY2V5aERFRHZ4Rkk3WVVIZ0pjaktOMU1rYnIxRnRLcG9vSGFQSjIyaGRiX2ZQN2RISnEyXzFmRHJ5MUVodWoxMWQ1R1BpMnF4ZEJQSWFteHJZWUdsY2twWXV1UQ?oc=5",
-   "date": "2026-11-26T15:22:57.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NRE9Pb2ZGX1N1cXBydEJPNVNMU0c2TnlUajhNYS1NdERLZWx5dVRLV0FHVDFNaHQ3NExwbXA0VlUzNG9XVFhCalQ1blZuRkNVaThpWmtaT2JfY3hWNlh6TmtsUEVsQ09nWHNyblRocHp1QmY4dDdVaV9pSQ?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Tribune de Lyon",
-   "title": "Le Pôle Pixel décroche sa labellisation France 2030",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NRE9Pb2ZGX1N1cXBydEJPNVNMU0c2TnlUajhNYS1NdERLZWx5dVRLV0FHVDFNaHQ3NExwbXA0VlUzNG9XVFhCalQ1blZuRkNVaThpWmtaT2JfY3hWNlh6TmtsUEVsQ09nWHNyblRocHp1QmY4dDdVaV9pSQ?oc=5",
-   "date": "2026-11-26T14:08:33.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5SmU0dE5zbGlyRGRMV2hvMmNvRDl0Z0Q3bGwxY2NDMDByeTNUbzhaTThUdXRVeXlPc1VQR0dHYXp4NVpHRmNYZUpJZWVXbE1sRzNjdWJQaVJVSnFRNzdRazlmRWI3Y0QzY2VQUXhYSGZuMGdOSnpUcQ?oc=5",
    "source": "Earnings calls: bottlenecks",
    "region": "intl",
@@ -5353,21 +5398,6 @@
    "topics": [
     "bottlenecks",
     "memory"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM1g3b2V3OER0MjhVb1IwQnZtUHZyMXk2Sjk3RXJlZC1kMXVsblowLWtGMEl0Q05Bd3FFSTdCSzVSM2NLNF95X0VfTzRjNE9hVTlQMDh4Rm1nVTQ2WjNlVk5ZajlhdnJULV90aXpWWkhzVXhJWTNhV1hfWHVVMGNRVU5sLTVoOWxoYkpvbm04WXA1YllDWm5EMGJmQmVwR21fbElLMjhJYUdKQUstcE8xYTFnemJhU1RJVGpVSkY4QTNKa2tFemRqTDdGNl9Keml5RGhJd3p0cU5BcVo1VXpQSVVqeTNRd0IxMzlKT2UtRXdJVjBnUnpXR2RXRmh5c3p6eW9WNWRNNVh0b0sxQWtFag?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Outremers360",
-   "title": "France 2030 : La Réunion obtient 2,5 millions d'euros pour son Pôle territorial des industries de l'image et de la musique, porté par la Région",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM1g3b2V3OER0MjhVb1IwQnZtUHZyMXk2Sjk3RXJlZC1kMXVsblowLWtGMEl0Q05Bd3FFSTdCSzVSM2NLNF95X0VfTzRjNE9hVTlQMDh4Rm1nVTQ2WjNlVk5ZajlhdnJULV90aXpWWkhzVXhJWTNhV1hfWHVVMGNRVU5sLTVoOWxoYkpvbm04WXA1YllDWm5EMGJmQmVwR21fbElLMjhJYUdKQUstcE8xYTFnemJhU1RJVGpVSkY4QTNKa2tFemRqTDdGNl9Keml5RGhJd3p0cU5BcVo1VXpQSVVqeTNRd0IxMzlKT2UtRXdJVjBnUnpXR2RXRmh5c3p6eW9WNWRNNVh0b0sxQWtFag?oc=5",
-   "date": "2026-11-26T09:42:51.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -6032,7 +6062,7 @@
    "title": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/pour-ses-80-ans-edf-devoile-une-collection-anniversaire-exclusive-et-ouvre-son-pop-up-store-a-paris",
    "date": "2026-11-18T13:12:30.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
+   "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "Pour ses 80 ans, EDF dévoile une collection anniversaire exclusive et ouvre son pop-up store à Paris Anonyme Mer 18/11/2026 - 14:12 Pop-up-store-80-ans_VF1-Vdef.pdf Pop-up-store-80-ans_VF1-Vdef.pdf (429.19 Ko) Pour clôturer une année de célébrations de ses 80 ans, EDF dévoile une collection de vêtements et d’objets…",
    "topics": [
     "grid",
@@ -6095,35 +6125,6 @@
    "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGNFYXRhem9URkxETm5zYzY3bWNvZ2phSkZ1WGRKdTdLMlliVVA1dHZuMk1fTlZjM21BSXhFNnpPZXYzS1poV01jQU5zWEttcm12UTZCemJzTEZyOU9ibTVPaHZlY3MwRFFGX0RqaE5Va2FiSER1ZHNRczQ2NnozNVdGTWJIVTBXaS1OUGxIbEZsdllDNVdob0ZhVVVCbk9mM2tWSmZnaVBGc1ExbkFLQW5n?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "Agence Europe",
-   "title": "European Commission launches 2027 Erasmus+ call for proposals",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGNFYXRhem9URkxETm5zYzY3bWNvZ2phSkZ1WGRKdTdLMlliVVA1dHZuMk1fTlZjM21BSXhFNnpPZXYzS1poV01jQU5zWEttcm12UTZCemJzTEZyOU9ibTVPaHZlY3MwRFFGX0RqaE5Va2FiSER1ZHNRczQ2NnozNVdGTWJIVTBXaS1OUGxIbEZsdllDNVdob0ZhVVVCbk9mM2tWSmZnaVBGc1ExbkFLQW5n?oc=5",
-   "date": "2026-11-18T08:00:00.000Z",
-   "firstSeen": "2026-12-03T15:03:23.196Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-   "source": "NVIDIA",
-   "region": "intl",
-   "kind": "primary",
-   "title": "NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-   "date": "2026-11-17T22:18:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "News Summary: New agreements with Kinsus and Samsung Electro-Mechanics support additional substrate capacity and expanded production capabilities at existing factories. NVIDIA's work with ...",
-   "topics": [
-    "capacity"
    ]
   }
  ]
