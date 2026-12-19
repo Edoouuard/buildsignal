@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:09:12.134Z",
+ "updated": "2026-12-19T12:02:01.087Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -29,7 +29,7 @@
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
    "items": 77,
-   "added": 59
+   "added": 57
   },
   {
    "name": "NLnet",
@@ -74,7 +74,7 @@
    "feed": "https://aws.amazon.com/blogs/aws/feed/",
    "ok": true,
    "items": 12,
-   "added": 5
+   "added": 6
   },
   {
    "name": "Cloudflare",
@@ -163,15 +163,16 @@
    "kind": "primary",
    "feed": "https://bostondynamics.com/feed/",
    "ok": false,
-   "error": "https://bostondynamics.com/feed/ → HTTP 415"
+   "error": "https://bostondynamics.com/feed/ → no items (application/rss+xml; charset=UTF-8: <?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xm)"
   },
   {
    "name": "PJM",
    "region": "intl",
    "kind": "primary",
    "feed": "https://insidelines.pjm.com/feed/",
-   "ok": false,
-   "error": "https://insidelines.pjm.com/feed/ → no items (text/html: <html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=)"
+   "ok": true,
+   "items": 10,
+   "added": 4
   },
   {
    "name": "RMI",
@@ -234,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 18,
-   "added": 0
+   "added": 1
   },
   {
    "name": "SemiAnalysis",
@@ -331,8 +332,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 6,
-   "added": 4
+   "items": 4,
+   "added": 1
   },
   {
    "name": "Banque de France",
@@ -340,17 +341,16 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 7,
-   "added": 1
+   "items": 10,
+   "added": 2
   },
   {
    "name": "STMicroelectronics",
    "region": "eu",
    "kind": "primary",
    "feed": "https://newsroom.st.com/rss/",
-   "ok": true,
-   "items": 3,
-   "added": 3
+   "ok": false,
+   "error": "https://newsroom.st.com/rss/ → timeout"
   },
   {
    "name": "SAP",
@@ -392,10 +392,9 @@
    "name": "European earnings: constraints",
    "region": "eu",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": true,
-   "items": 6,
-   "added": 5
+   "feed": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29&format=rss&setlang=en&cc=GB",
+   "ok": false,
+   "error": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22le"
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -408,6 +407,20 @@
   }
  ],
  "items": [
+  {
+   "id": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sponsored: Rethinking the inner workings of the data center",
+   "url": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+   "date": "2026-12-19T09:00:00.000Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
+   "summary": "Mission-critical piping systems are necessary for data centers to evolve to support AI, HPC, and liquid cooling demands",
+   "topics": [
+    "grid"
+   ]
+  },
   {
    "id": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
    "source": "PyTorch Foundation",
@@ -564,7 +577,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -584,7 +597,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -602,7 +615,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -992,6 +1005,19 @@
    ]
   },
   {
+   "id": "https://www.leparisien.fr/economie/consommation/livret-a-le-taux-pourrait-etre-revalorise-a-environ-25-selon-la-banque-de-france-18-12-2026-VTCKSVZJUNGUPCMSNCXHATGD6A.php",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Parisien",
+   "title": "Livret A : le taux pourrait être revalorisé à environ 2,5 %, selon la Banque de France",
+   "url": "https://www.leparisien.fr/economie/consommation/livret-a-le-taux-pourrait-etre-revalorise-a-environ-25-selon-la-banque-de-france-18-12-2026-VTCKSVZJUNGUPCMSNCXHATGD6A.php",
+   "date": "2026-12-18T10:41:00.000Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
+   "summary": "Le gouverneur de la Banque de France, Emmanuel Moulin, évoque une possible hausse du taux du Livret A à environ 2,5 % au 1er février 2027, c ...",
+   "topics": []
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/sangrix-enters-into-363m-in-securities-purchase-agreements-to-fund-ai-pivot",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -1099,6 +1125,19 @@
    "topics": []
   },
   {
+   "id": "https://www.daf-mag.fr/fonction-finance-1242/banque-de-france-et-euroclear-lancent-les-premiers-titres-tokenises-28749",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Daf-Mag.fr",
+   "title": "La Banque de France et Euroclear lancent les premiers titres tokenisés",
+   "url": "https://www.daf-mag.fr/fonction-finance-1242/banque-de-france-et-euroclear-lancent-les-premiers-titres-tokenises-28749",
+   "date": "2026-12-18T01:30:00.000Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
+   "summary": "La Banque de France et Euroclear lancent les premiers titres de dette tokenisés. Huit émetteurs ouvrent la première vague, sur un marché de 300 milliards d'euros.",
+   "topics": []
+  },
+  {
    "id": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler",
    "source": "Google Cloud",
    "region": "intl",
@@ -1106,7 +1145,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -1287,20 +1326,6 @@
    "topics": []
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Mistral AI secures €229m in state-backed debt funding",
-   "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
-   "date": "2026-12-17T17:20:39.000Z",
-   "firstSeen": "2026-12-17T22:03:25.931Z",
-   "summary": "Will be used to expand AI compute capacity",
-   "topics": [
-    "capacity"
-   ]
-  },
-  {
    "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy",
    "source": "Google",
    "region": "intl",
@@ -1373,7 +1398,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -1485,7 +1510,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -1704,7 +1729,7 @@
    "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
    "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
    "date": "2026-12-16T17:00:00.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage…",
    "topics": [
     "bottlenecks",
@@ -1921,23 +1946,6 @@
    "topics": []
   },
   {
-   "id": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
-   "source": "STMicroelectronics",
-   "region": "eu",
-   "kind": "primary",
-   "title": "STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity…",
-   "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
-   "date": "2026-12-16T06:00:47.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
-   "summary": "STMicroelectronics (NYSE: STM), a global semiconductor leader serving customers across the spectrum of electronics applications, today announced the launch of ST Lumiere, the industry’s most comprehensive semiconductor technology platform for cloud optical interconnect, bringing together the full range of technologies…",
-   "topics": [
-    "bottlenecks",
-    "grid",
-    "capacity",
-    "inference"
-   ]
-  },
-  {
    "id": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
    "source": "Meta",
    "region": "intl",
@@ -2122,7 +2130,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -2150,7 +2158,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -2362,19 +2370,6 @@
    "date": "2026-12-15T03:30:00.000Z",
    "firstSeen": "2026-12-15T13:55:41.269Z",
    "summary": "La Banque de France et Euroclear lancent la tokenisation des titres de dette à court terme sur le marché français des NEU CP, dont l’encours atteint 300 milliards d’euros.",
-   "topics": []
-  },
-  {
-   "id": "https://www.lesechos.fr/finance-marches/marches-financiers/la-banque-de-france-et-euroclear-lancent-la-tokenisation-dun-marche-de-300-milliards-deuros-2267931",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Les Echos",
-   "title": "La Banque de France et Euroclear lancent la tokenisation d'un marché de 300 milliards d'euros",
-   "url": "https://www.lesechos.fr/finance-marches/marches-financiers/la-banque-de-france-et-euroclear-lancent-la-tokenisation-dun-marche-de-300-milliards-deuros-2267931",
-   "date": "2026-12-15T02:38:00.000Z",
-   "firstSeen": "2026-12-15T13:55:41.269Z",
-   "summary": "Le projet Pythagore entre en phase opérationnelle, avec les premières émissions de titres de dette à court terme sur blockchain. L'occasion d'inaugurer les fonctionnalités de tokenisation de Pontes, l ...",
    "topics": []
   },
   {
@@ -2812,7 +2807,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -2959,26 +2954,6 @@
    ]
   },
   {
-   "id": "https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-convergence-era-2026.html",
-   "source": "STMicroelectronics",
-   "region": "eu",
-   "kind": "primary",
-   "title": "STM32 pioneering the convergence era",
-   "url": "https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-convergence-era-2026.html",
-   "date": "2026-12-10T13:01:41.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
-   "summary": "Summary ST is pioneering the convergence era. Applications across industrial, automotive and robotics increasingly share the same technology foundations: edge AI, safety, security, sensing and connectivity. STM32 is built to meet that convergence with one unified platform, from a common Arm Cortex-M architecture to a…",
-   "topics": [
-    "bottlenecks",
-    "grid",
-    "capacity",
-    "inference",
-    "memory",
-    "agents",
-    "calls"
-   ]
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjNaREFENUpNRUxCWGtWT2JRXzZsR0c5T05VcWM1VXBsdkJGcFYzT2U2UElmSm51UEVhdlVDbFJLMG82cFFSV19UMXhjN0N3Q3ZSZy16VllwYzV3YnZTMkRZaHBYSGw1c2p3Wm03ZXdzci1RX1dObk9MaHFJckZhdmF6cmFwdXdwMDBRc0k2ZjBxMEppbTMwc2dnN2Qzd01oRHRB?oc=5",
    "source": "EU calls for proposals",
    "region": "eu",
@@ -3020,19 +2995,6 @@
    "topics": [
     "agents"
    ]
-  },
-  {
-   "id": "https://droit-finances.commentcamarche.com/vie-pratique/actualite-juridique-et-financiere/6235-livret-a-banque-de-france",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Droit-finances",
-   "title": "Livret A au plafond : ce blocage de la Banque de France qui pourrait vous priver de 150 € d'intérêts",
-   "url": "https://droit-finances.commentcamarche.com/vie-pratique/actualite-juridique-et-financiere/6235-livret-a-banque-de-france/",
-   "date": "2026-12-10T03:44:00.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
-   "summary": "Alors que les 9 millions de Français ayant plafonné leur livret A s'apprêtent à toucher leurs intérêts pour 2026, leur futur gain pourrait se réduire suite à une récente prise de position de la Banque ...",
-   "topics": []
   },
   {
    "id": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines",
@@ -4927,7 +4889,7 @@
    "title": "NOFO: Jean Monnet Network on external policy EU-Canada",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFdRc1psbWNpZUpWTXNOd2JYZ3ViQ2FXYjB0eEFJYWRuX1k4Q3kySFMtYkhScFdfR1J3NE5Uc1dGbEhjTnF0SWZhcnM2MVgyQWNQYzF5M05XT1BPZWlQbDY2UmdhVEJnZ2kzWXo3QUFkZ0xlaFZfdlZvS3JFUEVnNUF0R051OVlkWG1oa2ozcDNBN29saUdnZGg3SGzSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
    "date": "2026-12-01T11:05:43.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "",
    "topics": [
     "calls"
@@ -6128,6 +6090,35 @@
    "summary": "",
    "topics": [
     "calls"
+   ]
+  },
+  {
+   "id": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances",
+   "source": "AWS",
+   "region": "intl",
+   "kind": "primary",
+   "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
+   "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
+   "date": "2026-11-18T19:39:07.000Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
+   "summary": "AWS Lambda now supports GPU instances (G-series) for Event Functions running on Lambda Managed Instances, enabling serverless GPU workloads like machine learning inference, media processing, and rendering. Lambda handles all infrastructure tasks, including instance lifecycle, driver management, and auto scaling, while…",
+   "topics": [
+    "capacity",
+    "inference"
+   ]
+  },
+  {
+   "id": "https://insidelines.pjm.com/pjm-board-approves-transmission-project-changes-to-support-grid-reliability-2",
+   "source": "PJM",
+   "region": "intl",
+   "kind": "primary",
+   "title": "PJM Board Approves Transmission Project Changes to Support Grid Reliability",
+   "url": "https://insidelines.pjm.com/pjm-board-approves-transmission-project-changes-to-support-grid-reliability-2/",
+   "date": "2026-11-18T18:56:18.000Z",
+   "firstSeen": "2026-12-19T12:02:01.087Z",
+   "summary": "The PJM Board of Managers has authorized changes in scope and cost to some baseline projects in its Regional Transmission Expansion Plan (RTEP) to help provide the most efficient, economical and reliable supply of power for the 67 million people PJM serves across 13 states and the District of Columbia. The most…",
+   "topics": [
+    "grid"
    ]
   }
  ]
