@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:57:46.936Z",
+ "updated": "2026-12-19T05:09:12.134Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -28,8 +28,8 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 75,
-   "added": 57
+   "items": 77,
+   "added": 59
   },
   {
    "name": "NLnet",
@@ -47,7 +47,7 @@
    "feed": "https://blog.google/rss/",
    "ok": true,
    "items": 3,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google Cloud",
@@ -56,7 +56,7 @@
    "feed": "https://cloudblog.withgoogle.com/rss/",
    "ok": true,
    "items": 18,
-   "added": 13
+   "added": 6
   },
   {
    "name": "Microsoft",
@@ -92,7 +92,7 @@
    "feed": "https://about.fb.com/feed/",
    "ok": true,
    "items": 2,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Apple",
@@ -128,7 +128,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 2
+   "added": 0
   },
   {
    "name": "CNCF",
@@ -163,16 +163,15 @@
    "kind": "primary",
    "feed": "https://bostondynamics.com/feed/",
    "ok": false,
-   "error": "https://bostondynamics.com/feed/ → no items (application/rss+xml; charset=UTF-8: <?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xm)"
+   "error": "https://bostondynamics.com/feed/ → HTTP 415"
   },
   {
    "name": "PJM",
    "region": "intl",
    "kind": "primary",
    "feed": "https://insidelines.pjm.com/feed/",
-   "ok": true,
-   "items": 10,
-   "added": 3
+   "ok": false,
+   "error": "https://insidelines.pjm.com/feed/ → no items (text/html: <html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=)"
   },
   {
    "name": "RMI",
@@ -235,7 +234,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 18,
-   "added": 18
+   "added": 0
   },
   {
    "name": "SemiAnalysis",
@@ -288,7 +287,7 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 13,
+   "items": 12,
    "added": 1
   },
   {
@@ -298,7 +297,7 @@
    "feed": "https://anr.fr/rss/?aap",
    "ok": true,
    "items": 20,
-   "added": 7
+   "added": 8
   },
   {
    "name": "EDF",
@@ -314,9 +313,8 @@
    "region": "fr",
    "kind": "primary",
    "feed": "https://lafrenchtech.gouv.fr/fr/feed/",
-   "ok": true,
-   "items": 1,
-   "added": 1
+   "ok": false,
+   "error": "https://lafrenchtech.gouv.fr/fr/feed/ → no items (text/html: <html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=); https://lafrenchtech.gouv.fr/feed/ → no items (text/html: <html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=)"
   },
   {
    "name": "Maddyness",
@@ -333,8 +331,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 7,
-   "added": 5
+   "items": 6,
+   "added": 4
   },
   {
    "name": "Banque de France",
@@ -342,16 +340,17 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 10,
-   "added": 5
+   "items": 7,
+   "added": 1
   },
   {
    "name": "STMicroelectronics",
    "region": "eu",
    "kind": "primary",
    "feed": "https://newsroom.st.com/rss/",
-   "ok": false,
-   "error": "https://newsroom.st.com/rss/ → timeout"
+   "ok": true,
+   "items": 3,
+   "added": 3
   },
   {
    "name": "SAP",
@@ -404,8 +403,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 2,
-   "added": 2
+   "items": 1,
+   "added": 1
   }
  ],
  "items": [
@@ -511,24 +510,6 @@
    ]
   },
   {
-   "id": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "The year in Google Cloud - 2026",
-   "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-   "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
-   "topics": [
-    "grid",
-    "capacity",
-    "inference",
-    "memory",
-    "agents"
-   ]
-  },
-  {
    "id": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise",
    "source": "Google Cloud",
    "region": "intl",
@@ -544,26 +525,6 @@
     "inference",
     "memory",
     "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "What’s new with Google Cloud",
-   "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-   "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
-   "topics": [
-    "bottlenecks",
-    "grid",
-    "capacity",
-    "inference",
-    "memory",
-    "agents",
-    "calls"
    ]
   },
   {
@@ -596,6 +557,44 @@
    ]
   },
   {
+   "id": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "What’s new with Google Cloud",
+   "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+   "date": "2026-12-18T17:00:00.000Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
+   "topics": [
+    "bottlenecks",
+    "grid",
+    "capacity",
+    "inference",
+    "memory",
+    "agents",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "The year in Google Cloud - 2026",
+   "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+   "date": "2026-12-18T17:00:00.000Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
+   "topics": [
+    "grid",
+    "capacity",
+    "inference",
+    "memory",
+    "agents"
+   ]
+  },
+  {
    "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "source": "EDF",
    "region": "fr",
@@ -603,7 +602,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -614,11 +613,11 @@
    "source": "Google Cloud",
    "region": "intl",
    "kind": "primary",
-   "title": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
+   "title": "Co-designing fully open frontier AI on Cloud TPUs with Ai2 (Allen Institute for AI)",
    "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
    "date": "2026-12-18T16:30:00.000Z",
    "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "Google Cloud and the Seattle-based Ai2 ( Allen Institute for AI ) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training, and…",
+   "summary": "Google Cloud and the Seattle-based Ai2 ( Allen Institute for AI ) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Ai2 owned the architecture, Dolma data, training recipe, and evaluations. Google Cloud provided TPU v4 capacity and tuned JAX, MaxText, custom Pallas kernels, Cloud Pathways…",
    "topics": [
     "grid",
     "capacity",
@@ -1035,6 +1034,19 @@
    ]
   },
   {
+   "id": "https://business-times.fr/prevision-croissance-banque-de-france-2026",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "business-times",
+   "title": "Banque de France : croissance 2026 ramenée à 0,2 %, 0,5 % en 2027",
+   "url": "https://business-times.fr/prevision-croissance-banque-de-france-2026/",
+   "date": "2026-12-18T07:30:00.000Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "summary": "Prévision de croissance de la Banque de France : 0,2 % en 2026, 0,5 % en 2027, avec un choc énergétique sur l’inflation.",
+   "topics": []
+  },
+  {
    "id": "https://www.ideal-investisseur.fr/eco-politique/pourquoi-la-dette-publique-francaise-pourrait-atteindre-126-du-pib-en-2029-selon-la-banque-de-france-34286.html",
    "source": "Banque de France",
    "region": "fr",
@@ -1094,7 +1106,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -1126,6 +1138,34 @@
    "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "La Banque de France a annoncé vendredi abaisser sa prévision de croissance pour 2027, à un « modeste » 0,5 %, notamment en raison d'une inflation qui devrait rester élevée, et estime que le déficit pu ...",
    "topics": []
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/qodo",
+   "source": "OpenAI",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "date": "2026-12-18T00:00:00.000Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "topics": [
+    "inference"
+   ]
+  },
+  {
+   "id": "https://openai.com/index/faster-inference-with-etched",
+   "source": "OpenAI",
+   "region": "intl",
+   "kind": "primary",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18T00:00:00.000Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "topics": [
+    "inference"
+   ]
   },
   {
    "id": "https://www.ledauphine.com/economie/2026/12/18/la-banque-de-france-prevoit-une-croissance-de-0-5-en-2027-et-un-deficit-de-5-4",
@@ -1333,7 +1373,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -1445,7 +1485,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -1664,7 +1704,7 @@
    "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
    "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
    "date": "2026-12-16T17:00:00.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
    "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage…",
    "topics": [
     "bottlenecks",
@@ -1881,6 +1921,23 @@
    "topics": []
   },
   {
+   "id": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+   "source": "STMicroelectronics",
+   "region": "eu",
+   "kind": "primary",
+   "title": "STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity…",
+   "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+   "date": "2026-12-16T06:00:47.000Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "summary": "STMicroelectronics (NYSE: STM), a global semiconductor leader serving customers across the spectrum of electronics applications, today announced the launch of ST Lumiere, the industry’s most comprehensive semiconductor technology platform for cloud optical interconnect, bringing together the full range of technologies…",
+   "topics": [
+    "bottlenecks",
+    "grid",
+    "capacity",
+    "inference"
+   ]
+  },
+  {
    "id": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
    "source": "Meta",
    "region": "intl",
@@ -2065,7 +2122,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -2093,7 +2150,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -2576,21 +2633,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs",
-   "title": "Call for Proposals: Democracy and Human Rights for Actions in the Philippines",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
-   "date": "2026-12-14T10:53:03.000Z",
-   "firstSeen": "2026-12-11T15:02:46.332Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459",
    "source": "Utility Dive",
    "region": "intl",
@@ -2748,6 +2790,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Call for Proposals: Democracy and Human Rights for Actions in the Philippines",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
+   "date": "2026-12-11T04:53:59.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "source": "EDF",
    "region": "fr",
@@ -2755,7 +2812,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -2899,6 +2956,26 @@
    "summary": "TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch Kineto. With the new REGISTER_PRIVATEUSE1_PROFILER macro, any out-of-tree backend can... The post PyTorch Profiler Integration with Spyre appeared first on PyTorch .",
    "topics": [
     "capacity"
+   ]
+  },
+  {
+   "id": "https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-convergence-era-2026.html",
+   "source": "STMicroelectronics",
+   "region": "eu",
+   "kind": "primary",
+   "title": "STM32 pioneering the convergence era",
+   "url": "https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-convergence-era-2026.html",
+   "date": "2026-12-10T13:01:41.000Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
+   "summary": "Summary ST is pioneering the convergence era. Applications across industrial, automotive and robotics increasingly share the same technology foundations: edge AI, safety, security, sensing and connectivity. STM32 is built to meet that convergence with one unified platform, from a common Arm Cortex-M architecture to a…",
+   "topics": [
+    "bottlenecks",
+    "grid",
+    "capacity",
+    "inference",
+    "memory",
+    "agents",
+    "calls"
    ]
   },
   {
@@ -3218,19 +3295,6 @@
    "topics": [
     "grid"
    ]
-  },
-  {
-   "id": "https://stephanelarue.com/agroalimentaire-30-des-entreprises-deficitaires-les-pme-signeront-un-mois-plus-tot",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Stéphane Larue",
-   "title": "Agroalimentaire : 30 % des entreprises déficitaires, les PME signeront un mois plus tôt",
-   "url": "https://stephanelarue.com/agroalimentaire-30-des-entreprises-deficitaires-les-pme-signeront-un-mois-plus-tot/",
-   "date": "2026-12-09T10:29:00.000Z",
-   "firstSeen": "2026-12-10T02:59:09.073Z",
-   "summary": "Marge nette de 3,2 % en 2025, 30 % d'entreprises déficitaires : l'Ania alerte, et les PME doivent conclure leurs négociations dès le 31 janvier.",
-   "topics": []
   },
   {
    "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
@@ -4863,7 +4927,7 @@
    "title": "NOFO: Jean Monnet Network on external policy EU-Canada",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFdRc1psbWNpZUpWTXNOd2JYZ3ViQ2FXYjB0eEFJYWRuX1k4Q3kySFMtYkhScFdfR1J3NE5Uc1dGbEhjTnF0SWZhcnM2MVgyQWNQYzF5M05XT1BPZWlQbDY2UmdhVEJnZ2kzWXo3QUFkZ0xlaFZfdlZvS3JFUEVnNUF0R051OVlkWG1oa2ozcDNBN29saUdnZGg3SGzSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
    "date": "2026-12-01T11:05:43.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
+   "firstSeen": "2026-12-19T05:09:12.134Z",
    "summary": "",
    "topics": [
     "calls"
@@ -6064,63 +6128,6 @@
    "summary": "",
    "topics": [
     "calls"
-   ]
-  },
-  {
-   "id": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances",
-   "source": "AWS",
-   "region": "intl",
-   "kind": "primary",
-   "title": "AWS Lambda now supports GPU instances for Event Functions on Lambda Managed Instances",
-   "url": "https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/",
-   "date": "2026-11-18T19:39:07.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "AWS Lambda now supports GPU instances (G-series) for Event Functions running on Lambda Managed Instances, enabling serverless GPU workloads like machine learning inference, media processing, and rendering. Lambda handles all infrastructure tasks, including instance lifecycle, driver management, and auto scaling, while…",
-   "topics": [
-    "capacity",
-    "inference"
-   ]
-  },
-  {
-   "id": "https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation",
-   "source": "TechCrunch",
-   "region": "intl",
-   "kind": "press",
-   "title": "Spend management platform Payhawk announces $280M raise, 2B valuation",
-   "url": "https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/",
-   "date": "2026-11-18T19:29:41.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Founded in 2018, Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents.",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://insidelines.pjm.com/pjm-board-approves-transmission-project-changes-to-support-grid-reliability-2",
-   "source": "PJM",
-   "region": "intl",
-   "kind": "primary",
-   "title": "PJM Board Approves Transmission Project Changes to Support Grid Reliability",
-   "url": "https://insidelines.pjm.com/pjm-board-approves-transmission-project-changes-to-support-grid-reliability-2/",
-   "date": "2026-11-18T18:56:18.000Z",
-   "firstSeen": "2026-11-30T18:15:55.991Z",
-   "summary": "The PJM Board of Managers has authorized changes in scope and cost to some baseline projects in its Regional Transmission Expansion Plan (RTEP) to help provide the most efficient, economical and reliable supply of power for the 67 million people PJM serves across 13 states and the District of Columbia. The most…",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
-   "source": "U.S. Department of Energy",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Energy Secretary Acts to Protect Mid-Atlantic Grid",
-   "url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
-   "date": "2026-11-18T18:06:31.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Secretary Wright issues emergency order to stabilize the mid-Atlantic grid and minimize the risk of energy shortfalls in 13 states and the District of Columbia.",
-   "topics": [
-    "grid"
    ]
   }
  ]
