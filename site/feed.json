@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:57:19.985Z",
+ "updated": "2026-12-20T12:12:24.876Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -28,8 +28,8 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 76,
-   "added": 56
+   "items": 75,
+   "added": 55
   },
   {
    "name": "NLnet",
@@ -56,7 +56,7 @@
    "feed": "https://cloudblog.withgoogle.com/rss/",
    "ok": true,
    "items": 18,
-   "added": 6
+   "added": 5
   },
   {
    "name": "Microsoft",
@@ -74,7 +74,7 @@
    "feed": "https://aws.amazon.com/blogs/aws/feed/",
    "ok": true,
    "items": 12,
-   "added": 5
+   "added": 6
   },
   {
    "name": "Cloudflare",
@@ -217,7 +217,7 @@
    "feed": "https://www.energy.gov/rss/newsroom.xml",
    "ok": true,
    "items": 8,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Utility Dive",
@@ -235,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 18,
-   "added": 0
+   "added": 1
   },
   {
    "name": "SemiAnalysis",
@@ -286,9 +286,9 @@
    "name": "EU calls for proposals",
    "region": "eu",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29&format=rss&setlang=en&cc=GB",
+   "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 1,
+   "items": 13,
    "added": 1
   },
   {
@@ -332,8 +332,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 5,
-   "added": 3
+   "items": 6,
+   "added": 4
   },
   {
    "name": "Banque de France",
@@ -341,8 +341,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 10,
-   "added": 2
+   "items": 11,
+   "added": 3
   },
   {
    "name": "STMicroelectronics",
@@ -392,10 +392,10 @@
    "name": "European earnings: constraints",
    "region": "eu",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29&format=rss&setlang=en&cc=GB",
+   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 0,
-   "added": 0
+   "items": 2,
+   "added": 2
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -403,11 +403,25 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 10,
-   "added": 10
+   "items": 2,
+   "added": 2
   }
  ],
  "items": [
+  {
+   "id": "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Back to the future: Are we designing data centers for tomorrow or yesterday?",
+   "url": "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/",
+   "date": "2026-12-20T12:00:49.000Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
+   "summary": "A constant surprise",
+   "topics": [
+    "grid"
+   ]
+  },
   {
    "id": "https://www.energy.gov/articles/trump-administration-keeps-colorado-coal-fired-electric-generating-unit-available-mitigate",
    "source": "U.S. Department of Energy",
@@ -606,7 +620,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -626,7 +640,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -644,7 +658,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -966,6 +980,19 @@
    "topics": []
   },
   {
+   "id": "https://www.corsematin.com/article/francemonde/57397940101809/livret-a-le-taux-pourrait-etre-revalorise-a-environ-2-5-selon-la-banque-de-france",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Corse Matin",
+   "title": "Livret A : le taux pourrait être revalorisé à environ 2,5 %, selon la Banque de France",
+   "url": "https://www.corsematin.com/article/francemonde/57397940101809/livret-a-le-taux-pourrait-etre-revalorise-a-environ-2-5-selon-la-banque-de-france",
+   "date": "2026-12-18T13:04:00.000Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
+   "summary": "Votre opinion compte pour nous. Rejoignez la communauté corsematin .com en réagissant sur l'article Livret A : le taux pourrait être revalorisé à environ 2,5 %, selon la Banque de France.",
+   "topics": []
+  },
+  {
    "id": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update",
    "source": "CNCF",
    "region": "intl",
@@ -1074,20 +1101,6 @@
    "summary": "Former cryptominer says proceeds will be used to purchase GPUs",
    "topics": [
     "capacity"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Morgan Stanley to invest up to $600m in AI data center developer Colovore",
-   "url": "https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore/",
-   "date": "2026-12-18T10:31:09.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "Preferred equity commitment to be drawn in stages for US expansion",
-   "topics": [
-    "grid"
    ]
   },
   {
@@ -1207,7 +1220,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -1460,7 +1473,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -1623,7 +1636,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -1846,24 +1859,6 @@
    "summary": "Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for other users, or stall a production…",
    "topics": [
     "inference",
-    "agents"
-   ]
-  },
-  {
-   "id": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
-   "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
-   "date": "2026-12-16T17:00:00.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
-   "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage…",
-   "topics": [
-    "bottlenecks",
-    "capacity",
-    "inference",
-    "memory",
     "agents"
    ]
   },
@@ -2258,7 +2253,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -2286,7 +2281,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -2485,19 +2480,6 @@
    "date": "2026-12-15T04:30:00.000Z",
    "firstSeen": "2026-12-16T08:32:17.389Z",
    "summary": "La Banque de France et Euroclear lancent une infrastructure qui permettra d’émettre des titres de dette à court terme sur une blockchain. Les premières opérations sont prévues cette semaine sur le mar ...",
-   "topics": []
-  },
-  {
-   "id": "https://cryptoast.fr/france-tokenisation-dette-court-terme-neu-cp",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Cryptoast",
-   "title": "La France lance la tokenisation de la dette à court terme sur un marché de 300 milliards d'euros",
-   "url": "https://cryptoast.fr/france-tokenisation-dette-court-terme-neu-cp/",
-   "date": "2026-12-15T03:30:00.000Z",
-   "firstSeen": "2026-12-15T13:55:41.269Z",
-   "summary": "La Banque de France et Euroclear lancent la tokenisation des titres de dette à court terme sur le marché français des NEU CP, dont l’encours atteint 300 milliards d’euros.",
    "topics": []
   },
   {
@@ -2965,7 +2947,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -5066,6 +5048,21 @@
    "summary": "Statistical Notices update the definitions and guidance contained in the Banking Statistics Yellow Folder",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFdRc1psbWNpZUpWTXNOd2JYZ3ViQ2FXYjB0eEFJYWRuX1k4Q3kySFMtYkhScFdfR1J3NE5Uc1dGbEhjTnF0SWZhcnM2MVgyQWNQYzF5M05XT1BPZWlQbDY2UmdhVEJnZ2kzWXo3QUFkZ0xlaFZfdlZvS3JFUEVnNUF0R051OVlkWG1oa2ozcDNBN29saUdnZGg3SGzSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
+   "title": "NOFO: Jean Monnet Network on external policy EU-Canada",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFdRc1psbWNpZUpWTXNOd2JYZ3ViQ2FXYjB0eEFJYWRuX1k4Q3kySFMtYkhScFdfR1J3NE5Uc1dGbEhjTnF0SWZhcnM2MVgyQWNQYzF5M05XT1BPZWlQbDY2UmdhVEJnZ2kzWXo3QUFkZ0xlaFZfdlZvS3JFUEVnNUF0R051OVlkWG1oa2ozcDNBN29saUdnZGg3SGzSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
+   "date": "2026-12-01T11:05:43.000Z",
+   "firstSeen": "2026-12-20T12:12:24.876Z",
+   "summary": "",
+   "topics": [
+    "calls"
    ]
   },
   {
