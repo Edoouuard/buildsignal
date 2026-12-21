@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:37:45.026Z",
+ "updated": "2026-12-21T15:15:15.221Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -28,7 +28,7 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 75,
+   "items": 74,
    "added": 55
   },
   {
@@ -82,8 +82,8 @@
    "kind": "primary",
    "feed": "https://blog.cloudflare.com/rss/",
    "ok": true,
-   "items": 7,
-   "added": 0
+   "items": 8,
+   "added": 1
   },
   {
    "name": "Meta",
@@ -128,7 +128,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 0
+   "added": 1
   },
   {
    "name": "CNCF",
@@ -136,7 +136,7 @@
    "kind": "primary",
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "added": 0
   },
   {
@@ -234,8 +234,8 @@
    "kind": "press",
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
-   "items": 18,
-   "added": 0
+   "items": 16,
+   "added": 7
   },
   {
    "name": "SemiAnalysis",
@@ -261,8 +261,8 @@
    "kind": "primary",
    "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
    "ok": true,
-   "items": 29,
-   "added": 4
+   "items": 30,
+   "added": 5
   },
   {
    "name": "Commission · Digital strategy",
@@ -288,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 12,
-   "added": 1
+   "items": 13,
+   "added": 2
   },
   {
    "name": "ANR · appels à projets",
@@ -341,8 +341,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 10,
-   "added": 0
+   "items": 6,
+   "added": 4
   },
   {
    "name": "STMicroelectronics",
@@ -392,10 +392,10 @@
    "name": "European earnings: constraints",
    "region": "eu",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29&format=rss&setlang=en&cc=GB",
+   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 0,
-   "added": 0
+   "items": 4,
+   "added": 4
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -408,6 +408,201 @@
   }
  ],
  "items": [
+  {
+   "id": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks",
+   "source": "PyTorch Foundation",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
+   "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
+   "date": "2026-12-21T14:03:10.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and... The post Customizing PyTorch Linux Wheels for Managed Software Stacks…",
+   "topics": [
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/magazines/dcd-magazine-63-the-virginia-demand-dilemma",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "DCD Magazine #63: The Virginia demand dilemma",
+   "url": "https://www.datacenterdynamics.com/en/magazines/dcd-magazine-63-the-virginia-demand-dilemma/",
+   "date": "2026-12-21T14:01:00.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "The biggest data center stories",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://blog.cloudflare.com/global-rate-limiting",
+   "source": "Cloudflare",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Introducing global rate limiting",
+   "url": "https://blog.cloudflare.com/global-rate-limiting/",
+   "date": "2026-12-21T14:00:00.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+   "topics": [
+    "memory"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/telecom-italia-secures-500m-financing-from-eib-to-boost-5g-cloud-and-data-center-infrastructure-in-italy",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Telecom Italia secures €500m financing from EIB to boost 5G, cloud, and data center infrastructure in Italy",
+   "url": "https://www.datacenterdynamics.com/en/news/telecom-italia-secures-500m-financing-from-eib-to-boost-5g-cloud-and-data-center-infrastructure-in-italy/",
+   "date": "2026-12-21T13:11:25.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "TIM will use the financing to reach its 95 percent 5G population coverage target",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/aggreko-launches-ups-rental-fleet-for-north-american-data-center-customers",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Aggreko launches UPS rental fleet for North American data center customers",
+   "url": "https://www.datacenterdynamics.com/en/news/aggreko-launches-ups-rental-fleet-for-north-american-data-center-customers/",
+   "date": "2026-12-21T12:35:27.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "Offering units in six different capacities",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Predictive intelligence company Epochal taps Crusoe Cloud for compute capacity",
+   "url": "https://www.datacenterdynamics.com/en/news/predictive-intelligence-company-epochal-taps-crusoe-cloud-for-compute-capacity/",
+   "date": "2026-12-21T10:46:29.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "Will run training, inference, and storage workloads on Crusoe Cloud",
+   "topics": [
+    "capacity",
+    "inference"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+   "url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+   "date": "2026-12-21T10:00:00.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "Signs 1.872GW PPA with Vistra for entire capacity of existing Beaver Valley nuclear plant",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/granite-deploys-containerized-data-center-in-copenhagen-denmark",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Granite deploys containerized data center in Copenhagen, Denmark",
+   "url": "https://www.datacenterdynamics.com/en/news/granite-deploys-containerized-data-center-in-copenhagen-denmark/",
+   "date": "2026-12-21T09:37:25.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "Company's first container deployment",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/marketwatch/operational-excellence-starts-with-the-right-people",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sponsored: Operational excellence starts with the right people",
+   "url": "https://www.datacenterdynamics.com/en/marketwatch/operational-excellence-starts-with-the-right-people/",
+   "date": "2026-12-21T09:00:00.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "Change starts at home: Why developing the data center workforce is critical to delivering innovation",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.economiematin.fr/cyberattaques-banques-alerte-bercy-intelligence-artificielle",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Economie Matin",
+   "title": "Cyberattaques : pourquoi Bercy et la Banque de France s’inquiètent pour vos banques",
+   "url": "https://www.economiematin.fr/cyberattaques-banques-alerte-bercy-intelligence-artificielle",
+   "date": "2026-12-21T06:15:00.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "Après le Crédit Mutuel Arkéa, le Crédit Agricole ou encore la Bred, la multiplication des cyberattaques contre les établissements financiers inquiète les autorités françaises. Lundi 21 décembre 2026, ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.cnews.fr/monde/2026-12-21/une-vigilance-accrue-le-secteur-financier-sous-la-menace-des-cyberattaques",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "CNEWS",
+   "title": "«Une vigilance accrue» : le secteur financier sous la menace des cyberattaques, préviennent Bercy et la Banque de France",
+   "url": "https://www.cnews.fr/monde/2026-12-21/une-vigilance-accrue-le-secteur-financier-sous-la-menace-des-cyberattaques",
+   "date": "2026-12-21T06:02:00.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "Le HCSF, réunissant notamment Bercy et la Banque de France, a alerté lundi sur la menace des cyberattaques qui se multiplient contre la finance française.",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGVobUlPR09HZnVONE15LXZXU3M5OG1FaWtHYmViOWEwc01qZzhCRkpBRWxkTW15UW1idXVBQUdzRERJQmJVekY3aEV6cE5uenZvNEctdFV1UVpzZWN2QXlNSGZMVkxya0JqcWRZWjdmdXZWd1dnelUzYnJjbm5kS1NkZzlLVjRqOS0xVFk4dC1mYmd0eVdnZ0JSR0x3Wnh1N1NJS1h3N0pLSldoU1lnTG9sYVJwa05zMzFjU0lVUWM1ZUtp0gHKAUFVX3lxTFA0R3Z6U19MaFR6SkM4aFFaS2tOTVhiSjRUbjZUMUF2ckY4SGVRd05aUFZuUHFndWp0aUVDNXFFNlJJUWZyazBDUFhMUF9hRkhMcWVMRnBEaE5sZlcxUXVINERNZmtyX2pRQjFXbDZlWkkxVFc4TXR3ZW5seTZCTXltSnZXS3IzM1NwN1RhRENVbFI5c2NVNGtQUEpEWXpFOE5IWkltdUE2ODNTaWtTUnU3UnRKYUhGU2plLWdJR1VCU1VxTHpKSDdzaGc?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Apply now for MSCA Staff Exchanges for Research and Innovation Collaboration Grants",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGVobUlPR09HZnVONE15LXZXU3M5OG1FaWtHYmViOWEwc01qZzhCRkpBRWxkTW15UW1idXVBQUdzRERJQmJVekY3aEV6cE5uenZvNEctdFV1UVpzZWN2QXlNSGZMVkxya0JqcWRZWjdmdXZWd1dnelUzYnJjbm5kS1NkZzlLVjRqOS0xVFk4dC1mYmd0eVdnZ0JSR0x3Wnh1N1NJS1h3N0pLSldoU1lnTG9sYVJwa05zMzFjU0lVUWM1ZUtp0gHKAUFVX3lxTFA0R3Z6U19MaFR6SkM4aFFaS2tOTVhiSjRUbjZUMUF2ckY4SGVRd05aUFZuUHFndWp0aUVDNXFFNlJJUWZyazBDUFhMUF9hRkhMcWVMRnBEaE5sZlcxUXVINERNZmtyX2pRQjFXbDZlWkkxVFc4TXR3ZW5seTZCTXltSnZXS3IzM1NwN1RhRENVbFI5c2NVNGtQUEpEWXpFOE5IWkltdUE2ODNTaWtTUnU3UnRKYUhGU2plLWdJR1VCU1VxTHpKSDdzaGc?oc=5",
+   "date": "2026-12-21T05:26:58.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.lefigaro.fr/conjoncture/le-secteur-financier-plus-que-jamais-expose-au-risque-de-cyberattaques-alertent-bercy-et-la-banque-de-france-20261221",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Figaro",
+   "title": "Le secteur financier plus que jamais exposé au risque de cyberattaques, alertent Bercy et la Banque de France",
+   "url": "https://www.lefigaro.fr/conjoncture/le-secteur-financier-plus-que-jamais-expose-au-risque-de-cyberattaques-alertent-bercy-et-la-banque-de-france-20261221",
+   "date": "2026-12-21T03:48:00.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "La multiplication des incidents au cours des dernières semaines appelle à une «vigilance accrue» de la part de l’ensemble des acteurs du système financier, estime le Haut Conseil de stabilité financiè ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.notretemps.com/depeches/les-cyberattaques-menacent-le-secteur-financier-selon-bercy-et-la-banque-de-france-145155",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Notre Temps",
+   "title": "Les cyberattaques menacent le secteur financier, selon Bercy et la Banque de France",
+   "url": "https://www.notretemps.com/depeches/les-cyberattaques-menacent-le-secteur-financier-selon-bercy-et-la-banque-de-france-145155",
+   "date": "2026-12-21T03:21:00.000Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
+   "summary": "Le Haut Conseil de stabilité financière (HCSF), qui réunit notamment Bercy et la Banque de France, a alerté lundi sur la menace des cyberattaques qui se multiplient contre les acteurs du système finan ...",
+   "topics": []
+  },
   {
    "id": "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday",
    "source": "DatacenterDynamics",
@@ -620,7 +815,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -640,7 +835,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -658,7 +853,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -924,34 +1119,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/apple-files-to-build-second-data-center-in-waukee-iowa",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Apple files to build second data center in Waukee, Iowa",
-   "url": "https://www.datacenterdynamics.com/en/news/apple-files-to-build-second-data-center-in-waukee-iowa/",
-   "date": "2026-12-18T14:24:14.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "Company expanding campus that launched in 2024",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/it-distributor-serial-achieva-signs-mou-for-data-center-in-japan",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "IT distributor Serial Achieva signs MoU for data center in Japan",
-   "url": "https://www.datacenterdynamics.com/en/news/it-distributor-serial-achieva-signs-mou-for-data-center-in-japan/",
-   "date": "2026-12-18T14:06:03.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "Company eyes 15MW project in Mimasaka",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://www.moneyvox.fr/livret-a/actualites/111808/nouveau-taux-du-livret-a-le-scenario-de-la-banque-de-france-pour-la-hausse-du-1er-fevrier-2027",
    "source": "Banque de France",
    "region": "fr",
@@ -992,62 +1159,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Anax Power and GRC partner to deploy modular data centers powered by gas pipeline pressure",
-   "url": "https://www.datacenterdynamics.com/en/news/anax-power-and-grc-partner-to-deploy-modular-data-centers-powered-by-gas-pipeline-pressure/",
-   "date": "2026-12-18T12:27:27.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "Will pair GRC's single-phase immersion cooling technology with Anax's turboexpanders",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/swedish-firm-signs-deal-to-build-three-300mw-data-centers-in-oman",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Swedish firm signs deal to build three 300MW data centers in Oman",
-   "url": "https://www.datacenterdynamics.com/en/news/swedish-firm-signs-deal-to-build-three-300mw-data-centers-in-oman/",
-   "date": "2026-12-18T12:25:43.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "The announcement didn’t include details about the location and financing",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Hyundai advances plans for $7.39bn AI data center and 200MW solar plant in Saemangeum, South Korea",
-   "url": "https://www.datacenterdynamics.com/en/news/hyundai-advances-plans-for-739bn-ai-data-center-and-200mw-solar-plant-in-saemangeum-south-korea/",
-   "date": "2026-12-18T12:21:48.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "Part of the Group's broader Saemangeum AI Valley initiative",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Nautilus sells floating barge data center in California",
-   "url": "https://www.datacenterdynamics.com/en/news/nautilus-sells-floating-barge-data-center-in-california/",
-   "date": "2026-12-18T12:18:32.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "Company sells its proof-of-concept facility for $25 million",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://openai.com/index/human-oversight-of-ai-research",
    "source": "OpenAI",
    "region": "intl",
@@ -1073,20 +1184,6 @@
    "firstSeen": "2026-12-19T12:02:01.087Z",
    "summary": "Le gouverneur de la Banque de France, Emmanuel Moulin, évoque une possible hausse du taux du Livret A à environ 2,5 % au 1er février 2027, c ...",
    "topics": []
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/sangrix-enters-into-363m-in-securities-purchase-agreements-to-fund-ai-pivot",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Sangrix enters into $36.3m in securities purchase agreements to fund AI pivot",
-   "url": "https://www.datacenterdynamics.com/en/news/sangrix-enters-into-363m-in-securities-purchase-agreements-to-fund-ai-pivot/",
-   "date": "2026-12-18T10:33:08.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "Former cryptominer says proceeds will be used to purchase GPUs",
-   "topics": [
-    "capacity"
-   ]
   },
   {
    "id": "https://seekingalpha.com/article/4979042-csp-inc-cspi-q4-2026-earnings-call-transcript",
@@ -1233,7 +1330,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -1499,7 +1596,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -1693,7 +1790,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -2113,19 +2210,6 @@
    "topics": []
   },
   {
-   "id": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-malgre-des-ventes-record-les-investisseurs-non-bases-en-france-detiennent-toujours-la-moitie-du-capital-des-societes-francaises-du-cac-40-1175765.html",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "BFM Bourse",
-   "title": "Cac 40: Malgré des ventes record, les investisseurs non basés en France détiennent toujours la moitié du capital des sociétés tricolores du CAC 40",
-   "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-malgre-des-ventes-record-les-investisseurs-non-bases-en-france-detiennent-toujours-la-moitie-du-capital-des-societes-francaises-du-cac-40-1175765.html",
-   "date": "2026-12-16T06:01:00.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
-   "summary": "(BFM Bourse) - La moitié du capital des sociétés de l'indice vedette parisien est détenu par des investisseurs hors de France, selon la Banque de France ...",
-   "topics": []
-  },
-  {
    "id": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
    "source": "Meta",
    "region": "intl",
@@ -2138,32 +2222,6 @@
    "topics": [
     "agents"
    ]
-  },
-  {
-   "id": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lacpr-lamf-et-la-banque-de-france-publient-leur-rapport-concluant-le-premier-test-de-resistance",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Autorité des marchés financiers",
-   "title": "L'ACPR, l'AMF et la Banque de France publient leur rapport concluant le premier test de résistance à l'échelle du système financier (« system-wide stress test ») français",
-   "url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/lacpr-lamf-et-la-banque-de-france-publient-leur-rapport-concluant-le-premier-test-de-resistance",
-   "date": "2026-12-16T05:00:00.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
-   "summary": "L'Autorité de contrôle prudentiel et de résolution (ACPR), l'Autorité des marchés financiers (AMF) et la Banque de France publient un ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.daf-mag.fr/tresorerie-1239/financement-des-entreprises-le-cout-se-stabilise-en-octobre-28692",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Daf-Mag.fr",
-   "title": "Financement des entreprises : le coût se stabilise en octobre",
-   "url": "https://www.daf-mag.fr/tresorerie-1239/financement-des-entreprises-le-cout-se-stabilise-en-octobre-28692",
-   "date": "2026-12-16T03:03:00.000Z",
-   "firstSeen": "2026-12-18T05:20:02.943Z",
-   "summary": "Financement des entreprises : le coût stable à 3,96 % en octobre. Selon la Banque de France, il recule pour les grandes entreprises, pas pour les PME.",
-   "topics": []
   },
   {
    "id": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pol-exp-t02-ai",
@@ -2250,19 +2308,6 @@
    ]
   },
   {
-   "id": "https://www.msn.com/fr-xl/actualite/other/dette-%C3%A0-court-terme-la-banque-de-france-ouvre-la-voie-aux-premi%C3%A8res-%C3%A9missions-tokenis%C3%A9es/ar-AA2jDjG0",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Economie Matin via MSN",
-   "title": "Dette à court terme : la Banque de France ouvre la voie aux premières émissions tokenisées",
-   "url": "https://www.msn.com/fr-xl/actualite/other/dette-%C3%A0-court-terme-la-banque-de-france-ouvre-la-voie-aux-premi%C3%A8res-%C3%A9missions-tokenis%C3%A9es/ar-AA2jDjG0",
-   "date": "2026-12-15T17:52:10.000Z",
-   "firstSeen": "2026-12-16T08:32:17.389Z",
-   "summary": "La Banque de France et Euroclear ont lancé le 15 décembre une infrastructure pour les titres de dette à court terme. Huit émetteurs sont annoncés pour une première vague. Les quelque 300 milliards d’e ...",
-   "topics": []
-  },
-  {
    "id": "https://anr.fr/fr/detail/call/accompagnement-specifique-des-travaux-de-recherches-et-dinnovation-defense-appel-thematique-sur-les-extremes-climatiques-2027",
    "source": "ANR · appels à projets",
    "region": "fr",
@@ -2310,7 +2355,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -2338,7 +2383,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -2993,7 +3038,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -5074,7 +5119,7 @@
    "title": "NOFO: Jean Monnet Network on external policy EU-Canada",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFdRc1psbWNpZUpWTXNOd2JYZ3ViQ2FXYjB0eEFJYWRuX1k4Q3kySFMtYkhScFdfR1J3NE5Uc1dGbEhjTnF0SWZhcnM2MVgyQWNQYzF5M05XT1BPZWlQbDY2UmdhVEJnZ2kzWXo3QUFkZ0xlaFZfdlZvS3JFUEVnNUF0R051OVlkWG1oa2ozcDNBN29saUdnZGg3SGzSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
    "date": "2026-12-01T11:05:43.000Z",
-   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "firstSeen": "2026-12-21T15:15:15.221Z",
    "summary": "",
    "topics": [
     "calls"
@@ -5538,21 +5583,6 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSXN2NzNLSVV6RXlzdGdPcF8tRmtYSENNdWRfUlZEVlNkTklhNjJxNDVPTk1ZX3E4TEwtd3RyNXpBemF5R24weHJjRFBveE1naGgxdDJKUHBRSWh2eHRJZjYtdlB4S1haUDFudjdLSExZcVBLVk9VQlMzenJQVHYxNWZPaVhEczVfNHQyTzdtX0YxdVVEeEZ5SUx4Y19zelBoeThCdmY0NG81eTc0eDItNEQxTDdJWENJTW4tUVdpYzRWQWlSeFRyTdIBzgFBVV95cUxPVUpidmN6aENySDFVSXp1Y3RlSTR1T2t3U1ViMWNsV1MzNnNhUU5vS25hWW9BUlVEdUZWV2dMdkw1bWVEYVV4cFNxSEpsYXdTdE9tcEREVWR2QlpxX3RmeFhic21VekFSclRkQ0hVN2lGNzhxanJ3STM5Uk1xSjg1THVDcDRLV082a2JSZ1I3SVlwem0tWTVwMllQYVlTQ3ZQYTJhbTVzQjZQb2k3c0tLd05yWHBMNzZGRl9SS0dNQWRWUTVJMXFLekFyWjlkUQ?oc=5",
    "date": "2026-11-27T16:12:51.000Z",
    "firstSeen": "2026-12-15T13:55:41.269Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzVZSDY1c3pQSzNra1VsbnZYYmd5VjcyRXhYSE91d0RPemkzQnoybEstVl9DVHBCN0NCbldJVGNSNENBblpFaENQLWVsSEp2Nm04NldtLVc3N1ZsLWVhdURGQ1J4X243UWp5MkRKZkU4VXFtSHVzLXBFX09UbU1BcXUxdnhJVnExNUJxTDZUdVd4TW5vLTc3UDY5N2dXTUJaVFhkVFNFLU5KV0Z3dmduWtIBtgFBVV95cUxObGdkalk0ZU1BVG1EWlNtQmZfQTNtSkR2QmFLM0dHV2dvYnEtdzEydzFNRnNTTkZHRE9MMmtvZGp0cE1peWVNVHdOQXg1Q0pHT25kTDZQVF91Qld0OGlVWHVnVFJkeHRiT2pPNlllWTRncXdsbHgzdloyclR4cHY1SDE3SnhZajdDblVKTTlkZ05UdTNndVpsc1JwV1NkVVliZXNWTlJyaHp0enFRQ0ZfVnRnQjhaUQ?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs",
-   "title": "Horizon Europe Grants for Monoclonal Antibody Development Against Emerging Viral Infections",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzVZSDY1c3pQSzNra1VsbnZYYmd5VjcyRXhYSE91d0RPemkzQnoybEstVl9DVHBCN0NCbldJVGNSNENBblpFaENQLWVsSEp2Nm04NldtLVc3N1ZsLWVhdURGQ1J4X243UWp5MkRKZkU4VXFtSHVzLXBFX09UbU1BcXUxdnhJVnExNUJxTDZUdVd4TW5vLTc3UDY5N2dXTUJaVFhkVFNFLU5KV0Z3dmduWtIBtgFBVV95cUxObGdkalk0ZU1BVG1EWlNtQmZfQTNtSkR2QmFLM0dHV2dvYnEtdzEydzFNRnNTTkZHRE9MMmtvZGp0cE1peWVNVHdOQXg1Q0pHT25kTDZQVF91Qld0OGlVWHVnVFJkeHRiT2pPNlllWTRncXdsbHgzdloyclR4cHY1SDE3SnhZajdDblVKTTlkZ05UdTNndVpsc1JwV1NkVVliZXNWTlJyaHp0enFRQ0ZfVnRnQjhaUQ?oc=5",
-   "date": "2026-11-27T11:35:41.000Z",
-   "firstSeen": "2026-11-30T18:30:23.599Z",
    "summary": "",
    "topics": [
     "calls"
@@ -6090,34 +6120,6 @@
    "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
    "topics": [
     "inference",
-    "agents"
-   ]
-  },
-  {
-   "id": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
-   "source": "Bank of England",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Cyber resilience guidance consultation and AI and quantum effective practices",
-   "url": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
-   "date": "2026-11-19T08:00:00.000Z",
-   "firstSeen": "2026-11-30T18:28:05.829Z",
-   "summary": "UK’s financial regulators are proposing a new guidance to help financial services firms prepare for and recover from cyber incidents as threats grow.",
-   "topics": [
-    "earnings"
-   ]
-  },
-  {
-   "id": "https://openai.com/business/learn/deploying-daybreak-red",
-   "source": "OpenAI",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Deploying Daybreak Red",
-   "url": "https://openai.com/business/learn/deploying-daybreak-red",
-   "date": "2026-11-19T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-   "topics": [
     "agents"
    ]
   }
