@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:35:30.631Z",
+ "updated": "2026-12-21T05:37:45.026Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -74,7 +74,7 @@
    "feed": "https://aws.amazon.com/blogs/aws/feed/",
    "ok": true,
    "items": 12,
-   "added": 5
+   "added": 6
   },
   {
    "name": "Cloudflare",
@@ -286,9 +286,9 @@
    "name": "EU calls for proposals",
    "region": "eu",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29&format=rss&setlang=en&cc=GB",
+   "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 2,
+   "items": 12,
    "added": 1
   },
   {
@@ -332,8 +332,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 6,
-   "added": 4
+   "items": 5,
+   "added": 3
   },
   {
    "name": "Banque de France",
@@ -341,8 +341,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 11,
-   "added": 1
+   "items": 10,
+   "added": 0
   },
   {
    "name": "STMicroelectronics",
@@ -392,10 +392,10 @@
    "name": "European earnings: constraints",
    "region": "eu",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+   "feed": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 4,
-   "added": 4
+   "items": 0,
+   "added": 0
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -620,7 +620,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-20T21:35:30.631Z",
+   "firstSeen": "2026-12-21T05:37:45.026Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -640,7 +640,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-20T21:35:30.631Z",
+   "firstSeen": "2026-12-21T05:37:45.026Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -658,7 +658,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-20T21:35:30.631Z",
+   "firstSeen": "2026-12-21T05:37:45.026Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -708,21 +708,6 @@
    "summary": "Haryana and Jeju get government-owned facilities",
    "topics": [
     "grid"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeFg3ZFNuUi10bkRpZlhCdENXaWdkZXZqWHN4cTgxMjNtaVNYWldqWEk5Vi1vMnc3OEhtRUNZclR1TUh2cy1ncHBhamNnZVdhLVV3UUhJQ0NUMU8zSFZWNTJ0bi14WnhNcEFNWERmbnc2ZXlHVVRzXzlma0dDZ3pDZklvZVRlSmRiTkdMNnBDVWdBc21NNEhrS3dhcERZZVRDQWdHQktVWlNaVk9sRDNBOFdvaUVRZUlzZ3JDSF9Uek5iMzZkbkJFb01zM2LSAdIBQVVfeXFMTXczSXgtVXRKdGg0bHA0bHh0MkN6TE5FRHJXMjNkUUtyVk1kV19LOEVlOUFCRVdYaFJFbGNFQUpGYkJrTkFBMmxZRl9DVXV5RC1hZXVoMFRvQjQyMXhLNUZUTFc3UHkxRTdPS2M4V2d6enpkZkFHYkJ0QnoyYk1xb1R0bW1oNHo4bVE2TmVxejR2bGZrS0lQd2tPT25sMU93bU1Ob0JON1hVdXNKT1RqU2Z2ZVU2TGUyeENPeUFtT2YwQ0dVQ21mRnNqNTlwZE9VNW5R?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs",
-   "title": "80+ Must-See High-Impact Grants for Social and Environmental Change – Apply before the Year ends!",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeFg3ZFNuUi10bkRpZlhCdENXaWdkZXZqWHN4cTgxMjNtaVNYWldqWEk5Vi1vMnc3OEhtRUNZclR1TUh2cy1ncHBhamNnZVdhLVV3UUhJQ0NUMU8zSFZWNTJ0bi14WnhNcEFNWERmbnc2ZXlHVVRzXzlma0dDZ3pDZklvZVRlSmRiTkdMNnBDVWdBc21NNEhrS3dhcERZZVRDQWdHQktVWlNaVk9sRDNBOFdvaUVRZUlzZ3JDSF9Uek5iMzZkbkJFb01zM2LSAdIBQVVfeXFMTXczSXgtVXRKdGg0bHA0bHh0MkN6TE5FRHJXMjNkUUtyVk1kV19LOEVlOUFCRVdYaFJFbGNFQUpGYkJrTkFBMmxZRl9DVXV5RC1hZXVoMFRvQjQyMXhLNUZUTFc3UHkxRTdPS2M4V2d6enpkZkFHYkJ0QnoyYk1xb1R0bW1oNHo4bVE2TmVxejR2bGZrS0lQd2tPT25sMU93bU1Ob0JON1hVdXNKT1RqU2Z2ZVU2TGUyeENPeUFtT2YwQ0dVQ21mRnNqNTlwZE9VNW5R?oc=5",
-   "date": "2026-12-18T16:25:07.000Z",
-   "firstSeen": "2026-12-15T13:55:41.269Z",
-   "summary": "",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -1248,7 +1233,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-20T21:35:30.631Z",
+   "firstSeen": "2026-12-21T05:37:45.026Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -1514,7 +1499,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-20T21:35:30.631Z",
+   "firstSeen": "2026-12-21T05:37:45.026Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -1708,7 +1693,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-20T21:35:30.631Z",
+   "firstSeen": "2026-12-21T05:37:45.026Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -2325,7 +2310,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-20T21:35:30.631Z",
+   "firstSeen": "2026-12-21T05:37:45.026Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -2353,7 +2338,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-20T21:35:30.631Z",
+   "firstSeen": "2026-12-21T05:37:45.026Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -2727,6 +2712,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeFg3ZFNuUi10bkRpZlhCdENXaWdkZXZqWHN4cTgxMjNtaVNYWldqWEk5Vi1vMnc3OEhtRUNZclR1TUh2cy1ncHBhamNnZVdhLVV3UUhJQ0NUMU8zSFZWNTJ0bi14WnhNcEFNWERmbnc2ZXlHVVRzXzlma0dDZ3pDZklvZVRlSmRiTkdMNnBDVWdBc21NNEhrS3dhcERZZVRDQWdHQktVWlNaVk9sRDNBOFdvaUVRZUlzZ3JDSF9Uek5iMzZkbkJFb01zM2LSAdIBQVVfeXFMTXczSXgtVXRKdGg0bHA0bHh0MkN6TE5FRHJXMjNkUUtyVk1kV19LOEVlOUFCRVdYaFJFbGNFQUpGYkJrTkFBMmxZRl9DVXV5RC1hZXVoMFRvQjQyMXhLNUZUTFc3UHkxRTdPS2M4V2d6enpkZkFHYkJ0QnoyYk1xb1R0bW1oNHo4bVE2TmVxejR2bGZrS0lQd2tPT25sMU93bU1Ob0JON1hVdXNKT1RqU2Z2ZVU2TGUyeENPeUFtT2YwQ0dVQ21mRnNqNTlwZE9VNW5R?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "80+ Must-See High-Impact Grants for Social and Environmental Change – Apply before the Year ends!",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeFg3ZFNuUi10bkRpZlhCdENXaWdkZXZqWHN4cTgxMjNtaVNYWldqWEk5Vi1vMnc3OEhtRUNZclR1TUh2cy1ncHBhamNnZVdhLVV3UUhJQ0NUMU8zSFZWNTJ0bi14WnhNcEFNWERmbnc2ZXlHVVRzXzlma0dDZ3pDZklvZVRlSmRiTkdMNnBDVWdBc21NNEhrS3dhcERZZVRDQWdHQktVWlNaVk9sRDNBOFdvaUVRZUlzZ3JDSF9Uek5iMzZkbkJFb01zM2LSAdIBQVVfeXFMTXczSXgtVXRKdGg0bHA0bHh0MkN6TE5FRHJXMjNkUUtyVk1kV19LOEVlOUFCRVdYaFJFbGNFQUpGYkJrTkFBMmxZRl9DVXV5RC1hZXVoMFRvQjQyMXhLNUZUTFc3UHkxRTdPS2M4V2d6enpkZkFHYkJ0QnoyYk1xb1R0bW1oNHo4bVE2TmVxejR2bGZrS0lQd2tPT25sMU93bU1Ob0JON1hVdXNKT1RqU2Z2ZVU2TGUyeENPeUFtT2YwQ0dVQ21mRnNqNTlwZE9VNW5R?oc=5",
+   "date": "2026-12-14T16:02:31.000Z",
+   "firstSeen": "2026-12-15T13:55:41.269Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://th.diplomatie.gouv.fr/fr/appel-projets-la-creation-de-chaires-de-recherche-senior-en-innovation-vaccinale",
    "source": "Appels à projets",
    "region": "fr",
@@ -2736,7 +2736,7 @@
    "url": "https://th.diplomatie.gouv.fr/fr/appel-projets-la-creation-de-chaires-de-recherche-senior-en-innovation-vaccinale",
    "date": "2026-12-14T16:00:00.000Z",
    "firstSeen": "2026-12-18T05:20:02.943Z",
-   "summary": "Dans le cadre du plan « France 2030 », le programme France Vaccins, doté de 100 millions d’euros, vise à renforcer les capacités françaises en matière d’innovation vaccinale et à mieux préparer le ...",
+   "summary": "L’Agence nationale de la recherche (ANR) lance un appel à projets pour la création de chaires de recherche senior en innovation vaccinale, destinées à attirer et à soutenir des chercheurs de renommée ...",
    "topics": [
     "calls"
    ]
@@ -2993,7 +2993,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-20T21:35:30.631Z",
+   "firstSeen": "2026-12-21T05:37:45.026Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -3140,21 +3140,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjNaREFENUpNRUxCWGtWT2JRXzZsR0c5T05VcWM1VXBsdkJGcFYzT2U2UElmSm51UEVhdlVDbFJLMG82cFFSV19UMXhjN0N3Q3ZSZy16VllwYzV3YnZTMkRZaHBYSGw1c2p3Wm03ZXdzci1RX1dObk9MaHFJckZhdmF6cmFwdXdwMDBRc0k2ZjBxMEppbTMwc2dnN2Qzd01oRHRB?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "Vilniaus universitetas",
-   "title": "15 Horizon Europe Postdoctoral Fellowships at VU",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjNaREFENUpNRUxCWGtWT2JRXzZsR0c5T05VcWM1VXBsdkJGcFYzT2U2UElmSm51UEVhdlVDbFJLMG82cFFSV19UMXhjN0N3Q3ZSZy16VllwYzV3YnZTMkRZaHBYSGw1c2p3Wm03ZXdzci1RX1dObk9MaHFJckZhdmF6cmFwdXdwMDBRc0k2ZjBxMEppbTMwc2dnN2Qzd01oRHRB?oc=5",
-   "date": "2026-12-10T12:46:37.000Z",
-   "firstSeen": "2026-12-14T14:00:28.593Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation",
    "source": "CNCF",
    "region": "intl",
@@ -3180,6 +3165,21 @@
    "summary": "L’article Know Your Agent : qui autorise un agent IA à engager une entreprise ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjNaREFENUpNRUxCWGtWT2JRXzZsR0c5T05VcWM1VXBsdkJGcFYzT2U2UElmSm51UEVhdlVDbFJLMG82cFFSV19UMXhjN0N3Q3ZSZy16VllwYzV3YnZTMkRZaHBYSGw1c2p3Wm03ZXdzci1RX1dObk9MaHFJckZhdmF6cmFwdXdwMDBRc0k2ZjBxMEppbTMwc2dnN2Qzd01oRHRB?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Vilniaus universitetas",
+   "title": "15 Horizon Europe Postdoctoral Fellowships at VU",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjNaREFENUpNRUxCWGtWT2JRXzZsR0c5T05VcWM1VXBsdkJGcFYzT2U2UElmSm51UEVhdlVDbFJLMG82cFFSV19UMXhjN0N3Q3ZSZy16VllwYzV3YnZTMkRZaHBYSGw1c2p3Wm03ZXdzci1RX1dObk9MaHFJckZhdmF6cmFwdXdwMDBRc0k2ZjBxMEppbTMwc2dnN2Qzd01oRHRB?oc=5",
+   "date": "2026-12-10T08:00:00.000Z",
+   "firstSeen": "2026-12-14T14:00:28.593Z",
+   "summary": "",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -5066,6 +5066,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFdRc1psbWNpZUpWTXNOd2JYZ3ViQ2FXYjB0eEFJYWRuX1k4Q3kySFMtYkhScFdfR1J3NE5Uc1dGbEhjTnF0SWZhcnM2MVgyQWNQYzF5M05XT1BPZWlQbDY2UmdhVEJnZ2kzWXo3QUFkZ0xlaFZfdlZvS3JFUEVnNUF0R051OVlkWG1oa2ozcDNBN29saUdnZGg3SGzSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
+   "title": "NOFO: Jean Monnet Network on external policy EU-Canada",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFdRc1psbWNpZUpWTXNOd2JYZ3ViQ2FXYjB0eEFJYWRuX1k4Q3kySFMtYkhScFdfR1J3NE5Uc1dGbEhjTnF0SWZhcnM2MVgyQWNQYzF5M05XT1BPZWlQbDY2UmdhVEJnZ2kzWXo3QUFkZ0xlaFZfdlZvS3JFUEVnNUF0R051OVlkWG1oa2ozcDNBN29saUdnZGg3SGzSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
+   "date": "2026-12-01T11:05:43.000Z",
+   "firstSeen": "2026-12-21T05:37:45.026Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
    "source": "NVIDIA",
    "region": "intl",
@@ -6102,20 +6117,6 @@
    "date": "2026-11-19T00:00:00.000Z",
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://openai.com/business/learn/codex-security-plugin-demo",
-   "source": "OpenAI",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Explore the Codex Security Plugin",
-   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-   "date": "2026-11-19T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
    "topics": [
     "agents"
    ]
