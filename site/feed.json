@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:58:44.261Z",
+ "updated": "2026-12-23T13:46:11.778Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -163,15 +163,16 @@
    "kind": "primary",
    "feed": "https://bostondynamics.com/feed/",
    "ok": false,
-   "error": "https://bostondynamics.com/feed/ → HTTP 415"
+   "error": "https://bostondynamics.com/feed/ → no items (application/rss+xml; charset=UTF-8: <?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xm)"
   },
   {
    "name": "PJM",
    "region": "intl",
    "kind": "primary",
    "feed": "https://insidelines.pjm.com/feed/",
-   "ok": false,
-   "error": "https://insidelines.pjm.com/feed/ → no items (text/html: <html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=)"
+   "ok": true,
+   "items": 10,
+   "added": 5
   },
   {
    "name": "RMI",
@@ -233,8 +234,8 @@
    "kind": "press",
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
-   "items": 8,
-   "added": 0
+   "items": 10,
+   "added": 5
   },
   {
    "name": "SemiAnalysis",
@@ -331,8 +332,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 6,
-   "added": 4
+   "items": 4,
+   "added": 2
   },
   {
    "name": "Banque de France",
@@ -340,7 +341,7 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 10,
+   "items": 5,
    "added": 1
   },
   {
@@ -391,10 +392,10 @@
    "name": "European earnings: constraints",
    "region": "eu",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29&format=rss&setlang=en&cc=GB",
+   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 0,
-   "added": 0
+   "items": 5,
+   "added": 5
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -402,11 +403,140 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 2,
-   "added": 2
+   "items": 8,
+   "added": 5
   }
  ],
  "items": [
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+   "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
+   "date": "2026-12-23T13:14:29.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "Will spend up to $6.1bn on the project",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
+   "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
+   "date": "2026-12-23T12:22:49.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "First phase of the project will have a capacity of 135MW",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "eBay plans 24.9MW data center in Carson City, Nevada",
+   "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
+   "date": "2026-12-23T12:17:29.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "First data center outside of Utah",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
+   "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
+   "date": "2026-12-23T12:14:55.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "Unveils new strategy to meet surging demand",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
+   "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
+   "date": "2026-12-23T12:07:43.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/appel-a-projets-science-avec-et-pour-la-societe-co-construire-les-politiques-publiques-par-lexpertise-scientifique-saps-ra-cppe-2027",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Appel à projets Science avec et pour la société - Co-construire les politiques publiques par l’expertise scientifique (SAPS-RA-CPPE-2027)",
+   "url": "https://anr.fr/fr/detail/call/appel-a-projets-science-avec-et-pour-la-societe-co-construire-les-politiques-publiques-par-lexpertise-scientifique-saps-ra-cppe-2027/",
+   "date": "2026-12-23T11:04:13.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "Pensée à l’origine pour objectiver une problématique et permettre aux décideurs de prendre une décision éclairée, l’expertise scientifique a longtemps reposé sur la séparation implicite entre les chercheurs, producteurs de connaissances, et les institution engagées dans l’action publique. Cette vision sous-tend nombre…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/soutien-aux-reseaux-scientifiques-europeens-ou-internationaux-srsei-2027",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Soutien aux Réseaux Scientifiques Européens ou Internationaux (SRSEI) 2027",
+   "url": "https://anr.fr/fr/detail/call/soutien-aux-reseaux-scientifiques-europeens-ou-internationaux-srsei-2027/",
+   "date": "2026-12-23T10:27:51.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "Le programme SRSEI a été créé pour donner les moyens aux scientifiques travaillant dans des laboratoires français ayant déposé en tant que coordinatrice/coordinateur un projet de recherche à des appels collaboratifs européens (Horizon Europe) ou internationaux de renforcer la qualité de leur candidature (proposition…",
+   "topics": [
+    "agents",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/jeton-au-montage-de-reseaux-scientifiques-europeens-ou-internationaux-j-mrsei-2027",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Jeton au Montage de Réseaux Scientifiques Européens ou Internationaux (J-MRSEI) 2027",
+   "url": "https://anr.fr/fr/detail/call/jeton-au-montage-de-reseaux-scientifiques-europeens-ou-internationaux-j-mrsei-2027/",
+   "date": "2026-12-23T10:10:18.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "Le programme J-MRSEI est proposé en 2027 en phase pilote. Ciblé pour les scientifiques déjà coordinateur, coordinatrice ou responsable scientifique d’une équipe française d’un projet PRCI ou d’un projet international co-financé par l’ANR, le programme J-MRSEI leur donne les moyens de déposer un projet de recherche à…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply",
+   "source": "PJM",
+   "region": "intl",
+   "kind": "primary",
+   "title": "PJM Capacity Auction Underscores Urgent Need for New Electricity Supply",
+   "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+   "date": "2026-12-22T21:05:59.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "PJM Interconnection today announced the results of its 2029/2030 Base Residual Auction, which secured 131,466 MW of unforced capacity generation (UCAP) and Demand Response to meet projected electricity needs. While prices remained at the federally approved cap, the auction results revealed a significant and growing…",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
   {
    "id": "https://blog.cloudflare.com/autonomous-waf",
    "source": "Cloudflare",
@@ -670,8 +800,10 @@
    "url": "https://nlnet.nl/news/2026/20261222-LambdaNative.html",
    "date": "2026-12-22T00:00:00.000Z",
    "firstSeen": "2026-12-22T23:04:54.914Z",
-   "summary": "Right before the holidays we received a lovely message from LambdaNative sharing with us an image of an embroidered NLnet logo they had made. In this post written by LambdaNative you can learn all about the LambdaNative project and find the files for the embroidery at the end. LambdaNative is a free and open source…",
-   "topics": []
+   "summary": "Right before the holidays we received a lovely message from LambdaNative sharing with us an image of an embroidered NLnet logo they had made. In this post written by Benson Muite of LambdaNative you can learn all about the LambdaNative project and find the files for the embroidery at the end. LambdaNative is a free and…",
+   "topics": [
+    "calls"
+   ]
   },
   {
    "id": "https://www.energy.gov/articles/energy-department-use-defense-production-act-funding-expand-capacity-seven-refineries",
@@ -1218,20 +1350,6 @@
    "topics": []
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "GPUs in Greenhouses",
-   "url": "https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses/",
-   "date": "2026-12-18T17:00:53.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "The Netherlands has found a new home for compute",
-   "topics": [
-    "capacity"
-   ]
-  },
-  {
    "id": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise",
    "source": "Google Cloud",
    "region": "intl",
@@ -1286,7 +1404,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-23T05:58:44.261Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -1306,7 +1424,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-23T05:58:44.261Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -1324,7 +1442,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-23T05:58:44.261Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -1346,62 +1464,6 @@
     "inference",
     "memory",
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/indonesias-mettadc-partners-with-local-real-estate-firm-for-two-data-center-projects",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Indonesia's MettaDC partners with local real estate firm for two data center projects",
-   "url": "https://www.datacenterdynamics.com/en/news/indonesias-mettadc-partners-with-local-real-estate-firm-for-two-data-center-projects/",
-   "date": "2026-12-18T16:29:24.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "Operates partners with Trinland for projects in Karawang and Tangerang",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Gov't data centers launch in India and South Korea",
-   "url": "https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea/",
-   "date": "2026-12-18T16:27:36.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "Haryana and Jeju get government-owned facilities",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Digital boiler startup Superheat launches GPU-powered water heating system",
-   "url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
-   "date": "2026-12-18T16:24:50.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "Follows from Bitcoin mining heater announced last year",
-   "topics": [
-    "capacity"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Iren launches cloud service in Canada",
-   "url": "https://www.datacenterdynamics.com/en/news/iren-launches-cloud-service-in-canada/",
-   "date": "2026-12-18T16:19:39.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "Iren's cloud platform is now live at its Mackenzie data center",
-   "topics": [
-    "grid"
    ]
   },
   {
@@ -1528,6 +1590,21 @@
    "summary": "The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and the Society of Lloyd’s (Lloyd’s) have agreed to take forward a new approach for senior management function appointments at Lloyd’s managing agents, following the successful completion of a pilot.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-q1-2027-earnings-172926038.html",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Yahoo Finance",
+   "title": "Micron (MU) Q1 2027 Earnings Call Transcript",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-q1-2027-earnings-172926038.html",
+   "date": "2026-12-18T09:29:00.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "Operator: Hello, everyone. Thank you for joining us, and welcome to Micron First Quarter 2027 Financial Call. [Operator Instructions] I will now hand the conference over to Satya Kumar, Corporate Vice ...",
+   "topics": [
+    "earnings"
    ]
   },
   {
@@ -1674,7 +1751,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-23T05:58:44.261Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -1705,6 +1782,19 @@
    "date": "2026-12-18T00:16:00.000Z",
    "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "La Banque de France a annoncé vendredi abaisser sa prévision de croissance pour 2027, à un « modeste » 0,5 %, notamment en raison d'une inflation qui devrait rester élevée, et estime que le déficit pu ...",
+   "topics": []
+  },
+  {
+   "id": "https://www.zonebourse.com/actualite-bourse/france-la-banque-de-france-releve-sa-prevision-da-inflation-pour-2027-a-2-9-contre-1-9-aupar-ce7850ddde81f127",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Zonebourse",
+   "title": "France : la Banque de France relève sa prévision d’inflation pour 2027 à 2,9 %, contre 1,9 % auparavant",
+   "url": "https://www.zonebourse.com/actualite-bourse/france-la-banque-de-france-releve-sa-prevision-da-inflation-pour-2027-a-2-9-contre-1-9-aupar-ce7850ddde81f127",
+   "date": "2026-12-18T00:05:00.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "07:57 Le yen se redresse après la hausse attendue de la Banque du Japon, le dollar vise sa meilleure série depuis 2023 RE 07:55 L'Europe vue sur une note prudente après une séance solide, la BoJ relèv ...",
    "topics": []
   },
   {
@@ -1798,19 +1888,6 @@
    "date": "2026-12-17T23:02:00.000Z",
    "firstSeen": "2026-12-18T21:57:46.936Z",
    "summary": "PARIS, 18 décembre (Reuters) - La Banque de France a une nouvelle fois revu à la baisse sa prévision de croissance pour la France cette année et a également révisé son estimation pour l'année prochain ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.lefigaro.fr/conjoncture/la-banque-de-france-revise-sa-prevision-de-croissance-2027-fortement-a-la-baisse-20261218",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Figaro",
-   "title": "La Banque de France révise à la baisse sa prévision de croissance pour 2027",
-   "url": "https://www.lefigaro.fr/conjoncture/la-banque-de-france-revise-sa-prevision-de-croissance-2027-fortement-a-la-baisse-20261218",
-   "date": "2026-12-17T23:00:00.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "L’institution s’attend à « un coup d’arrêt en 2026, à 0,2 % », et à une croissance « modeste en 2027, autour de 0,5 %. » ...",
    "topics": []
   },
   {
@@ -1927,7 +2004,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-23T05:58:44.261Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2121,7 +2198,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-23T05:58:44.261Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -2645,7 +2722,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-23T05:58:44.261Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -2673,7 +2750,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-23T05:58:44.261Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -2823,10 +2900,10 @@
    "source": "EU calls for proposals",
    "region": "eu",
    "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
+   "publisher": "fundsforNGOs",
    "title": "Entries Open: SSF EU Horizon Europe Application Support (Sweden)",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSGtmQXk3TjdlWWRiTmo1U3pZM3kwdy15T2JQRGsyS1pOVUN1SFZ3ZlJPLW9Na2Q5bTJBU3JqN1ZfQ0R3QV81eXNRcDZwQ2dXRWNhRllZa2dDT1RDXzRjZVlVNTJLdkRFakFhQjNLbkx0THU3UmxiVTlWZ2NscmVzN0t1LVBySnBHQmVEcEpVdlBMUllqdVg2SjN0dVNtUGhETHhZdTlaQdIBrAFBVV95cUxPV2lpcjJmQU9QVmJDcVlseHU0ZGhOcTNjYXFkUDdzYlZueGVNQ3h6MlZtSmxGV2FGSlZuY21LQXoycDd0ME1UUE5pcDVmN19VRnNnRGpHYWExQVhveFVNZWlKQmpld1p6QXo0WGpUbmprdlR3SWNsZE9fVEUxUFpJaE1BTzIxdHV0dTM2RVB3UlhzZ2JQVlY3eFNQUUZPYnVocm1MWW1WbDhwOThB?oc=5",
-   "date": "2026-12-15T05:50:30.000Z",
+   "date": "2026-12-15T05:49:12.000Z",
    "firstSeen": "2026-12-15T13:55:41.269Z",
    "summary": "",
    "topics": [
@@ -3291,6 +3368,21 @@
    ]
   },
   {
+   "id": "https://www.fool.com/earnings/call-transcripts/2026/12/11/imperial-petro-impp-q3-2026-earnings-call-transcript",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "The Motley Fool",
+   "title": "Imperial Petro (IMPP) Q3 2026 Earnings Call Transcript",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/imperial-petro-impp-q3-2026-earnings-call-transcript/",
+   "date": "2026-12-11T07:23:00.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "Vafias stated, \"If transport efficiency improves and geopolitical tensions subside as new orders are added, current earning levels and asset prices could face increasing pressure,\" identifying ...",
+   "topics": [
+    "earnings"
+   ]
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
    "source": "EU calls for proposals",
    "region": "eu",
@@ -3328,7 +3420,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-23T05:58:44.261Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -3795,6 +3887,21 @@
    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
    "topics": [
     "grid"
+   ]
+  },
+  {
+   "id": "https://uk.finance.yahoo.com/news/amtech-systems-inc-asys-q4-232026670.html",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Yahoo Finance UK",
+   "title": "Amtech Systems Inc (ASYS) (Q4 2026) Earnings Call Highlights: Record Bookings and Surging AI ...",
+   "url": "https://uk.finance.yahoo.com/news/amtech-systems-inc-asys-q4-232026670.html",
+   "date": "2026-12-09T07:20:00.000Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
+   "summary": "AI-generated: Amtech Systems Inc (ASYS) closed fiscal 2026 with $42 million in quarterly bookings, a 1.76 book-to-bill ratio, and a $41 million backlog as AI-driven advanced packaging demand ...",
+   "topics": [
+    "earnings"
    ]
   },
   {
@@ -4956,21 +5063,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWmYxSFFxX2V6ZE81VzluSE52QWVtWmFMQVpPbGtYSGFVTnBXcTZVNGdac0xqU2NrSmp6ZjNuWjFWWDNFUEJqN2VXVmVWTXMydmVPSXh3Yy1DSzFXa09KUm1Nbm5JQzVxTGVMbzEtUE94V2NlUXF2NFdmc3NuYXQwNF84aDc1M1VBWWV0Xw?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "People.com",
-   "title": "Uncrustables Face Shortage as Demand Is Exceeding Supply",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWmYxSFFxX2V6ZE81VzluSE52QWVtWmFMQVpPbGtYSGFVTnBXcTZVNGdac0xqU2NrSmp6ZjNuWjFWWDNFUEJqN2VXVmVWTXMydmVPSXh3Yy1DSzFXa09KUm1Nbm5JQzVxTGVMbzEtUE94V2NlUXF2NFdmc3NuYXQwNF84aDc1M1VBWWV0Xw?oc=5",
-   "date": "2026-12-02T16:46:31.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
-   ]
-  },
-  {
    "id": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
    "source": "AWS",
    "region": "intl",
@@ -4996,36 +5088,6 @@
    "summary": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
    "topics": [
     "grid"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLTRySzZGcUgwcnZYTVNvdEwyWjg3T3hWUUZWOHF5TDllOW91M1JqOWRPMnVvMzBUSmdBbFVDZWY2a2J4eVp4Mi14Z2dTVEhVZTBpN0ZVN3Vja0dwWTJCSmZvcE5ONzZjXzYyUVdLd2VwUlZzNldPeFljZUFDWTRSeUVIOWNZWlAtdHhLUHZOSjhIcG1qWDlWZjBBekJ4c0NldnMtajE4TjFYYy13SW13OGkteEFpaTBSRVRBck1wZ0RsaVRrVkI5cGh30gHeAUFVX3lxTFBWMUxIZ0hIMTVIdGNsa1JtVXhDRi16WXo5TVVzR3NTU3ppSElnUWpkNGMxOTFRbFpjM081Si00bkdYbVhTVlFDUDFnSElVMWdOb2ZfU2QwRG1Gd0w5MEY0VXJRWmI4MWhCS1dObEgtRUxyd0lLZDIwWHhjVTZOWWs1emJCUXBGNWlqOXhLeUtlX0toeHBxdVlERkZOdHprM3pEREVZeUJxV1hjU1hVTmNXemFBWVBMSUhaM0VyNjlkdGxMa2Ryel96dGg5bGViQWQzVXpObmxYMm1mMUZJdw?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "95.5 WSB",
-   "title": "Uncrustables shortage? Smuckers says demand outpacing production",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLTRySzZGcUgwcnZYTVNvdEwyWjg3T3hWUUZWOHF5TDllOW91M1JqOWRPMnVvMzBUSmdBbFVDZWY2a2J4eVp4Mi14Z2dTVEhVZTBpN0ZVN3Vja0dwWTJCSmZvcE5ONzZjXzYyUVdLd2VwUlZzNldPeFljZUFDWTRSeUVIOWNZWlAtdHhLUHZOSjhIcG1qWDlWZjBBekJ4c0NldnMtajE4TjFYYy13SW13OGkteEFpaTBSRVRBck1wZ0RsaVRrVkI5cGh30gHeAUFVX3lxTFBWMUxIZ0hIMTVIdGNsa1JtVXhDRi16WXo5TVVzR3NTU3ppSElnUWpkNGMxOTFRbFpjM081Si00bkdYbVhTVlFDUDFnSElVMWdOb2ZfU2QwRG1Gd0w5MEY0VXJRWmI4MWhCS1dObEgtRUxyd0lLZDIwWHhjVTZOWWs1emJCUXBGNWlqOXhLeUtlX0toeHBxdVlERkZOdHprM3pEREVZeUJxV1hjU1hVTmNXemFBWVBMSUhaM0VyNjlkdGxMa2Ryel96dGg5bGViQWQzVXpObmxYMm1mMUZJdw?oc=5",
-   "date": "2026-12-02T15:31:45.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR0I4dmJtRWNyU3c1Z044VDdIZEFtdGo3eUtNR1ZSdE5pV2pJT3ZUSWhaNnMxRHU2RXV6c2FZNHZxOXIwVWpXVk5NU0N6WV9yRTVhU0ltYnVVV1hoRGFOREZjcFAyZTRrOWdzbFBNaXlBUXJtUmYwVmZxU2FBZ1lQc2JtSXQwS0ZfbnFaODVLZllxdUJLdzA4cUpfWkVhdTkzdkJsazVzWWpQR3pnWkJJ?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Newswav",
-   "title": "Uncrustables looming shortage sends internet into meltdown: ‘The horror!’",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR0I4dmJtRWNyU3c1Z044VDdIZEFtdGo3eUtNR1ZSdE5pV2pJT3ZUSWhaNnMxRHU2RXV6c2FZNHZxOXIwVWpXVk5NU0N6WV9yRTVhU0ltYnVVV1hoRGFOREZjcFAyZTRrOWdzbFBNaXlBUXJtUmYwVmZxU2FBZ1lQc2JtSXQwS0ZfbnFaODVLZllxdUJLdzA4cUpfWkVhdTkzdkJsazVzWWpQR3pnWkJJ?oc=5",
-   "date": "2026-12-02T15:30:25.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
    ]
   },
   {
@@ -5338,7 +5400,7 @@
    "title": "NOFO: Jean Monnet Network on external policy EU-Canada",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFdRc1psbWNpZUpWTXNOd2JYZ3ViQ2FXYjB0eEFJYWRuX1k4Q3kySFMtYkhScFdfR1J3NE5Uc1dGbEhjTnF0SWZhcnM2MVgyQWNQYzF5M05XT1BPZWlQbDY2UmdhVEJnZ2kzWXo3QUFkZ0xlaFZfdlZvS3JFUEVnNUF0R051OVlkWG1oa2ozcDNBN29saUdnZGg3SGzSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
    "date": "2026-12-01T11:05:43.000Z",
-   "firstSeen": "2026-12-23T05:58:44.261Z",
+   "firstSeen": "2026-12-23T13:46:11.778Z",
    "summary": "",
    "topics": [
     "calls"
@@ -6070,62 +6132,6 @@
    "date": "2026-11-24T06:00:40.000Z",
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom .",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control",
-   "source": "Meta",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
-   "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
-   "date": "2026-11-24T06:00:04.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to…",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/ifood",
-   "source": "OpenAI",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "url": "https://openai.com/business/customer-stories/ifood",
-   "date": "2026-11-24T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://nlnet.nl/news/2026/20261124-taler-projects.html",
-   "source": "NLnet",
-   "region": "intl",
-   "kind": "primary",
-   "title": "NGI Taler Fund awards final grantee",
-   "url": "https://nlnet.nl/news/2026/20261124-taler-projects.html",
-   "date": "2026-11-24T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:15:55.991Z",
-   "summary": "Interledger interoperability inquiry — Investigate synergy between Interledger and GNU Taler",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
-   "source": "TechCrunch",
-   "region": "intl",
-   "kind": "press",
-   "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-   "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-   "date": "2026-11-23T22:02:05.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
    "topics": [
     "agents"
    ]
