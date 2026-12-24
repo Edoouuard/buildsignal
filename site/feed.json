@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:50:40.664Z",
+ "updated": "2026-12-24T22:52:37.625Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -136,7 +136,7 @@
    "kind": "primary",
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
-   "items": 4,
+   "items": 3,
    "added": 0
   },
   {
@@ -225,8 +225,8 @@
    "kind": "press",
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
-   "items": 7,
-   "added": 0
+   "items": 8,
+   "added": 3
   },
   {
    "name": "DatacenterDynamics",
@@ -235,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 14,
-   "added": 5
+   "added": 0
   },
   {
    "name": "SemiAnalysis",
@@ -288,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 9,
-   "added": 1
+   "items": 10,
+   "added": 3
   },
   {
    "name": "ANR · appels à projets",
@@ -332,8 +332,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 6,
-   "added": 4
+   "items": 4,
+   "added": 3
   },
   {
    "name": "Banque de France",
@@ -342,7 +342,7 @@
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
    "items": 8,
-   "added": 2
+   "added": 3
   },
   {
    "name": "STMicroelectronics",
@@ -350,7 +350,7 @@
    "kind": "primary",
    "feed": "https://newsroom.st.com/rss/",
    "ok": false,
-   "error": "https://newsroom.st.com/rss/ → HTTP 504"
+   "error": "https://newsroom.st.com/rss/ → timeout"
   },
   {
    "name": "SAP",
@@ -403,11 +403,25 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 7,
-   "added": 3
+   "items": 2,
+   "added": 2
   }
  ],
  "items": [
+  {
+   "id": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+   "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777/",
+   "date": "2026-12-24T14:52:44.000Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "summary": "One attorney called the proposal &ldquo;half-baked.&rdquo; The National Electrical Manufacturers Association said &ldquo;it&rsquo;s clear the details will really matter&rdquo; in the final rule. The largest trade group for investor-owned utilities said it is reviewing the proposal.",
+   "topics": [
+    "grid"
+   ]
+  },
   {
    "id": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report",
    "source": "DatacenterDynamics",
@@ -479,6 +493,35 @@
     "grid",
     "agents"
    ]
+  },
+  {
+   "id": "https://www.economiematin.fr/semi-conducteurs-france-2030-piiec-partenaires-indirects",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Economie Matin",
+   "title": "Semi-conducteurs : France 2030 prépare un appel à projets pour de nouveaux partenaires",
+   "url": "https://www.economiematin.fr/semi-conducteurs-france-2030-piiec-partenaires-indirects",
+   "date": "2026-12-24T07:51:00.000Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "summary": "Un arrêté publié le 24 décembre approuve le cahier des charges d’un appel à projets destiné aux partenaires indirects du programme européen sur les semi-conducteurs. Cette étape doit permettre à d’aut ...",
+   "topics": [
+    "capacity",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.lesechos.fr/pme-regions/grand-est/carnets-de-commandes-en-berne-emploi-salarie-en-baisse-la-conjoncture-dans-le-grand-est-reste-morose-2269392",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Les Echos",
+   "title": "Carnets de commandes en berne, emploi salarié en baisse… la conjoncture dans le Grand Est reste morose",
+   "url": "https://www.lesechos.fr/pme-regions/grand-est/carnets-de-commandes-en-berne-emploi-salarie-en-baisse-la-conjoncture-dans-le-grand-est-reste-morose-2269392",
+   "date": "2026-12-24T01:15:00.000Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "summary": "Les derniers indicateurs pour la Région Grand Est restent négatifs pour une grande partie d'entre eux, selon les données de la Banque de France en Grand Est, de l'Urssaf et de la direction régionale d ...",
+   "topics": []
   },
   {
    "id": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
@@ -566,6 +609,20 @@
    ]
   },
   {
+   "id": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+   "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/",
+   "date": "2026-12-23T15:34:13.000Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "summary": "The announcement follows Texas regulators&rsquo; approval earlier this month of a net metering arrangement allowing Vistra to supply Amazon with 1.2 GW of power from its 2.4-GW Comanche Peak nuclear plant.",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -619,6 +676,21 @@
    "summary": "Will spend up to $6.1bn on the project",
    "topics": [
     "grid"
+   ]
+  },
+  {
+   "id": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687",
+   "source": "Utility Dive",
+   "region": "intl",
+   "kind": "press",
+   "title": "PJM faces ‘serious’ 16-GW reliability shortfall as capacity prices hit cap again",
+   "url": "https://www.utilitydive.com/news/pjm-auction-falls-16-gw-short-of-reliability-requirement-prices-hit-cap-ag/886687/",
+   "date": "2026-12-23T12:50:43.000Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "summary": "The grid operator had signaled that it expected to miss its targets, but the size of the gap was a surprise to some. Total supply cleared was about 7 GW lower than the previous auction, it said.",
+   "topics": [
+    "grid",
+    "capacity"
    ]
   },
   {
@@ -735,6 +807,19 @@
    "topics": [
     "calls"
    ]
+  },
+  {
+   "id": "https://www.midilibre.fr/2026/12/23/presidentielle-2027-pourquoi-jean-luc-melenchon-veut-mettre-le-gouverneur-de-la-banque-de-france-a-la-porte-sil-est-elu-13717365.php",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Midi Libre",
+   "title": "Présidentielle 2027 : pourquoi Jean-Luc Mélenchon veut mettre le gouverneur de la Banque de France à la porte s’il est élu",
+   "url": "https://www.midilibre.fr/2026/12/23/presidentielle-2027-pourquoi-jean-luc-melenchon-veut-mettre-le-gouverneur-de-la-banque-de-france-a-la-porte-sil-est-elu-13717365.php",
+   "date": "2026-12-23T06:00:00.000Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "summary": "Jean-Luc Mélenchon, candidat de La France insoumise, a déclaré dans une interview au Grand Continent qu’il demanderait le départ d’Emmanuel Moulin, gouverneur de la Banque de France, s’il est élu. Il ...",
+   "topics": []
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLTdia3hEcVo3QVYxcEFIbmtrcDVpX04yQTZwd1ZXR2swVlpMNko3cmEtNkpieDZxajNBYW5SeXRVSFI0bHRIYlVQSnZnVWRzUDF6VFFibGxtSUVPenVRTzVXSlVOdzV4SWdiRDFTSmtQeFYwVWpjS1JuZnIybDNqdGNYVGR5NnFKazVBX0xEWnpNZFZHMkViTHIxT1pxNlNueEhUVTNtSC1lSFhqYkRhMEx3aHZoN1k5SGRiZXZWOHhuX3dRaThOM3dJcG1mWHVO0gHWAUFVX3lxTE5hOXQ0dUd1OEN4cGVZT3hYZmNNMGwwQlU0dE0xS3pXWm5JaE0tcmwyb2NrMmRvNGFUeDFHSEpqc2dPZVlXVFlZMS1uUF82eDBMSUkxX0NnUmxGTm42NnloX0tGQTdwVWtlUlRwdUtrVmp4OHlzd1ppUEV2ZElyMlhfb1BRQlRxa0psU1dzSEF1b3RheHViSzAxNkdiWTlYV2hjS3NzSXJWdm1Fa21mMmlURHNZQTBURWtMaGxNQ0RhTi02MHdqQy1jdUdma2tBZlpCbkh6MHc?oc=5",
@@ -1559,7 +1644,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -1579,7 +1664,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -1597,7 +1682,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -1919,7 +2004,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -1966,19 +2051,6 @@
    "topics": []
   },
   {
-   "id": "https://www.zonebourse.com/actualite-bourse/france-la-banque-de-france-revoit-encore-a-la-baisse-ses-previsions-de-croissance-ce7850ddde8efe27",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Zonebourse",
-   "title": "La Banque de France revoit encore à la baisse ses prévisions de croissance",
-   "url": "https://www.zonebourse.com/actualite-bourse/france-la-banque-de-france-revoit-encore-a-la-baisse-ses-previsions-de-croissance-ce7850ddde8efe27",
-   "date": "2026-12-18T00:01:00.000Z",
-   "firstSeen": "2026-12-20T17:20:06.203Z",
-   "summary": "PARIS, 18 décembre - La Banque de France a une nouvelle fois revu à la baisse sa prévision de croissance pour la France cette année et a également révisé son estimation pour l'année ...",
-   "topics": []
-  },
-  {
    "id": "https://openai.com/business/customer-stories/qodo",
    "source": "OpenAI",
    "region": "intl",
@@ -2005,19 +2077,6 @@
    "topics": [
     "inference"
    ]
-  },
-  {
-   "id": "https://www.ledauphine.com/economie/2026/12/18/la-banque-de-france-prevoit-une-croissance-de-0-5-en-2027-et-un-deficit-de-5-4",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Dauphiné Libéré",
-   "title": "Économie La Banque de France prévoit une croissance de 0,5 % en 2027, et un déficit de 5,4 %",
-   "url": "https://www.ledauphine.com/economie/2026/12/18/la-banque-de-france-prevoit-une-croissance-de-0-5-en-2027-et-un-deficit-de-5-4",
-   "date": "2026-12-17T23:32:00.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "La Banque de France abaisse sa prévision de croissance pour 2027 de 0,9 % à 0,5 %. Elle estime le déficit à 5,4 %, alors que le gouvernement annonce 5 %.",
-   "topics": []
   },
   {
    "id": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
@@ -2133,7 +2192,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2327,7 +2386,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -2408,6 +2467,21 @@
    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcXZuSE85MEtNNjY2R3FIa1RuYlFLZndubWxSVmQxbE95X294bWpkelFlUEVQVW5CRUxtRVJETlBUS1VJRFdmVTE1OGQ3UnhDd2xQMmg2X0NOU2hTRGV5RUhTRjZpcWVDNG8tV3N0b3J1UDNFUHh0M0FWcDU3bXIzcU9zNzVQSUtHbFQ4RllMbUhQOTlxT1hISFJVT1A2VjY1RVRtX2NRdE84RERlazBBZEM3c25NZXZISU9uOHRQbnJXSjNhaTdKbXd6SzNPcnd1V3ExSFpMR3ZJR1EzNGtRWTlnZWsyWWxSNEY4dXdMX25oRGt1UVdiaGFUVEVRUUJzVkJValhMRVVSd1hhd3FXU09HeXhyQVl2VUd5SHZmQnpEQQ?oc=5",
    "date": "2026-12-16T23:00:00.000Z",
    "firstSeen": "2026-12-18T05:20:02.943Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTUxWUlgtMFBGb0w4WG1pTm5oZERTekx3UlNUaTR4dWZVM2JWSTRmMHlXTTZEV1lkS0FHNGp2RUFycHZTREpEcHpJZ0JzZlM3SkF1cDlyTWV4ajM5RzhjNm9Na3dGZzdCRlRGa2czWlM4UENra1JNaF9JZzdHUkI5czRMVUd0Q19WNVd2UW5ZMUZzaUpPdEQ4bi1QWW1MWUFSdE1NVDdtWjdlUHNabmtyY2dYZGZlTjRGcWlsaE9CQ3NuWmFGWUYwN21DTWlOZS1EdkFXdjNGcC1admRZSmJXdFpDWUxJQQ?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Agence Europe",
+   "title": "'SAFE' loan instrument - 10 EU countries to participate in second call for tenders worth €12.7 billion",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTUxWUlgtMFBGb0w4WG1pTm5oZERTekx3UlNUaTR4dWZVM2JWSTRmMHlXTTZEV1lkS0FHNGp2RUFycHZTREpEcHpJZ0JzZlM3SkF1cDlyTWV4ajM5RzhjNm9Na3dGZzdCRlRGa2czWlM4UENra1JNaF9JZzdHUkI5czRMVUd0Q19WNVd2UW5ZMUZzaUpPdEQ4bi1QWW1MWUFSdE1NVDdtWjdlUHNabmtyY2dYZGZlTjRGcWlsaE9CQ3NuWmFGWUYwN21DTWlOZS1EdkFXdjNGcC1admRZSmJXdFpDWUxJQQ?oc=5",
+   "date": "2026-12-16T23:00:00.000Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "",
    "topics": [
     "calls"
@@ -2851,7 +2925,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -2879,7 +2953,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -3549,7 +3623,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -3567,34 +3641,6 @@
    "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834",
-   "source": "Utility Dive",
-   "region": "intl",
-   "kind": "press",
-   "title": "‘The most detailed utility data ever made public’ could level playing field, experts say",
-   "url": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
-   "date": "2026-12-10T17:00:00.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
-   "summary": "Virginia is the first state to require detailed grid utilization data. Publishing such data could inform better decision-making by utilities &mdash; but by allowing greater public scrutiny, it&rsquo;s potentially a threat to their profits.",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979",
-   "source": "Utility Dive",
-   "region": "intl",
-   "kind": "press",
-   "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
-   "url": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
-   "date": "2026-12-10T16:59:31.000Z",
-   "firstSeen": "2026-12-12T09:32:37.849Z",
-   "summary": "Renewables development is facing &ldquo;significant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,&rdquo; the power authority said.",
-   "topics": [
-    "capacity"
    ]
   },
   {
@@ -3623,20 +3669,6 @@
    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502",
-   "source": "Utility Dive",
-   "region": "intl",
-   "kind": "press",
-   "title": "The AP1000 is ready. No one wants to go first after Vogtle.",
-   "url": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
-   "date": "2026-12-10T15:47:45.000Z",
-   "firstSeen": "2026-12-10T22:39:27.347Z",
-   "summary": "The financial risk is lopsided: A regulated utility earns nothing extra for building a reactor on budget, but it can lose billions in disallowed costs if it runs over, writes&nbsp;Joy Jiang, an analyst at the Breakthrough Institute.",
-   "topics": [
-    "grid"
    ]
   },
   {
@@ -4600,7 +4632,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
+   "firstSeen": "2026-12-24T22:52:37.625Z",
    "summary": "",
    "topics": [
     "calls"
@@ -5681,21 +5713,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNnd1TjJqQWhwVG1sdWhjWng4MjYwLXZpcmUwUDFmenhfTVp4ZUMtY0sxZUNfOUxkMDVtT1R2cFR2dVcyWWhoWWRLYU14M2tkQ3hvTy0xeU4yM2g0aXA1UUpkaTZib2R3QVlLTlNMaE1Jb3RNQy1OM3hGX1hyRUJPNDR5WnhHa05LcVo1ckVtbDh2QjBMeENUeXNuVE9NUdIBowFBVV95cUxNcy15bWM0bDNzTGEwUkg3bjdpeThqTFRqMXhvcjZMT2hNWHhsQ1ZyZE5vdUtLcWZLNWxjS3NQNmNYMC1sX0FnZ1lvUWFCa2tra2tFUWxrMlVwWDRTckVnOFBsZW1sU1dVQU5KQXBZRUQyRVFpSFFFLVRsY2U0TXktc0NVeHBEZ1FvN1paU1A5eDFuX0o0Sm4tSmtEZGF3SVppNnE4?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs",
-   "title": "Request for Proposals: Rising Innovators Grant Programme",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNnd1TjJqQWhwVG1sdWhjWng4MjYwLXZpcmUwUDFmenhfTVp4ZUMtY0sxZUNfOUxkMDVtT1R2cFR2dVcyWWhoWWRLYU14M2tkQ3hvTy0xeU4yM2g0aXA1UUpkaTZib2R3QVlLTlNMaE1Jb3RNQy1OM3hGX1hyRUJPNDR5WnhHa05LcVo1ckVtbDh2QjBMeENUeXNuVE9NUdIBowFBVV95cUxNcy15bWM0bDNzTGEwUkg3bjdpeThqTFRqMXhvcjZMT2hNWHhsQ1ZyZE5vdUtLcWZLNWxjS3NQNmNYMC1sX0FnZ1lvUWFCa2tra2tFUWxrMlVwWDRTckVnOFBsZW1sU1dVQU5KQXBZRUQyRVFpSFFFLVRsY2U0TXktc0NVeHBEZ1FvN1paU1A5eDFuX0o0Sm4tSmtEZGF3SVppNnE4?oc=5",
-   "date": "2026-12-01T08:00:00.000Z",
-   "firstSeen": "2026-12-15T13:55:41.269Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
    "source": "AWS",
    "region": "intl",
@@ -5977,21 +5994,6 @@
    "title": "Grâce au soutien de France 2030, Géraldine Farage veut « faire passer un cap au Pôle Pixel",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMkk2SUF6em93eXBnck8wcmI4Q2JqdTB4dTktdVpCVk5GZ1BhMVZJT2hCQnFxNGhCWk9hcVU4WFNCTnNuYTc3QXFrYTRVVG1wWG5XMEdVaG8wbFV1TURhUWtRWEFyU0pOdGhCb0lzWEt1eC1xUENPMnl0NzA1UXJlVVhmS1phb3ZIRjk1UTdoOGowTnhJNkhFRndPbUhGZlFENGdfSjAxZTg2ekc0aUZTZ1podGFDSEp3QmRydUUxc19GT3F5bnc?oc=5",
    "date": "2026-11-27T07:02:56.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQMUxhbmtaLXRnOWR2aTl1X0VfY185MjlmSGJicUVQOVNtOUs5UmFpYVJSRFBiOHVZakVYQ0l0TGFyVVRGOUFtYkZ3ZzZRejB0U0VlLVpOVlllVklDVXVRUXVwd3pTV3I5OGFhcXE0eE5KTzhFaUpzbE5LdjZIQ1dubEtCelVBWC1RSnJqVjBTdmhiUC13U1l0ZEx6NzktZjVIZzc0S19WZlRUaTVXODkzWXcyTjB6VHR3YW9abW1jVmdKU2lDVFlsRjBCN0FCVGw0MW1ScE9XR1hPMVdrMGJteTQ5WEZXeWVra2FmWnNtVkswOTBZRFZfb0wwMXI0SXZZTE9VakdQMkh3M1VtWDRtRF9xN0wwLUVydTVNMkJSaklEenp1bkx2WGZ3bmlocHJvRm5IaFVB?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Ouest-France",
-   "title": "Innovations médicales, champions de France 2030… Pourquoi le ministre de l’Industrie vient visiter l’entreprise Tronico en Vendée",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQMUxhbmtaLXRnOWR2aTl1X0VfY185MjlmSGJicUVQOVNtOUs5UmFpYVJSRFBiOHVZakVYQ0l0TGFyVVRGOUFtYkZ3ZzZRejB0U0VlLVpOVlllVklDVXVRUXVwd3pTV3I5OGFhcXE0eE5KTzhFaUpzbE5LdjZIQ1dubEtCelVBWC1RSnJqVjBTdmhiUC13U1l0ZEx6NzktZjVIZzc0S19WZlRUaTVXODkzWXcyTjB6VHR3YW9abW1jVmdKU2lDVFlsRjBCN0FCVGw0MW1ScE9XR1hPMVdrMGJteTQ5WEZXeWVra2FmWnNtVkswOTBZRFZfb0wwMXI0SXZZTE9VakdQMkh3M1VtWDRtRF9xN0wwLUVydTVNMkJSaklEenp1bkx2WGZ3bmlocHJvRm5IaFVB?oc=5",
-   "date": "2026-11-27T06:00:40.000Z",
    "firstSeen": "2026-11-30T18:32:02.174Z",
    "summary": "",
    "topics": [
