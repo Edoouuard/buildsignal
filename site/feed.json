@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:54:47.869Z",
+ "updated": "2026-12-24T06:00:28.796Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -28,8 +28,8 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 73,
-   "added": 56
+   "items": 74,
+   "added": 57
   },
   {
    "name": "NLnet",
@@ -74,7 +74,7 @@
    "feed": "https://aws.amazon.com/blogs/aws/feed/",
    "ok": true,
    "items": 12,
-   "added": 6
+   "added": 7
   },
   {
    "name": "Cloudflare",
@@ -83,7 +83,7 @@
    "feed": "https://blog.cloudflare.com/rss/",
    "ok": true,
    "items": 10,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Meta",
@@ -137,7 +137,7 @@
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
    "items": 4,
-   "added": 1
+   "added": 0
   },
   {
    "name": "MLCommons",
@@ -217,7 +217,7 @@
    "feed": "https://www.energy.gov/rss/newsroom.xml",
    "ok": true,
    "items": 8,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Utility Dive",
@@ -226,7 +226,7 @@
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
    "items": 7,
-   "added": 1
+   "added": 0
   },
   {
    "name": "DatacenterDynamics",
@@ -235,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 13,
-   "added": 4
+   "added": 0
   },
   {
    "name": "SemiAnalysis",
@@ -285,10 +285,10 @@
    "name": "EU calls for proposals",
    "region": "eu",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29&format=rss&setlang=en&cc=GB",
+   "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 2,
-   "added": 0
+   "items": 9,
+   "added": 2
   },
   {
    "name": "ANR · appels à projets",
@@ -306,7 +306,7 @@
    "feed": "https://www.edf.fr/tous-les-communiques/feed",
    "ok": true,
    "items": 8,
-   "added": 6
+   "added": 5
   },
   {
    "name": "La French Tech",
@@ -340,8 +340,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 7,
-   "added": 2
+   "items": 6,
+   "added": 1
   },
   {
    "name": "STMicroelectronics",
@@ -407,6 +407,21 @@
   }
  ],
  "items": [
+  {
+   "id": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+   "source": "U.S. Department of Energy",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Energy Department Implements President Trump’s Executive Order to Protect America's Electric Grid from Foreign Threats",
+   "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+   "date": "2026-12-23T20:40:17.000Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
+   "summary": "The U.S. Department of Energy (DOE) has proposed a rule to advance President Trump's Executive Order to secure the United States bulk-power system, protect grid reliability, and strengthen energy supply chains.",
+   "topics": [
+    "grid",
+    "capacity"
+   ]
+  },
   {
    "id": "https://blog.cloudflare.com/tepd-disaggregation",
    "source": "Cloudflare",
@@ -631,6 +646,50 @@
    "summary": "Le programme J-MRSEI est proposé en 2027 en phase pilote. Ciblé pour les scientifiques déjà coordinateur, coordinatrice ou responsable scientifique d’une équipe française d’un projet PRCI ou d’un projet international co-financé par l’ANR, le programme J-MRSEI leur donne les moyens de déposer un projet de recherche à…",
    "topics": [
     "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Call for Proposals: Democracy and Human Rights for Actions in the Philippines",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
+   "date": "2026-12-23T09:24:26.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLTdia3hEcVo3QVYxcEFIbmtrcDVpX04yQTZwd1ZXR2swVlpMNko3cmEtNkpieDZxajNBYW5SeXRVSFI0bHRIYlVQSnZnVWRzUDF6VFFibGxtSUVPenVRTzVXSlVOdzV4SWdiRDFTSmtQeFYwVWpjS1JuZnIybDNqdGNYVGR5NnFKazVBX0xEWnpNZFZHMkViTHIxT1pxNlNueEhUVTNtSC1lSFhqYkRhMEx3aHZoN1k5SGRiZXZWOHhuX3dRaThOM3dJcG1mWHVO0gHWAUFVX3lxTE5hOXQ0dUd1OEN4cGVZT3hYZmNNMGwwQlU0dE0xS3pXWm5JaE0tcmwyb2NrMmRvNGFUeDFHSEpqc2dPZVlXVFlZMS1uUF82eDBMSUkxX0NnUmxGTm42NnloX0tGQTdwVWtlUlRwdUtrVmp4OHlzd1ppUEV2ZElyMlhfb1BRQlRxa0psU1dzSEF1b3RheHViSzAxNkdiWTlYV2hjS3NzSXJWdm1Fa21mMmlURHNZQTBURWtMaGxNQ0RhTi02MHdqQy1jdUdma2tBZlpCbkh6MHc?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Call for Proposals: Support to Albania’s EU Accession in Customs and Taxation Twinning Project",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLTdia3hEcVo3QVYxcEFIbmtrcDVpX04yQTZwd1ZXR2swVlpMNko3cmEtNkpieDZxajNBYW5SeXRVSFI0bHRIYlVQSnZnVWRzUDF6VFFibGxtSUVPenVRTzVXSlVOdzV4SWdiRDFTSmtQeFYwVWpjS1JuZnIybDNqdGNYVGR5NnFKazVBX0xEWnpNZFZHMkViTHIxT1pxNlNueEhUVTNtSC1lSFhqYkRhMEx3aHZoN1k5SGRiZXZWOHhuX3dRaThOM3dJcG1mWHVO0gHWAUFVX3lxTE5hOXQ0dUd1OEN4cGVZT3hYZmNNMGwwQlU0dE0xS3pXWm5JaE0tcmwyb2NrMmRvNGFUeDFHSEpqc2dPZVlXVFlZMS1uUF82eDBMSUkxX0NnUmxGTm42NnloX0tGQTdwVWtlUlRwdUtrVmp4OHlzd1ppUEV2ZElyMlhfb1BRQlRxa0psU1dzSEF1b3RheHViSzAxNkdiWTlYV2hjS3NzSXJWdm1Fa21mMmlURHNZQTBURWtMaGxNQ0RhTi02MHdqQy1jdUdma2tBZlpCbkh6MHc?oc=5",
+   "date": "2026-12-23T04:22:28.000Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "source": "OpenAI",
+   "region": "intl",
+   "kind": "primary",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "date": "2026-12-23T00:00:00.000Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "topics": [
+    "agents"
    ]
   },
   {
@@ -1471,7 +1530,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-23T22:54:47.869Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -1491,7 +1550,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-23T22:54:47.869Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -1509,7 +1568,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-23T22:54:47.869Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -1818,7 +1877,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-23T22:54:47.869Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -2058,7 +2117,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-23T22:54:47.869Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2252,7 +2311,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-23T22:54:47.869Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -2776,7 +2835,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-23T22:54:47.869Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -2804,7 +2863,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-23T22:54:47.869Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -3437,21 +3496,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs",
-   "title": "Call for Proposals: Democracy and Human Rights for Actions in the Philippines",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
-   "date": "2026-12-11T04:53:59.000Z",
-   "firstSeen": "2026-12-11T15:02:46.332Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://uk.finance.yahoo.com/news/pl-q3-earnings-call-highlights-140000890.html",
    "source": "Earnings calls: bottlenecks",
    "region": "intl",
@@ -3474,7 +3518,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-23T22:54:47.869Z",
+   "firstSeen": "2026-12-24T06:00:28.796Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -6090,47 +6134,6 @@
    "date": "2026-11-25T06:21:58.000Z",
    "firstSeen": "2026-11-30T18:13:56.799Z",
    "summary": "From dropping out of a YC batch to building an internal programming language at a healthcare startup, Steven does whatever it takes.",
-   "topics": []
-  },
-  {
-   "id": "https://www.ycombinator.com/blog/how-daniel-zeltser-cold-emailed-his-way-to-employee-2-at-beacon-health",
-   "source": "Y Combinator",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How Daniel Zeltser cold-emailed his way to employee #2 at Beacon Health",
-   "url": "https://www.ycombinator.com/blog/how-daniel-zeltser-cold-emailed-his-way-to-employee-2-at-beacon-health/",
-   "date": "2026-11-25T06:20:57.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Daniel Zeltser left Duke to join Beacon Health as its first engineer hire, building AI agents that keep patient care from falling through the cracks.",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://nlnet.nl/news/2026/20261125-fediversity-projects.html",
-   "source": "NLnet",
-   "region": "intl",
-   "kind": "primary",
-   "title": "NGI Fediversity Outcomes of Final Open Call",
-   "url": "https://nlnet.nl/news/2026/20261125-fediversity-projects.html",
-   "date": "2026-11-25T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:15:55.991Z",
-   "summary": "SELinux-Nix — Linux kernel security mechanism for supporting access control policies",
-   "topics": [
-    "agents",
-    "calls"
-   ]
-  },
-  {
-   "id": "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed",
-   "source": "PyTorch Foundation",
-   "region": "intl",
-   "kind": "primary",
-   "title": "ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed",
-   "url": "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/",
-   "date": "2026-11-24T20:31:02.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "TL;DR With Torch-TensorRT 2.15 and ExecuTorch 1.6 you can compile a PyTorch model with TensorRT, save it as an ExecuTorch program, and run it from C++ or Python without loading... The post ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed appeared first on PyTorch .",
    "topics": []
   }
  ]
