@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:52:37.625Z",
+ "updated": "2026-12-25T05:57:42.971Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -226,7 +226,7 @@
    "feed": "https://www.utilitydive.com/feeds/news/",
    "ok": true,
    "items": 8,
-   "added": 3
+   "added": 0
   },
   {
    "name": "DatacenterDynamics",
@@ -260,9 +260,8 @@
    "region": "eu",
    "kind": "primary",
    "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
-   "ok": true,
-   "items": 26,
-   "added": 1
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "name": "Commission · Digital strategy",
@@ -288,7 +287,7 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 10,
+   "items": 11,
    "added": 3
   },
   {
@@ -332,8 +331,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 4,
-   "added": 3
+   "items": 5,
+   "added": 4
   },
   {
    "name": "Banque de France",
@@ -342,7 +341,7 @@
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
    "items": 8,
-   "added": 3
+   "added": 1
   },
   {
    "name": "STMicroelectronics",
@@ -394,8 +393,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 5,
-   "added": 5
+   "items": 4,
+   "added": 4
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -492,6 +491,22 @@
    "topics": [
     "grid",
     "agents"
+   ]
+  },
+  {
+   "id": "https://www.msn.com/fr-xl/actualite/other/semi-conducteurs-france-2030-pr%C3%A9pare-un-appel-%C3%A0-projets-pour-de-nouveaux-partenaires/ar-AA2khF3K",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Economie Matin via MSN",
+   "title": "Semi-conducteurs : France 2030 prépare un appel à projets pour de nouveaux partenaires",
+   "url": "https://www.msn.com/fr-xl/actualite/other/semi-conducteurs-france-2030-pr%C3%A9pare-un-appel-%C3%A0-projets-pour-de-nouveaux-partenaires/ar-AA2khF3K",
+   "date": "2026-12-24T07:51:27.000Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
+   "summary": "Un arrêté publié le 24 décembre approuve le cahier des charges d’un appel à projets destiné aux partenaires indirects du programme européen sur les semi-conducteurs. Cette étape doit permettre à d’aut ...",
+   "topics": [
+    "capacity",
+    "calls"
    ]
   },
   {
@@ -1366,6 +1381,36 @@
    ]
   },
   {
+   "id": "https://www.greenetvert.fr/vignoble-franceagrimer-appel-projets-durabilite-2027-viticulture",
+   "source": "Appels à projets",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Green et Vert",
+   "title": "Vignoble : ce que finance l’appel à projets ouvert par FranceAgriMer",
+   "url": "https://www.greenetvert.fr/vignoble-franceagrimer-appel-projets-durabilite-2027-viticulture/",
+   "date": "2026-12-21T13:56:00.000Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
+   "summary": "FranceAgriMer ouvre les candidatures au plan de durabilité du vignoble pour 2027. Le plafond de 300 000 euros vaut pour l’ensemble d’un projet, mais la part des dépenses couverte varie selon que le pa ...",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlFIb0F3LVRMXzJ1RHRfXzJsVmJvZ1Z6NTRTc0ZEd3lNMkxsS2dnYXFGUXVTTXhfbEdaZ0E3VHpPa1BfcUs3WllQcUpPZmg0R3FzMmVyOHZmV0pYajVHSm94bmMteDk5UndiU1pjRElTNWthRUhiZGFacm9vc0h2ZVdnWUw4STJIU1NMWTd6WWFNZGU0UjBzQUV3?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "FASI.eu",
+   "title": "Bioeconomy: The Circular Bio-based Europe JU’s 2027 Call for Proposals Is Coming Soon",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlFIb0F3LVRMXzJ1RHRfXzJsVmJvZ1Z6NTRTc0ZEd3lNMkxsS2dnYXFGUXVTTXhfbEdaZ0E3VHpPa1BfcUs3WllQcUpPZmg0R3FzMmVyOHZmV0pYajVHSm94bmMteDk5UndiU1pjRElTNWthRUhiZGFacm9vc0h2ZVdnWUw4STJIU1NMWTd6WWFNZGU0UjBzQUV3?oc=5",
+   "date": "2026-12-21T12:24:13.000Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://www.carenews.com/fondation-terres-d-eau/news/eau-biodiversite-et-patrimoine-fluvial-la-fondation-terres-d-eau-lance",
    "source": "Appels à projets",
    "region": "fr",
@@ -1644,7 +1689,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -1664,7 +1709,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -1682,7 +1727,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -2004,7 +2049,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -2192,7 +2237,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2386,7 +2431,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -2925,7 +2970,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -2953,7 +2998,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -3623,7 +3668,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -4632,7 +4677,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-24T22:52:37.625Z",
+   "firstSeen": "2026-12-25T05:57:42.971Z",
    "summary": "",
    "topics": [
     "calls"
@@ -5698,21 +5743,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUp2dk1KSnJoMTZ6djVENW9SU1dFamFlYVBWdlVBSWstOXdubkVBMzNUU0ExT2YwUThxRHBtT2VUV1ZyWFBTR09Lbzl2WDFZSWh6U2R6d0lxNW9qTzBRczdRRlRaWVFqOE0zYXVicWROLVFudWxKWGQtQ1kyQ25ZMC1rdFZ6U2w2cERqdUVERVNBMm9YX0NWd21YTjRWSWgtTGfSAacBQVVfeXFMTVNxS2RxdmRCdTVkYnJ4aU1HYjhVTUM1WEZYNVFwN1dCLUNIYXZlRVdFQWM5R3pNRk5FeXdBYTZJTy11eVFBRzlobUJnQlRTb2M4SVJMTDI0WHBkTjIxcWRlR1lSZF9YYzF1cXpuclR3a09xTnJ0OWFsYThIOF9aLUpTNTZ5eWQzaTUwRlplUHVXbGh3R3BCX3BkR0c4UDZDV1ItbFBoX2s?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
-   "title": "Call for Applications: Renewable Fuel Technologies Procurement",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVUp2dk1KSnJoMTZ6djVENW9SU1dFamFlYVBWdlVBSWstOXdubkVBMzNUU0ExT2YwUThxRHBtT2VUV1ZyWFBTR09Lbzl2WDFZSWh6U2R6d0lxNW9qTzBRczdRRlRaWVFqOE0zYXVicWROLVFudWxKWGQtQ1kyQ25ZMC1rdFZ6U2w2cERqdUVERVNBMm9YX0NWd21YTjRWSWgtTGfSAacBQVVfeXFMTVNxS2RxdmRCdTVkYnJ4aU1HYjhVTUM1WEZYNVFwN1dCLUNIYXZlRVdFQWM5R3pNRk5FeXdBYTZJTy11eVFBRzlobUJnQlRTb2M4SVJMTDI0WHBkTjIxcWRlR1lSZF9YYzF1cXpuclR3a09xTnJ0OWFsYThIOF9aLUpTNTZ5eWQzaTUwRlplUHVXbGh3R3BCX3BkR0c4UDZDV1ItbFBoX2s?oc=5",
-   "date": "2026-12-01T08:00:00.000Z",
-   "firstSeen": "2026-12-05T20:28:16.199Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
    "source": "AWS",
    "region": "intl",
@@ -5964,36 +5994,6 @@
    "title": "Positive Aviation décroche 5 M€ de France 2030 pour industrialiser son bombardier d'eau FF72",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZXI0eE9JQUYtWFZqeWEzU0xIY2lTcGg5SHNnM2dTRGt6Q3VXaGxvMFdRZUNNc01nc1JOeWFDMTYtajhjdGlJdDlYcXNKcm1yTXZRRUoyOEFXN2tCeG9pZnVuakgtUDBWT2hUWTM4cmVNTElMZVA2Q3AtY2RrS0w4aEQ4TjJhWDNUWmFHTWU0dmI5RTh6LXdBVzM2V19WQUpTVC00YXE0ZWplYVhPdk1SQXBqcFRCYXBIR2tmdG51ZXU?oc=5",
    "date": "2026-11-27T07:15:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTmJyN2hLanl1cWZ2cVNfRFBiekc2dU1wcms2bE42SFdYLUgyWnNvaUhycm55emUzQldJTVhTY2RiLU5JX1VkSmYzZnBWZHNRbFBObkU4ZTQtbGRZTXNadmwwWG1CLXZvcHh4U1E3dXFHVEtYT2FVbXNvb0MzM3F1eEpYTU5idV9iZzZ4QkhKLXdqQkdvLWdCZi1HVDB0YWdXeU1zMkd1SmNuemhsN0tfS2tlUFJlVTBqaXJKVmdqMGpQdEM3SUhYcmc3YWtYeFNBcC0wNW0yYw?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "TL7, Télévision loire 7",
-   "title": "France 2030 retient la Cité du design de Saint-Etienne parmi 13 lauréats",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTmJyN2hLanl1cWZ2cVNfRFBiekc2dU1wcms2bE42SFdYLUgyWnNvaUhycm55emUzQldJTVhTY2RiLU5JX1VkSmYzZnBWZHNRbFBObkU4ZTQtbGRZTXNadmwwWG1CLXZvcHh4U1E3dXFHVEtYT2FVbXNvb0MzM3F1eEpYTU5idV9iZzZ4QkhKLXdqQkdvLWdCZi1HVDB0YWdXeU1zMkd1SmNuemhsN0tfS2tlUFJlVTBqaXJKVmdqMGpQdEM3SUhYcmc3YWtYeFNBcC0wNW0yYw?oc=5",
-   "date": "2026-11-27T07:11:39.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMkk2SUF6em93eXBnck8wcmI4Q2JqdTB4dTktdVpCVk5GZ1BhMVZJT2hCQnFxNGhCWk9hcVU4WFNCTnNuYTc3QXFrYTRVVG1wWG5XMEdVaG8wbFV1TURhUWtRWEFyU0pOdGhCb0lzWEt1eC1xUENPMnl0NzA1UXJlVVhmS1phb3ZIRjk1UTdoOGowTnhJNkhFRndPbUhGZlFENGdfSjAxZTg2ekc0aUZTZ1podGFDSEp3QmRydUUxc19GT3F5bnc?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Lyon Décideurs",
-   "title": "Grâce au soutien de France 2030, Géraldine Farage veut « faire passer un cap au Pôle Pixel",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMkk2SUF6em93eXBnck8wcmI4Q2JqdTB4dTktdVpCVk5GZ1BhMVZJT2hCQnFxNGhCWk9hcVU4WFNCTnNuYTc3QXFrYTRVVG1wWG5XMEdVaG8wbFV1TURhUWtRWEFyU0pOdGhCb0lzWEt1eC1xUENPMnl0NzA1UXJlVVhmS1phb3ZIRjk1UTdoOGowTnhJNkhFRndPbUhGZlFENGdfSjAxZTg2ekc0aUZTZ1podGFDSEp3QmRydUUxc19GT3F5bnc?oc=5",
-   "date": "2026-11-27T07:02:56.000Z",
    "firstSeen": "2026-11-30T18:32:02.174Z",
    "summary": "",
    "topics": [
