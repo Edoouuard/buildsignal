@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:53:09.698Z",
+ "updated": "2026-12-26T05:50:51.229Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -20,7 +20,7 @@
    "feed": "https://www.ycombinator.com/blog/rss/",
    "ok": true,
    "items": 15,
-   "added": 12
+   "added": 13
   },
   {
    "name": "OpenAI",
@@ -163,7 +163,7 @@
    "kind": "primary",
    "feed": "https://bostondynamics.com/feed/",
    "ok": false,
-   "error": "https://bostondynamics.com/feed/ → HTTP 415"
+   "error": "https://bostondynamics.com/feed/ → no items (application/rss+xml; charset=UTF-8: <?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\" xm)"
   },
   {
    "name": "PJM",
@@ -260,9 +260,8 @@
    "region": "eu",
    "kind": "primary",
    "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
-   "ok": true,
-   "items": 26,
-   "added": 1
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "name": "Commission · Digital strategy",
@@ -271,7 +270,7 @@
    "feed": "https://digital-strategy.ec.europa.eu/en/rss.xml",
    "ok": true,
    "items": 10,
-   "added": 2
+   "added": 3
   },
   {
    "name": "European Central Bank",
@@ -288,7 +287,7 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 10,
+   "items": 9,
    "added": 2
   },
   {
@@ -341,17 +340,16 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 11,
-   "added": 1
+   "items": 6,
+   "added": 0
   },
   {
    "name": "STMicroelectronics",
    "region": "eu",
    "kind": "primary",
    "feed": "https://newsroom.st.com/rss/",
-   "ok": true,
-   "items": 3,
-   "added": 3
+   "ok": false,
+   "error": "https://newsroom.st.com/rss/ → timeout"
   },
   {
    "name": "SAP",
@@ -395,8 +393,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 4,
-   "added": 4
+   "items": 3,
+   "added": 3
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -404,8 +402,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 1,
-   "added": 1
+   "items": 11,
+   "added": 5
   }
  ],
  "items": [
@@ -421,6 +419,21 @@
    "summary": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://www.theglobeandmail.com/investing/markets/stocks/LIN-Q/pressreleases/8603954/linde-earnings-call-signals-strength-amid-caution",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "The Globe and Mail",
+   "title": "Linde Earnings Call Signals Strength Amid Caution",
+   "url": "https://www.theglobeandmail.com/investing/markets/stocks/LIN-Q/pressreleases/8603954/linde-earnings-call-signals-strength-amid-caution/",
+   "date": "2026-12-25T04:39:00.000Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
+   "summary": "Linde Plc () has held its Q3 earnings call. Read on for the main highlights of the call. Linde’s earnings call struck a positive but cautious tone. The company delivered quarter ...",
+   "topics": [
+    "earnings"
    ]
   },
   {
@@ -1718,7 +1731,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -1738,7 +1751,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -1756,7 +1769,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -2078,7 +2091,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -2151,6 +2164,24 @@
    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
    "topics": [
     "agents"
+   ]
+  },
+  {
+   "id": "https://www.thestreet.com/latest-news/micron-technology-mu-q1-2027-earnings-call-stock-updates",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "TheStreet",
+   "title": "Micron Technology Q1 2027 Earnings Call: Live updates of $MU Earnings, Stock Forecast",
+   "url": "https://www.thestreet.com/latest-news/micron-technology-mu-q1-2027-earnings-call-stock-updates",
+   "date": "2026-12-17T18:15:00.000Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
+   "summary": "Micron has sought to turn a historic memory shortage into a predictable, profitable business. Can its latest earnings report make the case that those profits are sustainable?",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings",
+    "memory"
    ]
   },
   {
@@ -2253,7 +2284,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2447,7 +2478,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -2841,23 +2872,6 @@
    "topics": []
   },
   {
-   "id": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
-   "source": "STMicroelectronics",
-   "region": "eu",
-   "kind": "primary",
-   "title": "STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity…",
-   "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
-   "date": "2026-12-16T06:00:47.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
-   "summary": "STMicroelectronics (NYSE: STM), a global semiconductor leader serving customers across the spectrum of electronics applications, today announced the launch of ST Lumiere, the industry’s most comprehensive semiconductor technology platform for cloud optical interconnect, bringing together the full range of technologies…",
-   "topics": [
-    "bottlenecks",
-    "grid",
-    "capacity",
-    "inference"
-   ]
-  },
-  {
    "id": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
    "source": "Meta",
    "region": "intl",
@@ -3003,7 +3017,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -3031,7 +3045,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -3679,6 +3693,23 @@
    ]
   },
   {
+   "id": "https://uk.finance.yahoo.com/news/ciena-q4-earnings-call-highlights-140000106.html",
+   "source": "Earnings calls: bottlenecks",
+   "region": "intl",
+   "kind": "search",
+   "publisher": "Yahoo Finance UK",
+   "title": "Ciena Q4 Earnings Call Highlights AI Demand and Supply Constraints",
+   "url": "https://uk.finance.yahoo.com/news/ciena-q4-earnings-call-highlights-140000106.html",
+   "date": "2026-12-11T01:00:00.000Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
+   "summary": "CIEN raises its fiscal 2027 revenue outlook as AI networking demand fuels record orders, but supply bottlenecks could dictate the pace of growth.",
+   "topics": [
+    "earnings-bottleneck",
+    "bottlenecks",
+    "earnings"
+   ]
+  },
+  {
    "id": "https://uk.finance.yahoo.com/news/pl-q3-earnings-call-highlights-140000890.html",
    "source": "Earnings calls: bottlenecks",
    "region": "intl",
@@ -3701,7 +3732,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -3789,26 +3820,6 @@
    "summary": "TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch Kineto. With the new REGISTER_PRIVATEUSE1_PROFILER macro, any out-of-tree backend can... The post PyTorch Profiler Integration with Spyre appeared first on PyTorch .",
    "topics": [
     "capacity"
-   ]
-  },
-  {
-   "id": "https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-convergence-era-2026.html",
-   "source": "STMicroelectronics",
-   "region": "eu",
-   "kind": "primary",
-   "title": "STM32 pioneering the convergence era",
-   "url": "https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-convergence-era-2026.html",
-   "date": "2026-12-10T13:01:41.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
-   "summary": "Summary ST is pioneering the convergence era. Applications across industrial, automotive and robotics increasingly share the same technology foundations: edge AI, safety, security, sensing and connectivity. STM32 is built to meet that convergence with one unified platform, from a common Arm Cortex-M architecture to a…",
-   "topics": [
-    "bottlenecks",
-    "grid",
-    "capacity",
-    "inference",
-    "memory",
-    "agents",
-    "calls"
    ]
   },
   {
@@ -4730,7 +4741,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-25T22:53:09.698Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
    "summary": "",
    "topics": [
     "calls"
@@ -5094,21 +5105,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGZZa2tkbWptVWRRQVBTZlVEdUIyZlNOa1BUWnpvOFpFUDVFckVoUzdsUEJDZVJZaFFnclRwbnZTQWl0bUcxRFBmYU1YZXRseDVPUm5YNUdwYmR4MHNUUXpNU0FaYmVtSnpjZTRldjJTd0hPY2JLb0NGSUpSS0FwanRna1pVTjVvMmRF?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "Coinpaper",
-   "title": "Uncrustables Shortage? Smucker Faces a $1 Billion Problem",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGZZa2tkbWptVWRRQVBTZlVEdUIyZlNOa1BUWnpvOFpFUDVFckVoUzdsUEJDZVJZaFFnclRwbnZTQWl0bUcxRFBmYU1YZXRseDVPUm5YNUdwYmR4MHNUUXpNU0FaYmVtSnpjZTRldjJTd0hPY2JLb0NGSUpSS0FwanRna1pVTjVvMmRF?oc=5",
-   "date": "2026-12-03T06:08:52.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
-   ]
-  },
-  {
    "id": "https://www.flightglobal.com/engines/2026/12/clean-aviation-to-fund-flight-tests-of-next-generation-ducted-fan-engine",
    "source": "EU calls for proposals",
    "region": "eu",
@@ -5206,36 +5202,6 @@
    "summary": "Open call · deadline 2027-03-31 · HORIZON-CL5-2027-02-D3-33",
    "topics": [
     "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc2RfOENNWjBzQ1VZR3U2SzJOUERZVkYyZ1ZEX1lrenk2eVNXa1BNOVZtdWJYblJLMl9yaGE1STJzZG4tNHpWbmxEZkdnbDVVbmRpRVFOb1llQVl0SGFWcEdZdjN1Wm9RYWJQTWUxWFVjcHJHZFBFV3YxRFVnQXl5ZUpBdmNGQXk3dHc?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "MySA",
-   "title": "Is there an Uncrustables shortage in San Antonio? Here's what we know",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc2RfOENNWjBzQ1VZR3U2SzJOUERZVkYyZ1ZEX1lrenk2eVNXa1BNOVZtdWJYblJLMl9yaGE1STJzZG4tNHpWbmxEZkdnbDVVbmRpRVFOb1llQVl0SGFWcEdZdjN1Wm9RYWJQTWUxWFVjcHJHZFBFV3YxRFVnQXl5ZUpBdmNGQXk3dHc?oc=5",
-   "date": "2026-12-02T22:38:25.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaDFoUmxwQXdDME90TUVXZlRuRzJKSlU4aDV0WGNaNTFQZDZncXlDVERWQXlRSmt4ZlJUdDBKM21JcXRWaTJlYk91S0RiNVI4RW16eDRRQ1lLTTFWQWZkSmtuaFFGWEJpdVBLaWd3TEdjTng0MFA1cU1UWDhUNmFjWFRNdzZLcEVYcDhaNExiWmRpb3lTdUVaTFI3R2dnRnpPeThJMWE1c3lUU1U5THRV0gG0AUFVX3lxTE1TM0FHQzdNcy1qdS1jcmtHMVZtLXNpenhfQnpWZ1NnUU92WGVDZlpLSDJFLXh4RkRIYS1SUFhpNzdkcEhIeFpPb000YmR1eGtKQ1RnZURXWENwakFESmFkREhudjV3Y1lTSTUzX1FpMEZVbHNDZm1JVWVVMV9HdGh4REFOelhya0h5c2dkNmxMNk5lUjhaSnNrTHNxTHZ4TURuakRKU25NV1JGLXBtaFFxbno0eg?oc=5",
-   "source": "Earnings calls: bottlenecks",
-   "region": "intl",
-   "kind": "search",
-   "publisher": "ABC News - Breaking News, Latest News and Videos",
-   "title": "Uncrustables shortage? JM Smucker says they will expand production to meet demand",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaDFoUmxwQXdDME90TUVXZlRuRzJKSlU4aDV0WGNaNTFQZDZncXlDVERWQXlRSmt4ZlJUdDBKM21JcXRWaTJlYk91S0RiNVI4RW16eDRRQ1lLTTFWQWZkSmtuaFFGWEJpdVBLaWd3TEdjTng0MFA1cU1UWDhUNmFjWFRNdzZLcEVYcDhaNExiWmRpb3lTdUVaTFI3R2dnRnpPeThJMWE1c3lUU1U5THRV0gG0AUFVX3lxTE1TM0FHQzdNcy1qdS1jcmtHMVZtLXNpenhfQnpWZ1NnUU92WGVDZlpLSDJFLXh4RkRIYS1SUFhpNzdkcEhIeFpPb000YmR1eGtKQ1RnZURXWENwakFESmFkREhudjV3Y1lTSTUzX1FpMEZVbHNDZm1JVWVVMV9HdGh4REFOelhya0h5c2dkNmxMNk5lUjhaSnNrTHNxTHZ4TURuakRKU25NV1JGLXBtaFFxbno0eg?oc=5",
-   "date": "2026-12-02T22:03:28.000Z",
-   "firstSeen": "2026-12-05T07:43:34.402Z",
-   "summary": "",
-   "topics": [
-    "bottlenecks"
    ]
   },
   {
@@ -6150,6 +6116,33 @@
    "topics": [
     "agents"
    ]
+  },
+  {
+   "id": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+   "source": "Commission · Digital strategy",
+   "region": "eu",
+   "kind": "primary",
+   "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
+   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+   "date": "2026-11-25T07:52:00.000Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
+   "summary": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security Anonymous (not verified) Wed, 11/25/2026 - 08:52 The European Commission has proposed the Quantum Act, a new framework to help turn Europe's quantum research into products and services, strengthen…",
+   "topics": [
+    "capacity",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer",
+   "source": "Y Combinator",
+   "region": "intl",
+   "kind": "primary",
+   "title": "How Steven Basart forced his way into Beacon Health and became its first engineer",
+   "url": "https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer/",
+   "date": "2026-11-25T06:21:58.000Z",
+   "firstSeen": "2026-12-26T05:50:51.229Z",
+   "summary": "From dropping out of a YC batch to building an internal programming language at a healthcare startup, Steven does whatever it takes.",
+   "topics": []
   }
  ]
 }
