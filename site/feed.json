@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:27:02.892Z",
+ "updated": "2026-12-28T22:26:07.292Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -28,8 +28,8 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 73,
-   "added": 55
+   "items": 72,
+   "added": 54
   },
   {
    "name": "NLnet",
@@ -56,7 +56,7 @@
    "feed": "https://cloudblog.withgoogle.com/rss/",
    "ok": true,
    "items": 18,
-   "added": 5
+   "added": 6
   },
   {
    "name": "Microsoft",
@@ -137,7 +137,7 @@
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
    "items": 4,
-   "added": 0
+   "added": 1
   },
   {
    "name": "MLCommons",
@@ -234,8 +234,8 @@
    "kind": "press",
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
-   "items": 14,
-   "added": 0
+   "items": 15,
+   "added": 2
   },
   {
    "name": "SemiAnalysis",
@@ -252,8 +252,8 @@
    "kind": "press",
    "feed": "https://techcrunch.com/category/startups/feed/",
    "ok": true,
-   "items": 4,
-   "added": 0
+   "items": 5,
+   "added": 1
   },
   {
    "name": "EU Funding & Tenders",
@@ -332,8 +332,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 4,
-   "added": 2
+   "items": 6,
+   "added": 4
   },
   {
    "name": "Banque de France",
@@ -341,7 +341,7 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "added": 1
   },
   {
@@ -394,8 +394,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 3,
-   "added": 3
+   "items": 4,
+   "added": 4
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -409,6 +409,92 @@
  ],
  "items": [
   {
+   "id": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield",
+   "source": "TechCrunch",
+   "region": "intl",
+   "kind": "press",
+   "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+   "date": "2026-12-28T15:00:00.000Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api",
+   "source": "CNCF",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+   "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
+   "date": "2026-12-28T12:00:00.000Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
+   "summary": "Platform teams run AI models on shared Kubernetes clusters. With the Gateway API Inference Extension, a team routes traffic to a model the same way it routes traffic to any other backend: an HTTPRoute points at...",
+   "topics": [
+    "inference"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+   "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+   "date": "2026-12-28T11:40:31.000Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
+   "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+   "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+   "date": "2026-12-28T08:01:07.000Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
+   "summary": "Yet to be deployed in live grid operations",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners",
+   "source": "Google Cloud",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+   "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/",
+   "date": "2026-12-28T08:00:00.000Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
+   "summary": "Organizations around the world are redefining modern work, security, and productivity with Google Intelligent Endpoints . From safeguarding sensitive data in heavily regulated industries to mobilizing frontline workforces at scale, our enterprise customers and partners are constantly pushing boundaries. Together, we…",
+   "topics": [
+    "capacity",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Call for Proposals: Democracy and Human Rights for Actions in the Philippines",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
+   "date": "2026-12-27T20:45:31.000Z",
+   "firstSeen": "2026-12-11T15:02:46.332Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://www.theglobeandmail.com/investing/markets/stocks/BIPC-N/pressreleases/8726870/brookfield-infrastructure-earnings-call-signals-durable-growth",
    "source": "Earnings calls: bottlenecks",
    "region": "intl",
@@ -421,21 +507,6 @@
    "summary": "Detailed price information for Brookfield Infrastructure Partners LP Cl A (BIPC-N) from The Globe and Mail including charting and trades.",
    "topics": [
     "earnings"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs",
-   "title": "Call for Proposals: Democracy and Human Rights for Actions in the Philippines",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkRYYkVPZktadk50bFppbklwbUZUaXktY0Q2SjNDdXhFYTBfWFFiMmZySEEtRWdfVkdmOUhjZXY5MHJlVE8zZjNreDZYNU1oM1RpT1JGNnQxSTk4cmpQbDRMRXozT2Q3SUlseTdpYVJVQVNITGNQRVhoWlhucEExNHZRYnAwLWxZRGtjcWlzc3lNNHJLSTVlQlBXd2hOYmJUeDFxYlVLLTdwRkpNcXU4NlM0c3I2TTVrT0FV0gHAAUFVX3lxTE5KRnJ4LVFCSVljZ1haZlIzOFJkNm9TcnE3TTRzN1A1akhITmljamVaSVdlTEs2c0VtSGlIZlFESUEtUDVxczF2aExzX09NUWl4OERqRllOeVY5TGtnektEQl9VR29ySXQta243VzRCdE1vYS1LVHNMOTFmSHJ1dkdtR2c5RlgxeUhpc0tISmhqVVIxYkFfYjFKLXZ1c1FQNDA0RG9GZlR0cjM5cXNuY3dWTlE1RWUxMkRCZGRSQVhEbA?oc=5",
-   "date": "2026-12-25T20:22:02.000Z",
-   "firstSeen": "2026-12-11T15:02:46.332Z",
-   "summary": "",
-   "topics": [
-    "calls"
    ]
   },
   {
@@ -1384,34 +1455,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/whitepapers/getting-started-with-influxdb-3-and-telegraf-for-data-center-monitoring",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Getting started with InfluxDB 3 and Telegraf for data center monitoring",
-   "url": "https://www.datacenterdynamics.com/en/whitepapers/getting-started-with-influxdb-3-and-telegraf-for-data-center-monitoring/",
-   "date": "2026-12-21T15:41:38.000Z",
-   "firstSeen": "2026-12-22T00:33:10.522Z",
-   "summary": "Turn fragmented facility telemetry into a single source of truth",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "FERC approves natural gas pipeline set to power Oracle's 2.5GW Project Jupiter data center in New Mexico",
-   "url": "https://www.datacenterdynamics.com/en/news/ferc-approves-natural-gas-pipeline-set-to-power-oracles-25gw-project-jupiter-data-center-in-new-mexico/",
-   "date": "2026-12-21T15:16:35.000Z",
-   "firstSeen": "2026-12-22T00:33:10.522Z",
-   "summary": "Still faces several regulatory hurdles",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://www.utilitydive.com/news/states-will-decide-if-americans-benefit-from-baajas-clean-energy-promise/876267",
    "source": "Utility Dive",
    "region": "intl",
@@ -1762,7 +1805,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-28T06:27:02.892Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -1782,7 +1825,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-28T06:27:02.892Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -1800,7 +1843,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-28T06:27:02.892Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -2109,7 +2152,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-28T06:27:02.892Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -2315,7 +2358,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-28T06:27:02.892Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2509,7 +2552,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-28T06:27:02.892Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -2562,7 +2605,6 @@
    "firstSeen": "2026-12-17T22:03:25.931Z",
    "summary": "At our recent Google Public Sector Summit , leaders gathered to address one of the most pressing questions facing agencies today: How do we transform vast data trapped in silos into real-time insights that support mission? Building on the morning keynote, our breakout session titled, “From fragmented to fluid…",
    "topics": [
-    "capacity",
     "agents"
    ]
   },
@@ -2877,20 +2919,6 @@
    ]
   },
   {
-   "id": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany",
-   "source": "Google Cloud",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Advancing sovereign hyperscaler innovation in Germany",
-   "url": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany/",
-   "date": "2026-12-16T11:00:00.000Z",
-   "firstSeen": "2026-12-16T21:02:55.703Z",
-   "summary": "Effective digital sovereignty needs more than local data storage. Today’s organizations require auditable operational independence. Following the launch of the PREMI3NS blueprint with S3NS in France, Google Cloud and Thales are marking a foundational milestone in Germany: Google Cloud Dedicated has entered its…",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
    "id": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
    "source": "Commission · Digital strategy",
    "region": "eu",
@@ -3048,7 +3076,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-28T06:27:02.892Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -3076,7 +3104,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-28T06:27:02.892Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -3778,7 +3806,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-28T06:27:02.892Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -4753,7 +4781,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-28T06:27:02.892Z",
+   "firstSeen": "2026-12-28T22:26:07.292Z",
    "summary": "",
    "topics": [
     "calls"
@@ -6113,33 +6141,6 @@
    "topics": [
     "agents"
    ]
-  },
-  {
-   "id": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
-   "source": "Commission · Digital strategy",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
-   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
-   "date": "2026-11-25T07:52:00.000Z",
-   "firstSeen": "2026-12-27T22:14:54.239Z",
-   "summary": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security Anonymous (not verified) Wed, 11/25/2026 - 08:52 The European Commission has proposed the Quantum Act, a new framework to help turn Europe's quantum research into products and services, strengthen…",
-   "topics": [
-    "capacity",
-    "agents"
-   ]
-  },
-  {
-   "id": "https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer",
-   "source": "Y Combinator",
-   "region": "intl",
-   "kind": "primary",
-   "title": "How Steven Basart forced his way into Beacon Health and became its first engineer",
-   "url": "https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer/",
-   "date": "2026-11-25T06:21:58.000Z",
-   "firstSeen": "2026-12-27T22:14:54.239Z",
-   "summary": "From dropping out of a YC batch to building an internal programming language at a healthcare startup, Steven does whatever it takes.",
-   "topics": []
   }
  ]
 }
