@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:03:21.019Z",
+ "updated": "2026-12-29T19:56:20.552Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -28,8 +28,8 @@
    "kind": "primary",
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
-   "items": 72,
-   "added": 54
+   "items": 71,
+   "added": 53
   },
   {
    "name": "NLnet",
@@ -46,8 +46,8 @@
    "kind": "primary",
    "feed": "https://blog.google/rss/",
    "ok": true,
-   "items": 4,
-   "added": 0
+   "items": 5,
+   "added": 1
   },
   {
    "name": "Google Cloud",
@@ -128,7 +128,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 0
+   "added": 1
   },
   {
    "name": "CNCF",
@@ -136,8 +136,8 @@
    "kind": "primary",
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
-   "items": 4,
-   "added": 0
+   "items": 5,
+   "added": 1
   },
   {
    "name": "MLCommons",
@@ -235,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 15,
-   "added": 0
+   "added": 1
   },
   {
    "name": "SemiAnalysis",
@@ -253,7 +253,7 @@
    "feed": "https://techcrunch.com/category/startups/feed/",
    "ok": true,
    "items": 5,
-   "added": 0
+   "added": 2
   },
   {
    "name": "EU Funding & Tenders",
@@ -261,8 +261,8 @@
    "kind": "primary",
    "feed": "https://api.tech.ec.europa.eu/search-api/prod/rest/search",
    "ok": true,
-   "items": 26,
-   "added": 1
+   "items": 25,
+   "added": 0
   },
   {
    "name": "Commission · Digital strategy",
@@ -288,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 7,
-   "added": 1
+   "items": 9,
+   "added": 2
   },
   {
    "name": "ANR · appels à projets",
@@ -332,7 +332,7 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "added": 4
   },
   {
@@ -341,7 +341,7 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 5,
+   "items": 3,
    "added": 1
   },
   {
@@ -403,11 +403,167 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 1,
-   "added": 1
+   "items": 2,
+   "added": 2
   }
  ],
  "items": [
+  {
+   "id": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus",
+   "source": "PyTorch Foundation",
+   "region": "intl",
+   "kind": "primary",
+   "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+   "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+   "date": "2026-12-29T17:55:00.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing... The post From Atomic Contention to 100x Speedups: Redesigning PyTorch’s…",
+   "topics": [
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+   "source": "TechCrunch",
+   "region": "intl",
+   "kind": "press",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "date": "2026-12-29T16:05:00.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "topics": [
+    "capacity"
+   ]
+  },
+  {
+   "id": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+   "source": "TechCrunch",
+   "region": "intl",
+   "kind": "press",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "date": "2026-12-29T15:45:00.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "topics": [
+    "inference"
+   ]
+  },
+  {
+   "id": "https://insidelines.pjm.com/2026-in-review-planning-advances-solutions-for-addressing-reliability",
+   "source": "PJM",
+   "region": "intl",
+   "kind": "primary",
+   "title": "2026 in Review: Planning Advances Solutions for Addressing Reliability",
+   "url": "https://insidelines.pjm.com/2026-in-review-planning-advances-solutions-for-addressing-reliability/",
+   "date": "2026-12-29T14:47:31.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "PJM planning efforts in 2026 focused on bringing new generation resources online quickly to meet growing electricity demand while authorizing the new transmission infrastructure needed to get that future power to customers. PJM’s 2026 Long-Term Load Forecast continued to project significant growth in electricity demand…",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/appel-a-projets-access-erc-starting-grants-2027",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Appel à projets ACCESS ERC STARTING GRANTS 2027",
+   "url": "https://anr.fr/fr/detail/call/appel-a-projets-access-erc-starting-grants-2027/",
+   "date": "2026-12-29T14:06:15.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "Le financement de l’ANR consiste en un contrat post-doctoral d’une durée de deux ans (24 mois), comprise entre le 1er juillet 2027 et le 31 août 2029, ayant pour objectif le dépôt d’une candidature à l’ERC Starting Grants 2029 en octobre 2028. Afin de permettre aux futur(e)s candidat(e)s de postuler à l’ERC Starting…",
+   "topics": [
+    "agents",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+   "source": "Google",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "date": "2026-12-29T14:00:00.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+   "topics": [
+    "agents"
+   ]
+  },
+  {
+   "id": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails",
+   "source": "CNCF",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
+   "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
+   "date": "2026-12-29T12:00:00.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that’s fine....",
+   "topics": [
+    "memory",
+    "agents"
+   ]
+  },
+  {
+   "id": "https://anr.fr/fr/detail/call/percee-jcjc-2027",
+   "source": "ANR · appels à projets",
+   "region": "fr",
+   "kind": "primary",
+   "title": "Percée JCJC 2027",
+   "url": "https://anr.fr/fr/detail/call/percee-jcjc-2027/",
+   "date": "2026-12-29T11:12:00.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "Le programme Percée JCJC vise à : Accompagner l’excellence scientifique en soutenant des candidats de grande qualité, ayant déjà bénéficié d’un financement JCJC. Renforcer la participation française et augmenter le taux de succès de la France aux prochains appels ERC. Le programme Percée JCJC est proposé en 2027, à…",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+   "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+   "date": "2026-12-29T08:01:00.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVWYtWjhTMmtxUnV5WGl1ZzdHdTBvV0Q5YjFaR0JxQW5RVTQwclUyZGU3dC1QWVhGQzFmZEJQeHB3TzVWQV9lNnBVSC1BUzZ0TDBTQXVLUWQ3ZVM2VDVYNHFKSGswMFVYRy1kWnhyeDVweFJ0U1FWS0RXMU84RG9oYWtBWUNsd05pdzUzNVB2UERWMGIyR1ZnYWp6eFhwQXhWZ2F1Z1JZaTVGU3ZyUHB5TkFYbTRldHZ2a0VQVmVzSEZaX0ZLamVtU05NdnZPeGZDS3gxZmFjRdIB3AFBVV95cUxQSzRRTzBfQ0JZUnBUUlZUUS1LbFdmcm40X2FSWVNFOU5POFpOejg5dlBtQVItVmZxVXFxWjdmZGplNlRDVlZqQXdUcDZiZEJpZ0piMjFqMS0tQ0poYjFhMW83TVdQQl9HVXNJaXhTWklfT1FqM1p6cHUwM0V3TC1iNFE4VW45dU52UlhuNFh3UktfZ2NwQTZ6ZHluczh4SFY3NnRxRElETXFGdWJPVjNtbldRNzhjWnlqZHlPZWJtTXA5Z01qLVp1elFkVkNpMGpuZ2thQzkzVnEzNFdp?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Call for Proposals: Innovative Solutions for Offering Children in Need Access to Sports or Culture",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVWYtWjhTMmtxUnV5WGl1ZzdHdTBvV0Q5YjFaR0JxQW5RVTQwclUyZGU3dC1QWVhGQzFmZEJQeHB3TzVWQV9lNnBVSC1BUzZ0TDBTQXVLUWQ3ZVM2VDVYNHFKSGswMFVYRy1kWnhyeDVweFJ0U1FWS0RXMU84RG9oYWtBWUNsd05pdzUzNVB2UERWMGIyR1ZnYWp6eFhwQXhWZ2F1Z1JZaTVGU3ZyUHB5TkFYbTRldHZ2a0VQVmVzSEZaX0ZLamVtU05NdnZPeGZDS3gxZmFjRdIB3AFBVV95cUxQSzRRTzBfQ0JZUnBUUlZUUS1LbFdmcm40X2FSWVNFOU5POFpOejg5dlBtQVItVmZxVXFxWjdmZGplNlRDVlZqQXdUcDZiZEJpZ0piMjFqMS0tQ0poYjFhMW83TVdQQl9HVXNJaXhTWklfT1FqM1p6cHUwM0V3TC1iNFE4VW45dU52UlhuNFh3UktfZ2NwQTZ6ZHluczh4SFY3NnRxRElETXFGdWJPVjNtbldRNzhjWnlqZHlPZWJtTXA5Z01qLVp1elFkVkNpMGpuZ2thQzkzVnEzNFdp?oc=5",
+   "date": "2026-12-29T07:24:30.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Monde",
+   "title": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+   "date": "2026-12-29T07:15:00.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "Plus de la moitié des dossiers de surendettement sont déposés par des femmes. Ce déséquilibre est le reflet de situations familiales et professionnelles plus précaires.",
+   "topics": []
+  },
   {
    "id": "https://www.lagazettefrance.fr/article/banque-de-france-de-meurthe-et-moselle-les-incertitudes-sont-persistantes",
    "source": "Banque de France",
@@ -1439,20 +1595,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/news/power-upp-acquires-site-in-andrews-county-texas-for-200mw-off-grid-data-center-campus",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "Power Upp acquires site in Andrews County, Texas, for 200MW off-grid data center campus",
-   "url": "https://www.datacenterdynamics.com/en/news/power-upp-acquires-site-in-andrews-county-texas-for-200mw-off-grid-data-center-campus/",
-   "date": "2026-12-21T15:43:09.000Z",
-   "firstSeen": "2026-12-22T00:33:10.522Z",
-   "summary": "Acquired in an all-cash transaction",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
    "id": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432",
    "source": "Utility Dive",
    "region": "intl",
@@ -1818,7 +1960,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-29T07:03:21.019Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -1838,7 +1980,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-29T07:03:21.019Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -1856,7 +1998,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-29T07:03:21.019Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -2165,7 +2307,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-29T07:03:21.019Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -2183,19 +2325,6 @@
    "date": "2026-12-18T00:34:00.000Z",
    "firstSeen": "2026-12-18T12:42:43.456Z",
    "summary": "La Banque de France a revu à la baisse ses prévisions de croissance pour l'économie française. L'institution ne table plus que sur une progression du ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.moneyvox.fr/banque/actualites/111787/deficit-croissance-les-sombes-previsions-de-la-banque-de-france-pour-2027",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "MoneyVox",
-   "title": "Déficit, croissance... Les sombes prévisions de La Banque de France pour 2027",
-   "url": "https://www.moneyvox.fr/banque/actualites/111787/deficit-croissance-les-sombes-previsions-de-la-banque-de-france-pour-2027",
-   "date": "2026-12-18T00:16:00.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "La Banque de France a annoncé vendredi abaisser sa prévision de croissance pour 2027, à un « modeste » 0,5 %, notamment en raison d'une inflation qui devrait rester élevée, et estime que le déficit pu ...",
    "topics": []
   },
   {
@@ -2358,7 +2487,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-29T07:03:21.019Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2552,7 +2681,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-29T07:03:21.019Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -3076,7 +3205,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-29T07:03:21.019Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -3104,7 +3233,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-29T07:03:21.019Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -3806,7 +3935,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-29T07:03:21.019Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -4781,7 +4910,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-29T07:03:21.019Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "",
    "topics": [
     "calls"
@@ -5772,21 +5901,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUZrcVVSaHg5LTJENmF0OGZTQXgtQnUwbWQ2U2plREZ5azBTdHB5d3hCZkVDa0xCZkZpOWN0bzQyMm9kYldhbFdkcEE3N3ZsMl9mdGZUem14bWpmUFg3djA5bVJiZlRPZnYyV3dkLXJUMkZGZmVJbDFtbVpnVUFqWDNIY1JJM0xJa3h0N3lQdnNqYTE0LXc2VHVGNFJMa3BoeDBZY3B3?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "Ejércitos",
-   "title": "The EU launches a new call for proposals under BraveTechEU DefTech Forges to develop technologies resistant to electronic warfare",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeUZrcVVSaHg5LTJENmF0OGZTQXgtQnUwbWQ2U2plREZ5azBTdHB5d3hCZkVDa0xCZkZpOWN0bzQyMm9kYldhbFdkcEE3N3ZsMl9mdGZUem14bWpmUFg3djA5bVJiZlRPZnYyV3dkLXJUMkZGZmVJbDFtbVpnVUFqWDNIY1JJM0xJa3h0N3lQdnNqYTE0LXc2VHVGNFJMa3BoeDBZY3B3?oc=5",
-   "date": "2026-12-01T08:00:00.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
    "source": "AWS",
    "region": "intl",
@@ -6025,119 +6139,6 @@
    "date": "2026-11-27T08:00:07.000Z",
    "firstSeen": "2026-11-30T18:28:05.829Z",
    "summary": "L’article Agents IA dans les TPE : où placer la validation humaine ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZXI0eE9JQUYtWFZqeWEzU0xIY2lTcGg5SHNnM2dTRGt6Q3VXaGxvMFdRZUNNc01nc1JOeWFDMTYtajhjdGlJdDlYcXNKcm1yTXZRRUoyOEFXN2tCeG9pZnVuakgtUDBWT2hUWTM4cmVNTElMZVA2Q3AtY2RrS0w4aEQ4TjJhWDNUWmFHTWU0dmI5RTh6LXdBVzM2V19WQUpTVC00YXE0ZWplYVhPdk1SQXBqcFRCYXBIR2tmdG51ZXU?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "La Gazette du Midi",
-   "title": "Positive Aviation décroche 5 M€ de France 2030 pour industrialiser son bombardier d'eau FF72",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZXI0eE9JQUYtWFZqeWEzU0xIY2lTcGg5SHNnM2dTRGt6Q3VXaGxvMFdRZUNNc01nc1JOeWFDMTYtajhjdGlJdDlYcXNKcm1yTXZRRUoyOEFXN2tCeG9pZnVuakgtUDBWT2hUWTM4cmVNTElMZVA2Q3AtY2RrS0w4aEQ4TjJhWDNUWmFHTWU0dmI5RTh6LXdBVzM2V19WQUpTVC00YXE0ZWplYVhPdk1SQXBqcFRCYXBIR2tmdG51ZXU?oc=5",
-   "date": "2026-11-27T07:15:00.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://pytorch.org/blog/explore-the-pytorch-day-china-2026-schedule",
-   "source": "PyTorch Foundation",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Explore the PyTorch Day China 2026 Schedule",
-   "url": "https://pytorch.org/blog/explore-the-pytorch-day-china-2026-schedule/",
-   "date": "2026-11-26T02:44:16.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "The next wave of AI innovation is happening now. Join the developers, researchers, engineers, and industry leaders driving that progress at PyTorch Day China 2026, taking place December 12 in... The post Explore the PyTorch Day China 2026 Schedule appeared first on PyTorch .",
-   "topics": []
-  },
-  {
-   "id": "https://nlnet.nl/news/2026/20261126-email.html",
-   "source": "NLnet",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Digital Autonomy Series: Taking Back Email",
-   "url": "https://nlnet.nl/news/2026/20261126-email.html",
-   "date": "2026-11-26T00:00:00.000Z",
-   "firstSeen": "2026-11-30T18:15:55.991Z",
-   "summary": "The fourth installment of our article series on digital autonomy is titled: Taking Email Back: How New Open Source Mail Servers and Clients Make Self-Hosting Practical Again. Author Jeffrey A. McGuire interviewed Stalwart's Mauro De Gennaro, Aerogramme's Quentin Dufour and Armaël Guéneau, and Parula's Ben Bucksch. You…",
-   "topics": [
-    "grid",
-    "capacity",
-    "memory"
-   ]
-  },
-  {
-   "id": "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin",
-   "source": "PyTorch Foundation",
-   "region": "intl",
-   "kind": "primary",
-   "title": "vLLM Singapore Meetup: Faster Prefill, Agent-Written Kernels and the Road to Vera Rubin",
-   "url": "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin/",
-   "date": "2026-11-25T18:03:15.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "TL;DR At the Singapore vLLM meetup, engineers from Inferact, NVIDIA, and Alibaba Cloud showcased how the community is advancing open source AI inference through pipeline parallelism optimizations, agent-written kernels, real-time... The post vLLM Singapore Meetup: Faster Prefill, Agent-Written Kernels and the Road to…",
-   "topics": [
-    "capacity",
-    "inference",
-    "agents"
-   ]
-  },
-  {
-   "id": "https://mlcommons.org/2026/11/ailuminate-jailbreak-2026-official-results",
-   "source": "MLCommons",
-   "region": "intl",
-   "kind": "primary",
-   "title": "AILuminate Jailbreak in 2026: from attack taxonomy to official results in nine months",
-   "url": "https://mlcommons.org/2026/11/ailuminate-jailbreak-2026-official-results/",
-   "date": "2026-11-25T16:40:42.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "In nine months, MLCommons took AILuminate Jailbreak from a public taxonomy of attacks to official results for 18 open-weight AI systems. The results show that publicly known single-turn jailbreaks still work: every system we tested gave more hazardous responses under at least one category of attack. The post AILuminate…",
-   "topics": []
-  },
-  {
-   "id": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
-   "source": "TechCrunch",
-   "region": "intl",
-   "kind": "press",
-   "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-   "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-   "date": "2026-11-25T15:41:43.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been…",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://blog.cloudflare.com/search-for-agents",
-   "source": "Cloudflare",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Introducing Search for Agents",
-   "url": "https://blog.cloudflare.com/search-for-agents/",
-   "date": "2026-11-25T14:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote",
-   "source": "CNCF",
-   "region": "intl",
-   "kind": "primary",
-   "title": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
-   "url": "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/",
-   "date": "2026-11-25T12:30:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "An open source adventure featuring Kubernetes, agent-substrate, kagent, AI agents, drones, and more! Just 30 seconds before going live for the KubeCon + CloudNativeCon NA 2026 closing keynote, “Cloud Native Without Limits: What Can AI Agents...",
    "topics": [
     "agents"
    ]
