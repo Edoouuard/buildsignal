@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:29:46.440Z",
+ "updated": "2026-12-31T06:17:48.555Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -128,7 +128,7 @@
    "feed": "https://pytorch.org/feed/",
    "ok": true,
    "items": 10,
-   "added": 1
+   "added": 0
   },
   {
    "name": "CNCF",
@@ -137,7 +137,7 @@
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
    "items": 5,
-   "added": 0
+   "added": 1
   },
   {
    "name": "MLCommons",
@@ -170,9 +170,8 @@
    "region": "intl",
    "kind": "primary",
    "feed": "https://insidelines.pjm.com/feed/",
-   "ok": true,
-   "items": 10,
-   "added": 3
+   "ok": false,
+   "error": "https://insidelines.pjm.com/feed/ → fetch failed"
   },
   {
    "name": "RMI",
@@ -332,17 +331,17 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22appel%20%C3%A0%20projets%22%20%28Bpifrance%20OR%20%22France%202030%22%20OR%20ADEME%20OR%20%22Commission%20europ%C3%A9enne%22%20OR%20ANR%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "added": 4
   },
   {
    "name": "Banque de France",
    "region": "fr",
    "kind": "search",
-   "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
+   "feed": "https://news.google.com/rss/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
    "ok": true,
-   "items": 5,
-   "added": 1
+   "items": 100,
+   "added": 100
   },
   {
    "name": "STMicroelectronics",
@@ -409,6 +408,37 @@
  ],
  "items": [
   {
+   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVWYtWjhTMmtxUnV5WGl1ZzdHdTBvV0Q5YjFaR0JxQW5RVTQwclUyZGU3dC1QWVhGQzFmZEJQeHB3TzVWQV9lNnBVSC1BUzZ0TDBTQXVLUWQ3ZVM2VDVYNHFKSGswMFVYRy1kWnhyeDVweFJ0U1FWS0RXMU84RG9oYWtBWUNsd05pdzUzNVB2UERWMGIyR1ZnYWp6eFhwQXhWZ2F1Z1JZaTVGU3ZyUHB5TkFYbTRldHZ2a0VQVmVzSEZaX0ZLamVtU05NdnZPeGZDS3gxZmFjRdIB3AFBVV95cUxQSzRRTzBfQ0JZUnBUUlZUUS1LbFdmcm40X2FSWVNFOU5POFpOejg5dlBtQVItVmZxVXFxWjdmZGplNlRDVlZqQXdUcDZiZEJpZ0piMjFqMS0tQ0poYjFhMW83TVdQQl9HVXNJaXhTWklfT1FqM1p6cHUwM0V3TC1iNFE4VW45dU52UlhuNFh3UktfZ2NwQTZ6ZHluczh4SFY3NnRxRElETXFGdWJPVjNtbldRNzhjWnlqZHlPZWJtTXA5Z01qLVp1elFkVkNpMGpuZ2thQzkzVnEzNFdp?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Call for Proposals: Innovative Solutions for Offering Children in Need Access to Sports or Culture",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVWYtWjhTMmtxUnV5WGl1ZzdHdTBvV0Q5YjFaR0JxQW5RVTQwclUyZGU3dC1QWVhGQzFmZEJQeHB3TzVWQV9lNnBVSC1BUzZ0TDBTQXVLUWQ3ZVM2VDVYNHFKSGswMFVYRy1kWnhyeDVweFJ0U1FWS0RXMU84RG9oYWtBWUNsd05pdzUzNVB2UERWMGIyR1ZnYWp6eFhwQXhWZ2F1Z1JZaTVGU3ZyUHB5TkFYbTRldHZ2a0VQVmVzSEZaX0ZLamVtU05NdnZPeGZDS3gxZmFjRdIB3AFBVV95cUxQSzRRTzBfQ0JZUnBUUlZUUS1LbFdmcm40X2FSWVNFOU5POFpOejg5dlBtQVItVmZxVXFxWjdmZGplNlRDVlZqQXdUcDZiZEJpZ0piMjFqMS0tQ0poYjFhMW83TVdQQl9HVXNJaXhTWklfT1FqM1p6cHUwM0V3TC1iNFE4VW45dU52UlhuNFh3UktfZ2NwQTZ6ZHluczh4SFY3NnRxRElETXFGdWJPVjNtbldRNzhjWnlqZHlPZWJtTXA5Z01qLVp1elFkVkNpMGpuZ2thQzkzVnEzNFdp?oc=5",
+   "date": "2026-12-30T22:24:16.000Z",
+   "firstSeen": "2026-12-29T19:56:20.552Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub",
+   "source": "CNCF",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+   "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
+   "date": "2026-12-30T21:45:28.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
+   "topics": [
+    "bottlenecks",
+    "capacity",
+    "inference"
+   ]
+  },
+  {
    "id": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels",
    "source": "PyTorch Foundation",
    "region": "intl",
@@ -419,6 +449,34 @@
    "firstSeen": "2026-12-30T19:29:46.440Z",
    "summary": "TL;DR TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) by 19–61% at batch size 1–64 compared with stock SGLang 1.0.0... The post Faster Muse Spark Open decoding on AMD MI350X with TLX kernels appeared first on PyTorch .",
    "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUZKbWNoLXNfSDVMaFVGV2JfMk5BN2JfcTJhcExWTVVMZDV6UkJBcEVud1JYSDBqSFE5dG1rTU5PVlpkdzhRZmhuMzFhYkJQQVdnZ1ZPT0FpVWVqOFZ5a1VQZlNuVm5nbXVGSHl3Mk53ajFyT3JzaW94QUJpem5XcmxSZm41TXJLajhVMEdORFJfTnB0SDF1WnpqZWZkTmc4WHl4ZnRjM2dmVW5jWjdsM2t0SHRvOHhmYkxmTVNJZndyUQ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Journal des Entreprises",
+   "title": "Croissance : la Banque de France prévoit +0,2 % au T4",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRUZKbWNoLXNfSDVMaFVGV2JfMk5BN2JfcTJhcExWTVVMZDV6UkJBcEVud1JYSDBqSFE5dG1rTU5PVlpkdzhRZmhuMzFhYkJQQVdnZ1ZPT0FpVWVqOFZ5a1VQZlNuVm5nbXVGSHl3Mk53ajFyT3JzaW94QUJpem5XcmxSZm41TXJLajhVMEdORFJfTnB0SDF1WnpqZWZkTmc4WHl4ZnRjM2dmVW5jWjdsM2t0SHRvOHhmYkxmTVNJZndyUQ?oc=5",
+   "date": "2026-12-30T09:02:00.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
+   "source": "U.S. Department of Energy",
+   "region": "intl",
+   "kind": "primary",
+   "title": "2026: Another Historic Year of Unleashing American Energy Dominance",
+   "url": "https://www.energy.gov/articles/2026-another-historic-year-unleashing-american-energy-dominance",
+   "date": "2026-12-30T05:00:00.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "Two years into President Trump’s second term, the Energy Department is delivering historic wins for the American people. Building on a record-breaking first year, President Trump and Secretary Wright are driving record energy production, lowering costs for American families, strengthening grid reliability, revitalizing…",
+   "topics": [
+    "grid",
+    "agents"
+   ]
   },
   {
    "id": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
@@ -549,6 +607,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVhLX1N4TWtQMXlrb2tZT0U5bV9RcDRuQjIwMWtpUzJYbXVveHhVWW9OOWc1UHBvS0hmdlVJUC1rZ3RRRWc2YWdCQ09GTkJEMU95WXVRU01oY05jQy1paUhySGdDN1R2SkQ5aDZyWE01ekJqTnlOT2JIQjBfWXptMVhJSml6RU9POTFkN3NhbmU0U0VGaFpJTURsYmU4U2I0WmtkOWdQRQ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "KultureGeek",
+   "title": "Les cyberattaques menacent le secteur financier, alertent la Banque de France et Bercy",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVhLX1N4TWtQMXlrb2tZT0U5bV9RcDRuQjIwMWtpUzJYbXVveHhVWW9OOWc1UHBvS0hmdlVJUC1rZ3RRRWc2YWdCQ09GTkJEMU95WXVRU01oY05jQy1paUhySGdDN1R2SkQ5aDZyWE01ekJqTnlOT2JIQjBfWXptMVhJSml6RU9POTFkN3NhbmU0U0VGaFpJTURsYmU4U2I0WmtkOWdQRQ?oc=5",
+   "date": "2026-12-29T13:10:00.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails",
    "source": "CNCF",
    "region": "intl",
@@ -592,21 +663,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVWYtWjhTMmtxUnV5WGl1ZzdHdTBvV0Q5YjFaR0JxQW5RVTQwclUyZGU3dC1QWVhGQzFmZEJQeHB3TzVWQV9lNnBVSC1BUzZ0TDBTQXVLUWQ3ZVM2VDVYNHFKSGswMFVYRy1kWnhyeDVweFJ0U1FWS0RXMU84RG9oYWtBWUNsd05pdzUzNVB2UERWMGIyR1ZnYWp6eFhwQXhWZ2F1Z1JZaTVGU3ZyUHB5TkFYbTRldHZ2a0VQVmVzSEZaX0ZLamVtU05NdnZPeGZDS3gxZmFjRdIB3AFBVV95cUxQSzRRTzBfQ0JZUnBUUlZUUS1LbFdmcm40X2FSWVNFOU5POFpOejg5dlBtQVItVmZxVXFxWjdmZGplNlRDVlZqQXdUcDZiZEJpZ0piMjFqMS0tQ0poYjFhMW83TVdQQl9HVXNJaXhTWklfT1FqM1p6cHUwM0V3TC1iNFE4VW45dU52UlhuNFh3UktfZ2NwQTZ6ZHluczh4SFY3NnRxRElETXFGdWJPVjNtbldRNzhjWnlqZHlPZWJtTXA5Z01qLVp1elFkVkNpMGpuZ2thQzkzVnEzNFdp?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs",
-   "title": "Call for Proposals: Innovative Solutions for Offering Children in Need Access to Sports or Culture",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVWYtWjhTMmtxUnV5WGl1ZzdHdTBvV0Q5YjFaR0JxQW5RVTQwclUyZGU3dC1QWVhGQzFmZEJQeHB3TzVWQV9lNnBVSC1BUzZ0TDBTQXVLUWQ3ZVM2VDVYNHFKSGswMFVYRy1kWnhyeDVweFJ0U1FWS0RXMU84RG9oYWtBWUNsd05pdzUzNVB2UERWMGIyR1ZnYWp6eFhwQXhWZ2F1Z1JZaTVGU3ZyUHB5TkFYbTRldHZ2a0VQVmVzSEZaX0ZLamVtU05NdnZPeGZDS3gxZmFjRdIB3AFBVV95cUxQSzRRTzBfQ0JZUnBUUlZUUS1LbFdmcm40X2FSWVNFOU5POFpOejg5dlBtQVItVmZxVXFxWjdmZGplNlRDVlZqQXdUcDZiZEJpZ0piMjFqMS0tQ0poYjFhMW83TVdQQl9HVXNJaXhTWklfT1FqM1p6cHUwM0V3TC1iNFE4VW45dU52UlhuNFh3UktfZ2NwQTZ6ZHluczh4SFY3NnRxRElETXFGdWJPVjNtbldRNzhjWnlqZHlPZWJtTXA5Z01qLVp1elFkVkNpMGpuZ2thQzkzVnEzNFdp?oc=5",
-   "date": "2026-12-29T07:24:30.000Z",
-   "firstSeen": "2026-12-29T19:56:20.552Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
    "source": "Banque de France",
    "region": "fr",
@@ -617,6 +673,32 @@
    "date": "2026-12-29T07:15:00.000Z",
    "firstSeen": "2026-12-29T19:56:20.552Z",
    "summary": "Plus de la moitié des dossiers de surendettement sont déposés par des femmes. Ce déséquilibre est le reflet de situations familiales et professionnelles plus précaires.",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObG5fSDU0aU5zOGh4VlVFNjRDRWRPLU82b2RCM2ZObnB4RXIxdG5mVjhMRFdMYnZJVzQxUEJEMUZ5RmpQbGE4NVdSMmlwZTFudUxCVGhlaG1FWUk2ak1pT21QcHk2U2RNbk1kT1JaN21oMm1OdkpvMGxjb0RQamFVUVA4WjZHQ0Q5Sll1RkVYa2pOaTB3eFVLN0NSSmQ4SHdKWE5heTROTmtxbXdVX1pWZ3FB?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "La Gazette France",
+   "title": "Banque de France de Meurthe-et-Moselle : «les incertitudes sont persis ...",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObG5fSDU0aU5zOGh4VlVFNjRDRWRPLU82b2RCM2ZObnB4RXIxdG5mVjhMRFdMYnZJVzQxUEJEMUZ5RmpQbGE4NVdSMmlwZTFudUxCVGhlaG1FWUk2ak1pT21QcHk2U2RNbk1kT1JaN21oMm1OdkpvMGxjb0RQamFVUVA4WjZHQ0Q5Sll1RkVYa2pOaTB3eFVLN0NSSmQ4SHdKWE5heTROTmtxbXdVX1pWZ3FB?oc=5",
+   "date": "2026-12-29T06:56:07.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUzR0RVpMekZqSmZSN3F0N2cwSmptVnk1OVVCSU44MTRVSTBkOU5TbjNYTWlHaHZJQWVpRkNiS3NLSW9QQjY2RUlzck1GcTllRHNXbHhWXzFiVnZJcXp3OHdPUlRSYkpOR21pdzNRU1YtR1RIVTNnaFI3S25QLVR0eXBNa0dENXZWdUw2ZmhrWHZkZXdZWE84RERsN1FGWUZWN0c5QzFWa3lybjVpMFNUVFBhcWMwR3dPb3Nfa3BWaGpiakYwckF1bkQ1LUhhUkJ1ZXhBVmFUZWxfVkMyelBBYjNRSEllMjRWWWxKOEg5cjQ4blBOUlAzYzdNYnNZSDhFajVvYm9NRkwxZGxEZnNvT1l1R1pTbjRHOEtDMFRkRQ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Ouest-France",
+   "title": "REPORTAGE. Quand la Banque de France intervient entre les banques et les entreprises en cas de désaccords",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQUzR0RVpMekZqSmZSN3F0N2cwSmptVnk1OVVCSU44MTRVSTBkOU5TbjNYTWlHaHZJQWVpRkNiS3NLSW9QQjY2RUlzck1GcTllRHNXbHhWXzFiVnZJcXp3OHdPUlRSYkpOR21pdzNRU1YtR1RIVTNnaFI3S25QLVR0eXBNa0dENXZWdUw2ZmhrWHZkZXdZWE84RERsN1FGWUZWN0c5QzFWa3lybjVpMFNUVFBhcWMwR3dPb3Nfa3BWaGpiakYwckF1bkQ1LUhhUkJ1ZXhBVmFUZWxfVkMyelBBYjNRSEllMjRWWWxKOEg5cjQ4blBOUlAzYzdNYnNZSDhFajVvYm9NRkwxZGxEZnNvT1l1R1pTbjRHOEtDMFRkRQ?oc=5",
+   "date": "2026-12-29T06:30:36.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
    "topics": []
   },
   {
@@ -675,6 +757,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSjhUQkJIeWo0RmNNajdsMXhEamxvY0dUQ3NCS0xqVTdRbl9XbHlxMzJISmMwcnFrdjVvWWFJT3c5RGM0NWJtUWpydVB6UVl0RFlJN2d0OFIwZFJBeXpLblRJQ2swR1NaMVZVbk5LaS1XZDB2MmpBSm5KOUpES0dleFJSYnNwMktuSWk4OU1IZlJSUUhDdzFIbUpuTUx4MWdoYkU2NTcwblVMeWFoRVUzVjNrcnBzQmg4RTItNmc0Qk8tZlRZSFRrX25nekZUb0pxX0ppS0dmZmotT094ZUxpdG1B?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Idéal Investisseur",
+   "title": "Placements financiers : 32 milliards d'euros de rachats nets dans les fonds monétaires en un an",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSjhUQkJIeWo0RmNNajdsMXhEamxvY0dUQ3NCS0xqVTdRbl9XbHlxMzJISmMwcnFrdjVvWWFJT3c5RGM0NWJtUWpydVB6UVl0RFlJN2d0OFIwZFJBeXpLblRJQ2swR1NaMVZVbk5LaS1XZDB2MmpBSm5KOUpES0dleFJSYnNwMktuSWk4OU1IZlJSUUhDdzFIbUpuTUx4MWdoYkU2NTcwblVMeWFoRVUzVjNrcnBzQmg4RTItNmc0Qk8tZlRZSFRrX25nekZUb0pxX0ppS0dmZmotT094ZUxpdG1B?oc=5",
+   "date": "2026-12-28T10:47:00.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -704,6 +799,32 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdzdpUVNveHFTMjQ5dXZ4T21qSjFsdVpEYmtNSkJqRm8xYlhBeTJybkJiWFRxazNYMVVoSl9CUk5ycmFWR0JtZU1fUWNobTNNSUZzc3RMV01VVmtxRVJ4RGgyb0cxRUdiV0pYUlFYbXBlOW1ReE5PelJYb3FkTkxoTXJHajZ1R2F4bmVZOFNjSXEyaE5qNEhz?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "MCE TV",
+   "title": "France : 195 entreprises font faillite chaque jour, selon la Banque de France",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdzdpUVNveHFTMjQ5dXZ4T21qSjFsdVpEYmtNSkJqRm8xYlhBeTJybkJiWFRxazNYMVVoSl9CUk5ycmFWR0JtZU1fUWNobTNNSUZzc3RMV01VVmtxRVJ4RGgyb0cxRUdiV0pYUlFYbXBlOW1ReE5PelJYb3FkTkxoTXJHajZ1R2F4bmVZOFNjSXEyaE5qNEhz?oc=5",
+   "date": "2026-12-27T12:06:14.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeHlwSnozSVlVTWJTZEZ1RlZYTVJtZ05pamJPVUNIclZlZEhwOVB6NG01TzRYMXlCTzJuX1Y1N19idEozV0R3cEFJcGhQNjZCR0ZnajIzMVBNaUF2VEVjd3hzWUVTMFRYc0dHZmwydlJRUGM1ZWhXVlFUcWtUeFUtM3c3VWpGeUp4VEdrY01BZ09pVVppbWI2WFFLejA4X2JqdjFHMDduSWpOMUE?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Mediaterranee",
+   "title": "Combien d'entreprises font faillite chaque jour en France en 2026 ?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeHlwSnozSVlVTWJTZEZ1RlZYTVJtZ05pamJPVUNIclZlZEhwOVB6NG01TzRYMXlCTzJuX1Y1N19idEozV0R3cEFJcGhQNjZCR0ZnajIzMVBNaUF2VEVjd3hzWUVTMFRYc0dHZmwydlJRUGM1ZWhXVlFUcWtUeFUtM3c3VWpGeUp4VEdrY01BZ09pVVppbWI2WFFLejA4X2JqdjFHMDduSWpOMUE?oc=5",
+   "date": "2026-12-27T07:30:31.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.theglobeandmail.com/investing/markets/stocks/BIPC-N/pressreleases/8726870/brookfield-infrastructure-earnings-call-signals-durable-growth",
    "source": "Earnings calls: bottlenecks",
    "region": "intl",
@@ -717,6 +838,19 @@
    "topics": [
     "earnings"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWxCdGdScEd4am9EQ0R6dWxjcmpxM29CcEJ0bHF4Q2F3R2NXclZDMDNJc0VvcFNRaFloWG5VMHNYT2FRTmQzTzdod0lIZU9hTTktd1B4cWJLUkc3eHRnZG5FTmlzc2tNRnBZRVlNb0ZNSjJkUHJLNHVQU3Noc1k1dVk0MFByYTJvLU1yVDh2cU9vcDJw?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Économie Matin",
+   "title": "Crédit aux entreprises : comment une garantie européenne de 61 millions doit permettre 245 millions de prêts",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWxCdGdScEd4am9EQ0R6dWxjcmpxM29CcEJ0bHF4Q2F3R2NXclZDMDNJc0VvcFNRaFloWG5VMHNYT2FRTmQzTzdod0lIZU9hTTktd1B4cWJLUkc3eHRnZG5FTmlzc2tNRnBZRVlNb0ZNSjJkUHJLNHVQU3Noc1k1dVk0MFByYTJvLU1yVDh2cU9vcDJw?oc=5",
+   "date": "2026-12-25T13:55:50.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm",
@@ -760,6 +894,19 @@
    "topics": [
     "grid"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNlMzVDZtQkhDUmZaRlM4aHJUS1VMaGJya2lwbW43YWpJQVphcjhJSzJpSkoxOVpjQ2R4U0NqanR3MnlkNmZhRktEUUtac2VINGh2akFSdndfMmx3N21tNWtWT21oVnQ5X19MT1VSVjNUNnVzb2tyeHVna3hKT3ZBX2ZvLXoydjNPenU5aGVVTnB6MVlEZHpRSldQcTVveEJVc2dhZjJ4cWljQ2N2RFpaMnc3bjdfYm1rbjRwRjVRS01YUEU0Mnc?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "01net.com",
+   "title": "Cyberattaque chez Cegid : des milliers d’entreprises confrontées à des problèmes de paiement",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNlMzVDZtQkhDUmZaRlM4aHJUS1VMaGJya2lwbW43YWpJQVphcjhJSzJpSkoxOVpjQ2R4U0NqanR3MnlkNmZhRktEUUtac2VINGh2akFSdndfMmx3N21tNWtWT21oVnQ5X19MT1VSVjNUNnVzb2tyeHVna3hKT3ZBX2ZvLXoydjNPenU5aGVVTnB6MVlEZHpRSldQcTVveEJVc2dhZjJ4cWljQ2N2RFpaMnc3bjdfYm1rbjRwRjVRS01YUEU0Mnc?oc=5",
+   "date": "2026-12-24T12:00:14.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report",
@@ -819,6 +966,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPblZRdXh3Tm1oMXNab2JQQl96V1NKOG5WY0hQaGQ1OXZKZzN4bThvaDZ5VHJJcDN4M2pXbjk1ZERtMWVzVnpzZlBHWWRpSk1rSW5aLWs0M2dZUVNuTG90Q2c0UFhYUXZDOUFTWHBwVnI1azMwZ1ZaZUloOURMa3IxSDBMOHltUVFRWG5SYkdPVl93d240UkQ4UDVoS1lHakkzd2xVaHhpQ21BLTNmUHIzbDR1bmY0d0xDVjM1QlVMdTVHRE5NQTB6T21SMVV5YnRPNDRvUFIzU3ZSWUxPWkpXT2JSTHVzeTNUaFE?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Les Echos",
+   "title": "Carnets de commandes en berne, emploi salarié en baisse… la conjoncture dans le Grand Est reste morose",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPblZRdXh3Tm1oMXNab2JQQl96V1NKOG5WY0hQaGQ1OXZKZzN4bThvaDZ5VHJJcDN4M2pXbjk1ZERtMWVzVnpzZlBHWWRpSk1rSW5aLWs0M2dZUVNuTG90Q2c0UFhYUXZDOUFTWHBwVnI1azMwZ1ZaZUloOURMa3IxSDBMOHltUVFRWG5SYkdPVl93d240UkQ4UDVoS1lHakkzd2xVaHhpQ21BLTNmUHIzbDR1bmY0d0xDVjM1QlVMdTVHRE5NQTB6T21SMVV5YnRPNDRvUFIzU3ZSWUxPWkpXT2JSTHVzeTNUaFE?oc=5",
+   "date": "2026-12-24T08:15:08.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/marketwatch/data-center-safety-ai-infrastructure-risks",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -866,6 +1026,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORE41TmVVaXgtSllxd05WUmRrS2lyS3lBd0JlRjdqSktkcGlpak1LcHJ2dVVOSDNqTnQyZ3A0UG9mSFVZRldHRXdkSU5rNDFGeF9jQTNXX3NxNl9YTWFPZGlLSGNXa0tuWlN4WDhsWGRLTk9yZGhycS1pOFV4a0hJakFnaWROTm1uMnVqVXZ4d2R2dGVMNWdjdUs1bEd0VTBaV2IzR0FTMlA?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Radio France",
+   "title": "Cyberattaques, un sujet majeur pour les entreprises",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORE41TmVVaXgtSllxd05WUmRrS2lyS3lBd0JlRjdqSktkcGlpak1LcHJ2dVVOSDNqTnQyZ3A0UG9mSFVZRldHRXdkSU5rNDFGeF9jQTNXX3NxNl9YTWFPZGlLSGNXa0tuWlN4WDhsWGRLTk9yZGhycS1pOFV4a0hJakFnaWROTm1uMnVqVXZ4d2R2dGVMNWdjdUs1bEd0VTBaV2IzR0FTMlA?oc=5",
+   "date": "2026-12-24T06:45:45.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Xa3B5eVR4VEZ2QU5hWjZZVGFMX2NHenVqLXN4NWdWZ3p4a3l2S29JRl9tTFFOZlZmLUpGbUlPNnNKM21JbTdjejRnYkRrT09lNFlNZzJadndrRjF2QkNJOFhlcTdHQQ?oc=5",
    "source": "European earnings: constraints",
    "region": "eu",
@@ -879,6 +1052,19 @@
    "topics": [
     "earnings"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc2NBemI4aXpLT2J2UVItd0gyTGdua2QzWjNaNjZGckFCV2c4YVhIWVpqR1YyWElzaE41Rkx1U3lPQ1FQbEVrOGQtZFhpWlZkMG5DVkpTZHFOM0dvUzNaUU8xMzlzUTFYVjJBdkJBTEo0VGpWZWx6RkE3N0F2WVFzcEE0N1l2c3llRkc3S2h1aDNEaUwzbGhGVXJzUV9QNW5wM0hBaWMybEVDOHB1RDU4NG1KWENCYVVNYzFKdFZ1UU9pX3RaM1JnSnhpa0N1dTFvRzF3N3dBdHJIWm1tOWk1ZUNDcW11UnhUcTZLdWl5YUtEM2hkVDRn?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Bourse Inside",
+   "title": "Argent liquide : l'enquête de la BCE dévoile la somme minime que les Français ont en poche, et un seul pays de la zone euro fait moins",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc2NBemI4aXpLT2J2UVItd0gyTGdua2QzWjNaNjZGckFCV2c4YVhIWVpqR1YyWElzaE41Rkx1U3lPQ1FQbEVrOGQtZFhpWlZkMG5DVkpTZHFOM0dvUzNaUU8xMzlzUTFYVjJBdkJBTEo0VGpWZWx6RkE3N0F2WVFzcEE0N1l2c3llRkc3S2h1aDNEaUwzbGhGVXJzUV9QNW5wM0hBaWMybEVDOHB1RDU4NG1KWENCYVVNYzFKdFZ1UU9pX3RaM1JnSnhpa0N1dTFvRzF3N3dBdHJIWm1tOWk1ZUNDcW11UnhUcTZLdWl5YUtEM2hkVDRn?oc=5",
+   "date": "2026-12-24T04:27:22.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://www.lesechos.fr/pme-regions/grand-est/carnets-de-commandes-en-berne-emploi-salarie-en-baisse-la-conjoncture-dans-le-grand-est-reste-morose-2269392",
@@ -1035,6 +1221,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPLV93akY2UTg4ckFkdkZPWHM0U2l4c3pSX203LU1UbXRTZmlvblVfdV9SOVJSY1hFd0xKTmd1Vy1JanBiNWJBUHZOT1hCTGpTNTJUVzA3S0J3NUc0NHpmdndQbXp6d2FsZEJWb2hKXzBvVGxneXhCNXIyOTUzbE5USUMyVVNYbTZuNXVBdHNieVZoYktVWlBkSjJCdGJvQzROcEZZbHZpbXNhNDR6UjdLRlNMQWI1TlcxRGdMbTN0Wkhva0tabVVfM1pjazNFVm1OQmNvQVEzbTUxRTBlcU1ZMmhLWHFGQnVmbFF0VXFmcGlxNS1iSGdRMEdkS2RDVC1NUnNjZHNvWGx6WTBTRnllRWxNM2NsMk5qdzh1VHltUkRDRHFZemhWRjVKeWN2OGdMOGlUNnd5MXN5cjhuUzJaWnhJT21uSEczUXNmdXVPU1ZaenBHVG1ON1Y3Q0N6LUtiOHJF?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "BFM",
+   "title": "Il ne sera pas non plus possible de passer par Wero chez certaines banques: comme chaque année, les virements bancaires seront indisponibles pour Noël et le Nouvel An",
+   "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPLV93akY2UTg4ckFkdkZPWHM0U2l4c3pSX203LU1UbXRTZmlvblVfdV9SOVJSY1hFd0xKTmd1Vy1JanBiNWJBUHZOT1hCTGpTNTJUVzA3S0J3NUc0NHpmdndQbXp6d2FsZEJWb2hKXzBvVGxneXhCNXIyOTUzbE5USUMyVVNYbTZuNXVBdHNieVZoYktVWlBkSjJCdGJvQzROcEZZbHZpbXNhNDR6UjdLRlNMQWI1TlcxRGdMbTN0Wkhva0tabVVfM1pjazNFVm1OQmNvQVEzbTUxRTBlcU1ZMmhLWHFGQnVmbFF0VXFmcGlxNS1iSGdRMEdkS2RDVC1NUnNjZHNvWGx6WTBTRnllRWxNM2NsMk5qdzh1VHltUkRDRHFZemhWRjVKeWN2OGdMOGlUNnd5MXN5cjhuUzJaWnhJT21uSEczUXNmdXVPU1ZaenBHVG1ON1Y3Q0N6LUtiOHJF?oc=5",
+   "date": "2026-12-23T14:27:56.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -1162,6 +1361,32 @@
    "topics": [
     "calls"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dvU2xrQXZ0d3VBaTl3SzBEOUduYThCdER3aHBkZV9saXhETVJjNGhrdmp6elJ5bHpYNXpENm5jR3JQUDJMWFFoZkFYcUxYNGRPclVMbWpwSElJX2dQSGMtVnVnNDFtbkVzbjZFdWRzYS1aZm9PRG9tZnZEVE50dGY0SlQ1VS1YSng3c0x1c2IxQQ?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "La Lettre M",
+   "title": "L’activité économique demeure contrastée en Occitanie",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dvU2xrQXZ0d3VBaTl3SzBEOUduYThCdER3aHBkZV9saXhETVJjNGhrdmp6elJ5bHpYNXpENm5jR3JQUDJMWFFoZkFYcUxYNGRPclVMbWpwSElJX2dQSGMtVnVnNDFtbkVzbjZFdWRzYS1aZm9PRG9tZnZEVE50dGY0SlQ1VS1YSng3c0x1c2IxQQ?oc=5",
+   "date": "2026-12-23T08:00:00.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjVxckgyNVkyM3BsbXY2cTM2cEh1amtoeW00ZFhwWFVZMFkyTk00VHlwYy1Gb0FCMG5oZVl4SHZEcmN2RmdROUNKTGtUWlBVLWRrcTVjX2ZxaWFqUWRsc000bGVrcHlaOElZdlpuWlhCWTZ6MFZNT0ZzckNtRm9lVjk3a3RKLUZkOGotZVNHTFM?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Le Journal des Entreprises",
+   "title": "Normandie : l’économie régionale cherche son rebond",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjVxckgyNVkyM3BsbXY2cTM2cEh1amtoeW00ZFhwWFVZMFkyTk00VHlwYy1Gb0FCMG5oZVl4SHZEcmN2RmdROUNKTGtUWlBVLWRrcTVjX2ZxaWFqUWRsc000bGVrcHlaOElZdlpuWlhCWTZ6MFZNT0ZzckNtRm9lVjk3a3RKLUZkOGotZVNHTFM?oc=5",
+   "date": "2026-12-23T07:02:00.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://www.midilibre.fr/2026/12/23/presidentielle-2027-pourquoi-jean-luc-melenchon-veut-mettre-le-gouverneur-de-la-banque-de-france-a-la-porte-sil-est-elu-13717365.php",
@@ -1404,6 +1629,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzFIYWh0R1JoamtkVHdMRmpOejdTUU05di1GOVlnT0RnSDFRbF92cXFWZmt2eE4xNlA5WWMwNGJYcC10eEhoSXk3S1dqRlFTSHU5UExMVVFjT19Kd2M0THdpMi1DVWpUbnFLcTJYT3hqRzlvYXlNVVowcFBkNmR6WWNzVDZ5VWNraGhhR3h2bmRtNVdGS1k2TFFMUHU2RG1hdFUxamhwU3VmQlFxLXdyUjdub3RFUmlrRmtDaw?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "l'Opinion",
+   "title": "Jean-Luc Mélenchon renouvelle son offensive contre l’indépendance de la Banque de France",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzFIYWh0R1JoamtkVHdMRmpOejdTUU05di1GOVlnT0RnSDFRbF92cXFWZmt2eE4xNlA5WWMwNGJYcC10eEhoSXk3S1dqRlFTSHU5UExMVVFjT19Kd2M0THdpMi1DVWpUbnFLcTJYT3hqRzlvYXlNVVowcFBkNmR6WWNzVDZ5VWNraGhhR3h2bmRtNVdGS1k2TFFMUHU2RG1hdFUxamhwU3VmQlFxLXdyUjdub3RFUmlrRmtDaw?oc=5",
+   "date": "2026-12-22T15:49:27.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -1445,6 +1683,19 @@
    "topics": [
     "agents"
    ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQQjBMTl9wSnJETUFVSEZtcFAwWlA2Szk1cXdTdU4tQjJQLThPZ0Nsb1RoaUlUVG9rNldhOWdyWnhIZFFXajEzVkU5TFB5dlZ2QWpNQjdtNWh6RWppRFhiNkh3YWdGRG95VXdGZGRSeHpaWVRmYktkNmZuYXotQk1hRVhtT3BQRG1FellycjZndzNJclExMWZiT1p5NEg3RkdOR0FFc2ZVNzNJSDV6aVVac1VmNURzMFdLUDlhY0Jnb3FsSGgxX3RLeE9LaHRpUFJVRmY4bExxdEVqenlsRTNjakJlV2hpSzlHY204SS1iSkY0c2dQa0s5WkxLREQzWmtlMU82TlYtb3pZLWlPVGdVM1pNdndzZFlKbVFnaFAzN2VzeUVDejVOREFDdWQ3Z2ttX3FEaENMSEctRU0?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "BFM",
+   "title": "\"Il a commis une faute\": en cas de victoire à la présidentielle, Jean-Luc Mélenchon demandera au gouverneur de la Banque de France de \"s'en aller\"",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQQjBMTl9wSnJETUFVSEZtcFAwWlA2Szk1cXdTdU4tQjJQLThPZ0Nsb1RoaUlUVG9rNldhOWdyWnhIZFFXajEzVkU5TFB5dlZ2QWpNQjdtNWh6RWppRFhiNkh3YWdGRG95VXdGZGRSeHpaWVRmYktkNmZuYXotQk1hRVhtT3BQRG1FellycjZndzNJclExMWZiT1p5NEg3RkdOR0FFc2ZVNzNJSDV6aVVac1VmNURzMFdLUDlhY0Jnb3FsSGgxX3RLeE9LaHRpUFJVRmY4bExxdEVqenlsRTNjakJlV2hpSzlHY204SS1iSkY0c2dQa0s5WkxLREQzWmtlMU82TlYtb3pZLWlPVGdVM1pNdndzZFlKbVFnaFAzN2VzeUVDejVOREFDdWQ3Z2ttX3FEaENMSEctRU0?oc=5",
+   "date": "2026-12-22T12:08:38.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
   },
   {
    "id": "https://www.datacenterdynamics.com/en/whitepapers/energy-storage-strategies-for-the-data-center-power-chain",
@@ -1504,6 +1755,19 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDNJM055V0w5c1cxLXppalBYZzREM0IzWmpLZFExOURNY2Z4ZjM4SDlxeFNlYWFUSjBKdnBUMFJiWEhWY2Q1T21ScXpnUE01Nzg5dXhvTUdJc0x2emhMWUZVTkpoWFpyeFcyZE9TamM5d2lqWmxZWHhmOWd5QkM1ZmpMNDhSSkFkU3Zqc0lkNS1lWjg?oc=5",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "Économie Matin",
+   "title": "Dette à court terme : les fonds monétaires restent les premiers acheteurs",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDNJM055V0w5c1cxLXppalBYZzREM0IzWmpLZFExOURNY2Z4ZjM4SDlxeFNlYWFUSjBKdnBUMFJiWEhWY2Q1T21ScXpnUE01Nzg5dXhvTUdJc0x2emhMWUZVTkpoWFpyeFcyZE9TamM5d2lqWmxZWHhmOWd5QkM1ZmpMNDhSSkFkU3Zqc0lkNS1lWjg?oc=5",
+   "date": "2026-12-22T00:51:08.000Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "summary": "",
+   "topics": []
+  },
+  {
    "id": "https://www.boursorama.com/budget/actualites/fins-de-mois-tendues-de-plus-en-plus-de-francais-poussent-la-porte-de-la-banque-de-france-e7c530f06b32a8ee1db3d400645d2cbd",
    "source": "Banque de France",
    "region": "fr",
@@ -1543,19 +1807,6 @@
    "topics": [
     "capacity"
    ]
-  },
-  {
-   "id": "https://fr.news.yahoo.com/sport/s-elu-jean-luc-melenchon-141906990.html",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Yahoo Actualités",
-   "title": "S'il est élu, Jean-Luc Mélenchon demandera au gouverneur de la Banque de France « de s'en aller »",
-   "url": "https://fr.news.yahoo.com/sport/s-elu-jean-luc-melenchon-141906990.html",
-   "date": "2026-12-21T20:54:00.000Z",
-   "firstSeen": "2026-12-23T22:54:47.869Z",
-   "summary": "Le candidat de La France insoumise estime que le proche d'Emmanuel Macron est sorti « de son devoir de réserve » en commentant la campagne présidentielle.",
-   "topics": []
   },
   {
    "id": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes",
@@ -1752,45 +2003,6 @@
    ]
   },
   {
-   "id": "https://www.economiematin.fr/cyberattaques-banques-alerte-bercy-intelligence-artificielle",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Economie Matin",
-   "title": "Cyberattaques : pourquoi Bercy et la Banque de France s’inquiètent pour vos banques",
-   "url": "https://www.economiematin.fr/cyberattaques-banques-alerte-bercy-intelligence-artificielle",
-   "date": "2026-12-21T06:15:00.000Z",
-   "firstSeen": "2026-12-21T15:15:15.221Z",
-   "summary": "Après le Crédit Mutuel Arkéa, le Crédit Agricole ou encore la Bred, la multiplication des cyberattaques contre les établissements financiers inquiète les autorités françaises. Lundi 21 décembre 2026, ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.cnews.fr/monde/2026-12-21/une-vigilance-accrue-le-secteur-financier-sous-la-menace-des-cyberattaques",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "CNEWS",
-   "title": "«Une vigilance accrue» : le secteur financier sous la menace des cyberattaques, préviennent Bercy et la Banque de France",
-   "url": "https://www.cnews.fr/monde/2026-12-21/une-vigilance-accrue-le-secteur-financier-sous-la-menace-des-cyberattaques",
-   "date": "2026-12-21T06:02:00.000Z",
-   "firstSeen": "2026-12-21T15:15:15.221Z",
-   "summary": "Le HCSF, réunissant notamment Bercy et la Banque de France, a alerté lundi sur la menace des cyberattaques qui se multiplient contre la finance française.",
-   "topics": []
-  },
-  {
-   "id": "https://www.ouest-france.fr/societe/cyberattaque/les-cyberattaques-menacent-le-secteur-financier-affirment-bercy-et-la-banque-de-france-qui-alertent-sur-les-avancees-de-lia-f588d922-fd3f-11f1-a606-fb5dc38b9a4b",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Ouest-France",
-   "title": "Les cyberattaques menacent le secteur financier, affirment Bercy et la Banque de France, qui alertent sur « les avancées de l’IA »",
-   "url": "https://www.ouest-france.fr/societe/cyberattaque/les-cyberattaques-menacent-le-secteur-financier-affirment-bercy-et-la-banque-de-france-qui-alertent-sur-les-avancees-de-lia-f588d922-fd3f-11f1-a606-fb5dc38b9a4b",
-   "date": "2026-12-21T05:39:00.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
-   "summary": "La menace cyber « constitue un risque de plus en plus important pour le système financier » en lien avec « les avancées de l’intelligence artificielle, a souligné le Haut conseil lors d’un point télép ...",
-   "topics": []
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGVobUlPR09HZnVONE15LXZXU3M5OG1FaWtHYmViOWEwc01qZzhCRkpBRWxkTW15UW1idXVBQUdzRERJQmJVekY3aEV6cE5uenZvNEctdFV1UVpzZWN2QXlNSGZMVkxya0JqcWRZWjdmdXZWd1dnelUzYnJjbm5kS1NkZzlLVjRqOS0xVFk4dC1mYmd0eVdnZ0JSR0x3Wnh1N1NJS1h3N0pLSldoU1lnTG9sYVJwa05zMzFjU0lVUWM1ZUtp0gHKAUFVX3lxTFA0R3Z6U19MaFR6SkM4aFFaS2tOTVhiSjRUbjZUMUF2ckY4SGVRd05aUFZuUHFndWp0aUVDNXFFNlJJUWZyazBDUFhMUF9hRkhMcWVMRnBEaE5sZlcxUXVINERNZmtyX2pRQjFXbDZlWkkxVFc4TXR3ZW5seTZCTXltSnZXS3IzM1NwN1RhRENVbFI5c2NVNGtQUEpEWXpFOE5IWkltdUE2ODNTaWtTUnU3UnRKYUhGU2plLWdJR1VCU1VxTHpKSDdzaGc?oc=5",
    "source": "EU calls for proposals",
    "region": "eu",
@@ -1804,32 +2016,6 @@
    "topics": [
     "calls"
    ]
-  },
-  {
-   "id": "https://www.lefigaro.fr/conjoncture/le-secteur-financier-plus-que-jamais-expose-au-risque-de-cyberattaques-alertent-bercy-et-la-banque-de-france-20261221",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Figaro",
-   "title": "Le secteur financier plus que jamais exposé au risque de cyberattaques, alertent Bercy et la Banque de France",
-   "url": "https://www.lefigaro.fr/conjoncture/le-secteur-financier-plus-que-jamais-expose-au-risque-de-cyberattaques-alertent-bercy-et-la-banque-de-france-20261221",
-   "date": "2026-12-21T03:48:00.000Z",
-   "firstSeen": "2026-12-21T15:15:15.221Z",
-   "summary": "La multiplication des incidents au cours des dernières semaines appelle à une «vigilance accrue» de la part de l’ensemble des acteurs du système financier, estime le Haut Conseil de stabilité financiè ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.notretemps.com/depeches/les-cyberattaques-menacent-le-secteur-financier-selon-bercy-et-la-banque-de-france-145155",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Notre Temps",
-   "title": "Les cyberattaques menacent le secteur financier, selon Bercy et la Banque de France",
-   "url": "https://www.notretemps.com/depeches/les-cyberattaques-menacent-le-secteur-financier-selon-bercy-et-la-banque-de-france-145155",
-   "date": "2026-12-21T03:21:00.000Z",
-   "firstSeen": "2026-12-21T15:15:15.221Z",
-   "summary": "Le Haut Conseil de stabilité financière (HCSF), qui réunit notamment Bercy et la Banque de France, a alerté lundi sur la menace des cyberattaques qui se multiplient contre les acteurs du système finan ...",
-   "topics": []
   },
   {
    "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -2015,7 +2201,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-30T19:29:46.440Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -2035,7 +2221,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-30T19:29:46.440Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -2053,7 +2239,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-30T19:29:46.440Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -2108,19 +2294,6 @@
    ]
   },
   {
-   "id": "https://www.moneyvox.fr/livret-a/actualites/111808/nouveau-taux-du-livret-a-le-scenario-de-la-banque-de-france-pour-la-hausse-du-1er-fevrier-2027",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "MoneyVox",
-   "title": "Nouveau taux du Livret A : le scénario de la Banque de France pour la hausse du 1er février 2027",
-   "url": "https://www.moneyvox.fr/livret-a/actualites/111808/nouveau-taux-du-livret-a-le-scenario-de-la-banque-de-france-pour-la-hausse-du-1er-fevrier-2027",
-   "date": "2026-12-18T13:25:00.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "Le taux du Livret A pourrait être revalorisé à environ 2,5 % au 1er février 2027, contre 1,7 % actuellement, en lien avec une inflation demeurant élevée, a indiqué vendredi le gouverneur de la Banque ...",
-   "topics": []
-  },
-  {
    "id": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update",
    "source": "CNCF",
    "region": "intl",
@@ -2147,19 +2320,6 @@
    "topics": [
     "agents"
    ]
-  },
-  {
-   "id": "https://www.leparisien.fr/economie/consommation/livret-a-le-taux-pourrait-etre-revalorise-a-environ-25-selon-la-banque-de-france-18-12-2026-VTCKSVZJUNGUPCMSNCXHATGD6A.php",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Parisien",
-   "title": "Livret A : le taux pourrait être revalorisé à environ 2,5 %, selon la Banque de France",
-   "url": "https://www.leparisien.fr/economie/consommation/livret-a-le-taux-pourrait-etre-revalorise-a-environ-25-selon-la-banque-de-france-18-12-2026-VTCKSVZJUNGUPCMSNCXHATGD6A.php",
-   "date": "2026-12-18T10:41:00.000Z",
-   "firstSeen": "2026-12-19T12:02:01.087Z",
-   "summary": "Le gouverneur de la Banque de France, Emmanuel Moulin, évoque une possible hausse du taux du Livret A à environ 2,5 % au 1er février 2027, c ...",
-   "topics": []
   },
   {
    "id": "https://seekingalpha.com/article/4979042-csp-inc-cspi-q4-2026-earnings-call-transcript",
@@ -2191,19 +2351,6 @@
    ]
   },
   {
-   "id": "https://www.lefigaro.fr/conjoncture/livret-a-le-taux-pourrait-etre-revalorise-a-environ-2-5-selon-la-banque-de-france-20261218",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Figaro",
-   "title": "Livret A : le taux pourrait être revalorisé à environ 2,5 %, selon la Banque de France",
-   "url": "https://www.lefigaro.fr/conjoncture/livret-a-le-taux-pourrait-etre-revalorise-a-environ-2-5-selon-la-banque-de-france-20261218",
-   "date": "2026-12-18T09:53:00.000Z",
-   "firstSeen": "2026-12-24T13:50:40.664Z",
-   "summary": "Le taux du Livret A pourrait être revalorisé à environ 2,5 % au 1er février 2027, contre 1,7 % actuellement, en lien avec une inflation ...",
-   "topics": []
-  },
-  {
    "id": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-q1-2027-earnings-172926038.html",
    "source": "Earnings calls: bottlenecks",
    "region": "intl",
@@ -2217,32 +2364,6 @@
    "topics": [
     "earnings"
    ]
-  },
-  {
-   "id": "https://business-times.fr/prevision-croissance-banque-de-france-2026",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "business-times",
-   "title": "Banque de France : croissance 2026 ramenée à 0,2 %, 0,5 % en 2027",
-   "url": "https://business-times.fr/prevision-croissance-banque-de-france-2026/",
-   "date": "2026-12-18T07:30:00.000Z",
-   "firstSeen": "2026-12-19T05:09:12.134Z",
-   "summary": "Prévision de croissance de la Banque de France : 0,2 % en 2026, 0,5 % en 2027, avec un choc énergétique sur l’inflation.",
-   "topics": []
-  },
-  {
-   "id": "https://www.sudouest.fr/politique/sebastien-lecornu/budget-2027-la-banque-de-france-emet-des-doutes-sur-la-probabilite-d-atteindre-l-objectif-des-5-4-de-deficit-31967478.php",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Sud Ouest",
-   "title": "Budget 2027 : la Banque de France émet des doutes sur la probabilité d’atteindre l’objectif des 5% de déficit",
-   "url": "https://www.sudouest.fr/politique/sebastien-lecornu/budget-2027-la-banque-de-france-emet-des-doutes-sur-la-probabilite-d-atteindre-l-objectif-des-5-4-de-deficit-31967478.php",
-   "date": "2026-12-18T06:43:00.000Z",
-   "firstSeen": "2026-12-22T23:04:54.914Z",
-   "summary": "Le Haut Conseil des finances publiques et la Banque de France appellent à la vigilance face aux risques qui pèsent sur la trajectoire budgétaire du gouvernement ...",
-   "topics": []
   },
   {
    "id": "https://finance.yahoo.com/technology/ai/articles/mu-q1-earnings-call-highlights-140000748.html",
@@ -2277,84 +2398,6 @@
    ]
   },
   {
-   "id": "https://www.ideal-investisseur.fr/eco-politique/pourquoi-la-dette-publique-francaise-pourrait-atteindre-126-du-pib-en-2029-selon-la-banque-de-france-34286.html",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Idéal Investisseur",
-   "title": "Pourquoi la dette publique française pourrait atteindre 126 % du PIB en 2029, selon la Banque de France",
-   "url": "https://www.ideal-investisseur.fr/eco-politique/pourquoi-la-dette-publique-francaise-pourrait-atteindre-126-du-pib-en-2029-selon-la-banque-de-france-34286.html",
-   "date": "2026-12-18T04:34:00.000Z",
-   "firstSeen": "2026-12-18T21:57:46.936Z",
-   "summary": "Après une légère amélioration en 2027, le déficit public se creuserait de nouveau sous le poids des intérêts de la dette. Dans ses projections publiées vendredi 18 décembre, la Banque de France s’appu ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.ideal-investisseur.fr/eco-politique/la-banque-de-france-ramene-a-05-sa-prevision-de-croissance-pour-2027-et-releve-celle-dinflation-a-29-34285.html",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Idéal Investisseur",
-   "title": "La Banque de France ramène à 0,5 % sa prévision de croissance pour 2027 et relève celle d’inflation à 2,9 %",
-   "url": "https://www.ideal-investisseur.fr/eco-politique/la-banque-de-france-ramene-a-05-sa-prevision-de-croissance-pour-2027-et-releve-celle-dinflation-a-29-34285.html",
-   "date": "2026-12-18T04:30:00.000Z",
-   "firstSeen": "2026-12-20T17:20:06.203Z",
-   "summary": "La Banque de France tablait encore en septembre sur une inflation inférieure à 2 % en 2027. Le choc énergétique, plus durable que prévu, laisserait peu de répit aux ménages. Les entreprises, elles, ré ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.lesechos.fr/economie-france/conjoncture/plus-dinflation-moins-de-croissance-le-nouveau-cocktail-economique-qui-attend-la-france-2268608",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Les Echos",
-   "title": "Plus d'inflation, moins de croissance : pour la Banque de France, le retour du déficit à 5 % en 2027 est « atteignable » mais sous conditions strictes",
-   "url": "https://www.lesechos.fr/economie-france/conjoncture/plus-dinflation-moins-de-croissance-le-nouveau-cocktail-economique-qui-attend-la-france-2268608",
-   "date": "2026-12-18T03:54:00.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "L'activité économique progresserait de 0,5 % l'an prochain, selon la Banque de France qui a relevé de 1 point sa prévision d'inflation.",
-   "topics": []
-  },
-  {
-   "id": "https://www.leparisien.fr/economie/sous-nos-pieds-des-tonnes-dor-quand-la-banque-de-france-a-protege-lor-de-la-lituanie-18-12-2026-2BRJQ4EFBBAGZBL7CRQV6IHZKI.php",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Parisien",
-   "title": "« Sous nos pieds, des tonnes d’or » : quand la Banque de France a protégé l’or… de la Lituanie",
-   "url": "https://www.leparisien.fr/economie/sous-nos-pieds-des-tonnes-dor-quand-la-banque-de-france-a-protege-lor-de-la-lituanie-18-12-2026-2BRJQ4EFBBAGZBL7CRQV6IHZKI.php",
-   "date": "2026-12-18T03:48:00.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "Sous Paris… se cache de l’or. L’immense Souterraine, sous la Banque de France, abrite notamment les réserves de pays étrangers. Parmi elles, ...",
-   "topics": []
-  },
-  {
-   "id": "https://www.lerevenu.com/actualite-economique/france/croissance-la-banque-de-france-revoit-encore-ses-previsions-a-la-baisse",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Le Revenu",
-   "title": "Croissance : la Banque de France revoit encore ses prévisions à la baisse",
-   "url": "https://www.lerevenu.com/actualite-economique/france/croissance-la-banque-de-france-revoit-encore-ses-previsions-a-la-baisse/",
-   "date": "2026-12-18T01:38:00.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "La Banque de France abaisse ses prévisions de croissance pour 2026 et 2027, sur fond de tensions énergétiques et d'incertitudes économiques.",
-   "topics": []
-  },
-  {
-   "id": "https://www.daf-mag.fr/fonction-finance-1242/banque-de-france-et-euroclear-lancent-les-premiers-titres-tokenises-28749",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Daf-Mag.fr",
-   "title": "La Banque de France et Euroclear lancent les premiers titres tokenisés",
-   "url": "https://www.daf-mag.fr/fonction-finance-1242/banque-de-france-et-euroclear-lancent-les-premiers-titres-tokenises-28749",
-   "date": "2026-12-18T01:30:00.000Z",
-   "firstSeen": "2026-12-19T12:02:01.087Z",
-   "summary": "La Banque de France et Euroclear lancent les premiers titres de dette tokenisés. Huit émetteurs ouvrent la première vague, sur un marché de 300 milliards d'euros.",
-   "topics": []
-  },
-  {
    "id": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler",
    "source": "Google Cloud",
    "region": "intl",
@@ -2362,25 +2405,12 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-30T19:29:46.440Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
     "agents"
    ]
-  },
-  {
-   "id": "https://www.abcbourse.com/marches/croissance-inflation-deficit-la-banque-de-france-assombrit-les-perspectives_707873",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "ABC Bourse",
-   "title": "Croissance, inflation, déficit : la Banque de France assombrit les perspectives pour 2027",
-   "url": "https://www.abcbourse.com/marches/croissance-inflation-deficit-la-banque-de-france-assombrit-les-perspectives_707873",
-   "date": "2026-12-18T00:34:00.000Z",
-   "firstSeen": "2026-12-18T12:42:43.456Z",
-   "summary": "La Banque de France a revu à la baisse ses prévisions de croissance pour l'économie française. L'institution ne table plus que sur une progression du ...",
-   "topics": []
   },
   {
    "id": "https://openai.com/business/customer-stories/qodo",
@@ -2542,7 +2572,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-30T19:29:46.440Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2736,7 +2766,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-30T19:29:46.440Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -3260,7 +3290,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-30T19:29:46.440Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -3288,7 +3318,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-30T19:29:46.440Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -3990,7 +4020,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-30T19:29:46.440Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -4950,7 +4980,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-30T19:29:46.440Z",
+   "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "",
    "topics": [
     "calls"
@@ -6105,35 +6135,6 @@
    "date": "2026-11-30T08:00:00.000Z",
    "firstSeen": "2026-11-30T18:34:03.715Z",
    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-   "topics": [
-    "agents"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1ZNNFNNNlhsNFhIeU9YbkdxRXJPN1BJSTJkbGR6dUpid1MwT2NVVXUwMUZjSTJmdmpobGk3RUFCNzBoRzhqX1doRm8wbVpvNXlVREh3UjNQeS1OLUN2RzZxYWhGVzRlQ0VhWWJ1dWhtcmpOcmZ3MXJnTDBDTk1hRS1QX2JsWnhENFF6Zlk3NVdxWkROcE80d2Iyek1sN2VqR2l3cy1FSzBEdjJMS0xQdGZvM2ZMYnhLT242Q1BMYm0yc3JlNkw4?oc=5",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "ICI-C-NANCY.FR",
-   "title": "Métiers d’art augmentés : le Grand Nancy lauréat de France 2030",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX1ZNNFNNNlhsNFhIeU9YbkdxRXJPN1BJSTJkbGR6dUpid1MwT2NVVXUwMUZjSTJmdmpobGk3RUFCNzBoRzhqX1doRm8wbVpvNXlVREh3UjNQeS1OLUN2RzZxYWhGVzRlQ0VhWWJ1dWhtcmpOcmZ3MXJnTDBDTk1hRS1QX2JsWnhENFF6Zlk3NVdxWkROcE80d2Iyek1sN2VqR2l3cy1FSzBEdjJMS0xQdGZvM2ZMYnhLT242Q1BMYm0yc3JlNkw4?oc=5",
-   "date": "2026-11-29T10:25:50.000Z",
-   "firstSeen": "2026-11-30T18:32:02.174Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
-   "source": "TechCrunch",
-   "region": "intl",
-   "kind": "press",
-   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-   "date": "2026-11-28T14:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
    "topics": [
     "agents"
    ]
