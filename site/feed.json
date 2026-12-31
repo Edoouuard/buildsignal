@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:17:48.555Z",
+ "updated": "2026-12-31T19:49:28.248Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -137,7 +137,7 @@
    "feed": "https://www.cncf.io/feed/",
    "ok": true,
    "items": 5,
-   "added": 1
+   "added": 0
   },
   {
    "name": "MLCommons",
@@ -170,8 +170,9 @@
    "region": "intl",
    "kind": "primary",
    "feed": "https://insidelines.pjm.com/feed/",
-   "ok": false,
-   "error": "https://insidelines.pjm.com/feed/ → fetch failed"
+   "ok": true,
+   "items": 10,
+   "added": 3
   },
   {
    "name": "RMI",
@@ -234,7 +235,7 @@
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
    "items": 12,
-   "added": 0
+   "added": 1
   },
   {
    "name": "SemiAnalysis",
@@ -287,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 9,
-   "added": 2
+   "items": 10,
+   "added": 3
   },
   {
    "name": "ANR · appels à projets",
@@ -338,10 +339,10 @@
    "name": "Banque de France",
    "region": "fr",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
+   "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 100,
-   "added": 100
+   "items": 7,
+   "added": 5
   },
   {
    "name": "STMicroelectronics",
@@ -402,11 +403,69 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 2,
-   "added": 2
+   "items": 1,
+   "added": 1
   }
  ],
  "items": [
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+   "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+   "date": "2026-12-31T17:03:00.000Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "summary": "Requires $8bn in additional capital spending",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWlNjMllkUkFKQ3N3Tmh4MjZBTzRibWxXd1RBZzQ4VExXWkhJSzNVTnpuMHNwVFpjMkVCQTV5U2o2a1NUS2ZEMUx3TDJJeEtFX3plWm96YVlPd0V4Mi16NG0tZEU1RWZjUEhieDVoaHZSSE42UGs2ck1KdmY1M0FGNUI4SkVlcEVIYzE5cE80TTBrSHRtcFh5UjNCVUxPUUUtTzFDRTNIbm56SzFYWnczNnpuUmxsVWw3T0VPd2ZqMkJkUUd6SFljQ1FsSEgxSGFjS0tkTkVXd9IB3AFBVV95cUxNMV90T3VTTTN3WnZ4VktMQXRZSVF0RXNFRDZuV3ZmWGlzcXpkY1dhMm1xSGhRMmFZTHR3LTRsVDlkNno4SzF5MjNJODc2cHFpQTNKZVBzWXZjVDV5dG5mS3JRSGhVcDF1QkxVbzRqTWh4b29XTjN5MkpqcXc4eUlhVXVPYXNwdGxXVmplZFVhYm9LV3JIcHh5RXpfVHR1YkRtQXBHcjY1TG5odEctakJ5VzduM01EVnhwYi1LMGs1REVFd2lYRmNsakdFbUNJcmk3ajF3aEJ3cUVvbXZx?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Call for Proposals: Innovative Technologies and Solutions to Improve Wave and Tidal Energy Systems",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWlNjMllkUkFKQ3N3Tmh4MjZBTzRibWxXd1RBZzQ4VExXWkhJSzNVTnpuMHNwVFpjMkVCQTV5U2o2a1NUS2ZEMUx3TDJJeEtFX3plWm96YVlPd0V4Mi16NG0tZEU1RWZjUEhieDVoaHZSSE42UGs2ck1KdmY1M0FGNUI4SkVlcEVIYzE5cE80TTBrSHRtcFh5UjNCVUxPUUUtTzFDRTNIbm56SzFYWnczNnpuUmxsVWw3T0VPd2ZqMkJkUUd6SFljQ1FsSEgxSGFjS0tkTkVXd9IB3AFBVV95cUxNMV90T3VTTTN3WnZ4VktMQXRZSVF0RXNFRDZuV3ZmWGlzcXpkY1dhMm1xSGhRMmFZTHR3LTRsVDlkNno4SzF5MjNJODc2cHFpQTNKZVBzWXZjVDV5dG5mS3JRSGhVcDF1QkxVbzRqTWh4b29XTjN5MkpqcXc4eUlhVXVPYXNwdGxXVmplZFVhYm9LV3JIcHh5RXpfVHR1YkRtQXBHcjY1TG5odEctakJ5VzduM01EVnhwYi1LMGs1REVFd2lYRmNsakdFbUNJcmk3ajF3aEJ3cUVvbXZx?oc=5",
+   "date": "2026-12-31T06:32:19.000Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands",
+   "source": "U.S. Department of Energy",
+   "region": "intl",
+   "kind": "primary",
+   "title": "Energy Secretary Issues Emergency Order to Strengthen Grid Reliability in U.S. Virgin Islands",
+   "url": "https://www.energy.gov/articles/energy-secretary-issues-emergency-order-strengthen-grid-reliability-us-virgin-islands",
+   "date": "2026-12-30T23:56:00.000Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "summary": "Emergency Order to Strengthen Grid Reliability in U.S. Virgin Islands",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
+   "id": "https://insidelines.pjm.com/pjm-files-governance-stakeholder-process-reforms",
+   "source": "PJM",
+   "region": "intl",
+   "kind": "primary",
+   "title": "PJM Files Governance, Stakeholder Process Reforms",
+   "url": "https://insidelines.pjm.com/pjm-files-governance-stakeholder-process-reforms/",
+   "date": "2026-12-30T22:55:58.000Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "summary": "PJM has filed a proposal with the Federal Energy Regulatory Commission to strengthen the grid operator’s independence, improve its decision-making process and expand opportunities for state and stakeholder participation. The package, filed Dec. 30, addresses four priorities identified during FERC’s July 2026 technical…",
+   "topics": [
+    "grid",
+    "agents"
+   ]
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVWYtWjhTMmtxUnV5WGl1ZzdHdTBvV0Q5YjFaR0JxQW5RVTQwclUyZGU3dC1QWVhGQzFmZEJQeHB3TzVWQV9lNnBVSC1BUzZ0TDBTQXVLUWQ3ZVM2VDVYNHFKSGswMFVYRy1kWnhyeDVweFJ0U1FWS0RXMU84RG9oYWtBWUNsd05pdzUzNVB2UERWMGIyR1ZnYWp6eFhwQXhWZ2F1Z1JZaTVGU3ZyUHB5TkFYbTRldHZ2a0VQVmVzSEZaX0ZLamVtU05NdnZPeGZDS3gxZmFjRdIB3AFBVV95cUxQSzRRTzBfQ0JZUnBUUlZUUS1LbFdmcm40X2FSWVNFOU5POFpOejg5dlBtQVItVmZxVXFxWjdmZGplNlRDVlZqQXdUcDZiZEJpZ0piMjFqMS0tQ0poYjFhMW83TVdQQl9HVXNJaXhTWklfT1FqM1p6cHUwM0V3TC1iNFE4VW45dU52UlhuNFh3UktfZ2NwQTZ6ZHluczh4SFY3NnRxRElETXFGdWJPVjNtbldRNzhjWnlqZHlPZWJtTXA5Z01qLVp1elFkVkNpMGpuZ2thQzkzVnEzNFdp?oc=5",
    "source": "EU calls for proposals",
@@ -1886,21 +1945,6 @@
    ]
   },
   {
-   "id": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "AI’s next hardware race is in the mechanical room",
-   "url": "https://www.datacenterdynamics.com/en/opinions/ais-next-hardware-race-is-in-the-mechanical-room/",
-   "date": "2026-12-21T17:00:00.000Z",
-   "firstSeen": "2026-12-22T13:58:05.454Z",
-   "summary": "Cooling equipment could be the next big bottleneck facing the data center sector",
-   "topics": [
-    "bottlenecks",
-    "grid"
-   ]
-  },
-  {
    "id": "https://www.utilitydive.com/news/texas-to-require-large-loads-to-pay-transmission-costs-based-on-85-of-peak/886432",
    "source": "Utility Dive",
    "region": "intl",
@@ -2201,7 +2245,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -2221,7 +2265,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -2239,7 +2283,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -2405,7 +2449,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -2572,7 +2616,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2766,7 +2810,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -3290,7 +3334,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -3318,7 +3362,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -4020,7 +4064,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -4164,6 +4208,21 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjNaREFENUpNRUxCWGtWT2JRXzZsR0c5T05VcWM1VXBsdkJGcFYzT2U2UElmSm51UEVhdlVDbFJLMG82cFFSV19UMXhjN0N3Q3ZSZy16VllwYzV3YnZTMkRZaHBYSGw1c2p3Wm03ZXdzci1RX1dObk9MaHFJckZhdmF6cmFwdXdwMDBRc0k2ZjBxMEppbTMwc2dnN2Qzd01oRHRB?oc=5",
    "date": "2026-12-10T08:00:00.000Z",
    "firstSeen": "2026-12-14T14:00:28.593Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdndhRVYteXNxRllwU1kzMERSVGVielRZMHdHTGJpS0xoQl9tbEpkLXJIdXJVbUtnUnlpWmhrQ21PTmREandsYnBTUnQ0cV9ucFRhelB3YlRPWTJON3YwaTRacjIzNDlhNXA1dmxVN1N5ZzFLSVBOS3BVcmktbWpEbHpvdlNHTWZwV1E0YmpieTBYNlh6dE5RU3ppeGQ3a1VNYXBoa0V5eHMtXzlaelQzQg?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Eunews",
+   "title": "36 Italians have been awarded ERC \"Consolidator Grants\"",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdndhRVYteXNxRllwU1kzMERSVGVielRZMHdHTGJpS0xoQl9tbEpkLXJIdXJVbUtnUnlpWmhrQ21PTmREandsYnBTUnQ0cV9ucFRhelB3YlRPWTJON3YwaTRacjIzNDlhNXA1dmxVN1N5ZzFLSVBOS3BVcmktbWpEbHpvdlNHTWZwV1E0YmpieTBYNlh6dE5RU3ppeGQ3a1VNYXBoa0V5eHMtXzlaelQzQg?oc=5",
+   "date": "2026-12-10T08:00:00.000Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "",
    "topics": [
     "calls"
@@ -4980,7 +5039,7 @@
    "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
    "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-31T06:17:48.555Z",
+   "firstSeen": "2026-12-31T19:49:28.248Z",
    "summary": "",
    "topics": [
     "calls"
@@ -5941,36 +6000,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcEZPMXliNjBraWdZU3B6VXZkeTB1WUJCSFB6ZzJnaUI0WkZkX0VzclVER2pmTzNRRGRDQjVfVjNYWnhUeHV2SmprdXpYdHBDYlk1Z1VPcVdHQXdLQXdnTEVHZkNtTzNHM3F1NDBNM1NJM1JDcGc5MHcyN3lPaXlteWNhSjNtZE9UWi12TWFPRkYxMmljemNGZTRoOTZzZlpJTXd1V0ppc1hJdHM4SmVETFdYdk5rMjJXVGlGUFhiTDhQUFljQXhNZUF5ZzBGOUI2WjZiNWpHc1dMeXdvZXBN0gHkAUFVX3lxTFBlUUhXSk5tRDFzQ1poNVd1eFd0d2R4aW1Xc3FMTW9MbU15UXRtWW53Z1YzYVdreHh1MUlqMDNlVzRfdmRsUHZ3ZWF5ZjBzWVcwaU1BbDVNYTJHR3YyRDYxbUhYNEtPei1SM0xmSjlaYjNUSmxNUVRpdU1IR196RnpVcTJCdVhNbk1ScXkzcndfcS00LUF2ZkpPVDRUR3ZoelgzYkdUV3RqS0U4Rm9id2VjdmdKUjFYbWp3c3AxeXlqMVFFbGZHc0NnSVN6ZGJPSkhfUGlOS2ZaSXNLa243OFR4eDZPOQ?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs",
-   "title": "Call for Proposals: Advancing Artificial Intelligence in Healthcare Through Local Performance Assessment",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcEZPMXliNjBraWdZU3B6VXZkeTB1WUJCSFB6ZzJnaUI0WkZkX0VzclVER2pmTzNRRGRDQjVfVjNYWnhUeHV2SmprdXpYdHBDYlk1Z1VPcVdHQXdLQXdnTEVHZkNtTzNHM3F1NDBNM1NJM1JDcGc5MHcyN3lPaXlteWNhSjNtZE9UWi12TWFPRkYxMmljemNGZTRoOTZzZlpJTXd1V0ppc1hJdHM4SmVETFdYdk5rMjJXVGlGUFhiTDhQUFljQXhNZUF5ZzBGOUI2WjZiNWpHc1dMeXdvZXBN0gHkAUFVX3lxTFBlUUhXSk5tRDFzQ1poNVd1eFd0d2R4aW1Xc3FMTW9MbU15UXRtWW53Z1YzYVdreHh1MUlqMDNlVzRfdmRsUHZ3ZWF5ZjBzWVcwaU1BbDVNYTJHR3YyRDYxbUhYNEtPei1SM0xmSjlaYjNUSmxNUVRpdU1IR196RnpVcTJCdVhNbk1ScXkzcndfcS00LUF2ZkpPVDRUR3ZoelgzYkdUV3RqS0U4Rm9id2VjdmdKUjFYbWp3c3AxeXlqMVFFbGZHc0NnSVN6ZGJPSkhfUGlOS2ZaSXNLa243OFR4eDZPOQ?oc=5",
-   "date": "2026-12-01T09:30:31.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZVFIV0pObUQxc0NaaDVXdXhXdHdkeGltV3NxTE1vTG1NeVF0bVlud2dWM2FXa3h4dTFJajAzZVc0X3ZkbFB2d2VheWYwc1lXMGlNQWw1TWEyR0d2MkQ2MW1IWDRLT3otUjNMZko5WmIzVEpsTVFUaXVNSEdfekZ6VXEyQnVYTW5NUnF5M3J3X3EtNC1BdmZKT1Q0VEd2aHpYM2JHVFd0aktFOEZvYndlY3ZnSlIxWG1qd3NwMXl5ajFRRWxmR3NDZ0lTemRiT0pIX1BpTktmWklzS2tuNzhUeHg2TznSAeQBQVVfeXFMUGVRSFdKTm1EMXNDWmg1V3V4V3R3ZHhpbVdzcUxNb0xtTXlRdG1ZbndnVjNhV2t4eHUxSWowM2VXNF92ZGxQdndlYXlmMHNZVzBpTUFsNU1hMkdHdjJENjFtSFg0S096LVIzTGZKOVpiM1RKbE1RVGl1TUhHX3pGelVxMkJ1WE1uTVJxeTNyd19xLTQtQXZmSk9UNFRHdmh6WDNiR1RXdGpLRThGb2J3ZWN2Z0pSMVhtandzcDF5eWoxUUVsZkdzQ2dJU3pkYk9KSF9QaU5LZlpJc0trbjc4VHh4Nk85?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs",
-   "title": "Call for Proposals: Advancing Artificial Intelligence in Healthcare Through Local Performance Assessment",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZVFIV0pObUQxc0NaaDVXdXhXdHdkeGltV3NxTE1vTG1NeVF0bVlud2dWM2FXa3h4dTFJajAzZVc0X3ZkbFB2d2VheWYwc1lXMGlNQWw1TWEyR0d2MkQ2MW1IWDRLT3otUjNMZko5WmIzVEpsTVFUaXVNSEdfekZ6VXEyQnVYTW5NUnF5M3J3X3EtNC1BdmZKT1Q0VEd2aHpYM2JHVFd0aktFOEZvYndlY3ZnSlIxWG1qd3NwMXl5ajFRRWxmR3NDZ0lTemRiT0pIX1BpTktmWklzS2tuNzhUeHg2TznSAeQBQVVfeXFMUGVRSFdKTm1EMXNDWmg1V3V4V3R3ZHhpbVdzcUxNb0xtTXlRdG1ZbndnVjNhV2t4eHUxSWowM2VXNF92ZGxQdndlYXlmMHNZVzBpTUFsNU1hMkdHdjJENjFtSFg0S096LVIzTGZKOVpiM1RKbE1RVGl1TUhHX3pGelVxMkJ1WE1uTVJxeTNyd19xLTQtQXZmSk9UNFRHdmh6WDNiR1RXdGpLRThGb2J3ZWN2Z0pSMVhtandzcDF5eWoxUUVsZkdzQ2dJU3pkYk9KSF9QaU5LZlpJc0trbjc4VHh4Nk85?oc=5",
-   "date": "2026-12-01T09:30:17.000Z",
-   "firstSeen": "2026-12-02T10:50:25.545Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
    "source": "AWS",
    "region": "intl",
@@ -6110,32 +6139,6 @@
    "summary": "NVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide.",
    "topics": [
     "capacity",
-    "agents"
-   ]
-  },
-  {
-   "id": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
-   "source": "Commission · Digital strategy",
-   "region": "eu",
-   "kind": "primary",
-   "title": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation",
-   "url": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
-   "date": "2026-11-30T08:11:00.000Z",
-   "firstSeen": "2026-11-30T18:28:05.829Z",
-   "summary": "Commission accepts Meta’s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action…",
-   "topics": []
-  },
-  {
-   "id": "https://openai.com/business/customer-stories/netomi-2026",
-   "source": "OpenAI",
-   "region": "intl",
-   "kind": "primary",
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "url": "https://openai.com/business/customer-stories/netomi-2026",
-   "date": "2026-11-30T08:00:00.000Z",
-   "firstSeen": "2026-11-30T18:34:03.715Z",
-   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-   "topics": [
     "agents"
    ]
   }
