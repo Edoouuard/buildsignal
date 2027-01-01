@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:49:28.248Z",
+ "updated": "2027-01-01T06:51:26.467Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -29,7 +29,7 @@
    "feed": "https://openai.com/news/rss.xml",
    "ok": true,
    "items": 70,
-   "added": 52
+   "added": 53
   },
   {
    "name": "NLnet",
@@ -172,7 +172,7 @@
    "feed": "https://insidelines.pjm.com/feed/",
    "ok": true,
    "items": 10,
-   "added": 3
+   "added": 2
   },
   {
    "name": "RMI",
@@ -217,7 +217,7 @@
    "feed": "https://www.energy.gov/rss/newsroom.xml",
    "ok": true,
    "items": 8,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Utility Dive",
@@ -234,7 +234,7 @@
    "kind": "press",
    "feed": "https://www.datacenterdynamics.com/en/rss/",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "added": 1
   },
   {
@@ -271,7 +271,7 @@
    "feed": "https://digital-strategy.ec.europa.eu/en/rss.xml",
    "ok": true,
    "items": 10,
-   "added": 3
+   "added": 4
   },
   {
    "name": "European Central Bank",
@@ -288,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 10,
-   "added": 3
+   "items": 16,
+   "added": 6
   },
   {
    "name": "ANR · appels à projets",
@@ -341,8 +341,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 7,
-   "added": 5
+   "items": 5,
+   "added": 3
   },
   {
    "name": "STMicroelectronics",
@@ -409,6 +409,50 @@
  ],
  "items": [
   {
+   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkJLLXZadTFldFhaYXFGejAxU05rTl9uZlZuaXA2ck84Mk1RSER3UzVRLTRhS2ZkUFBUMU9FVkhGc1RFQ21VTVhQQXlFTExWRkZCaWZZckxxSkY3TjNabHRwUDVKV1ZNeGgyWXE3V0ozWTh5UDBsaEhzV1d4S0JsWU1wanBSb19SOFBIZGFlTFgzMDBMR3k4ZWFiNHlsSFRLNmlOcEFjTjZqcFRfS0JRWW1ZUmFRZVZu0gG-AUFVX3lxTFBidnhhcjFmUk9ZejktUUlNX0RkOWNJemd2Ulk4VDJsR0kwU3dDTHBtQzl4NjNTWHBfV29qNDhQRU9IcVBjeERndVp1ZFRoRkZjbTNxdWpScnFqQmx1Q0RISEZIOGNCNEtwdnRKbGFSalA4SUd0RGZaX1BlSkViamVYQVlfUUEyTkUydVZxZUtqcXk5eWkzbkNacDFZVDN1clUwa3hUVU1CVDJ4U1ZrUUFCem03WEJuRTR3UFV2OUE?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Apply Now: Innovation Fund Low-Temperature Industrial Process Heat Decarbonisation Auction",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWkJLLXZadTFldFhaYXFGejAxU05rTl9uZlZuaXA2ck84Mk1RSER3UzVRLTRhS2ZkUFBUMU9FVkhGc1RFQ21VTVhQQXlFTExWRkZCaWZZckxxSkY3TjNabHRwUDVKV1ZNeGgyWXE3V0ozWTh5UDBsaEhzV1d4S0JsWU1wanBSb19SOFBIZGFlTFgzMDBMR3k4ZWFiNHlsSFRLNmlOcEFjTjZqcFRfS0JRWW1ZUmFRZVZu0gG-AUFVX3lxTFBidnhhcjFmUk9ZejktUUlNX0RkOWNJemd2Ulk4VDJsR0kwU3dDTHBtQzl4NjNTWHBfV29qNDhQRU9IcVBjeERndVp1ZFRoRkZjbTNxdWpScnFqQmx1Q0RISEZIOGNCNEtwdnRKbGFSalA4SUd0RGZaX1BlSkViamVYQVlfUUEyTkUydVZxZUtqcXk5eWkzbkNacDFZVDN1clUwa3hUVU1CVDJ4U1ZrUUFCem03WEJuRTR3UFV2OUE?oc=5",
+   "date": "2027-01-01T02:34:06.000Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGpxWi1vMS1IVDc1NEF5LTBMQ2h2d2ZpMG1RYUxzN1VaUFZISFNyTWxqQ1VPVmJndkkwc0hua2k1Z2lyUXpxbVFWZTB6em9EVmFkaVMzZDktdnp4ZXk1MVE0OGZwUWppbV9adUJGaHZZM09WLTZnNWdROFhFdDdYQUt3MjZsSE9vUy0xSmVKVV9DeDZFZDRpRUtKb1dkS3ZfWUZveXhiNUZNV01zMEdPQmh1R2VYZzF0Xy1PRzdJSzU1cF9HdlA4LTJzRdIB0AFBVV95cUxOSWp6ZXdWTzdfSTZxandScmE1MHJzbGNHLWEzbnJXQWttVVZCTnhyZkZvR2hkak5ObDdsZi1XZ2FSSnphMHVTbE1BWUdXMkJvMU9fc3VFVDVxSm00LVBzQ0VDNHRrNzZGYTJRbGpFMURnMVp5bmJ6Rm0xd1VqbjZiTHFaWUpjbW5ra0ZxMExMQmU1ZkRGMlM0bWhrVk94bnI4aXJvd2t1emdRbDJLSDRMRnUtTkcydGRfcDFXTDJhT0VJaXhiekdXbmZmZE9QQTk2?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "How to Write a Compelling Climate Change Grant Proposal in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGpxWi1vMS1IVDc1NEF5LTBMQ2h2d2ZpMG1RYUxzN1VaUFZISFNyTWxqQ1VPVmJndkkwc0hua2k1Z2lyUXpxbVFWZTB6em9EVmFkaVMzZDktdnp4ZXk1MVE0OGZwUWppbV9adUJGaHZZM09WLTZnNWdROFhFdDdYQUt3MjZsSE9vUy0xSmVKVV9DeDZFZDRpRUtKb1dkS3ZfWUZveXhiNUZNV01zMEdPQmh1R2VYZzF0Xy1PRzdJSzU1cF9HdlA4LTJzRdIB0AFBVV95cUxOSWp6ZXdWTzdfSTZxandScmE1MHJzbGNHLWEzbnJXQWttVVZCTnhyZkZvR2hkak5ObDdsZi1XZ2FSSnphMHVTbE1BWUdXMkJvMU9fc3VFVDVxSm00LVBzQ0VDNHRrNzZGYTJRbGpFMURnMVp5bmJ6Rm0xd1VqbjZiTHFaWUpjbW5ra0ZxMExMQmU1ZkRGMlM0bWhrVk94bnI4aXJvd2t1emdRbDJLSDRMRnUtTkcydGRfcDFXTDJhT0VJaXhiekdXbmZmZE9QQTk2?oc=5",
+   "date": "2027-01-01T01:43:44.000Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports",
+   "source": "DatacenterDynamics",
+   "region": "intl",
+   "kind": "press",
+   "title": "US to set 15% tariff on refined copper imports",
+   "url": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+   "date": "2026-12-31T22:30:31.000Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
+   "summary": "New year, new costs",
+   "topics": [
+    "grid"
+   ]
+  },
+  {
    "id": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal",
    "source": "DatacenterDynamics",
    "region": "intl",
@@ -420,6 +464,37 @@
    "summary": "Requires $8bn in additional capital spending",
    "topics": [
     "grid"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQS0wWHBqeDBiWm1RWEliTmkxZUsyM1VqM1lBTjZpdm8wNjZPNUY0ODg0WFh6cUx0YWZQWmVIaUpVYnJXUzdjMG9KZGg1VUZWYUJFdXB5WVpybE5xay1Ncjg0b0taWWRPcmUxVlVBNXhXMGpDeEpZUVpDbWxDS2h3ZGJ6RDNDVENDVE8tMzM5ZFJvN0RuZmw3ZFd30gGfAUFVX3lxTE5iMG9DNXRDcXlwVlFBZGdwNVFKU3FIVmNTOV9QNVRwUXdzZENrZmJVVU5KN0tsekZ0MEdZeFBTQlJHUFB1ek5xeENVN0ZzbWQxZ3h4bzRMQk41TUVfekQwNU01ZUpjcWJhUXJuS01wM2g2c0p6SWNSYzVNTThfd08wODFFeE9pR1FMMkpveTBub3hxR1VYNUhhTmhKRF9TUQ?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Call for Proposals: Internal Security Grants 2026",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQS0wWHBqeDBiWm1RWEliTmkxZUsyM1VqM1lBTjZpdm8wNjZPNUY0ODg0WFh6cUx0YWZQWmVIaUpVYnJXUzdjMG9KZGg1VUZWYUJFdXB5WVpybE5xay1Ncjg0b0taWWRPcmUxVlVBNXhXMGpDeEpZUVpDbWxDS2h3ZGJ6RDNDVENDVE8tMzM5ZFJvN0RuZmw3ZFd30gGfAUFVX3lxTE5iMG9DNXRDcXlwVlFBZGdwNVFKU3FIVmNTOV9QNVRwUXdzZENrZmJVVU5KN0tsekZ0MEdZeFBTQlJHUFB1ek5xeENVN0ZzbWQxZ3h4bzRMQk41TUVfekQwNU01ZUpjcWJhUXJuS01wM2g2c0p6SWNSYzVNTThfd08wODFFeE9pR1FMMkpveTBub3hxR1VYNUhhTmhKRF9TUQ?oc=5",
+   "date": "2026-12-31T16:33:07.000Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
+   "summary": "",
+   "topics": [
+    "agents",
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmVPV0dOTDNpSVJNbkFGQk1FajZrS2oyeUJ6ZmFIc05sMHZISFhScVA1QWc2OVdJY2hiRjVLZVZaeHQ2cXZiTDZYTFpWOENSakRMLU5LMGVCcldVN0xtaVhCWFBJMDZaQVVFc2Ezc0RtMlNMUTRPeGJieU0zbzN3WlhXOWxleThsQXhVT2xzc19XUHc4ZlVCS2JaNHZFRmFmeEh1MGVB0gGrAUFVX3lxTE5ma09aYmVpYURnZmdfaV9QandRMGVMSkZJVXZza3lBd21qbTFST1JtMl9tQXlrbFBLbkpvT3d2R0tSWFlnZE81ZnVwYndpU1hPUUEzV3N5eHQ4bHpJVVhnenRtT1BHaXVVb21YemRFbmVLTF9PSjBmOGpMZzExcU9rVDNPM1lvRmdlaUFIN05BeFZPRnEyU0l4RERzd01pV2ZoTzVLYlVybndUNA?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Call for Proposals: Migration Partnerships Grants",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmVPV0dOTDNpSVJNbkFGQk1FajZrS2oyeUJ6ZmFIc05sMHZISFhScVA1QWc2OVdJY2hiRjVLZVZaeHQ2cXZiTDZYTFpWOENSakRMLU5LMGVCcldVN0xtaVhCWFBJMDZaQVVFc2Ezc0RtMlNMUTRPeGJieU0zbzN3WlhXOWxleThsQXhVT2xzc19XUHc4ZlVCS2JaNHZFRmFmeEh1MGVB0gGrAUFVX3lxTE5ma09aYmVpYURnZmdfaV9QandRMGVMSkZJVXZza3lBd21qbTFST1JtMl9tQXlrbFBLbkpvT3d2R0tSWFlnZE81ZnVwYndpU1hPUUEzV3N5eHQ4bHpJVVhnenRtT1BHaXVVb21YemRFbmVLTF9PSjBmOGpMZzExcU9rVDNPM1lvRmdlaUFIN05BeFZPRnEyU0l4RERzd01pV2ZoTzVLYlVybndUNA?oc=5",
+   "date": "2026-12-31T15:42:47.000Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
+   "summary": "",
+   "topics": [
+    "calls"
    ]
   },
   {
@@ -758,6 +833,19 @@
    "date": "2026-12-29T06:30:36.000Z",
    "firstSeen": "2026-12-31T06:17:48.555Z",
    "summary": "",
+   "topics": []
+  },
+  {
+   "id": "https://www.moneyvox.fr/credit/actualites/111915/surendettement-les-demarches-aupres-de-la-banque-de-france-vont-etre-simplifiees",
+   "source": "Banque de France",
+   "region": "fr",
+   "kind": "search",
+   "publisher": "MoneyVox",
+   "title": "Surendettement : les démarches auprès de la Banque de France vont être simplifiées",
+   "url": "https://www.moneyvox.fr/credit/actualites/111915/surendettement-les-demarches-aupres-de-la-banque-de-france-vont-etre-simplifiees",
+   "date": "2026-12-29T01:05:00.000Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
+   "summary": "Dépôt de dossier, notification des décisions, traitement des demandes urgentes... Un décret publié ce mardi 29 décembre au Journal officiel simplifie la procédure de surendettement des particuliers. L ...",
    "topics": []
   },
   {
@@ -1827,19 +1915,6 @@
    "topics": []
   },
   {
-   "id": "https://www.boursorama.com/budget/actualites/fins-de-mois-tendues-de-plus-en-plus-de-francais-poussent-la-porte-de-la-banque-de-france-e7c530f06b32a8ee1db3d400645d2cbd",
-   "source": "Banque de France",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "Boursorama",
-   "title": "Fins de mois tendues : de plus en plus de Français poussent la porte de la Banque de France",
-   "url": "https://www.boursorama.com/budget/actualites/fins-de-mois-tendues-de-plus-en-plus-de-francais-poussent-la-porte-de-la-banque-de-france-e7c530f06b32a8ee1db3d400645d2cbd",
-   "date": "2026-12-22T00:18:00.000Z",
-   "firstSeen": "2026-12-22T23:04:54.914Z",
-   "summary": "Plus de dossiers de surendettement, plus d'incidents de crédit, mais aussi plus de demandes d'aide. Le dernier baromètre de l'inclusion financière de la Banque de France dresse un portrait contrasté d ...",
-   "topics": []
-  },
-  {
    "id": "https://nlnet.nl/news/2026/20261222-LambdaNative.html",
    "source": "NLnet",
    "region": "intl",
@@ -1891,20 +1966,6 @@
    "date": "2026-12-21T17:13:58.000Z",
    "firstSeen": "2026-12-22T00:33:10.522Z",
    "summary": "Estimation de production nucléaire d'EDF en France Anonyme Lun 21/12/2026 - 18:13 153b40d8d4cdf7d10c6420ebc73e5939.pdf 153b40d8d4cdf7d10c6420ebc73e5939.pdf (246.31 Ko) EDF présente ses estimations de production nucléaire en France pour les trois prochaines années. &nbsp; &nbsp;&nbsp; &nbsp; L'estimation de production…",
-   "topics": [
-    "grid"
-   ]
-  },
-  {
-   "id": "https://www.datacenterdynamics.com/en/news/dcd-magazine-issue-63-out-now-the-virginia-demand-dilemma",
-   "source": "DatacenterDynamics",
-   "region": "intl",
-   "kind": "press",
-   "title": "DCD Magazine issue 63 out now: The Virginia demand dilemma",
-   "url": "https://www.datacenterdynamics.com/en/news/dcd-magazine-issue-63-out-now-the-virginia-demand-dilemma/",
-   "date": "2026-12-21T17:07:41.000Z",
-   "firstSeen": "2026-12-22T00:33:10.522Z",
-   "summary": "How the world's busiest data center market is evolving as we head into 2027",
    "topics": [
     "grid"
    ]
@@ -2245,7 +2306,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -2265,7 +2326,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -2283,7 +2344,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -2449,7 +2510,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -2616,7 +2677,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2810,7 +2871,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -3334,7 +3395,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -3362,7 +3423,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -4064,7 +4125,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2026-12-31T19:49:28.248Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -4838,6 +4899,21 @@
    ]
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdkJCU3V5ZWNHOFdZMGZjWUZtR3BsaE5QVzBoWFF5aU8zWWZocVBoVnlzdTZrSFJ6c0dkcllZYVlMRzI4R3hVWmpJY2RGYWVGY3JXOHE3b2RCLVNZN01vOE1wWk1yWVhMMGlYOUJzTVpGLXM2cU05Z1pwSnMxRUZOZEtRT1YwaG9VcXFXRkNoWFZhR0VtWEZSNDBtVUNERkZXX184WFNpWFVGbWdUbldRN2NwUUZhY1lSbi03WWpRdi1Ja1BkZjZtT2pTdFBQQmZvaFc4Z1JnQklJa2liSGw5Wg?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "Agence nationale de la recherche",
+   "title": "Call for proposals details",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdkJCU3V5ZWNHOFdZMGZjWUZtR3BsaE5QVzBoWFF5aU8zWWZocVBoVnlzdTZrSFJ6c0dkcllZYVlMRzI4R3hVWmpJY2RGYWVGY3JXOHE3b2RCLVNZN01vOE1wWk1yWVhMMGlYOUJzTVpGLXM2cU05Z1pwSnMxRUZOZEtRT1YwaG9VcXFXRkNoWFZhR0VtWEZSNDBtVUNERkZXX184WFNpWFVGbWdUbldRN2NwUUZhY1lSbi03WWpRdi1Ja1BkZjZtT2pTdFBQQmZvaFc4Z1JnQklJa2liSGw5Wg?oc=5",
+   "date": "2026-12-05T06:05:04.000Z",
+   "firstSeen": "2027-01-01T06:51:26.467Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWkwZFBNWUxWX2pPSlh3UUw4bzhkdHNpNVBZQW1jeEpyZXR6T3J5eHF1Q3hZeDFTS0taV3VnYUp4Qk02empBanpkSmVGcENUc2J6V09ldm1qTHNsRkxZVHpPV2VhT19CY09jNmxoaGptMjFmRTVqM2FtbUhYTHBTZExoY2htN3QtbnRBMDZR?oc=5",
    "source": "Appels à projets",
    "region": "fr",
@@ -4924,51 +5000,6 @@
    ]
   },
   {
-   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2tBYlM4MGtyUm1iUWxMRlBlTWV4NTItNDQ4VUJtWVlOZkhKalV2dllRR21uWjM1ZzhGV0ljWUttUVp3U3JYMVlJdjBGR0h5Z1lYUXNMTXZneWk1VmxrZTFfcWhDNnFiVG55TDd6NVJ3dVFhZHFoREs4YXljU0FaOXNTOURZZ1VZLXA0eEMxTnpmQ3NUUFFqbUs4V0VjZU5jWkY5MGJzVGNHalJ4UGxEbkVVTdIBswFBVV95cUxOb2tBYlM4MGtyUm1iUWxMRlBlTWV4NTItNDQ4VUJtWVlOZkhKalV2dllRR21uWjM1ZzhGV0ljWUttUVp3U3JYMVlJdjBGR0h5Z1lYUXNMTXZneWk1VmxrZTFfcWhDNnFiVG55TDd6NVJ3dVFhZHFoREs4YXljU0FaOXNTOURZZ1VZLXA0eEMxTnpmQ3NUUFFqbUs4V0VjZU5jWkY5MGJzVGNHalJ4UGxEbkVVTQ?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
-   "title": "Call for EOIs: EU4Health Cardiovascular Diseases Flagship Programme",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2tBYlM4MGtyUm1iUWxMRlBlTWV4NTItNDQ4VUJtWVlOZkhKalV2dllRR21uWjM1ZzhGV0ljWUttUVp3U3JYMVlJdjBGR0h5Z1lYUXNMTXZneWk1VmxrZTFfcWhDNnFiVG55TDd6NVJ3dVFhZHFoREs4YXljU0FaOXNTOURZZ1VZLXA0eEMxTnpmQ3NUUFFqbUs4V0VjZU5jWkY5MGJzVGNHalJ4UGxEbkVVTdIBswFBVV95cUxOb2tBYlM4MGtyUm1iUWxMRlBlTWV4NTItNDQ4VUJtWVlOZkhKalV2dllRR21uWjM1ZzhGV0ljWUttUVp3U3JYMVlJdjBGR0h5Z1lYUXNMTXZneWk1VmxrZTFfcWhDNnFiVG55TDd6NVJ3dVFhZHFoREs4YXljU0FaOXNTOURZZ1VZLXA0eEMxTnpmQ3NUUFFqbUs4V0VjZU5jWkY5MGJzVGNHalJ4UGxEbkVVTQ?oc=5",
-   "date": "2026-12-04T10:20:18.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM3plcDRlS2FVdjdpSHVydHBtRnd2WlNFQVlOWmw0VkVSSzFzaXZhc04yTThlNTZfdFVNR2pVb0lDWnlnZkptTHd5YVZ2ejNQNFRWejl3SDNGamVaNFJuMmRQdFlFMlA1T19qdVFRVHA1WUp2YTNyNzVoZ254V1ZCMkhxd3VRcUNhel9SYm9UMVBwM2JjYzFzbkhMWG9PRGNyVXp2QTd1c0liVFF2LXN4LUlRSFhiWEEwazVRZDNPMWtWNG9HUVRTSUxXbjlubFRFbU5SZnlHRmstcGNCSGZhazlPQVIzbE1yNGfSAe8BQVVfeXFMTUwzTUpHd3dpd2hPM3RORHJPZTIyQnFEZU94UFMtNHIxUHBqR3NLODNpREd6UGpBaXFUM0xXWnNidkJJa29EZnJRQ21qRmFxOFp1RXFrcjZvWHpHWlo4T3owQy1uV0VwenJXRVl4dWp5RklpZWZfWHRuV1dFTzBsM05TMVdEWkJZSUhMV04tNjktUGVpYnhOd1E1UkdPckc4bzRBeEg3cVZSU21RNmo1QXphYU4wamItd04ybGt2cEVYdkJIeVROYUdOVzNYYVJZTXRkNFJuOW1pUGxiVU5nSmozX0hfRzZuY1Bsd1h0TkU?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs",
-   "title": "Call for Proposals: Continued Implementation and Sustainability of the Inter-Specialty Cancer Training Programme",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM3plcDRlS2FVdjdpSHVydHBtRnd2WlNFQVlOWmw0VkVSSzFzaXZhc04yTThlNTZfdFVNR2pVb0lDWnlnZkptTHd5YVZ2ejNQNFRWejl3SDNGamVaNFJuMmRQdFlFMlA1T19qdVFRVHA1WUp2YTNyNzVoZ254V1ZCMkhxd3VRcUNhel9SYm9UMVBwM2JjYzFzbkhMWG9PRGNyVXp2QTd1c0liVFF2LXN4LUlRSFhiWEEwazVRZDNPMWtWNG9HUVRTSUxXbjlubFRFbU5SZnlHRmstcGNCSGZhazlPQVIzbE1yNGfSAe8BQVVfeXFMTUwzTUpHd3dpd2hPM3RORHJPZTIyQnFEZU94UFMtNHIxUHBqR3NLODNpREd6UGpBaXFUM0xXWnNidkJJa29EZnJRQ21qRmFxOFp1RXFrcjZvWHpHWlo4T3owQy1uV0VwenJXRVl4dWp5RklpZWZfWHRuV1dFTzBsM05TMVdEWkJZSUhMV04tNjktUGVpYnhOd1E1UkdPckc4bzRBeEg3cVZSU21RNmo1QXphYU4wamItd04ybGt2cEVYdkJIeVROYUdOVzNYYVJZTXRkNFJuOW1pUGxiVU5nSmozX0hfRzZuY1Bsd1h0TkU?oc=5",
-   "date": "2026-12-04T08:57:39.000Z",
-   "firstSeen": "2026-12-08T01:58:15.850Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTDNNSkd3d2l3aE8zdE5Eck9lMjJCcURlT3hQUy00cjFQcGpHc0s4M2lER3pQakFpcVQzTFdac2J2Qklrb0RmclFDbWpGYXE4WnVFcWtyNm9YekdaWjhPejBDLW5XRXB6cldFWXh1anlGSWllZl9YdG5XV0VPMGwzTlMxV0RaQllJSExXTi02OS1QZWlieE53UTVSR09yRzhvNEF4SDdxVlJTbVE2ajVBemFhTjBqYi13TjJsa3ZwRVh2Qkh5VE5hR05XM1hhUllNdGQ0Um45bWlQbGJVTmdKajNfSF9HNm5jUGx3WHRORdIB7wFBVV95cUxNTDNNSkd3d2l3aE8zdE5Eck9lMjJCcURlT3hQUy00cjFQcGpHc0s4M2lER3pQakFpcVQzTFdac2J2Qklrb0RmclFDbWpGYXE4WnVFcWtyNm9YekdaWjhPejBDLW5XRXB6cldFWXh1anlGSWllZl9YdG5XV0VPMGwzTlMxV0RaQllJSExXTi02OS1QZWlieE53UTVSR09yRzhvNEF4SDdxVlJTbVE2ajVBemFhTjBqYi13TjJsa3ZwRVh2Qkh5VE5hR05XM1hhUllNdGQ0Um45bWlQbGJVTmdKajNfSF9HNm5jUGx3WHRORQ?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
-   "title": "Call for Proposals: Continued Implementation and Sustainability of the Inter-Specialty Cancer Training Programme",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTDNNSkd3d2l3aE8zdE5Eck9lMjJCcURlT3hQUy00cjFQcGpHc0s4M2lER3pQakFpcVQzTFdac2J2Qklrb0RmclFDbWpGYXE4WnVFcWtyNm9YekdaWjhPejBDLW5XRXB6cldFWXh1anlGSWllZl9YdG5XV0VPMGwzTlMxV0RaQllJSExXTi02OS1QZWlieE53UTVSR09yRzhvNEF4SDdxVlJTbVE2ajVBemFhTjBqYi13TjJsa3ZwRVh2Qkh5VE5hR05XM1hhUllNdGQ0Um45bWlQbGJVTmdKajNfSF9HNm5jUGx3WHRORdIB7wFBVV95cUxNTDNNSkd3d2l3aE8zdE5Eck9lMjJCcURlT3hQUy00cjFQcGpHc0s4M2lER3pQakFpcVQzTFdac2J2Qklrb0RmclFDbWpGYXE4WnVFcWtyNm9YekdaWjhPejBDLW5XRXB6cldFWXh1anlGSWllZl9YdG5XV0VPMGwzTlMxV0RaQllJSExXTi02OS1QZWlieE53UTVSR09yRzhvNEF4SDdxVlJTbVE2ajVBemFhTjBqYi13TjJsa3ZwRVh2Qkh5VE5hR05XM1hhUllNdGQ0Um45bWlQbGJVTmdKajNfSF9HNm5jUGx3WHRORQ?oc=5",
-   "date": "2026-12-04T08:55:58.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeWJnYm8tTkp0eVU5SmZHZjhQaTZibHZkY1pRTzJlRm5Rb2IzREdUZGNFanpWVnM5N0QwQU05QUlIbUk5V3VacDFZTDR6QTRlWGd2TUp1YlpiNEJVRnotaFNhMmJKam0yMG5YU29DSkhpeVVHRnFKbHMySHMxZXVPN2xEUkJFRFpwUVphRDVSQmVwTkdSQXZRYm9NR1JRdjk0R1dYMzBEWmVrdw?oc=5",
    "source": "Appels à projets",
    "region": "fr",
@@ -5027,21 +5058,6 @@
    "summary": "",
    "topics": [
     "grid",
-    "calls"
-   ]
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "fundsforNGOs - Grants and Resources for Sustainability",
-   "title": "Driving Progress Through Funding for Climate Action and Environmental Sustainability",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXFFT0hpbWcxdFppNUw3c2ZSV2pOUFFiVFhwLXJUcUNsY2dNVUkwd2RxSnVVcEJQYnJvcTQ3cW1lQWRyem4xbHd4TE84YUpzbjJMNUpxUWQycGRMd2gwMjFBYWxxNlpiZWpmdHdmTTRaSm9UVjNTWXBRTFVjZjVETTVBRGI5eGQ0SXdyd1JpRXdqRGhWcXRSRTJqa254dFRQR0VWMXpMbFlZSXUtLVBmWlRqUVhFcElWbEVhY0otMU_SAcYBQVVfeXFMTm1OOEZxamhhdWpjVTAzTFJmbVk2VnNTUzFfdnZJV1Q3dUNoY2s2S295WWhTXzkxMTlSSTZCS3FtUFJ4enVHQUw1S2stV3Y5ZGYtQ2FNT3Z6WWNUWVM2a3NHdHA1OHBXRkpCY0Z3TGswdVlzZDJ1TmZYNGhnZ181bXhCaWNpREI1RHNDS3dMTXRYR3M3OWZ0ZjJsS2I0cU41WHZ2cGNDcEZVN2xNUkZ4NkhLRzEtMVJobGMwOEV3VURmeFF1ZzFn?oc=5",
-   "date": "2026-12-04T05:38:42.000Z",
-   "firstSeen": "2026-12-31T19:49:28.248Z",
-   "summary": "",
-   "topics": [
     "calls"
    ]
   },
@@ -5385,21 +5401,6 @@
    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.flightglobal.com/engines/2026/12/clean-aviation-to-fund-flight-tests-of-next-generation-ducted-fan-engine",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "FlightGlobal",
-   "title": "Clean Aviation to fund flight-tests of next-generation ducted-fan engine",
-   "url": "https://www.flightglobal.com/engines/2026/12/clean-aviation-to-fund-flight-tests-of-next-generation-ducted-fan-engine/",
-   "date": "2026-12-03T06:03:00.000Z",
-   "firstSeen": "2026-12-20T04:57:19.985Z",
-   "summary": "EU body outlines €645 million public-private research effort through fifth and final call for proposals. EU body Clean Aviation plans to fund flight testing of an advanced ducted-fan narrowbody ...",
-   "topics": [
-    "calls"
    ]
   },
   {
