@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:08:07.106Z",
+ "updated": "2027-01-02T13:41:30.026Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -286,10 +286,9 @@
    "name": "EU calls for proposals",
    "region": "eu",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": true,
-   "items": 16,
-   "added": 3
+   "feed": "https://www.bing.com/news/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29&format=rss&setlang=en&cc=GB",
+   "ok": false,
+   "error": "https://www.bing.com/news/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29&format=rss&setlang=en&cc=GB → no items (application/xml; charset=utf-8: <?xml version=\"1.0\" encoding=\"utf-8\" ?><rss version=\"2.0\""
   },
   {
    "name": "ANR · appels à projets",
@@ -341,16 +340,17 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 6,
-   "added": 4
+   "items": 8,
+   "added": 6
   },
   {
    "name": "STMicroelectronics",
    "region": "eu",
    "kind": "primary",
    "feed": "https://newsroom.st.com/rss/",
-   "ok": false,
-   "error": "https://newsroom.st.com/rss/ → timeout"
+   "ok": true,
+   "items": 3,
+   "added": 3
   },
   {
    "name": "SAP",
@@ -383,19 +383,17 @@
    "name": "Résultats : goulots signalés",
    "region": "fr",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%28r%C3%A9sultats%20OR%20%22chiffre%20d%27affaires%22%20OR%20trimestre%29%20%28p%C3%A9nurie%20OR%20%22goulot%20d%27%C3%A9tranglement%22%20OR%20%22contraintes%20d%27approvisionnement%22%20OR%20%22capacit%C3%A9s%20de%20production%22%29%20when%3A30d&hl=fr&gl=FR&ceid=FR:fr",
-   "ok": true,
-   "items": 0,
-   "added": 0
+   "feed": "https://www.bing.com/news/search?q=%28r%C3%A9sultats%20OR%20%22chiffre%20d%27affaires%22%20OR%20trimestre%29%20%28p%C3%A9nurie%20OR%20%22goulot%20d%27%C3%A9tranglement%22%20OR%20%22contraintes%20d%27approvisionnement%22%20OR%20%22capacit%C3%A9s%20de%20production%22%29&format=rss&setlang=fr&cc=FR",
+   "ok": false,
+   "error": "https://www.bing.com/news/search?q=%28r%C3%A9sultats%20OR%20%22chiffre%20d%27affaires%22%20OR%20trimestre%29%20%28p%C3%A9nurie%20OR%20%22goulot%20d%27%C3%A9tranglement%22%20OR%20%22contraintes%20d%27approvisionnement%22%20OR%20%22capacit%C3%A9s%20de%20production%22%29&format=rss&setlang=fr&cc=FR → n"
   },
   {
    "name": "European earnings: constraints",
    "region": "eu",
    "kind": "search",
-   "feed": "https://news.google.com/rss/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": true,
-   "items": 5,
-   "added": 4
+   "feed": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22lead%20times%22%29&format=rss&setlang=en&cc=GB",
+   "ok": false,
+   "error": "https://www.bing.com/news/search?q=%28ASML%20OR%20Schneider%20OR%20Siemens%20OR%20STMicroelectronics%20OR%20Infineon%20OR%20%22Air%20Liquide%22%20OR%20Legrand%20OR%20Nokia%20OR%20%22Siemens%20Energy%22%29%20%28results%20OR%20earnings%29%20%28shortage%20OR%20bottleneck%20OR%20constraints%20OR%20%22le"
   },
   {
    "name": "Earnings calls: bottlenecks",
@@ -403,8 +401,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22earnings%20call%22%20%28bottleneck%20OR%20shortage%20OR%20%22supply%20constraints%22%20OR%20%22capacity%20constraints%22%20OR%20%22power%20constraints%22%29&format=rss&setlang=en&cc=GB",
    "ok": true,
-   "items": 2,
-   "added": 2
+   "items": 1,
+   "added": 1
   }
  ],
  "items": [
@@ -2336,7 +2334,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2027-01-02T06:08:07.106Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -2356,7 +2354,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2027-01-02T06:08:07.106Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -2374,7 +2372,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2027-01-02T06:08:07.106Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -2540,7 +2538,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2027-01-02T06:08:07.106Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -2707,7 +2705,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2027-01-02T06:08:07.106Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2901,7 +2899,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2027-01-02T06:08:07.106Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -3295,6 +3293,23 @@
    ]
   },
   {
+   "id": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+   "source": "STMicroelectronics",
+   "region": "eu",
+   "kind": "primary",
+   "title": "STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity…",
+   "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+   "date": "2026-12-16T06:00:47.000Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
+   "summary": "STMicroelectronics (NYSE: STM), a global semiconductor leader serving customers across the spectrum of electronics applications, today announced the launch of ST Lumiere, the industry’s most comprehensive semiconductor technology platform for cloud optical interconnect, bringing together the full range of technologies…",
+   "topics": [
+    "bottlenecks",
+    "grid",
+    "capacity",
+    "inference"
+   ]
+  },
+  {
    "id": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
    "source": "Meta",
    "region": "intl",
@@ -3440,7 +3455,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2027-01-02T06:08:07.106Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -3468,7 +3483,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2027-01-02T06:08:07.106Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -4170,7 +4185,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2027-01-02T06:08:07.106Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -4258,6 +4273,26 @@
    "summary": "TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in backend specific profiling code into PyTorch Kineto. With the new REGISTER_PRIVATEUSE1_PROFILER macro, any out-of-tree backend can... The post PyTorch Profiler Integration with Spyre appeared first on PyTorch .",
    "topics": [
     "capacity"
+   ]
+  },
+  {
+   "id": "https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-convergence-era-2026.html",
+   "source": "STMicroelectronics",
+   "region": "eu",
+   "kind": "primary",
+   "title": "STM32 pioneering the convergence era",
+   "url": "https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-convergence-era-2026.html",
+   "date": "2026-12-10T13:01:41.000Z",
+   "firstSeen": "2027-01-02T13:41:30.026Z",
+   "summary": "Summary ST is pioneering the convergence era. Applications across industrial, automotive and robotics increasingly share the same technology foundations: edge AI, safety, security, sensing and connectivity. STM32 is built to meet that convergence with one unified platform, from a common Arm Cortex-M architecture to a…",
+   "topics": [
+    "bottlenecks",
+    "grid",
+    "capacity",
+    "inference",
+    "memory",
+    "agents",
+    "calls"
    ]
   },
   {
@@ -6111,36 +6146,6 @@
    "summary": "La politique de la ville vise à réduire les inégalités au sein des villes, à restaurer l'égalité républicaine dans les quartiers populaires et à améliorer les conditions de vie de leurs habitants.",
    "topics": [
     "calls"
-   ]
-  },
-  {
-   "id": "https://agriculture.gouv.fr/mots-cles/appel-a-projets",
-   "source": "Appels à projets",
-   "region": "fr",
-   "kind": "search",
-   "publisher": "agriculture.gouv.fr",
-   "title": "appel à projets",
-   "url": "https://agriculture.gouv.fr/mots-cles/appel-a-projets",
-   "date": "2026-11-30T16:00:00.000Z",
-   "firstSeen": "2026-12-04T20:49:10.071Z",
-   "summary": "Dans le cadre de la stratégie Écophyto 2030, l'OFB, en lien avec les ministères en charge de la transition écologique, de l’agriculture et de la santé également copilotes de la stratégie, lance un ...",
-   "topics": [
-    "calls"
-   ]
-  },
-  {
-   "id": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-   "source": "NVIDIA",
-   "region": "intl",
-   "kind": "primary",
-   "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-   "date": "2026-11-30T14:00:00.000Z",
-   "firstSeen": "2026-11-30T18:13:56.799Z",
-   "summary": "NVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide.",
-   "topics": [
-    "capacity",
-    "agents"
    ]
   }
  ]
