@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:50:43.572Z",
+ "updated": "2027-01-02T06:08:07.106Z",
  "keepDays": 90,
  "topics": {
   "earnings-bottleneck": "Bottlenecks in earnings",
@@ -288,8 +288,8 @@
    "kind": "search",
    "feed": "https://news.google.com/rss/search?q=%22call%20for%20proposals%22%20%28%22European%20Commission%22%20OR%20%22Horizon%20Europe%22%20OR%20EIC%20OR%20%22Digital%20Europe%22%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "ok": true,
-   "items": 17,
-   "added": 4
+   "items": 16,
+   "added": 3
   },
   {
    "name": "ANR · appels à projets",
@@ -341,8 +341,8 @@
    "kind": "search",
    "feed": "https://www.bing.com/news/search?q=%22Banque%20de%20France%22%20%28enqu%C3%AAte%20OR%20conjoncture%20OR%20entreprises%20OR%20appel%29&format=rss&setlang=fr&cc=FR",
    "ok": true,
-   "items": 10,
-   "added": 8
+   "items": 6,
+   "added": 4
   },
   {
    "name": "STMicroelectronics",
@@ -492,6 +492,21 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMmVPV0dOTDNpSVJNbkFGQk1FajZrS2oyeUJ6ZmFIc05sMHZISFhScVA1QWc2OVdJY2hiRjVLZVZaeHQ2cXZiTDZYTFpWOENSakRMLU5LMGVCcldVN0xtaVhCWFBJMDZaQVVFc2Ezc0RtMlNMUTRPeGJieU0zbzN3WlhXOWxleThsQXhVT2xzc19XUHc4ZlVCS2JaNHZFRmFmeEh1MGVB0gGrAUFVX3lxTE5ma09aYmVpYURnZmdfaV9QandRMGVMSkZJVXZza3lBd21qbTFST1JtMl9tQXlrbFBLbkpvT3d2R0tSWFlnZE81ZnVwYndpU1hPUUEzV3N5eHQ4bHpJVVhnenRtT1BHaXVVb21YemRFbmVLTF9PSjBmOGpMZzExcU9rVDNPM1lvRmdlaUFIN05BeFZPRnEyU0l4RERzd01pV2ZoTzVLYlVybndUNA?oc=5",
    "date": "2026-12-31T15:42:47.000Z",
    "firstSeen": "2027-01-01T06:51:26.467Z",
+   "summary": "",
+   "topics": [
+    "calls"
+   ]
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc2dkclhid19zTExXc1B4YVlESThiclJ1OG45YkxFZXd6Y3Z0ajRxOXFGWkcySzVmTlFfUzBpUFRrWGVjZC01NnpxY2V2OHFrWlFoc2RjVkswT3dZMjdmMVl2VnFDVHp4U0h6UThZZ1hkQVBNWnl6ZTYxUUw3WnBTd3d1c0xQaVJ3Mm5iX1c2ZERfcVBmX0trV0dyUno3MmlvX185Uld1NlpaUmhZSEUwd3hScENyWnJOdHZxTEtmeGlodGc2TDVzMdIBzgFBVV95cUxOSXFpSl9JX0lwSnFDQm9ESGRrbzRGZ0U3MnpCM1BRdEJ6ekpQTXFMX2ZncnphdzRwSHdIbTJLcnFSWHFvbkZmMlhRd1FGSG9SYWJIc1dHLUlRQUNxaDFFdEhWeUprcWZXRVNkbnhwcE5vazNIXzBxZWZfQUNhTGpZVnp5UW9MbERUbmVJVmN2dDBPbkN6VHZIclB5aDB4S3lzTmVNWTQ1RnRWcE9mSzJVTTl5VmRBYXU0b0k1MEVhM3NhUXZLb2RGeHVRUG1Ndw?oc=5",
+   "source": "EU calls for proposals",
+   "region": "eu",
+   "kind": "search",
+   "publisher": "fundsforNGOs",
+   "title": "Open Call for Migration Partnership Facility Border Management Grants 2026",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc2dkclhid19zTExXc1B4YVlESThiclJ1OG45YkxFZXd6Y3Z0ajRxOXFGWkcySzVmTlFfUzBpUFRrWGVjZC01NnpxY2V2OHFrWlFoc2RjVkswT3dZMjdmMVl2VnFDVHp4U0h6UThZZ1hkQVBNWnl6ZTYxUUw3WnBTd3d1c0xQaVJ3Mm5iX1c2ZERfcVBmX0trV0dyUno3MmlvX185Uld1NlpaUmhZSEUwd3hScENyWnJOdHZxTEtmeGlodGc2TDVzMdIBzgFBVV95cUxOSXFpSl9JX0lwSnFDQm9ESGRrbzRGZ0U3MnpCM1BRdEJ6ekpQTXFMX2ZncnphdzRwSHdIbTJLcnFSWHFvbkZmMlhRd1FGSG9SYWJIc1dHLUlRQUNxaDFFdEhWeUprcWZXRVNkbnhwcE5vazNIXzBxZWZfQUNhTGpZVnp5UW9MbERUbmVJVmN2dDBPbkN6VHZIclB5aDB4S3lzTmVNWTQ1RnRWcE9mSzJVTTl5VmRBYXU0b0k1MEVhM3NhUXZLb2RGeHVRUG1Ndw?oc=5",
+   "date": "2026-12-31T08:00:00.000Z",
+   "firstSeen": "2027-01-02T06:08:07.106Z",
    "summary": "",
    "topics": [
     "calls"
@@ -2321,7 +2336,7 @@
    "title": "What’s new with Google Cloud",
    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2027-01-01T19:50:43.572Z",
+   "firstSeen": "2027-01-02T06:08:07.106Z",
    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of…",
    "topics": [
     "bottlenecks",
@@ -2341,7 +2356,7 @@
    "title": "The year in Google Cloud - 2026",
    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
    "date": "2026-12-18T17:00:00.000Z",
-   "firstSeen": "2027-01-01T19:50:43.572Z",
+   "firstSeen": "2027-01-02T06:08:07.106Z",
    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, thought leadership and customer stories that resonated most with our readers each month. Alongside our biggest product…",
    "topics": [
     "grid",
@@ -2359,7 +2374,7 @@
    "title": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-confie-au-groupement-nexen-epr2-le-contrat-de-genie-civil-pour-la-construction-de-six-reacteurs-epr2-en-france",
    "date": "2026-12-18T16:51:28.000Z",
-   "firstSeen": "2027-01-01T19:50:43.572Z",
+   "firstSeen": "2027-01-02T06:08:07.106Z",
    "summary": "EDF confie au groupement NEXEN-EPR2 le contrat de génie civil pour la construction de six réacteurs EPR2 en France Anonyme Ven 18/12/2026 - 17:51 Le 18 décembre 2026, EDF et le groupement NEXEN-EPR2, réunissant Eiffage Génie Civil, Bouygues Travaux Publics, VINCI Construction Grands Projets, NGE Génie Civil et…",
    "topics": [
     "grid"
@@ -2525,7 +2540,7 @@
    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
    "date": "2026-12-18T01:00:00.000Z",
-   "firstSeen": "2027-01-01T19:50:43.572Z",
+   "firstSeen": "2027-01-02T06:08:07.106Z",
    "summary": "Antler , a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a year. Their commitment to founders is renowned, and aligns closely with our own ethos here at Google for Startups . We…",
    "topics": [
     "inference",
@@ -2692,7 +2707,7 @@
    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
    "date": "2026-12-17T17:00:00.000Z",
-   "firstSeen": "2027-01-01T19:50:43.572Z",
+   "firstSeen": "2027-01-02T06:08:07.106Z",
    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then? In a previous post , we explored why hope is not a strategy for disaster recovery (DR), and how controlled chaos engineering experiments can turn unproven reliability assumptions into hard data. Running…",
    "topics": [
     "capacity",
@@ -2886,7 +2901,7 @@
    "title": "What’s new with Google Data Cloud",
    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
    "date": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2027-01-01T19:50:43.572Z",
+   "firstSeen": "2027-01-02T06:08:07.106Z",
    "summary": "December 14 - December 18 Unified Pipelines &amp; Connections in BigQuery Studio is now GA: The BigQuery pipelines &amp; connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations, Managed Service for Apache Airflow DAGs, and…",
    "topics": [
     "bottlenecks",
@@ -3425,7 +3440,7 @@
    "title": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&nbsp;",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-framatome-a-investir-dans-la-construction-d-une-nouvelle-forge-au-creusot",
    "date": "2026-12-15T17:13:02.000Z",
-   "firstSeen": "2027-01-01T19:50:43.572Z",
+   "firstSeen": "2027-01-02T06:08:07.106Z",
    "summary": "Le Conseil d’administration d’EDF autorise Framatome à investir dans la construction d'une nouvelle forge au Creusot&amp;nbsp; Anonyme Mar 15/12/2026 - 18:13 CP-EDF-Forge-12.2026-1.pdf CP-EDF-Forge-12.2026-1.pdf (275.01 Ko) Le Conseil d'administration d'EDF a autorisé ce jour Framatome, filiale du groupe EDF, à…",
    "topics": [
     "grid"
@@ -3453,7 +3468,7 @@
    "title": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/nomination-d-olivier-lamarre-au-comite-executif-du-groupe-edf",
    "date": "2026-12-15T16:58:33.000Z",
-   "firstSeen": "2027-01-01T19:50:43.572Z",
+   "firstSeen": "2027-01-02T06:08:07.106Z",
    "summary": "Nomination d’Olivier Lamarre au Comité exécutif du groupe EDF Anonyme Mar 15/12/2026 - 17:58 CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf CP_Nomination-dOlivier-Lamarre-au-Comite-executif-du-groupe-EDF.pdf (267.76 Ko) Olivier Lamarre est nommé Directeur exécutif en charge de la Direction…",
    "topics": [
     "grid"
@@ -4155,7 +4170,7 @@
    "title": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires",
    "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/le-conseil-d-administration-d-edf-autorise-la-decision-finale-d-investissement-pour-les-six-premiers-reacteurs-du-programme-epr2-et-le-lancement-des-etudes-pour-les-huit-reacteurs",
    "date": "2026-12-10T17:01:57.000Z",
-   "firstSeen": "2027-01-01T19:50:43.572Z",
+   "firstSeen": "2027-01-02T06:08:07.106Z",
    "summary": "Le Conseil d’administration d’EDF autorise la décision finale d’investissement pour les six premiers réacteurs du programme EPR2 et le lancement des études pour les huit réacteurs supplémentaires Anonyme Jeu 10/12/2026 - 18:01 CP-EDF-FID-EPR2-10.12.2026.pdf CP-EDF-FID-EPR2-10.12.2026.pdf (300.53 Ko) Le Conseil…",
    "topics": [
     "grid"
@@ -4881,21 +4896,6 @@
    "summary": "AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...",
    "topics": [
     "agents"
-   ]
-  },
-  {
-   "id": "https://www.gasworld.com/story/e500m-european-hydrogen-bank-auction-opens-call-for-proposals/2265720.article",
-   "source": "EU calls for proposals",
-   "region": "eu",
-   "kind": "search",
-   "publisher": "gasworld",
-   "title": "€500m European Hydrogen Bank auction opens call for proposals",
-   "url": "https://www.gasworld.com/story/e500m-european-hydrogen-bank-auction-opens-call-for-proposals/2265720.article/",
-   "date": "2026-12-07T05:14:00.000Z",
-   "firstSeen": "2026-12-20T21:35:30.631Z",
-   "summary": "The European Commission has opened the call for proposals under the European Hydrogen Bank’s (EHB) €500m ($544m) fourth round, with the application window closing in February 2027. Launched Friday ...",
-   "topics": [
-    "calls"
    ]
   },
   {
